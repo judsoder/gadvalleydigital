@@ -1,0 +1,103 @@
+vendor: "Notion"
+slug: "notion"
+category: "Docs & knowledge management"
+website: "https://www.notion.com"
+last_verified: null
+verification:
+  claude: "2026-11-30"
+  gemini: null
+  jud: null
+summary: >-
+  Notion AI (the Notion Agent, workspace Q&A, research mode, meeting notes, connectors) is included in the
+  Business and Enterprise plans, with a limited free trial on Free and Plus. Notion says customer data is not
+  used to train models by default; workspaces can opt in to share data through a separate program. It uses a
+  mix of models hosted by Notion and by providers such as Anthropic and OpenAI, and keeps the current provider
+  list on its subprocessor page.
+ai_features:
+  - name: "Notion AI / Notion Agent (writing, workspace Q&A, research mode)"
+    what_it_does: "Drafts and edits pages, answers questions from your workspace and connected apps, and builds databases and reports."
+    plans: "Business and Enterprise; Free and Plus get a limited number of trial responses."
+    default_state: "unknown"
+    default_notes: "Not stated on the pages reviewed whether it is on by default for Business and Enterprise workspaces."
+    controlled_by: "admin"
+    how_to_turn_off: "Settings > Notion AI (workspace owners). Whether AI can be fully disabled there needs confirmation."
+    evidence:
+      - url: "https://www.notion.com/help/notion-ai-faqs"
+        quote: "Notion AI is available on Business and Enterprise Plans."
+      - url: "https://www.notion.com/th/help/notion-ai-faqs"
+        quote: "Users on the Free and Plus Plans get a limited number of complimentary AI responses so they can try Notion AI features out."
+  - name: "Premium (high credit consumption) models"
+    what_it_does: "Lets members pick more expensive models for Notion Agent, which spend Notion credits."
+    plans: "Business and Enterprise."
+    default_state: "off"
+    default_notes: "Off by default in every workspace starting September 10, 2026; an owner or admin must turn each model on."
+    controlled_by: "admin"
+    how_to_turn_off: "Settings > Notion AI > Usage tab > model controls."
+    evidence:
+      - url: "https://www.notion.com/de/help/manage-ai-models-and-member-credit-spend"
+        quote: "Premium models stay switched off in every workspace until a workspace owner or admin turns them on"
+  - name: "AI web search"
+    what_it_does: "Lets Notion AI search the web when answering."
+    plans: "All plans."
+    default_state: "unknown"
+    default_notes: ""
+    controlled_by: "admin"
+    how_to_turn_off: "Settings > Notion AI > AI Web Search (workspace owners)."
+    evidence:
+      - url: "https://www.notion.com/fi/help/notion-ai-security-practices"
+        quote: "Workspace owners on any Notion plan can go to SettingsNotion AI and adjust settings for Notion AI's web search functionality."
+  - name: "Share data to improve Notion AI (AI LEAP program)"
+    what_it_does: "Optional program where a workspace shares data with Notion to improve its AI, in exchange for early access."
+    plans: "All plans (workspace owners)."
+    default_state: "off"
+    default_notes: "Described as for 'interested customers'; Notion says customer data is not used for training by default."
+    controlled_by: "admin"
+    how_to_turn_off: "Settings > Notion AI > 'Share data to improve Notion AI.'"
+    evidence:
+      - url: "https://www.notion.com/en-gb/help/ai-safety"
+        quote: "For interested customers, Notion offers the AI LEAP Program, which allows for sharing of workspace data to improve underlying models"
+training_on_customer_data:
+  status: "opt_in"
+  summary: >-
+    Notion says that by default neither Notion nor its AI providers use customer data to train models, and
+    its contracts prohibit providers from training on it. Workspaces can opt in to share data through the AI LEAP program.
+  evidence:
+    - url: "https://notion.com/help/notion-ai-security-practices"
+      quote: "By default, your customer data is not used to train models."
+model_providers:
+  disclosed: "yes"
+  providers: ["Notion-hosted models", "Anthropic", "OpenAI", "Others listed on subprocessor page"]
+  evidence:
+    - url: "https://www.notion.com/da/help/notion-ai-security-practices"
+      quote: "Notion currently utilizes various large language models (LLMs) hosted by Notion as well as by organizations such as Anthropic and OpenAI."
+ai_data_retention:
+  summary: >-
+    Notion says most models it uses offer zero data retention. A small number don't; for those, the provider may
+    keep data for a limited period. For Free, Plus and Business plans, it says AI providers retain data for 30 days
+    or fewer. Workspace embeddings are stored in a vector database (currently Turbopuffer).
+  evidence:
+    - url: "https://www.notion.com/help/notion-ai-security-practices"
+      quote: "Most models we use offer zero data retention (ZDR)"
+    - url: "https://www.notion.com/help/notion-ai-security-practices"
+      quote: "AI provider retains your data for 30 days or fewer, then deletes it."
+subprocessor_list_url: "https://notion.notion.site/Notion-s-List-of-Subprocessors-268fa5bcfa0f46b6bc29436b21676734"
+ai_terms_url: "https://www.notion.com/help/notion-ai-security-practices"
+pages_to_monitor:
+  - "https://www.notion.com/help/notion-ai-security-practices"
+  - "https://www.notion.com/help/notion-ai-faqs"
+  - "https://www.notion.com/help/manage-ai-models-and-member-credit-spend"
+  - "https://www.notion.com/help/ai-safety"
+  - "https://notion.notion.site/Notion-s-List-of-Subprocessors-268fa5bcfa0f46b6bc29436b21676734"
+contradictions:
+  - >-
+    The current English security-practices page no longer names model providers (it points to the subprocessor
+    page), while the AI safety page and some localized versions still name Anthropic and OpenAI. Not a conflict
+    of substance, but pages are out of sync.
+open_questions:
+  - "Is Notion AI on by default for Business/Enterprise workspaces, and can owners turn it off entirely?"
+  - "Which specific models lack zero data retention, and how long do those providers keep data?"
+  - "Does the 30-days-or-fewer retention statement exclude Enterprise because Enterprise has stricter terms?"
+changelog:
+  - date: "2026-11-30"
+    change: "Initial draft from primary sources (pending Gemini cross-check and Jud verification)."
+    sources: []

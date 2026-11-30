@@ -1,0 +1,99 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  noindex?: boolean;
+}
+const { title, description = 'Practical AI governance for mid-sized companies.', noindex = false } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M2 26 L12 10 L18 19 L22 14 L30 26 Z' fill='%23234b3a'/></svg>" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/">Gad Valley Digital</a>
+        <nav>
+          <a href="/vendor-ai-watch">Vendor AI Watch</a>
+          <a href="/vendor-ai-watch/methodology">Methodology</a>
+          <a href="/#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          Vendor AI Watch describes what each vendor publicly says, as of the date shown, with links to the source.
+          It is informational, may be out of date, and is not legal advice. Not affiliated with or endorsed by any vendor listed.
+        </p>
+        <p>© {new Date().getFullYear()} Gad Valley Digital</p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --ink: #1c2321;
+    --muted: #5b6662;
+    --line: #dfe3df;
+    --bg: #fbfaf7;
+    --panel: #ffffff;
+    --accent: #234b3a;
+    --accent-soft: #e6efe9;
+    --warn: #8a5a00;
+    --warn-soft: #fff4dc;
+    --on: #8a2e1f;
+    --on-soft: #fbe9e5;
+    --off: #2f5d45;
+    --off-soft: #e3f0e8;
+    --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--sans); }
+  a { color: var(--accent); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
+  h1, h2, h3 { font-family: var(--serif); line-height: 1.2; font-weight: 600; }
+  h1 { font-size: clamp(2rem, 4vw, 2.8rem); margin: 0.2em 0 0.3em; }
+  h2 { font-size: 1.5rem; margin: 2.2em 0 0.6em; }
+  h3 { font-size: 1.15rem; margin: 1.4em 0 0.4em; }
+  .lede { font-size: 1.15rem; color: var(--muted); max-width: 46em; }
+  .site-header { border-bottom: 1px solid var(--line); background: var(--panel); }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 22px; flex-wrap: wrap; }
+  .brand { font-family: var(--serif); font-size: 1.2rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+  nav { display: flex; gap: 18px; flex-wrap: wrap; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+  nav a:hover { color: var(--accent); }
+  main { padding: 28px 22px 64px; }
+  .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; padding: 24px 0 40px; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.75rem; color: var(--accent); font-weight: 600; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+  .pill { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; white-space: nowrap; background: #eef0ee; color: var(--muted); }
+  .pill.on { background: var(--on-soft); color: var(--on); }
+  .pill.off { background: var(--off-soft); color: var(--off); }
+  .pill.mixed, .pill.varies { background: var(--warn-soft); color: var(--warn); }
+  .draft-banner { background: var(--warn-soft); color: var(--warn); border: 1px solid #f0d9a8; border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; margin-bottom: 18px; }
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; font-size: 0.95rem; }
+  th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); background: #f6f7f5; }
+  tr:last-child td { border-bottom: 0; }
+  .table-scroll { overflow-x: auto; }
+  .muted { color: var(--muted); }
+  .small { font-size: 0.88rem; }
+  .sources { font-size: 0.85rem; color: var(--muted); margin: 6px 0 0; padding-left: 18px; }
+  .sources a { word-break: break-word; }
+  button, .button { font: inherit; background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 9px 16px; cursor: pointer; text-decoration: none; display: inline-block; }
+  input[type='email'], input[type='search'] { font: inherit; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; min-width: 240px; background: #fff; }
+</style>

@@ -1,0 +1,107 @@
+vendor: "Slack"
+slug: "slack"
+category: "Communication"
+website: "https://slack.com"
+last_verified: null
+verification:
+  claude: "2026-11-30"
+  gemini: null
+  jud: null
+summary: >-
+  Slack's generative AI features (summaries, recaps, huddle notes, search answers, Slackbot)
+  are included in paid plans and can be restricted or turned off by owners and admins, feature by feature.
+  Slack says customer data is never used to train large language models. Separately, its older
+  non-generative machine-learning features (like channel and emoji suggestions) use global models,
+  and workspaces must contact Slack to opt out.
+ai_features:
+  - name: "Generative AI features (summaries, recaps, huddle notes, search answers, translations, file summaries)"
+    what_it_does: "Summarizes conversations and huddles, answers questions from workspace content, and translates messages."
+    plans: "Included in paid plans; exact features vary by Pro, Business+ and Enterprise+."
+    default_state: "varies"
+    default_notes: "Slack's help center says members can use huddle notes by default. The Primary Owner decides whether newly released AI features turn on automatically ('Always allow access to new AI features')."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin > Workspace settings > Roles & permissions (Manage permissions) > Feature access > AI. Click Edit next to each feature and choose No one. To block future features, uncheck 'Always allow access to new AI features.'"
+    evidence:
+      - url: "https://slack.com/trust/ai-principles"
+        quote: "AI features are included in Slack paid plans"
+      - url: "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
+        quote: "Owners and admins can manage access to AI features to restrict usage or turn certain features off entirely."
+      - url: "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
+        quote: "To prevent generative AI from being used in your workspace or org entirely, make sure to turn all existing AI features off and block future AI features."
+  - name: "Slackbot (AI assistant)"
+    what_it_does: "An AI assistant that answers questions, searches content and can create or edit canvases."
+    plans: "Business+ and Enterprise+; limited preview may appear on Free and Pro."
+    default_state: "unknown"
+    default_notes: "Not stated on the pages reviewed."
+    controlled_by: "admin"
+    how_to_turn_off: "Same Feature access > AI settings page; additional toggles cover web search and file use."
+    evidence:
+      - url: "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
+        quote: "Slackbot may be available to preview in a limited capacity for workspaces on the free and Pro plans."
+  - name: "Enterprise search"
+    what_it_does: "AI search across Slack and connected third-party apps."
+    plans: "Enterprise+ only."
+    default_state: "unknown"
+    default_notes: ""
+    controlled_by: "admin"
+    how_to_turn_off: "Feature access > AI settings page."
+    evidence:
+      - url: "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
+        quote: "Enterprise search"
+  - name: "Predictive machine-learning features (channel and emoji suggestions, search ranking)"
+    what_it_does: "Non-generative models that recommend channels and emoji and rank search results."
+    plans: "All plans."
+    default_state: "on"
+    default_notes: "Workspaces contribute to Slack's global models unless they opt out; opting out requires contacting Slack."
+    controlled_by: "admin"
+    how_to_turn_off: "Contact Slack to opt out of global model training (per Slack's privacy principles page)."
+    evidence:
+      - url: "https://slack.com/intl/en-in/blog/news/how-slack-protects-your-data-when-using-machine-learning-and-ai"
+        quote: "workspaces are not opted out by default."
+      - url: "https://slack.com/intl/en-au/trust/data-management/privacy-principles"
+        quote: "Contact us to opt out. If you want to exclude your Customer Data from Slack global models, you can opt out."
+training_on_customer_data:
+  status: "varies"
+  summary: >-
+    Generative features: Slack says customer data is never used to train LLMs. Predictive (non-generative)
+    features: Slack's privacy principles say its systems analyze customer data to develop these global models,
+    with an opt-out available by contacting Slack.
+  evidence:
+    - url: "https://slack.com/intl/en-sg/trust/ai-principles"
+      quote: "Your customer data (like messages and files) is never used to train any LLMs."
+    - url: "https://api.slack.com/trust/data-management/privacy-principles"
+      quote: "To develop non-generative AI/ML models for features such as emoji and channel recommendations, our systems analyze Customer Data"
+model_providers:
+  disclosed: "partial"
+  providers: ["Third-party LLMs (not named on pages reviewed)"]
+  evidence:
+    - url: "https://slack.com/trust/ai-principles"
+      quote: "The LLMs we use are deployed inside Slack's cloud environment"
+    - url: "https://slack.com/help/articles/38525430168723-Slack-artificial-intelligence-machine-learning-and-data-usage"
+      quote: "These models use third-party LLMs to create an output."
+ai_data_retention:
+  summary: "Not addressed on the AI pages reviewed."
+  evidence: []
+subprocessor_list_url: ""
+ai_terms_url: "https://slack.com/trust/ai-principles"
+pages_to_monitor:
+  - "https://slack.com/trust/ai-principles"
+  - "https://slack.com/trust/data-management/privacy-principles"
+  - "https://slack.com/help/articles/38525430168723-Slack-artificial-intelligence-machine-learning-and-data-usage"
+  - "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
+contradictions:
+  - >-
+    Slack's privacy principles page says its systems analyze Customer Data to develop non-generative global
+    models (with an opt-out), while the help article on AI and data usage reportedly says no Customer Data is
+    used to train global predictive models. Compare:
+    https://api.slack.com/trust/data-management/privacy-principles vs
+    https://slack.com/help/articles/38525430168723-Slack-artificial-intelligence-machine-learning-and-data-usage
+open_questions:
+  - "Are core generative features on by default for new paid workspaces, or off until an admin enables them?"
+  - "Which LLM providers does Slack use, and where are they hosted (e.g., AWS)? Check the subprocessor list."
+  - "How long are AI outputs (summaries, recaps, huddle notes) retained? Do they follow workspace retention settings?"
+  - "Locate the current subprocessor list URL."
+changelog:
+  - date: "2026-11-30"
+    change: "Initial draft from primary sources (pending Gemini cross-check and Jud verification)."
+    sources: []

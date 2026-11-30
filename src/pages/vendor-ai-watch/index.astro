@@ -1,0 +1,104 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getVendors, defaultSummary, label, SHOW_DRAFTS, isVerified } from '../../lib/vendors';
+
+const vendors = await getVendors();
+const rows = vendors.map((v) => ({
+  v,
+  def: defaultSummary(v),
+  training: v.training_on_customer_data.status,
+}));
+---
+<Base
+  title="Vendor AI Watch — which of your tools have AI turned on"
+  description="A sourced, human-verified tracker of the AI features inside the software mid-sized companies already use: defaults, admin controls, training on customer data, model providers and where to turn things off."
+>
+  <p class="eyebrow">Vendor AI Watch</p>
+  <h1>Which of your tools already have AI turned on?</h1>
+  <p class="lede">
+    The software your team uses every day keeps adding AI features, often switched on by default. For each tool:
+    what's on, who controls it, what the vendor says about training on your data, which AI models it uses, and
+    where the off switch is. Every fact links to the vendor's own documentation and is checked by a person
+    before it's published.
+  </p>
+
+  {SHOW_DRAFTS && (
+    <div class="draft-banner">
+      Preview mode: unverified drafts are shown. Production only lists vendors with a human sign-off.
+    </div>
+  )}
+
+  {rows.length === 0 ? (
+    <div class="panel"><p>The first vendors are being verified now. Check back soon, or sign up below to hear when they're live.</p></div>
+  ) : (
+    <>
+      <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin:22px 0 12px;">
+        <input id="q" type="search" placeholder="Search tools…" aria-label="Search tools" />
+        <label class="small"><input type="checkbox" id="onlyOn" /> Only tools with AI on by default</label>
+      </div>
+      <div class="table-scroll">
+        <table id="vendors">
+          <thead>
+            <tr>
+              <th>Tool</th>
+              <th>AI defaults</th>
+              <th>Trains on your data?</th>
+              <th>Model providers</th>
+              <th>Last verified</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(({ v, def, training }) => (
+              <tr data-name={v.vendor.toLowerCase()} data-default={def}>
+                <td>
+                  <a href={`/vendor-ai-watch/${v.slug}`}><strong>{v.vendor}</strong></a>
+                  <div class="muted small">{v.category}</div>
+                  {!isVerified(v) && <span class="pill varies">Draft</span>}
+                </td>
+                <td><span class={`pill ${def}`}>{label.default[def]}</span></td>
+                <td>{label.training[training]}</td>
+                <td class="small">{v.model_providers.providers.join(', ') || label.disclosed[v.model_providers.disclosed]}</td>
+                <td class="small">{v.last_verified ?? 'Pending'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  )}
+
+  <h2>Get an alert when a tool you use changes</h2>
+  <div class="panel">
+    <p class="small muted" style="margin-top:0">
+      Email alerts for the tools you choose: new AI features, defaults switched on, training-policy changes.
+      (Sign-up goes live at launch.)
+    </p>
+    <form onsubmit="event.preventDefault(); alert('Alerts launch soon — thanks!');">
+      <input type="email" required placeholder="you@company.com" aria-label="Email" />
+      <button type="submit">Notify me</button>
+    </form>
+  </div>
+
+  <h2>Need this for your own stack?</h2>
+  <p>
+    Vendor AI Watch covers the public picture. Gad Valley Digital's two-week AI governance baseline maps what your
+    team actually uses, including tools nobody approved, and gives your sales team a trust packet for enterprise buyers.
+    <a href="/#contact">Talk to Jud →</a>
+  </p>
+
+  <script>
+    const q = document.getElementById('q') as HTMLInputElement | null;
+    const onlyOn = document.getElementById('onlyOn') as HTMLInputElement | null;
+    const rows = Array.from(document.querySelectorAll<HTMLTableRowElement>('#vendors tbody tr'));
+    function apply() {
+      const term = (q?.value || '').toLowerCase().trim();
+      rows.forEach((r) => {
+        const matchName = !term || (r.dataset.name || '').includes(term);
+        const matchOn = !onlyOn?.checked || r.dataset.default === 'on' || r.dataset.default === 'mixed';
+        r.style.display = matchName && matchOn ? '' : 'none';
+      });
+    }
+    q?.addEventListener('input', apply);
+    onlyOn?.addEventListener('change', apply);
+  </script>
+</Base>

@@ -1,0 +1,140 @@
+# Vendor AI Watch — Spec
+
+Working name. A free, public section of gadvalleydigital.com that tracks the AI features inside the software mid-sized companies already use. It exists to be genuinely useful to founders, ops leads and heads of sales, and to show the kind of governance work Gad Valley Digital sells.
+
+## 1. Audience and the job it does
+
+**Who:** founders, operations leads, heads of sales and IT generalists at 25–300 person B2B companies.
+
+**The job:** "An enterprise prospect just asked which AI tools touch customer data. Which of our existing tools have AI turned on, does the vendor train on our data, and where's the off switch?"
+
+**Success looks like:** someone lands on a vendor page from search or X, gets a sourced answer in under a minute, signs up for alerts on the tools they use, and some fraction book a call about the 2-week audit.
+
+## 2. Scope
+
+**Pilot (5 vendors, hand-verified by Jud before anything else scales):**
+Google Workspace, Microsoft 365, Slack, Zoom, Notion.
+
+**v1 (25 vendors):** pilot + HubSpot, Salesforce, Zendesk, Intercom, Atlassian (Jira/Confluence), Asana, Monday.com, ClickUp, Figma, Canva, Dropbox, Box, DocuSign, Grammarly, Otter.ai, Gong, Loom, Miro, GitHub, Adobe Acrobat.
+
+**Not in v1:** personalized "your stack" reports, questionnaire mapping, Shadow AI Pulse. Each is a later lead-capture step.
+
+## 3. Public pages
+
+| Route | Contents |
+|---|---|
+| `/` | Gad Valley Digital home (services). Placeholder until the services copy is final. |
+| `/vendor-ai-watch` | Intro, filterable table of all vendors (default on? trains on data? admin control?), latest changes, alert signup. |
+| `/vendor-ai-watch/[slug]` | One vendor: AI features, defaults, controls, training stance, model providers, retention, how to turn off, sources, change log, last verified date. |
+| `/vendor-ai-watch/changes` | Public feed of every approved change, newest first (+ RSS). |
+| `/vendor-ai-watch/methodology` | How facts are gathered, verified and updated; corrections policy; disclaimer. |
+
+## 4. Data model
+
+One YAML file per vendor in `data/vendors/<slug>.yaml`. Git history is the audit trail.
+
+```yaml
+vendor: "Slack"
+slug: "slack"
+category: "Communication"
+website: "https://slack.com"
+last_verified: "YYYY-MM-DD"          # date a human last confirmed this file
+verification:
+  claude: "YYYY-MM-DD"               # primary research
+  gemini: "YYYY-MM-DD"               # independent cross-check
+  jud: null                          # human sign-off; required before publish
+summary: ""                          # 2–3 sentence plain-English overview
+ai_features:
+  - name: ""
+    what_it_does: ""
+    plans: ""
+    default_state: "on|off|varies|unknown"
+    default_notes: ""
+    controlled_by: "admin|user|both|unknown"
+    how_to_turn_off: ""
+    evidence: [{url: "", quote: ""}]
+training_on_customer_data:
+  status: "no|yes|opt_out|opt_in|varies|unclear"
+  summary: ""
+  evidence: [{url: "", quote: ""}]
+model_providers:
+  disclosed: "yes|no|partial"
+  providers: []
+  evidence: [{url: "", quote: ""}]
+ai_data_retention:
+  summary: ""
+  evidence: [{url: "", quote: ""}]
+subprocessor_list_url: ""
+ai_terms_url: ""
+pages_to_monitor: []
+contradictions: []
+open_questions: []
+changelog:
+  - date: "YYYY-MM-DD"
+    change: "Initial entry"
+    sources: []
+```
+
+**Evidence rules:** every claim carries a source URL on the vendor's own domain and a verbatim quote of 25 words or fewer. Quotes are for verification; public pages show paraphrased summaries plus the source link (no bulk reproduction of vendor docs). If no vendor statement exists, the value is `unknown`, never a guess.
+
+## 5. Verification flow (pilot and new vendors)
+
+1. **Claude** researches from primary sources and writes the YAML.
+2. **Gemini** researches the same vendor blind, in the same schema.
+3. **Claude** diffs the two field by field and produces a disagreement list.
+4. **Jud** resolves only the disagreements and spot-checks a sample of agreements, then sets `verification.jud`. Nothing is published until that field is set.
+
+Jud's time goes to disagreements, not to re-researching everything.
+
+## 6. Ongoing monitoring pipeline
+
+1. **Source registry:** each vendor's `pages_to_monitor`.
+2. **Weekly fetch** (GitHub Actions cron): fetch each page politely (respect robots.txt, low frequency, identify the bot), extract main text, store a private snapshot, diff against last snapshot.
+3. **Triage:** a model classifies each diff as noise or material (new AI feature, default changed, training stance changed, new model provider/subprocessor, retention changed, plan availability changed). Material diffs get a drafted YAML edit + changelog entry. Model: cheap API model to start; local Qwen on Jud's Mac mini later to cut cost.
+4. **Review queue = GitHub pull requests.** Each PR shows old text, new text, source URL, and the proposed YAML change. Gemini reviews the PR against the source. Jud merges or closes.
+5. **On merge:** site rebuilds on Vercel; alert email to subscribers of that vendor; a draft X post is generated for Jud.
+6. **Catch-all:** the scheduled agent (Muse) scans weekly for vendor AI announcements on blogs/press that aren't on monitored pages and reports them to Jud, who can open a manual update.
+
+Pages that block automated fetching get a monthly manual check, flagged in the registry.
+
+## 7. Guardrails
+
+- Describe what the vendor says, as of a date, linked. No legal conclusions, no "this is safe/compliant."
+- Paraphrase; short evidence quotes only. Snapshots used for diffing stay private.
+- Vendor names used descriptively; no logos; "not affiliated with or endorsed by any vendor listed."
+- Visible corrections policy and "report an error" link. Corrections are logged in the public change feed.
+- Disclaimer on every vendor page: informational, may be out of date, verify with the vendor, not legal advice.
+
+## 8. Tech
+
+- **Site:** Astro (static), Tailwind optional, deployed on Vercel from `judsoder/gadvalleydigital`.
+- **Data:** YAML in repo, validated against a schema at build time (build fails on missing evidence or invalid enum values).
+- **Monitoring:** Node scripts in `pipeline/`, run by GitHub Actions on a schedule; snapshots in a private store (repo is private, or a separate private bucket if the repo goes public).
+- **Email:** newsletter provider with per-vendor tags and double opt-in (Buttondown, Kit or Resend — decide at launch).
+- **Analytics:** privacy-friendly (Vercel Analytics or Plausible).
+
+## 9. Roles
+
+| Who | Does |
+|---|---|
+| Claude (Claude Code) | Builds site + pipeline; primary research; diffs Claude vs Gemini findings; drafts PRs. |
+| Gemini | Blind independent research; reviews spec, PRs and code. |
+| Muse | Weekly catch-all scan for vendor AI announcements. |
+| Qwen (local) | Later: low-cost diff triage. |
+| Jud | Resolves disagreements; approves every published change; writes the posts. |
+
+## 10. Order of work
+
+Model work runs whenever; Jud's verification is the bottleneck, so everything is ordered around getting him a short, focused review.
+
+1. Spec, schema, site scaffold, pilot research (Claude) + blind pilot research (Gemini).
+2. Disagreement report → Jud verifies pilot.
+3. Adjust schema based on what the pilot taught us; expand to 25 vendors with the same two-model flow.
+4. Launch section publicly with alert signup.
+5. Turn on the monitoring pipeline and PR review flow.
+
+## 11. Open decisions
+
+- Final name (working: Vendor AI Watch).
+- Email provider.
+- Whether the repo stays private (needed while snapshots live in it).

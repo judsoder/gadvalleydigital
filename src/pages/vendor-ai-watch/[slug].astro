@@ -1,0 +1,100 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getVendors, label, isVerified, type Vendor } from '../../lib/vendors';
+
+export async function getStaticPaths() {
+  const vendors = await getVendors();
+  return vendors.map((v) => ({ params: { slug: v.slug }, props: { v } }));
+}
+
+const { v } = Astro.props as { v: Vendor };
+const verified = isVerified(v);
+const host = (u: string) => {
+  try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; }
+};
+---
+<Base
+  title={`${v.vendor} AI features: defaults, data training & how to turn them off — Vendor AI Watch`}
+  description={`What ${v.vendor} says about its AI features: what's on by default, who controls it, whether it trains on customer data, which models it uses, and where the admin off switch is.`}
+  noindex={!verified}
+>
+  <p class="eyebrow"><a href="/vendor-ai-watch" style="text-decoration:none">Vendor AI Watch</a> · {v.category}</p>
+  <h1>{v.vendor}: AI features and controls</h1>
+
+  {!verified && (
+    <div class="draft-banner">
+      Draft — researched {v.verification.claude ?? '—'}, awaiting independent cross-check and human verification.
+      Do not rely on this page yet.
+    </div>
+  )}
+
+  <p class="lede">{v.summary}</p>
+  <p class="small muted">Last verified: {v.last_verified ?? 'pending'} · Sources are the vendor's own pages, linked below each item.</p>
+
+  <div class="table-scroll" style="margin-top:20px">
+    <table>
+      <thead>
+        <tr><th>At a glance</th><th></th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Trains on your data?</td><td><strong>{label.training[v.training_on_customer_data.status]}</strong></td></tr>
+        <tr><td>Model providers</td><td>{v.model_providers.providers.join(', ') || '—'} <span class="muted small">({label.disclosed[v.model_providers.disclosed]})</span></td></tr>
+        <tr><td>AI terms / principles</td><td>{v.ai_terms_url ? <a href={v.ai_terms_url} rel="nofollow noopener">{host(v.ai_terms_url)}</a> : '—'}</td></tr>
+        <tr><td>Subprocessor list</td><td>{v.subprocessor_list_url ? <a href={v.subprocessor_list_url} rel="nofollow noopener">{host(v.subprocessor_list_url)}</a> : 'Not yet located'}</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>AI features</h2>
+  {v.ai_features.map((f) => (
+    <div class="panel" style="margin-bottom:14px">
+      <div style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:baseline">
+        <h3 style="margin:0">{f.name}</h3>
+        <span class={`pill ${f.default_state}`}>Default: {label.state[f.default_state]}</span>
+      </div>
+      <p style="margin:8px 0">{f.what_it_does}</p>
+      <p class="small" style="margin:4px 0"><strong>Plans:</strong> {f.plans}</p>
+      <p class="small" style="margin:4px 0"><strong>Controlled by:</strong> {label.control[f.controlled_by]}</p>
+      {f.default_notes && <p class="small" style="margin:4px 0"><strong>About the default:</strong> {f.default_notes}</p>}
+      <p class="small" style="margin:4px 0"><strong>How to turn it off:</strong> {f.how_to_turn_off}</p>
+      {f.evidence.length > 0 && (
+        <ul class="sources">
+          {f.evidence.map((e) => <li><a href={e.url} rel="nofollow noopener">{host(e.url)}</a></li>)}
+        </ul>
+      )}
+    </div>
+  ))}
+
+  <h2>Training on customer data</h2>
+  <p>{v.training_on_customer_data.summary}</p>
+  <ul class="sources">{v.training_on_customer_data.evidence.map((e) => <li><a href={e.url} rel="nofollow noopener">{host(e.url)}</a></li>)}</ul>
+
+  <h2>Model providers</h2>
+  <p>{v.model_providers.providers.join(', ') || 'Not disclosed on the pages reviewed.'}</p>
+  <ul class="sources">{v.model_providers.evidence.map((e) => <li><a href={e.url} rel="nofollow noopener">{host(e.url)}</a></li>)}</ul>
+
+  <h2>Retention of AI data</h2>
+  <p>{v.ai_data_retention.summary}</p>
+  <ul class="sources">{v.ai_data_retention.evidence.map((e) => <li><a href={e.url} rel="nofollow noopener">{host(e.url)}</a></li>)}</ul>
+
+  {v.contradictions.length > 0 && (
+    <>
+      <h2>Where the vendor's own pages disagree</h2>
+      <ul>{v.contradictions.map((c) => <li class="small">{c}</li>)}</ul>
+    </>
+  )}
+
+  {!verified && v.open_questions.length > 0 && (
+    <>
+      <h2>Open questions (internal)</h2>
+      <ul>{v.open_questions.map((q) => <li class="small">{q}</li>)}</ul>
+    </>
+  )}
+
+  <h2>Change log</h2>
+  <ul>{v.changelog.map((c) => <li class="small"><strong>{c.date}</strong> — {c.change}</li>)}</ul>
+
+  <p class="small muted" style="margin-top:32px">
+    Spot something wrong or out of date? <a href={`mailto:jud@gadvalleydigital.com?subject=Vendor AI Watch correction: ${encodeURIComponent(v.vendor)}`}>Report a correction</a> with a link to the vendor's page and we'll review it.
+  </p>
+</Base>

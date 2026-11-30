@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getVendors } from '../../lib/vendors';
+
+const vendors = await getVendors();
+const changes = vendors
+  .flatMap((v) => v.changelog.map((c) => ({ ...c, vendor: v.vendor, slug: v.slug })))
+  .sort((a, b) => b.date.localeCompare(a.date));
+---
+<Base title="Latest changes — Vendor AI Watch" description="Every verified change to vendor AI features, defaults and data terms, newest first.">
+  <p class="eyebrow">Vendor AI Watch</p>
+  <h1>Latest changes</h1>
+  <p class="lede">Every approved update, newest first.</p>
+  {changes.length === 0 ? <p>No changes published yet.</p> : (
+    <ul>
+      {changes.map((c) => (
+        <li style="margin-bottom:8px"><strong>{c.date}</strong> · <a href={`/vendor-ai-watch/${c.slug}`}>{c.vendor}</a> — {c.change}</li>
+      ))}
+    </ul>
+  )}
+</Base>
