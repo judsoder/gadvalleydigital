@@ -66,3 +66,23 @@ Google
 - Notion's subprocessor list is a JavaScript page our fetcher can't read. The monitor needs a headless browser for
   pages like it.
 - Defaults are the hardest fact to pin down and the one buyers care about most. Budget extra checking time for them.
+
+## 5. Batch 2 (HubSpot, Atlassian, Zendesk, Salesforce, Grammarly): Claude's draft, before Gemini
+
+Nothing to verify yet. Your checklist for these comes after Gemini's blind pass and the comparison. Headlines so far,
+so you know what's coming:
+
+- **HubSpot** trains its own models on customer data by default; a Super Admin can opt out, but only going forward.
+  Generative AI, CRM-data access and Breeze Assistant are on by default.
+- **Atlassian** started using customer data to improve its AI for all customers on August 17, 2026. Metadata
+  contribution can't be turned off except on Enterprise; Free and Standard also contribute in-app data by default.
+  An older Atlassian support article still says customer data isn't used for training (logged as a contradiction).
+- **Salesforce** reportedly turned the Agentforce platform on by default (Winter '27, from September 2026) for orgs
+  with Agentforce licenses. So far that's only from trade press quoting the release notes, so it's marked unconfirmed.
+  Global predictive-model training is on unless the customer opts out.
+- **Zendesk** says some AI features are on by default and others aren't. We still need the per-feature list.
+- **Grammarly**: training is on by default for individuals and for teams bought on the website. Its own enterprise
+  page says business customers "always" have training off (logged as a contradiction).
+
+Most claims rest on vendor pages. Items from secondary sources are marked `confirmed: false` and listed as open
+questions on each vendor's draft page.

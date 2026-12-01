@@ -1,0 +1,131 @@
+vendor: "Atlassian (Jira, Confluence, Trello)"
+slug: "atlassian"
+category: "Project management & knowledge base"
+website: "https://www.atlassian.com"
+last_verified: null
+verification:
+  claude: "2026-11-30"
+  gemini: null
+  jud: null
+summary: >-
+  Atlassian's AI (Rovo and the AI features in Jira, Confluence and its other cloud apps) is switched on automatically
+  for Standard, Premium and Enterprise plans. Admins can turn AI off app by app, but Rovo Search, Studio and Bookmarks
+  are always on. Since August 17, 2026, Atlassian uses "contributed" customer data to improve its apps and AI for all
+  customers: metadata contribution is mandatory on every plan except Enterprise, and in-app data contribution is on by
+  default for Free and Standard. Third-party model providers (including OpenAI, Anthropic and Google) don't store or
+  train on customer data.
+ai_features:
+  - name: "AI in Atlassian apps (Rovo Chat, Agents and in-app AI in Jira, Confluence, etc.)"
+    what_it_does: "Summaries, drafting, natural-language search and automation, Rovo Chat and AI agents across Atlassian cloud apps."
+    plans: "Standard, Premium and Enterprise cloud plans."
+    default_state: "on"
+    default_notes: "Automatically activated for all apps on Standard, Premium and Enterprise. Community reports describe a September 2026 rollout that turned Rovo on in instances where it hadn't been."
+    controlled_by: "admin"
+    how_to_turn_off: "Atlassian Administration > Apps > AI settings > AI-enabled apps; deactivate AI per app. Turning AI off in every app also disables Rovo Agents and Chat."
+    evidence:
+      - url: "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features"
+        quote: "AI is available and automatically activated for all apps on Standard, Premium, and Enterprise plans."
+        confirmed: true
+      - url: "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features"
+        quote: "Organization admins can manage AI preferences from Apps > AI settings > AI-enabled apps in Atlassian Administration."
+        confirmed: true
+      - url: "https://www.atlassian.com/trust/ai"
+        quote: "We currently only offer opt-out controls for AI features at the app level."
+        confirmed: true
+  - name: "Rovo Search, Studio and Bookmarks"
+    what_it_does: "Cross-app search, a builder for agents and automations, and bookmarks, now part of the Atlassian platform."
+    plans: "Cloud plans."
+    default_state: "on"
+    default_notes: "Atlassian says these are always on and can't be turned off."
+    controlled_by: "unknown"
+    how_to_turn_off: "Not possible per Atlassian's AI trust page."
+    evidence:
+      - url: "https://www.atlassian.com/hu/trust/ai"
+        quote: "Rovo Search, Studio, and Bookmarks features are always available and always on, as they are now part of the Atlassian platform."
+        confirmed: true
+  - name: "Atlassian-hosted LLMs (keep AI processing inside Atlassian)"
+    what_it_does: "Routes eligible AI features to open models Atlassian hosts, so no data goes to third-party model providers."
+    plans: "Organizations that request it (aimed at customers with stricter requirements)."
+    default_state: "off"
+    default_notes: "Opt-in through a support ticket or the account team; responses and agent access may differ from the default setup."
+    controlled_by: "admin"
+    how_to_turn_off: "N/A (opt-in)."
+    evidence:
+      - url: "https://support.atlassian.com/organization-administration/docs/atlassian-hosted-llms/"
+        quote: "When this setting is enabled, no customer data leaves Atlassian’s Cloud boundary for LLM processing."
+        confirmed: true
+training_on_customer_data:
+  status: "varies"
+  summary: >-
+    Third-party model providers may not train on Atlassian customer data. Atlassian itself, since August 17, 2026, uses
+    contributed customer data to improve its apps and AI for all customers, including fine-tuning open-source models it
+    runs. Defaults follow the organization's highest plan: Free and Standard contribute both metadata and in-app data;
+    Premium and Enterprise contribute metadata only. Only Enterprise can opt out of metadata. HIPAA-configured, government,
+    customer-managed-key and isolated-cloud organizations are excluded. Settings: Atlassian Administration > Security >
+    Data contribution.
+  evidence:
+    - url: "https://support.atlassian.com/rovo/kb/How-Rovo-customer-data-is-handled/"
+      quote: "is never shared with third-party AI providers to train, fine-tune, or improve their AI models or services."
+      confirmed: true
+    - url: "https://support.atlassian.com/security-and-access-policies/docs/understand-data-contribution/"
+      quote: "can be used in accordance with your settings to improve our apps and AI experiences for all customers."
+      confirmed: true
+    - url: "https://www.atlassian.com/trust/ai/data-contribution/faqs"
+      quote: "If your Atlassian organization has an active Enterprise plan, you can opt-out of metadata contribution."
+      confirmed: false
+    - url: "https://www.atlassian.com/trust/ai/data-contribution/faqs"
+      quote: "Data contribution default settings follow the highest active plan in each Atlassian cloud organization."
+      confirmed: false
+model_providers:
+  disclosed: "yes"
+  providers: ["Atlassian-hosted open models (e.g., Llama family)", "OpenAI", "Anthropic", "Google", "Others on sub-processor list"]
+  evidence:
+    - url: "https://www.atlassian.com/trust/ai"
+      quote: "By default, Rovo leverages dynamic routing between models. This means Rovo uses a mixture of Atlassian-hosted and third-party LLM providers."
+      confirmed: true
+    - url: "https://atlassian.com/trust/atlassian-intelligence"
+      quote: "Atlassian Intelligence and Rovo leverage dynamic routing between models, and do not support provider selection."
+      confirmed: true
+ai_data_retention:
+  summary: >-
+    Third-party model providers operate under zero-data-retention agreements. Contributed data is a separate matter: on
+    opt-out, Atlassian says it removes in-app data within 30 days and metadata within 90 days and retrains affected models.
+    Some providers (such as OpenAI) may process data outside the EU even with data residency on.
+  evidence:
+    - url: "https://support.atlassian.com/rovo/kb/How-Rovo-customer-data-is-handled/"
+      quote: "Our third-party hosted LLM partners operate under strict zero data retention (ZDR) agreements."
+      confirmed: true
+    - url: "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features"
+      quote: "certain AI providers like OpenAI may process data in non-EU regions."
+      confirmed: true
+subprocessor_list_url: "https://www.atlassian.com/legal/sub-processors"
+ai_terms_url: "https://www.atlassian.com/trust/ai/data-contribution"
+pages_to_monitor:
+  - "https://www.atlassian.com/trust/ai"
+  - "https://www.atlassian.com/trust/ai/data-contribution"
+  - "https://www.atlassian.com/trust/ai/data-contribution/faqs"
+  - "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features"
+  - "https://support.atlassian.com/rovo/kb/How-Rovo-customer-data-is-handled/"
+  - "https://support.atlassian.com/rovo/kb/rovo-and-atlassian-intelligence-customer-data-is-not-used-for-ai-model/"
+  - "https://support.atlassian.com/security-and-access-policies/docs/understand-data-contribution/"
+  - "https://support.atlassian.com/organization-administration/docs/atlassian-hosted-llms/"
+  - "https://www.atlassian.com/legal/sub-processors"
+contradictions:
+  - >-
+    A support article is still titled "Rovo and Atlassian Intelligence customer data is not used for AI model training"
+    (its Japanese version says this applies to Atlassian's own models too), while the data-contribution program since
+    August 17, 2026 uses customer data to improve Atlassian's AI, including fine-tuning its hosted models.
+    https://support.atlassian.com/rovo/kb/rovo-and-atlassian-intelligence-customer-data-is-not-used-for-ai-model/ vs
+    https://www.atlassian.com/trust/ai/data-contribution/faqs
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Two data-contribution FAQ quotes came through a page summarizer; copy them exactly from the FAQ (marked unconfirmed)."
+  - "Does data submitted to Rovo itself (prompts and outputs) count as 'in-app data' for contribution, or is it carved out?"
+  - "Older Atlassian docs said AI was on by default only for new instances; confirm whether any existing instances still need manual activation."
+  - "Community reports say Rovo could still reach data in apps where AI was disabled; is there an Atlassian statement?"
+  - "Confirm the sub-processor page URL and which LLM providers it currently lists."
+changelog:
+  - date: "2026-11-30"
+    change: "Initial draft from Atlassian trust and support pages (Claude). Awaiting Gemini's independent pass."
+    sources: []
