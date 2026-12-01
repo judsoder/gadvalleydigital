@@ -1,0 +1,57 @@
+name: Vendor AI Watch weekly monitor
+
+on:
+  schedule:
+    - cron: '17 15 * * 1' # Mondays 15:17 UTC (8:17am Mountain)
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Check one vendor slug only (optional)'
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: vendor-ai-watch-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Headless browser fallback for JavaScript-only pages (e.g. Notion's subprocessor list).
+      - name: Install Playwright Chromium
+        run: npx --yes playwright@1 install --with-deps chromium && npm install --no-save playwright@1
+
+      - name: Run monitor
+        id: run
+        env:
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: node pipeline/run.mjs ${{ inputs.only && format('--only {0}', inputs.only) || '' }}
+
+      - name: Open review pull request
+        if: steps.run.outputs.needs_review == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: vaw/monitor-run
+          delete-branch: true
+          commit-message: 'Vendor AI Watch monitor: snapshots and report'
+          title: 'Vendor AI Watch: weekly check (${{ steps.run.outputs.material_count }} possibly material)'
+          body-path: ${{ steps.run.outputs.report }}
+          add-paths: |
+            pipeline/snapshots/**
+            pipeline/reports/**
