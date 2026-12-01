@@ -5,27 +5,29 @@ website: "https://www.notion.com"
 last_verified: null
 verification:
   claude: "2026-11-30"
-  gemini: null
+  gemini: "2026-11-30"
   jud: null
 summary: >-
-  Notion AI (the Notion Agent, workspace Q&A, research mode, meeting notes, connectors) is included in the
-  Business and Enterprise plans, with a limited free trial on Free and Plus. Notion says customer data is not
-  used to train models by default; workspaces can opt in to share data through a separate program. It uses a
-  mix of models hosted by Notion and by providers such as Anthropic and OpenAI, and keeps the current provider
-  list on its subprocessor page.
+  Notion AI (Notion Agent, workspace Q&A, research mode, meeting notes, connectors) is bundled into the Business and
+  Enterprise plans, with a limited free trial on Free and Plus. Owners get granular controls, but neither research pass
+  found a documented way to switch Notion AI off entirely. Notion says customer data isn't used to train models by
+  default. Enterprise workspaces get zero data retention from AI providers; on other plans, providers may keep data up
+  to 30 days. In November 2026 Notion disclosed an incident at a third-party AI vendor that exposed some AI chat transcripts.
 ai_features:
-  - name: "Notion AI / Notion Agent (writing, workspace Q&A, research mode)"
-    what_it_does: "Drafts and edits pages, answers questions from your workspace and connected apps, and builds databases and reports."
+  - name: "Notion AI / Notion Agent (writing, workspace Q&A, research mode, meeting notes)"
+    what_it_does: "Drafts and edits pages, answers questions from your workspace and connected apps, summarizes meetings and builds databases and reports."
     plans: "Business and Enterprise; Free and Plus get a limited number of trial responses."
-    default_state: "unknown"
-    default_notes: "Not stated on the pages reviewed whether it is on by default for Business and Enterprise workspaces."
+    default_state: "on"
+    default_notes: "Bundled and available on Business and Enterprise. No master switch to turn all of Notion AI off is documented on Notion's help pages."
     controlled_by: "admin"
-    how_to_turn_off: "Settings > Notion AI (workspace owners). Whether AI can be fully disabled there needs confirmation."
+    how_to_turn_off: "Settings > Notion AI offers granular controls (models, Custom Agents, web search, data sharing); meeting notes under Settings > Meeting notes. A full off switch isn't documented."
     evidence:
       - url: "https://www.notion.com/help/notion-ai-faqs"
         quote: "Notion AI is available on Business and Enterprise Plans."
+        confirmed: true
       - url: "https://www.notion.com/th/help/notion-ai-faqs"
         quote: "Users on the Free and Plus Plans get a limited number of complimentary AI responses so they can try Notion AI features out."
+        confirmed: true
   - name: "Premium (high credit consumption) models"
     what_it_does: "Lets members pick more expensive models for Notion Agent, which spend Notion credits."
     plans: "Business and Enterprise."
@@ -36,6 +38,7 @@ ai_features:
     evidence:
       - url: "https://www.notion.com/de/help/manage-ai-models-and-member-credit-spend"
         quote: "Premium models stay switched off in every workspace until a workspace owner or admin turns them on"
+        confirmed: true
   - name: "AI web search"
     what_it_does: "Lets Notion AI search the web when answering."
     plans: "All plans."
@@ -46,58 +49,80 @@ ai_features:
     evidence:
       - url: "https://www.notion.com/fi/help/notion-ai-security-practices"
         quote: "Workspace owners on any Notion plan can go to SettingsNotion AI and adjust settings for Notion AI's web search functionality."
+        confirmed: true
   - name: "Share data to improve Notion AI (AI LEAP program)"
     what_it_does: "Optional program where a workspace shares data with Notion to improve its AI, in exchange for early access."
     plans: "All plans (workspace owners)."
     default_state: "off"
-    default_notes: "Described as for 'interested customers'; Notion says customer data is not used for training by default."
+    default_notes: "Opt-in; Notion says customer data isn't used for training by default."
     controlled_by: "admin"
     how_to_turn_off: "Settings > Notion AI > 'Share data to improve Notion AI.'"
     evidence:
       - url: "https://www.notion.com/en-gb/help/ai-safety"
         quote: "For interested customers, Notion offers the AI LEAP Program, which allows for sharing of workspace data to improve underlying models"
+        confirmed: true
 training_on_customer_data:
   status: "opt_in"
   summary: >-
-    Notion says that by default neither Notion nor its AI providers use customer data to train models, and
-    its contracts prohibit providers from training on it. Workspaces can opt in to share data through the AI LEAP program.
+    Notion says that by default neither Notion nor its AI providers use customer data to train models, and its
+    contracts prohibit providers from training on it. Workspace owners can opt in to share data.
   evidence:
     - url: "https://notion.com/help/notion-ai-security-practices"
       quote: "By default, your customer data is not used to train models."
+      confirmed: true
 model_providers:
   disclosed: "yes"
-  providers: ["Notion-hosted models", "Anthropic", "OpenAI", "Others listed on subprocessor page"]
+  providers: ["Notion-hosted models", "Anthropic", "OpenAI", "Others on subprocessor list"]
   evidence:
     - url: "https://www.notion.com/da/help/notion-ai-security-practices"
       quote: "Notion currently utilizes various large language models (LLMs) hosted by Notion as well as by organizations such as Anthropic and OpenAI."
+      confirmed: true
 ai_data_retention:
   summary: >-
-    Notion says most models it uses offer zero data retention. A small number don't; for those, the provider may
-    keep data for a limited period. For Free, Plus and Business plans, it says AI providers retain data for 30 days
-    or fewer. Workspace embeddings are stored in a vector database (currently Turbopuffer).
+    Enterprise workspaces: Notion says its LLM providers use zero data retention. Free, Plus and Business: AI providers
+    keep data for 30 days or fewer, then delete it. Data residency (e.g., EU) covers stored data; AI requests may be
+    processed by providers outside the chosen region.
   evidence:
-    - url: "https://www.notion.com/help/notion-ai-security-practices"
-      quote: "Most models we use offer zero data retention (ZDR)"
+    - url: "https://www.notion.com/help/data-residency"
+      quote: "utilize zero data retention for Enterprise Plan workspaces"
+      confirmed: true
     - url: "https://www.notion.com/help/notion-ai-security-practices"
       quote: "AI provider retains your data for 30 days or fewer, then deletes it."
+      confirmed: true
+    - url: "https://www.notion.com/help/data-residency"
+      quote: "Customer Data processed by Notion subprocessors, including LLM providers."
+      confirmed: true
 subprocessor_list_url: "https://notion.notion.site/Notion-s-List-of-Subprocessors-268fa5bcfa0f46b6bc29436b21676734"
-ai_terms_url: "https://www.notion.com/help/notion-ai-security-practices"
+ai_terms_url: "https://www.notion.com/legal/notion-ai-and-notion-credit-supplementary-terms"
 pages_to_monitor:
   - "https://www.notion.com/help/notion-ai-security-practices"
   - "https://www.notion.com/help/notion-ai-faqs"
   - "https://www.notion.com/help/manage-ai-models-and-member-credit-spend"
+  - "https://www.notion.com/help/data-residency"
   - "https://www.notion.com/help/ai-safety"
+  - "https://www.notion.com/legal/notion-ai-and-notion-credit-supplementary-terms"
   - "https://notion.notion.site/Notion-s-List-of-Subprocessors-268fa5bcfa0f46b6bc29436b21676734"
 contradictions:
   - >-
-    The current English security-practices page no longer names model providers (it points to the subprocessor
-    page), while the AI safety page and some localized versions still name Anthropic and OpenAI. Not a conflict
-    of substance, but pages are out of sync.
+    The security-practices page says "most models" offer zero data retention; the data-residency page states without
+    qualification that LLM providers use zero retention for Enterprise workspaces.
+    https://www.notion.com/help/notion-ai-security-practices vs https://www.notion.com/help/data-residency
+incidents:
+  - date: "2026-11-09"
+    title: "Fireworks AI incident"
+    summary: >-
+      Notion disclosed that attackers accessed data at Fireworks AI, a third-party AI vendor it used for its Insights
+      feature and for serving open-weight models. The data included Notion AI chat transcripts, mostly not attributable
+      to a user or workspace, affecting fewer than 1% of workspaces. Notion disconnected Fireworks, disabled Insights,
+      contacted affected customers and advised rotating any credentials pasted into Notion AI.
+    url: "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor-nov9"
+upcoming_changes: []
 open_questions:
-  - "Is Notion AI on by default for Business/Enterprise workspaces, and can owners turn it off entirely?"
-  - "Which specific models lack zero data retention, and how long do those providers keep data?"
-  - "Does the 30-days-or-fewer retention statement exclude Enterprise because Enterprise has stricter terms?"
+  - "Is there any supported way (including via Notion support) to switch Notion AI off entirely?"
+  - "Which models lack zero data retention, given the 'most models' wording?"
+  - "Gemini reports Notion's trust page says user data is 'never' used to train Notion AI, which conflicts with the opt-in data-sharing setting. Confirm."
+  - "The subprocessor list is a JavaScript-rendered Notion page our fetcher can't read; monitor it with a headless browser or monthly manual check."
 changelog:
   - date: "2026-11-30"
-    change: "Initial draft from primary sources (pending Gemini cross-check and Jud verification)."
+    change: "Initial draft from primary sources; merged with Gemini's independent research; key disagreements re-checked against Notion's pages."
     sources: []

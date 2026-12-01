@@ -5,33 +5,35 @@ website: "https://www.microsoft.com/microsoft-365"
 last_verified: null
 verification:
   claude: "2026-11-30"
-  gemini: null
+  gemini: "2026-11-30"
   jud: null
 summary: >-
-  Microsoft has two tiers. Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat) comes at no extra cost
-  with eligible Microsoft 365 plans and is pinned in apps by default for most eligible users. Microsoft Copilot
-  (formerly Microsoft 365 Copilot) is a paid per-user license that works across Word, Excel, PowerPoint, Outlook
-  and Teams with access to organizational data. Microsoft says prompts, responses and organizational data aren't
-  used to train foundation models. Admins can opt in to third-party models from Anthropic and OpenAI; Anthropic
-  models are currently outside the EU Data Boundary.
+  Microsoft has two tiers. Microsoft Copilot Chat comes at no extra cost with eligible Microsoft 365 plans and is
+  pinned in Teams, Outlook and other apps by default. Microsoft Copilot is a paid per-user license that works across
+  Word, Excel, PowerPoint, Outlook and Teams with access to organizational data. Microsoft says prompts, responses and
+  organizational data aren't used to train foundation models. Outside the EU, EFTA and UK, models run by Anthropic and
+  by OpenAI (as Microsoft subprocessors) are switched on by default; admins can turn them off.
 ai_features:
-  - name: "Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat)"
+  - name: "Microsoft Copilot Chat"
     what_it_does: "A web-grounded AI chat available inside Microsoft 365 apps and the Copilot app."
     plans: "No extra cost for Entra work or school users with qualifying Microsoft 365 subscriptions (Business Basic/Standard/Premium, E3/E5 and others)."
     default_state: "on"
-    default_notes: "Pinned by default for most eligible users. Unpinning doesn't fully remove access; users can reach it through other entry points unless admins separately restrict access."
+    default_notes: "Pinned by default for most eligible users. Choosing 'Do not pin' removes it from the app navigation but doesn't fully remove access; users can still reach it through other entry points unless admins separately restrict access."
     controlled_by: "admin"
-    how_to_turn_off: "Microsoft 365 admin center > Copilot settings > Pin Copilot Chat > 'Do not pin.' To fully remove access, follow Microsoft's 'removing access to Copilot Chat' guidance."
+    how_to_turn_off: "Microsoft 365 admin center > Copilot > Settings > Pin Microsoft Copilot Chat > 'Do not pin Copilot Chat in Microsoft 365 apps.' To fully remove access, follow Microsoft's 'removing access to Copilot Chat' guidance."
     evidence:
       - url: "https://learn.microsoft.com/copilot/manage"
         quote: "Microsoft Copilot Chat is pinned by default for most users who are eligible for Copilot Chat."
+        confirmed: true
       - url: "https://learn.microsoft.com/copilot/manage"
         quote: "users can still access Microsoft Copilot Chat through other available entry points unless administrators separately restrict access."
+        confirmed: true
       - url: "https://learn.microsoft.com/copilot/manage"
         quote: "Microsoft Copilot Chat is available at no extra cost for eligible users who sign in with a Microsoft Entra work or school account"
-  - name: "Microsoft Copilot (formerly Microsoft 365 Copilot), paid license"
+        confirmed: true
+  - name: "Microsoft Copilot (paid license)"
     what_it_does: "AI inside Word, Excel, PowerPoint, Outlook and Teams that can draw on emails, files and chats via Microsoft Graph."
-    plans: "Paid per-user add-on license."
+    plans: "Paid per-user add-on for qualifying Business, Enterprise and Frontline plans; Gemini reports it is included in Microsoft 365 E7."
     default_state: "off"
     default_notes: "Available only to users an admin assigns a license to."
     controlled_by: "admin"
@@ -39,58 +41,109 @@ ai_features:
     evidence:
       - url: "https://learn.microsoft.com/copilot/manage"
         quote: "Access to Copilot capabilities in Microsoft 365 apps, organizational data, advanced agents, and priority service depends on licensing and tenant configuration."
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/licensing"
+        quote: "Microsoft 365 E7, which includes Microsoft Copilot"
+        found_by: "gemini"
+  - name: "Third-party AI subprocessors: Anthropic and OpenAI-operated models"
+    what_it_does: "Lets Copilot use Claude models run by Anthropic and OpenAI models run by OpenAI itself, in addition to OpenAI models Microsoft runs on Azure."
+    plans: "Eligible commercial customers."
+    default_state: "varies"
+    default_notes: "Anthropic: on by default for most commercial customers, off by default in the EU, EFTA and UK. OpenAI-operated models: enabled for all users of eligible commercial customers as of July 24, 2026. Azure OpenAI models stay on regardless."
+    controlled_by: "admin"
+    how_to_turn_off: "Microsoft 365 admin center > Copilot > Settings > View all > AI providers operating as Microsoft subprocessors > choose Anthropic or OpenAI > No users."
+    evidence:
+      - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
+        quote: "Microsoft enables Anthropic models on by default for most customers in commercial cloud (excluding EU/EFTA and UK)."
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor"
+        quote: "As of July 24, 2026, OpenAI operated models are enabled for all users for eligible commercial customers"
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor"
+        quote: "OpenAI models operated by Microsoft (Azure OpenAI) aren't affected and remain available in Copilot regardless of this setting."
+        confirmed: true
   - name: "Web search grounding (Bing)"
     what_it_does: "Copilot sends generated search queries to Bing to ground answers in current web information."
     plans: "Copilot Chat and Microsoft Copilot."
     default_state: "on"
-    default_notes: "On by default unless the 'Allow web search in Copilot' policy is configured. Web queries are handled under separate terms and fall outside the EU Data Boundary."
+    default_notes: "On by default unless the 'Allow web search in Copilot' policy is configured. Bing handles those queries under separate terms (the Microsoft Services Agreement) and outside the EU Data Boundary."
     controlled_by: "admin"
     how_to_turn_off: "Cloud Policy service for Microsoft 365 > 'Allow web search in Copilot' policy."
     evidence:
       - url: "https://learn.microsoft.com/nb-no/copilot/manage"
         quote: "If you don't configure the Allow web search in Copilot policy, web search is available to users by default"
-  - name: "Third-party models (Anthropic, OpenAI)"
-    what_it_does: "Lets Copilot experiences use models from third parties."
-    plans: "Varies; additional terms may apply."
-    default_state: "unknown"
-    default_notes: "Admins decide whether to use these models."
+        confirmed: true
+      - url: "https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection"
+        quote: "The Bing search service operates separately from Microsoft 365 and has different data-handling practices covered by the Microsoft Services Agreement"
+        confirmed: true
+  - name: "Copilot in Teams meetings (summaries, Facilitator)"
+    what_it_does: "Summarizes Teams meetings, answers in-meeting questions and takes live notes."
+    plans: "Requires a Microsoft Copilot license."
+    default_state: "varies"
+    default_notes: "Governed by Teams meeting policies."
     controlled_by: "admin"
-    how_to_turn_off: "Admin setting for third-party models (exact path to confirm)."
+    how_to_turn_off: "Teams admin center > Meetings > Meeting policies > Copilot > Off."
     evidence:
-      - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
-        quote: "Microsoft offers third-party AI models in Microsoft Copilot, such as Anthropic and OpenAI models. As an admin, you can decide whether to use these models"
+      - url: "https://learn.microsoft.com/en-us/microsoftteams/manage-copilot-meetings"
+        quote: "In the dropdown list, choose On, On with saved transcript required, On with transcript saved by default, or Off."
+        found_by: "gemini"
 training_on_customer_data:
   status: "no"
-  summary: "Microsoft says prompts, responses and data accessed through Microsoft Graph aren't used to train foundation LLMs."
+  summary: >-
+    Microsoft says prompts, responses and data accessed through Microsoft Graph aren't used to train foundation LLMs,
+    and neither is user feedback. Web search queries sent to Bing fall under Bing's separate terms.
   evidence:
     - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
       quote: "Prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation LLMs"
+      confirmed: true
 model_providers:
   disclosed: "yes"
-  providers: ["Microsoft-hosted models", "OpenAI (via Azure OpenAI)", "Anthropic (subprocessor, opt-in)"]
+  providers: ["OpenAI (run by Microsoft on Azure)", "OpenAI (run by OpenAI as subprocessor)", "Anthropic (subprocessor)", "Microsoft-hosted models"]
   evidence:
+    - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor"
+      quote: "It controls only whether OpenAI models operated by OpenAI (provided by OpenAI as a subprocessor) can be used."
+      confirmed: true
     - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
       quote: "Models provided by Anthropic as a subprocessor are currently excluded from the EU Data Boundary."
+      confirmed: true
 ai_data_retention:
   summary: >-
-    Microsoft stores data about Copilot interactions alongside the organization's other Microsoft 365 content.
-    Admins can view it with Content search or Microsoft Purview and set retention policies.
+    Copilot prompts and responses are stored as compliance copies in a hidden folder of each user's Exchange Online
+    mailbox. Admins control how long they're kept with Microsoft Purview retention policies; without one, Gemini reports
+    they're kept indefinitely by default.
   evidence:
-    - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
-      quote: "Admins can also use Microsoft Purview to set retention policies for the data related to chat interactions with Copilot."
-subprocessor_list_url: ""
+    - url: "https://learn.microsoft.com/sl-SI/purview/retention-policies-copilot"
+      quote: "Data from Copilot messages is stored in a hidden folder in the mailbox of the user who runs Copilot."
+      confirmed: true
+    - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/privacy-compliance"
+      quote: "Microsoft 365 Copilot interaction data, including prompts and responses, is stored within user mailboxes and retained indefinitely by default"
+      found_by: "gemini"
+subprocessor_list_url: "https://aka.ms/subprocessor"
 ai_terms_url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
 pages_to_monitor:
   - "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
   - "https://learn.microsoft.com/copilot/manage"
+  - "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
+  - "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor"
   - "https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection"
-  - "https://learn.microsoft.com/copilot/privacy-and-protections"
-contradictions: []
+  - "https://learn.microsoft.com/en-us/purview/retention-policies-copilot"
+contradictions:
+  - >-
+    Copilot is covered by Microsoft's enterprise data protection terms, but web queries Copilot sends to Bing are
+    handled under the separate Microsoft Services Agreement unless an admin turns web search off.
+    https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy vs
+    https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection
+incidents: []
+upcoming_changes:
+  - date: "2026-12-09"
+    change: "Claude models in Copilot to be enabled by default for eligible EU and EFTA tenants, with processing moved into the EU Data Boundary (Message Center MC1546438; UK tenants reportedly covered by MC1546435)."
+    url: "https://mc.merill.net/message/MC1546438"
+    confirmed: false
 open_questions:
-  - "Microsoft renamed its products (Microsoft 365 Copilot → Microsoft Copilot; Copilot Chat naming). Confirm which names to use on the page."
-  - "Exact admin path for enabling or disabling Anthropic and other third-party models, and whether they're on or off by default."
-  - "Locate the Microsoft Online Services subprocessor list URL that covers Copilot."
+  - "Confirm the Dec 9 EU/EFTA (and UK) Claude default change on a learn.microsoft.com page; the only source found is a third-party Message Center mirror."
+  - "Confirm 'retained indefinitely by default' on Microsoft's own page (the privacy-compliance page wouldn't load here)."
+  - "Confirm Microsoft 365 E7 includes Copilot."
 changelog:
   - date: "2026-11-30"
-    change: "Initial draft from primary sources (pending Gemini cross-check and Jud verification)."
+    change: "Initial draft from primary sources; merged with Gemini's independent research; key disagreements re-checked against Microsoft's pages."
     sources: []

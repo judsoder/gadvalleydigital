@@ -92,7 +92,7 @@ Jud's time goes to disagreements, not to re-researching everything.
 2. **Weekly fetch** (GitHub Actions cron): fetch each page politely (respect robots.txt, low frequency, identify the bot), extract main text, store a private snapshot, diff against last snapshot.
 3. **Triage:** a model classifies each diff as noise or material (new AI feature, default changed, training stance changed, new model provider/subprocessor, retention changed, plan availability changed). Material diffs get a drafted YAML edit + changelog entry. Model: cheap API model to start; local Qwen on Jud's Mac mini later to cut cost.
 4. **Review queue = GitHub pull requests.** Each PR shows old text, new text, source URL, and the proposed YAML change. Gemini reviews the PR against the source. Jud merges or closes.
-5. **On merge:** site rebuilds on Vercel; alert email to subscribers of that vendor; a draft X post is generated for Jud.
+5. **On merge:** site rebuilds on Cloudflare Pages; alert email to subscribers of that vendor; a draft X post is generated for Jud.
 6. **Catch-all:** the scheduled agent (Muse) scans weekly for vendor AI announcements on blogs/press that aren't on monitored pages and reports them to Jud, who can open a manual update.
 
 Pages that block automated fetching get a monthly manual check, flagged in the registry.
@@ -107,11 +107,11 @@ Pages that block automated fetching get a monthly manual check, flagged in the r
 
 ## 8. Tech
 
-- **Site:** Astro (static), Tailwind optional, deployed on Vercel from `judsoder/gadvalleydigital`.
+- **Site:** Astro (static), deployed on Cloudflare Pages from `judsoder/gadvalleydigital` (drafts visible on preview deployments only).
 - **Data:** YAML in repo, validated against a schema at build time (build fails on missing evidence or invalid enum values).
 - **Monitoring:** Node scripts in `pipeline/`, run by GitHub Actions on a schedule; snapshots in a private store (repo is private, or a separate private bucket if the repo goes public).
 - **Email:** newsletter provider with per-vendor tags and double opt-in (Buttondown, Kit or Resend — decide at launch).
-- **Analytics:** privacy-friendly (Vercel Analytics or Plausible).
+- **Analytics:** privacy-friendly (Cloudflare Web Analytics or Plausible).
 
 ## 9. Roles
 

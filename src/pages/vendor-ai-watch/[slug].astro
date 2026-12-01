@@ -77,6 +77,25 @@ const host = (u: string) => {
   <p>{v.ai_data_retention.summary}</p>
   <ul class="sources">{v.ai_data_retention.evidence.map((e) => <li><a href={e.url} rel="nofollow noopener">{host(e.url)}</a></li>)}</ul>
 
+  {v.upcoming_changes.length > 0 && (
+    <>
+      <h2>Announced changes</h2>
+      <ul>{v.upcoming_changes.map((c) => <li class="small"><strong>{c.date}</strong> — {c.change} {!c.confirmed && <em class="muted">(reported; not yet confirmed on the vendor's own site)</em>} <a href={c.url} rel="nofollow noopener">Source</a></li>)}</ul>
+    </>
+  )}
+
+  {v.incidents.length > 0 && (
+    <>
+      <h2>Disclosed AI-related incidents</h2>
+      {v.incidents.map((i) => (
+        <div class="panel" style="margin-bottom:12px">
+          <p style="margin:0"><strong>{i.date} — {i.title}</strong></p>
+          <p class="small" style="margin:6px 0 0">{i.summary} <a href={i.url} rel="nofollow noopener">Vendor's advisory</a></p>
+        </div>
+      ))}
+    </>
+  )}
+
   {v.contradictions.length > 0 && (
     <>
       <h2>Where the vendor's own pages disagree</h2>

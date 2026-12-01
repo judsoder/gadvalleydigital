@@ -17,9 +17,11 @@ npm run build                    # production build: verified vendors only
 ## Publishing rule
 
 A vendor appears on the production site only when `verification.jud` is set in its YAML. Drafts are visible
-when the `SHOW_DRAFTS=true` environment variable is set. On Vercel, set it for **Preview** deployments only.
+when the `SHOW_DRAFTS=true` environment variable is set. Set it for **preview** deployments only.
 
-## Deploy (Vercel)
+## Deploy (Cloudflare Pages)
 
-Import the repo in Vercel (framework: Astro, build `npm run build`, output `dist`). Add the environment variable
-`SHOW_DRAFTS=true` scoped to Preview. Point gadvalleydigital.com at the project when ready.
+The site is fully static, so it runs on Cloudflare Pages with no adapter: framework preset Astro, build command
+`npm run build`, output directory `dist`. Add `SHOW_DRAFTS=true` under the **Preview** environment variables only, so
+branch previews show drafts and production shows verified vendors only. How this joins the main gadvalleydigital.com
+site depends on how that site is built (same project vs. separate project routed at `/vendor-ai-watch`).

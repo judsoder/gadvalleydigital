@@ -8,7 +8,18 @@ const evidence = z.object({
   quote: z
     .string()
     .min(1)
-    .refine((q) => q.trim().split(/\s+/).length <= 30, 'Evidence quotes must be short (≈25 words max)'),
+    .refine((q) => q.trim().split(/\s+/).length <= 30, 'Evidence quotes must be short (≈25 words max)')
+    .refine((q) => !q.includes('...') && !q.includes('…'), 'Quotes must be verbatim (no ellipses)'),
+  // Who found it, and whether Claude re-fetched the page and confirmed the wording.
+  found_by: z.enum(['claude', 'gemini', 'jud']).default('claude'),
+  confirmed: z.boolean().default(false),
+});
+
+const incident = z.object({
+  date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  title: z.string(),
+  summary: z.string(),
+  url: z.string().url(),
 });
 
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'Use YYYY-MM-DD');
@@ -57,6 +68,10 @@ const vendors = defineCollection({
     ai_terms_url: z.string().default(''),
     pages_to_monitor: z.array(z.string().url()).default([]),
     contradictions: z.array(z.string()).default([]),
+    incidents: z.array(incident).default([]),
+    upcoming_changes: z
+      .array(z.object({ date, change: z.string(), url: z.string().url(), confirmed: z.boolean().default(false) }))
+      .default([]),
     open_questions: z.array(z.string()).default([]),
     changelog: z
       .array(z.object({ date, change: z.string(), sources: z.array(z.string()).default([]) }))
