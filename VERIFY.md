@@ -28,19 +28,19 @@ publishes it.
 ## 2. Gemini-only quotes to spot-check (9 total, one click each)
 
 Microsoft
-- [ ] E7 includes Copilot → learn.microsoft.com/en-us/copilot/microsoft-365/licensing
-- [ ] Copilot data "retained indefinitely by default" → learn.microsoft.com/en-us/copilot/microsoft-365/privacy-compliance (wouldn't load for Claude)
-- [ ] Teams meeting Copilot policy options → learn.microsoft.com/en-us/microsoftteams/manage-copilot-meetings
+- [ ] E7 includes Copilot → https://learn.microsoft.com/en-us/copilot/microsoft-365/licensing
+- [ ] Copilot data "retained indefinitely by default" → https://learn.microsoft.com/en-us/copilot/microsoft-365/privacy-compliance (wouldn't load for Claude)
+- [ ] Teams meeting Copilot policy options → https://learn.microsoft.com/en-us/microsoftteams/manage-copilot-meetings
 
 Slack
-- [ ] Summaries and huddle notes on all paid plans → slack.com/help/articles/33498045392659
+- [ ] Summaries and huddle notes on all paid plans → https://slack.com/help/articles/33498045392659
 - [ ] Advanced AI in new Business+/Enterprise+ → same page
-- [ ] Google Vertex AI added early 2026 → slack.engineering/slack-ai-the-path-to-multi-cloud/
+- [ ] Google Vertex AI added early 2026 → https://slack.engineering/slack-ai-the-path-to-multi-cloud/
 
 Google
-- [ ] Gemini Notebook admin path → support.google.com/a/answer/15077274
-- [ ] Service terms: no training on Customer Data → workspace.google.com/terms/service-terms/
-- [ ] Gemini app history saved 18 months by default → support.google.com/a/answer/14620100
+- [ ] Gemini Notebook admin path → https://support.google.com/a/answer/15077274
+- [ ] Service terms: no training on Customer Data → https://workspace.google.com/terms/service-terms/
+- [ ] Gemini app history saved 18 months by default → https://support.google.com/a/answer/14620100
 
 ## 3. Resolved by Claude (FYI, no action)
 
