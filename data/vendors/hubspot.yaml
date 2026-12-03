@@ -1,0 +1,119 @@
+vendor: "HubSpot"
+slug: "hubspot"
+category: "CRM & marketing"
+website: "https://www.hubspot.com"
+last_verified: null
+verification:
+  claude: "2026-11-30"
+  gemini: null
+  jud: null
+summary: >-
+  HubSpot's AI (Breeze: Breeze Assistant, agents and generative tools across the CRM) is controlled from one AI
+  settings page that only Super Admins can change. If nobody has touched those settings, generative AI, access to CRM
+  and conversation data, and Breeze Assistant are on; access to files is off. HubSpot also trains its own AI models on
+  customer data by default unless a Super Admin opts out, and opting out doesn't remove data already used. Third-party
+  AI providers such as OpenAI are contractually barred from training on HubSpot customer data.
+ai_features:
+  - name: "Generative AI tools and features (Breeze)"
+    what_it_does: "Content generation, summaries, AI-assisted writing and other generative features across HubSpot tools."
+    plans: "Varies by feature and HubSpot subscription."
+    default_state: "on"
+    default_notes: "HubSpot's AI settings page says this setting is on by default."
+    controlled_by: "admin"
+    how_to_turn_off: "Settings (gear icon) > Account management > AI > Access tab; Super Admin permission required."
+    evidence:
+      - url: "https://knowledge.hubspot.com/account-management/manage-your-ai-settings"
+        quote: "By default, this setting is toggled on."
+        confirmed: true
+      - url: "https://knowledge.hubspot.com/account-management/manage-your-ai-settings"
+        quote: "Super Admin permissions are required to manage AI settings."
+        confirmed: true
+  - name: "AI access to CRM data and customer conversation data"
+    what_it_does: "Lets AI features read CRM records and customer conversations (e.g., inbox, chat, calls) to ground their answers."
+    plans: "Accounts with AI features."
+    default_state: "on"
+    default_notes: "Both data-access settings are on by default; access to files data is off by default."
+    controlled_by: "admin"
+    how_to_turn_off: "Settings > Account management > AI > Access tab: turn off CRM data and Customer conversation data."
+    evidence:
+      - url: "https://knowledge.hubspot.com/account-management/manage-your-ai-settings"
+        quote: "By default, this setting will be toggled on."
+        confirmed: true
+  - name: "AI access to files data"
+    what_it_does: "Lets AI features use files stored in HubSpot."
+    plans: "Accounts with AI features."
+    default_state: "off"
+    default_notes: "Off until a Super Admin turns it on."
+    controlled_by: "admin"
+    how_to_turn_off: "Settings > Account management > AI > Access tab."
+    evidence:
+      - url: "https://knowledge.hubspot.com/account-management/manage-your-ai-settings"
+        quote: "By default, this setting will be toggled off."
+        confirmed: true
+  - name: "Breeze Assistant"
+    what_it_does: "Chat-style AI assistant inside HubSpot for research, drafting and CRM questions."
+    plans: "Varies by subscription."
+    default_state: "on"
+    default_notes: "On by default per HubSpot's AI settings page."
+    controlled_by: "admin"
+    how_to_turn_off: "Settings > Account management > AI > Access tab > Breeze Assistant."
+    evidence:
+      - url: "https://knowledge.hubspot.com/account-management/manage-your-ai-settings"
+        quote: "By default, this setting will be toggled on."
+        confirmed: true
+training_on_customer_data:
+  status: "opt_out"
+  summary: >-
+    HubSpot trains its own AI models on customer data by default (the "AI model training" setting is on). Super Admins
+    can opt out at any time without losing AI features, but opt-outs apply only going forward: data already used can't
+    be removed from trained models. Accounts with HubSpot's Sensitive Data setting on are opted out and can't opt in.
+    Third-party AI providers are not permitted to train on customer data.
+  evidence:
+    - url: "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training"
+      quote: "Super Admins can opt out of AI model training at any time by configuring the AI model training option in your AI settings."
+      confirmed: true
+    - url: "https://knowledge.hubspot.com/account-management/hubspot-machine-learning-data"
+      quote: "It is not possible to delete previously used data from trained models. Opt-outs will only apply moving forward."
+      confirmed: true
+    - url: "https://knowledge.hubspot.com/account-management/hubspot-machine-learning-data"
+      quote: "Accounts with Sensitive Data turned on are automatically opted out of AI model training by default and cannot opt in."
+      confirmed: true
+    - url: "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training"
+      quote: "HubSpot does not permit third party AI service providers to use customer data for model training"
+      confirmed: true
+model_providers:
+  disclosed: "partial"
+  providers: ["OpenAI", "Others on HubSpot's sub-processor list", "HubSpot's own models"]
+  evidence:
+    - url: "https://knowledge.hubspot.com/account-security/hubspot-ai-cloud-infrastructure-frequently-asked-questions"
+      quote: "AI service providers are third parties, such as OpenAI, that HubSpot engages to help deliver its AI-powered features and functionality."
+      confirmed: true
+ai_data_retention:
+  summary: >-
+    HubSpot says its contracts with AI providers minimize retention, with zero-day retention "where possible." It
+    doesn't say which providers or features fall outside that. HubSpot publishes per-feature model cards.
+  evidence:
+    - url: "https://knowledge.hubspot.com/account-security/hubspot-ai-cloud-infrastructure-frequently-asked-questions"
+      quote: "we also have commitments to minimize data retention, including zero-day data retention where possible."
+      confirmed: true
+subprocessor_list_url: "https://legal.hubspot.com/sub-processors-page"
+ai_terms_url: ""
+pages_to_monitor:
+  - "https://knowledge.hubspot.com/account-management/manage-your-ai-settings"
+  - "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training"
+  - "https://knowledge.hubspot.com/account-management/hubspot-machine-learning-data"
+  - "https://knowledge.hubspot.com/account-security/hubspot-ai-cloud-infrastructure-frequently-asked-questions"
+  - "https://www.hubspot.com/ai-trust"
+  - "https://legal.hubspot.com/sub-processors-page"
+contradictions: []
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Which HubSpot subscriptions get which Breeze features? Plans field is a placeholder."
+  - "Which AI providers or features don't get zero-day retention ('where possible')?"
+  - "Confirm the sub-processor page URL and whether HubSpot has separate AI product terms worth monitoring."
+  - "Does the 'by default' state apply to accounts created before the AI settings page existed, or only to accounts that never configured it?"
+changelog:
+  - date: "2026-11-30"
+    change: "Initial draft from HubSpot's knowledge base and trust pages (Claude). Awaiting Gemini's independent pass."
+    sources: []

@@ -2,11 +2,11 @@ vendor: "Slack"
 slug: "slack"
 category: "Communication"
 website: "https://slack.com"
-last_verified: null
+last_verified: "2026-12-02"
 verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
-  jud: null
+  jud: "2026-12-02"
 summary: >-
   Slack's generative AI features (summaries, huddle notes, search answers, recaps, Slackbot) are included in paid
   plans, and owners and admins can restrict or turn off each one, including new AI features before they launch.
@@ -16,7 +16,7 @@ summary: >-
 ai_features:
   - name: "Core AI features (conversation summaries, huddle notes, search answers, message explanations)"
     what_it_does: "Summarizes channels, threads and huddles, answers questions from workspace content, and explains messages."
-    plans: "All paid plans; the standalone Slack AI add-on is no longer sold (per Gemini)."
+    plans: "All paid plans (Pro, Business+, Enterprise+): Slack's plan table lists conversation summaries, huddle notes and automatic search filters. The standalone Slack AI add-on is no longer sold."
     default_state: "varies"
     default_notes: "Slack's help center says members can use huddle notes by default. The Primary Owner decides whether newly released AI features turn on automatically ('Always allow access to new AI features')."
     controlled_by: "admin"
@@ -28,9 +28,6 @@ ai_features:
       - url: "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
         quote: "To prevent generative AI from being used in your workspace or org entirely, make sure to turn all existing AI features off and block future AI features."
         confirmed: true
-      - url: "https://slack.com/help/articles/33498045392659"
-        quote: "Two AI features, conversation and thread summaries and huddle notes, are available to all customers on paid plans."
-        found_by: "gemini"
   - name: "Advanced AI (recaps, file summaries, translations, AI workflows, canvas generation, Slackbot)"
     what_it_does: "Daily channel recaps, file summaries, translations, AI workflow steps, canvas drafts and the Slackbot assistant."
     plans: "Business+ and Enterprise+; limited Slackbot preview may appear on Free and Pro."
@@ -53,6 +50,7 @@ ai_features:
       - url: "https://slack.com/help/articles/33498045392659"
         quote: "Advanced AI and Salesforce features are included in the new version of our Business+ plan and the new Enterprise+ plan."
         found_by: "gemini"
+        confirmed: true
   - name: "Predictive machine-learning features (channel and emoji suggestions, search ranking)"
     what_it_does: "Non-generative models that recommend channels and emoji and rank search results."
     plans: "All plans."
@@ -93,6 +91,7 @@ model_providers:
     - url: "https://slack.engineering/slack-ai-the-path-to-multi-cloud/"
       quote: "By early-2026 we officially expanded our footprint to include Google Cloud Platform (GCP) Vertex AI"
       found_by: "gemini"
+      confirmed: true
 ai_data_retention:
   summary: >-
     Slack says the LLMs don't retain data after a request. Summaries and search answers are ephemeral and not stored.
@@ -130,6 +129,9 @@ open_questions:
   - "Gemini flagged a Supplemental Terms clause letting Salesforce 'train models for use by the services and features that Customer has access to.' Confirm wording and context."
   - "Confirm the subprocessor list URL and whether it names model providers."
 changelog:
+  - date: "2026-12-02"
+    change: "Jud verified. Dropped a Gemini quote Slack's page doesn't contain; plan details now follow Slack's feature-by-plan table."
+    sources: []
   - date: "2026-11-30"
     change: "Initial draft from primary sources; merged with Gemini's independent research; key disagreements re-checked against Slack's pages."
     sources: []

@@ -2,14 +2,14 @@ vendor: "Microsoft 365"
 slug: "microsoft-365"
 category: "Productivity suite"
 website: "https://www.microsoft.com/microsoft-365"
-last_verified: null
+last_verified: "2026-12-02"
 verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
-  jud: null
+  jud: "2026-12-02"
 summary: >-
-  Microsoft has two tiers. Microsoft Copilot Chat comes at no extra cost with eligible Microsoft 365 plans and is
-  pinned in Teams, Outlook and other apps by default. Microsoft Copilot is a paid per-user license that works across
+  Microsoft has two tiers. Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat) comes at no extra cost with eligible Microsoft 365 plans and is
+  pinned in Teams, Outlook and other apps by default. Microsoft Copilot (formerly Microsoft 365 Copilot) is a paid per-user license that works across
   Word, Excel, PowerPoint, Outlook and Teams with access to organizational data. Microsoft says prompts, responses and
   organizational data aren't used to train foundation models. Outside the EU, EFTA and UK, models run by Anthropic and
   by OpenAI (as Microsoft subprocessors) are switched on by default; admins can turn them off.
@@ -45,6 +45,7 @@ ai_features:
       - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/licensing"
         quote: "Microsoft 365 E7, which includes Microsoft Copilot"
         found_by: "gemini"
+        confirmed: true
   - name: "Third-party AI subprocessors: Anthropic and OpenAI-operated models"
     what_it_does: "Lets Copilot use Claude models run by Anthropic and OpenAI models run by OpenAI itself, in addition to OpenAI models Microsoft runs on Azure."
     plans: "Eligible commercial customers."
@@ -87,6 +88,7 @@ ai_features:
       - url: "https://learn.microsoft.com/en-us/microsoftteams/manage-copilot-meetings"
         quote: "In the dropdown list, choose On, On with saved transcript required, On with transcript saved by default, or Off."
         found_by: "gemini"
+        confirmed: true
 training_on_customer_data:
   status: "no"
   summary: >-
@@ -109,15 +111,17 @@ model_providers:
 ai_data_retention:
   summary: >-
     Copilot prompts and responses are stored as compliance copies in a hidden folder of each user's Exchange Online
-    mailbox. Admins control how long they're kept with Microsoft Purview retention policies; without one, Gemini reports
-    they're kept indefinitely by default.
+    mailbox. Admins control how long they're kept with Microsoft Purview retention policies. Microsoft says that in most
+    scenarios these messages aren't removed (for example, closing a chat only hides them), so without a retention policy
+    they generally stay.
   evidence:
     - url: "https://learn.microsoft.com/sl-SI/purview/retention-policies-copilot"
       quote: "Data from Copilot messages is stored in a hidden folder in the mailbox of the user who runs Copilot."
       confirmed: true
-    - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/privacy-compliance"
-      quote: "Microsoft 365 Copilot interaction data, including prompts and responses, is stored within user mailboxes and retained indefinitely by default"
-      found_by: "gemini"
+    - url: "https://learn.microsoft.com/en-us/purview/retention-policies-copilot"
+      quote: "In most scenarios, these messages aren't removed."
+      found_by: "jud"
+      confirmed: true
 subprocessor_list_url: "https://aka.ms/subprocessor"
 ai_terms_url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
 pages_to_monitor:
@@ -144,6 +148,9 @@ open_questions:
   - "Confirm 'retained indefinitely by default' on Microsoft's own page (the privacy-compliance page wouldn't load here)."
   - "Confirm Microsoft 365 E7 includes Copilot."
 changelog:
+  - date: "2026-12-02"
+    change: "Jud verified. Product names now note their former names; retention wording replaced with Microsoft Learn's own sentences (Gemini's quote came from a Q&A forum answer, not documentation). Dec 9 EU/EFTA change kept as reported; UK covered by separate notice MC1546435."
+    sources: []
   - date: "2026-11-30"
     change: "Initial draft from primary sources; merged with Gemini's independent research; key disagreements re-checked against Microsoft's pages."
     sources: []

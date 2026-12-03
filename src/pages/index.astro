@@ -1,21 +1,950 @@
 ---
 import Base from '../layouts/Base.astro';
+import { BOOKING_URL, CONTACT_EMAIL } from '../config';
 ---
-<Base title="Gad Valley Digital — AI governance that closes deals" description="Practical, fixed-scope AI governance for mid-sized B2B companies.">
-  <p class="eyebrow">Gad Valley Digital</p>
-  <h1>AI governance that closes deals instead of slowing them down.</h1>
-  <p class="lede">
-    Practical, fixed-scope AI governance for 25–300 person B2B companies: find out what AI your team is actually
-    using, put clear guardrails around it, and give your sales team answers for enterprise buyers.
-  </p>
-  <p><em class="muted small">Placeholder home page — full services copy coming.</em></p>
+<Base
+  title="Gad Valley Digital — AI governance that closes deals"
+  description="Practical, fixed-scope AI risk and governance for mid-market B2B companies. Led by Jud Soderborg (JD, Columbia Law School; IAPP AIGP)."
+>
+  <section class="hero">
+    <div class="hero-main">
+      <p class="eyebrow">AI Governance &amp; Operational Risk Advisory</p>
+      <h1>AI governance that closes deals instead of slowing them down.</h1>
+      <p class="lede hero-subhead">
+        Practical, fixed-scope AI risk and governance for mid-market companies. In two weeks, I audit what your team is
+        actually using, identify permission and vendor-term gaps, and build the Deal-Ready Trust Packet your sales team
+        can hand straight to enterprise procurement.
+      </p>
+      <div class="hero-actions">
+        <a class="button" href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
+          Book a 20-Minute Diagnostic
+        </a>
+        <a class="hero-secondary" href="#services">See how the 2-week sprint works ↓</a>
+      </div>
+    </div>
 
-  <h2>Free resource</h2>
-  <div class="panel">
-    <h3 style="margin-top:0"><a href="/vendor-ai-watch">Vendor AI Watch</a></h3>
-    <p style="margin-bottom:0">Which of the tools you already use have AI turned on, what the vendors say about your data, and where the off switch is — sourced and human-verified.</p>
-  </div>
+    <aside class="hero-dossier" aria-label="Engagement summary">
+      <div class="dossier-header">
+        <span class="dossier-dot" aria-hidden="true"></span>
+        <span>BASELINE SPRINT · OVERVIEW</span>
+      </div>
+      <dl class="dossier-list">
+        <div class="dossier-row">
+          <dt>Timeline</dt>
+          <dd>2 weeks, fixed scope</dd>
+        </div>
+        <div class="dossier-row">
+          <dt>Framework</dt>
+          <dd>NIST AI RMF (Govern · Map · Measure · Manage)</dd>
+        </div>
+        <div class="dossier-row">
+          <dt>Core Output</dt>
+          <dd>Real AI Inventory, 1-Page Rulebook &amp; Deal-Ready Trust Packet</dd>
+        </div>
+        <div class="dossier-row">
+          <dt>Investment</dt>
+          <dd>Starting at $5,000</dd>
+        </div>
+        <div class="dossier-row">
+          <dt>Principal</dt>
+          <dd>Jud Soderborg · JD, AIGP</dd>
+        </div>
+      </dl>
+    </aside>
+  </section>
 
-  <h2 id="contact">Contact</h2>
-  <p>Email <a href="mailto:jud@gadvalleydigital.com">jud@gadvalleydigital.com</a> to book a 20-minute call.</p>
+  <section class="section">
+    <div class="section-head">
+      <p class="eyebrow">THE PROBLEM</p>
+      <h2 class="section-heading">Your team is already using AI. Your controls, vendor terms, and buyers haven’t caught up.</h2>
+      <p class="section-intro">
+        Most growing companies don’t need a 40-page &ldquo;Responsible AI Policy&rdquo; gathering dust in Google Drive.
+        They have three real problems sitting in plain sight:
+      </p>
+    </div>
+
+    <div class="editorial-grid">
+      <article class="editorial-item">
+        <span class="item-index">01</span>
+        <h3>Enterprise deals are stalling in procurement.</h3>
+        <p>
+          Prospects are adding AI security and governance questionnaires to enterprise reviews. When sales has to chase
+          engineering and legal for answers from scratch, deals cool off for weeks.
+        </p>
+      </article>
+      <article class="editorial-item">
+        <span class="item-index">02</span>
+        <h3>Compliance platforms miss what’s actually happening.</h3>
+        <p>
+          Tools like Vanta and Drata are great for SOC 2 checkboxes, but they can’t see the AI tools employees put on
+          personal credit cards, the AI features your existing SaaS vendors quietly switched on last month, or whether
+          a human is actually reviewing an agent’s output before it goes out.
+        </p>
+      </article>
+      <article class="editorial-item">
+        <span class="item-index">03</span>
+        <h3>Default vendor terms shift the risk onto you.</h3>
+        <p>
+          SaaS providers are rolling out embedded AI features under updated terms that often push data-handling,
+          testing, and liability onto the customer—while employees connect tools using overly broad logins.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="section-head">
+      <p class="eyebrow">HOW IT WORKS</p>
+      <h2 class="section-heading">No open-ended retainers. No 40-page binders. Two clean steps.</h2>
+      <p class="section-intro">
+        Grounded in the NIST AI Risk Management Framework (Govern, Map, Measure, Manage)—translated into plain English
+        your team and your buyers can actually use.
+      </p>
+    </div>
+
+    <div class="offers">
+      <article class="offer-card offer-primary">
+        <div class="offer-header">
+          <div>
+            <p class="offer-step">Step 01</p>
+            <h3>The 2-Week AI Governance Baseline</h3>
+          </div>
+          <span class="price-tag">Fixed Scope · Starting at $5,000</span>
+        </div>
+        <p class="offer-intro">
+          We work inside your actual stack and business reality—not a theoretical framework—and ship five concrete
+          deliverables your team can use on Monday:
+        </p>
+        <ol class="deliverables">
+          <li>
+            <span class="deliverable-num">01</span>
+            <div class="deliverable-body">
+              <div class="deliverable-head">
+                <strong>The Real AI Inventory</strong>
+                <span class="nist-pill">MAP</span>
+              </div>
+              <p>
+                A complete catalog of the AI tools, agents, and embedded SaaS features your team is actually
+                using—including shadow tools.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="deliverable-num">02</span>
+            <div class="deliverable-body">
+              <div class="deliverable-head">
+                <strong>The Deal-Ready Trust Packet</strong>
+                <span class="nist-pill">GOVERN</span>
+              </div>
+              <p>
+                A crisp, 2-to-3-page package your sales team can hand to enterprise prospects, insurers, and auditors at
+                the proposal stage—answering standard AI diligence questions up front before they stall a deal.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="deliverable-num">03</span>
+            <div class="deliverable-body">
+              <div class="deliverable-head">
+                <strong>The 1-Page Rulebook</strong>
+                <span class="nist-pill">GOVERN</span>
+              </div>
+              <p>
+                A plain-English Green / Yellow / Red usage guide your employees will actually read and follow.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="deliverable-num">04</span>
+            <div class="deliverable-body">
+              <div class="deliverable-head">
+                <strong>Permission &amp; Vendor Risk Audit</strong>
+                <span class="nist-pill">MEASURE &amp; MANAGE</span>
+              </div>
+              <p>
+                Identifying overly broad access and recommending concrete human-approval gates for your IT team to
+                implement on workflows touching money, customer data, or hiring—plus flagging the riskiest AI terms in
+                your vendor contracts for your counsel to review.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="deliverable-num">05</span>
+            <div class="deliverable-body">
+              <div class="deliverable-head">
+                <strong>The Executive Handoff</strong>
+              </div>
+              <p>
+                A 60-minute leadership briefing naming one clear internal owner for each tool and workflow, so nothing
+                runs without accountability.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </article>
+
+      <article class="offer-card">
+        <div class="offer-header">
+          <div>
+            <p class="offer-step offer-step-muted">Step 02</p>
+            <h3>The Quarterly Governance Tune-Up</h3>
+          </div>
+          <span class="price-tag price-tag-muted">Optional · Starting at $1,500 / quarter</span>
+        </div>
+        <p class="offer-intro">
+          AI tools, sub-processors, and vendor terms change every 90 days—and a stale Trust Packet creates more risk
+          than no packet at all. Every quarter, I run a lightweight review to keep you current:
+        </p>
+        <div class="tuneup-grid">
+          <div class="tuneup-item">
+            <span class="tuneup-mark" aria-hidden="true">→</span>
+            <p>Re-scan for newly adopted tools and newly enabled SaaS AI features.</p>
+          </div>
+          <div class="tuneup-item">
+            <span class="tuneup-mark" aria-hidden="true">→</span>
+            <p>
+              Flag the riskiest AI terms in new vendor contracts for your counsel to review before you sign, and help
+              update answers for new prospect questionnaires.
+            </p>
+          </div>
+          <div class="tuneup-item">
+            <span class="tuneup-mark" aria-hidden="true">→</span>
+            <p>
+              Verify that recommended permissions, spend caps, and human-review gates are still holding on live
+              workflows.
+            </p>
+          </div>
+          <div class="tuneup-item">
+            <span class="tuneup-mark" aria-hidden="true">→</span>
+            <p>Refresh your Deal-Ready Trust Packet and deliver a 1-page sign-off for leadership.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section-compact" aria-label="Vendor AI Watch">
+    <div class="tracker-strip">
+      <div class="tracker-copy">
+        <p class="eyebrow">FREE PUBLIC TRACKER</p>
+        <h3 class="tracker-title">Vendor AI Watch</h3>
+        <p class="tracker-text">
+          Track which SaaS tools your team already uses have turned on AI features by default, what they say about
+          training on customer data, and where to turn them off.
+        </p>
+      </div>
+      <a class="tracker-link" href="/vendor-ai-watch">Explore the tracker →</a>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="bio-layout">
+      <aside class="bio-profile">
+        <div class="portrait-frame">
+          <img
+            src="/images/jud-soderborg.jpg"
+            alt="Jud Soderborg, Founder & Principal of Gad Valley Digital"
+            width="104"
+            height="104"
+            loading="lazy"
+          />
+        </div>
+        <div class="bio-identity">
+          <p class="bio-name">Jud Soderborg</p>
+          <p class="bio-role">Founder &amp; Principal</p>
+          <p class="bio-creds">JD, Columbia Law School<br />IAPP AIGP</p>
+        </div>
+      </aside>
+
+      <div class="bio-content">
+        <p class="eyebrow">BACKGROUND</p>
+        <h2 class="section-heading">Built by someone who speaks Risk, Enterprise, and AI.</h2>
+        <p class="section-intro">
+          Most AI governance advice comes from two broken extremes: policy consultants who write abstract binders
+          without understanding how AI tools behave, or engineers who ship automations without thinking about
+          procurement, permissions, or business risk. I sit in the middle:
+        </p>
+
+        <div class="pillars-list">
+          <div class="pillar-row">
+            <h3>AI Governance &amp; Risk</h3>
+            <p>JD, Columbia Law School; IAPP AI Governance Professional (AIGP).</p>
+          </div>
+          <div class="pillar-row">
+            <h3>Enterprise &amp; Strategy</h3>
+            <p>Prior enterprise tech (SAP) and senior digital strategy lead for Fortune 500 accounts.</p>
+          </div>
+          <div class="pillar-row">
+            <h3>Hands-On Builder</h3>
+            <p>I build working AI agents myself, so the controls I design fit how these tools actually behave.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-section" id="contact">
+    <div class="cta-box">
+      <p class="cta-eyebrow">START WITH A 20-MINUTE DIAGNOSTIC</p>
+      <h2 class="cta-heading">Stop scrambling when procurement asks.</h2>
+      <p class="cta-body">
+        If you run a growing B2B company whose team is already using AI—and you want practical guardrails and a
+        Deal-Ready Trust Packet without hiring a full-time compliance lead—let’s talk for 20 minutes. No pitch deck;
+        we’ll look at where your biggest bottleneck is and whether a two-week sprint makes sense.
+      </p>
+      <div class="cta-actions">
+        <a class="cta-button" href={BOOKING_URL} target="_blank" rel="noopener noreferrer">Book a 20-Minute Call</a>
+        <a class="cta-email" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+      </div>
+    </div>
+  </section>
 </Base>
+
+<style>
+  /* Hero: Asymmetric 2-column editorial layout */
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.85fr);
+    gap: 48px;
+    align-items: start;
+    padding: 36px 0 76px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .hero h1 {
+    max-width: 17ch;
+    margin-top: 0.15em;
+    margin-bottom: 0.45em;
+  }
+
+  .hero-subhead {
+    max-width: 56ch;
+    margin-bottom: 32px;
+  }
+
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .hero-secondary {
+    color: var(--ink);
+    font-size: 0.92rem;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px solid var(--line-strong);
+    padding-bottom: 3px;
+    transition: border-color 0.15s ease, color 0.15s ease;
+  }
+
+  .hero-secondary:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+
+  /* Engagement Spec Dossier */
+  .hero-dossier {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-top: 2px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 20px 22px 18px;
+    margin-top: 10px;
+  }
+
+  .dossier-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--subtle);
+    padding-bottom: 14px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .dossier-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+
+  .dossier-list {
+    margin: 0;
+  }
+
+  .dossier-row {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 12px;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.88rem;
+    line-height: 1.45;
+  }
+
+  .dossier-row:last-child {
+    border-bottom: 0;
+    padding-bottom: 2px;
+  }
+
+  .dossier-row dt {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--subtle);
+    padding-top: 2px;
+  }
+
+  .dossier-row dd {
+    margin: 0;
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  /* Sections */
+  .section {
+    padding: 76px 0;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 76px;
+  }
+
+  .section:last-child {
+    border-bottom: 0;
+    padding-bottom: 12px;
+  }
+
+  .section-compact {
+    padding: 44px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .section-head {
+    max-width: 66ch;
+    margin-bottom: 40px;
+  }
+
+  .section-heading {
+    margin: 0 0 14px;
+  }
+
+  .section-intro {
+    color: var(--muted);
+    margin: 0;
+    font-size: 1.02rem;
+    line-height: 1.65;
+  }
+
+  /* Problem section: hairline architectural grid (no repetitive rounded boxes) */
+  .editorial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .editorial-item {
+    padding: 28px 26px 28px 0;
+    border-right: 1px solid var(--line);
+  }
+
+  .editorial-item:not(:first-child) {
+    padding-left: 26px;
+  }
+
+  .editorial-item:last-child {
+    border-right: 0;
+    padding-right: 0;
+  }
+
+  .item-index {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    font-weight: 500;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+
+  .editorial-item h3 {
+    margin: 0 0 10px;
+    font-size: 1.04rem;
+    line-height: 1.32;
+  }
+
+  .editorial-item p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.65;
+  }
+
+  /* Offers */
+  .offers {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .offer-card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+  }
+
+  .offer-primary {
+    border-top: 3px solid var(--accent);
+  }
+
+  .offer-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .offer-step {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin: 0 0 6px;
+  }
+
+  .offer-step-muted {
+    color: var(--subtle);
+  }
+
+  .offer-header h3 {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 1.55rem;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+
+  .price-tag {
+    font-family: var(--mono);
+    font-size: 0.76rem;
+    font-weight: 500;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    padding: 6px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  .price-tag-muted {
+    color: var(--muted);
+    background: var(--surface-subtle);
+    border-color: var(--line);
+  }
+
+  .offer-intro {
+    color: var(--muted);
+    max-width: 68ch;
+    margin: 0 0 24px;
+    font-size: 0.97rem;
+  }
+
+  .deliverables {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .deliverables li {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 12px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .deliverables li:last-child {
+    border-bottom: 0;
+    padding-bottom: 2px;
+  }
+
+  .deliverable-num {
+    font-family: var(--mono);
+    font-size: 0.76rem;
+    font-weight: 500;
+    color: var(--subtle);
+    padding-top: 3px;
+  }
+
+  .deliverable-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 5px;
+  }
+
+  .deliverable-head strong {
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .nist-pill {
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    border-radius: 4px;
+    padding: 1px 6px;
+  }
+
+  .deliverable-body p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.94rem;
+    line-height: 1.62;
+  }
+
+  .tuneup-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 32px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+  }
+
+  .tuneup-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .tuneup-mark {
+    font-family: var(--mono);
+    color: var(--accent);
+    font-size: 0.88rem;
+    line-height: 1.6;
+    flex-shrink: 0;
+  }
+
+  .tuneup-item p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.6;
+  }
+
+  /* Vendor AI Watch Teaser Strip */
+  .tracker-strip {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    flex-wrap: wrap;
+  }
+
+  .tracker-copy {
+    flex: 1 1 460px;
+  }
+
+  .tracker-copy .eyebrow {
+    margin-bottom: 6px;
+  }
+
+  .tracker-title {
+    margin: 0 0 6px;
+    font-family: var(--serif);
+    font-size: 1.35rem;
+    font-weight: 500;
+  }
+
+  .tracker-text {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.94rem;
+    max-width: 62ch;
+  }
+
+  .tracker-link {
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--accent);
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 10px 16px;
+    border: 1px solid var(--accent-border);
+    border-radius: 999px;
+    background: var(--accent-soft);
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .tracker-link:hover {
+    background: var(--accent);
+    color: #ffffff;
+  }
+
+  /* Background / About Jud */
+  .bio-layout {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 52px;
+    align-items: start;
+  }
+
+  .bio-profile {
+    position: sticky;
+    top: 96px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .portrait-frame {
+    width: 104px;
+    height: 104px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 1px solid var(--line-strong);
+    background: var(--surface-subtle);
+    flex-shrink: 0;
+  }
+
+  .portrait-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    transform: scale(1.08);
+    display: block;
+    filter: contrast(1.04);
+  }
+
+  .bio-name {
+    margin: 0 0 2px;
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.2;
+  }
+
+  .bio-role {
+    margin: 0 0 10px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--accent);
+  }
+
+  .bio-creds {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    line-height: 1.6;
+    color: var(--subtle);
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+  }
+
+  .bio-content .section-intro {
+    margin-bottom: 28px;
+  }
+
+  .pillars-list {
+    border-top: 1px solid var(--line);
+  }
+
+  .pillar-row {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 24px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: baseline;
+  }
+
+  .pillar-row h3 {
+    margin: 0;
+    font-size: 0.96rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .pillar-row p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.62;
+  }
+
+  /* Final CTA: Deep Evergreen contrast band */
+  .cta-box {
+    background: var(--accent-deep);
+    color: #f4f6f4;
+    border-radius: var(--radius-lg);
+    padding: 48px 46px;
+  }
+
+  .cta-eyebrow {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    color: #a6c4b8;
+    margin: 0 0 12px;
+  }
+
+  .cta-heading {
+    color: #ffffff;
+    margin: 0 0 14px;
+    max-width: 22ch;
+  }
+
+  .cta-body {
+    color: #d0ddd7;
+    max-width: 60ch;
+    margin: 0 0 30px;
+    font-size: 1rem;
+    line-height: 1.68;
+  }
+
+  .cta-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .cta-button {
+    font-family: var(--sans);
+    font-size: 0.92rem;
+    font-weight: 600;
+    background: #ffffff;
+    color: var(--accent-deep);
+    border-radius: 999px;
+    padding: 12px 24px;
+    text-decoration: none;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .cta-button:hover {
+    background: #eaf2ee;
+    color: var(--accent-deep);
+  }
+
+  .cta-email {
+    font-family: var(--mono);
+    font-size: 0.86rem;
+    color: #d0ddd7;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(208, 221, 215, 0.4);
+    padding-bottom: 2px;
+    transition: color 0.15s ease, border-color 0.15s ease;
+  }
+
+  .cta-email:hover {
+    color: #ffffff;
+    border-color: #ffffff;
+  }
+
+  @media (max-width: 900px) {
+    .hero {
+      grid-template-columns: 1fr;
+      gap: 32px;
+      padding: 24px 0 56px;
+    }
+
+    .editorial-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .editorial-item {
+      padding: 22px 0;
+      border-right: 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .editorial-item:not(:first-child) {
+      padding-left: 0;
+    }
+
+    .editorial-item:last-child {
+      border-bottom: 0;
+    }
+
+    .bio-layout {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    .bio-profile {
+      position: static;
+      flex-direction: row;
+      align-items: center;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .bio-creds {
+      padding-top: 6px;
+      border-top: 0;
+    }
+
+    .pillar-row {
+      grid-template-columns: 1fr;
+      gap: 6px;
+    }
+
+    .tuneup-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .section {
+      padding: 52px 0;
+    }
+
+    .offer-card {
+      padding: 24px 20px;
+    }
+
+    .deliverables li {
+      grid-template-columns: 28px 1fr;
+      gap: 8px;
+    }
+
+    .cta-box {
+      padding: 32px 24px;
+    }
+
+    .tracker-strip {
+      padding: 22px 20px;
+    }
+  }
+</style>

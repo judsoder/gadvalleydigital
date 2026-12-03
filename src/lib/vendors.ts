@@ -3,8 +3,12 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 export type Vendor = CollectionEntry<'vendors'>['data'];
 
 // Drafts (no human sign-off yet) only appear when SHOW_DRAFTS=true,
-// e.g. locally and on Vercel preview deployments. Production lists verified vendors only.
-export const SHOW_DRAFTS = import.meta.env.SHOW_DRAFTS === 'true';
+// e.g. locally and on Cloudflare preview builds. Production lists verified vendors only.
+// On Cloudflare Workers Builds, preview builds of any branch other than main show drafts
+// automatically (WORKERS_CI_BRANCH is set by Cloudflare). Production (main) never does.
+const CI_BRANCH = import.meta.env.WORKERS_CI_BRANCH;
+export const SHOW_DRAFTS =
+  CI_BRANCH === 'main' ? false : import.meta.env.SHOW_DRAFTS === 'true' || Boolean(CI_BRANCH);
 
 export const isVerified = (v: Vendor) => Boolean(v.verification.jud);
 

@@ -2,11 +2,11 @@ vendor: "Zoom"
 slug: "zoom"
 category: "Meetings & communication"
 website: "https://zoom.com"
-last_verified: null
+last_verified: "2026-12-02"
 verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
-  jud: null
+  jud: "2026-12-02"
 summary: >-
   Zoom AI Companion (meeting summaries, smart recordings, in-meeting questions, chat and email drafting)
   is included at no extra cost with paid Zoom Workplace accounts. Admins control it at the account and
@@ -18,7 +18,7 @@ ai_features:
     what_it_does: "Summarizes meetings, answers questions during meetings, and drafts chat messages, emails and docs."
     plans: "Included at no additional cost with paid Zoom Workplace accounts; availability can vary by region and industry."
     default_state: "off"
-    default_notes: "Zoom's 2023 launch announcement said all capabilities would be off by default, and a 2026 Zoom community answer says features are controlled by admins rather than enabled for everyone. Gemini found no current official statement and marks it unknown."
+    default_notes: "Off by default per Zoom's 2023 launch announcement. Zoom hasn't restated this on a current official page; a 2026 Zoom community answer says admins control which features are enabled."
     controlled_by: "both"
     how_to_turn_off: "Zoom web portal > Account Management > Account Settings > AI Companion tab (newer portals: Admin Center > Settings > Zoom AI). Turn features off at the account level and lock them so users can't turn them on."
     evidence:
@@ -110,6 +110,9 @@ open_questions:
 incidents: []
 upcoming_changes: []
 changelog:
+  - date: "2026-12-02"
+    change: "Jud verified; default shown as off per Zoom's 2023 launch announcement."
+    sources: []
   - date: "2026-11-30"
     change: "Initial draft from primary sources; merged with Gemini's independent research."
     sources: []
