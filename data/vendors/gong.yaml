@@ -2,11 +2,11 @@ vendor: "Gong"
 slug: "gong"
 category: "Sales calls & revenue intelligence"
 website: "https://www.gong.io"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Gong records and analyzes sales calls, emails and deals, and runs a growing set of AI agents (AI Briefer, AI Deal
   Predictor, AI Call Reviewer and more) managed in Agent Studio, with heavier agents paid for in Gong Credits. AI is the
@@ -31,7 +31,7 @@ ai_features:
       - url: "https://help.gong.io/docs/about-gong-credits"
         quote: "A Gong credit is a usage unit for select AI-powered features."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
 training_on_customer_data:
   status: "varies"
   summary: >-
@@ -55,7 +55,7 @@ training_on_customer_data:
     - url: "https://www.gong.io/privacy-policy"
       quote: "including through the utilization and optimization of Artificial Intelligence and Machine Learning capabilities (Legitimate Interests)"
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 model_providers:
   disclosed: "partial"
   providers: ["Gong (in-house models)", "Amazon Web Services (application AI)", "Google Cloud (application AI)", "Microsoft (application AI)"]
@@ -63,7 +63,7 @@ model_providers:
     - url: "https://www.gong.io/sub-processors/"
       quote: "Cloud services, language transcription, and application AI functionality"
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 ai_data_retention:
   summary: "Standard retention is the lesser of three years or the customer relationship, configurable by the customer; data is deleted 30 days after a customer leaves; calls saved to the library are kept indefinitely. AI services can use global endpoints even for EU customers. Retention of AI prompts and outputs, and provider retention, aren't stated."
   evidence:
@@ -74,11 +74,11 @@ ai_data_retention:
     - url: "https://help.gong.io/docs/data-retention-policy"
       quote: "Gong's standard data retention period for existing customers is the lesser of three years and the period you are a customer."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
     - url: "https://www.gong.io/sub-processors/"
       quote: "USA, EU; and USA, EU, and global endpoints for application AI services"
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 subprocessor_list_url: "https://www.gong.io/sub-processors/"
 ai_terms_url: ""
 pages_to_monitor:
@@ -106,5 +106,5 @@ open_questions:
   - "Which agents are on for a new customer, and how long are AI Briefer and Ask Anything prompts kept?"
 changelog:
   - date: "2026-12-03"
-    change: "Claude and Gemini drafts merged. Added cross-customer deal-likelihood training, AI sub-processors, retention policy and EU vs global endpoints contradiction."
+    change: "Signed off by Jud. Claude and Gemini drafts merged. Added cross-customer deal-likelihood training, AI sub-processors, retention policy and EU vs global endpoints contradiction."
     sources: []

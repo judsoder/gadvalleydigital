@@ -2,11 +2,11 @@ vendor: "Loom (Atlassian)"
 slug: "loom"
 category: "Video messaging"
 website: "https://www.loom.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Loom, now part of Atlassian, includes Loom AI (titles, summaries, chapters, tasks, AI workflows) on Business + AI and
   Enterprise plans, where it's on unless a workspace admin turns it off; auto titles run on every plan. OpenAI receives
@@ -30,7 +30,7 @@ ai_features:
       - url: "https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/"
         quote: "Choose whether to keep AI on or turn it off for all workspace members."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
       - url: "https://support.atlassian.com/loom/docs/loom-ai-features/"
         quote: "Auto titles are now available on all plans for any new videos that you record."
         found_by: "claude"
@@ -53,7 +53,7 @@ training_on_customer_data:
     - url: "https://www.atlassian.com/legal/ai-terms"
       quote: "Atlassian must not permit its subcontractors to use Input or Output to train or improve their models."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 model_providers:
   disclosed: "yes"
   providers: ["OpenAI (transcript text only)", "Google Gemini (video and audio, for agent action plans)", "Anthropic (via Atlassian AI)", "Amazon Web Services (infrastructure)", "Speechmatics (transcription)"]
@@ -69,14 +69,14 @@ model_providers:
     - url: "https://www.atlassian.com/trust/ai"
       quote: "Our third-party hosted LLM partners, including OpenAI, Anthropic, and Google, operate under strict zero data retention (ZDR) agreements."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 ai_data_retention:
   summary: "Atlassian says its hosted LLM partners operate under zero data retention. Admins on Business + AI and Enterprise can set automatic deletion rules for videos. EU data residency is set when a new workspace is provisioned through Atlassian Administration."
   evidence:
     - url: "https://support.atlassian.com/loom/docs/configure-data-retention-rules-for-your-team/"
       quote: "You can set how long Loom videos should remain in your Workspace or a Space before automatic deletion."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 subprocessor_list_url: "https://www.atlassian.com/legal/sub-processors"
 ai_terms_url: "https://www.atlassian.com/legal/ai-terms"
 pages_to_monitor:
@@ -101,5 +101,5 @@ open_questions:
   - "Does EU data residency keep Loom AI processing in the EU?"
 changelog:
   - date: "2026-12-03"
-    change: "Claude and Gemini drafts merged. Training changed from unclear to no (Loom excluded from data contribution); providers added."
+    change: "Signed off by Jud. Claude and Gemini drafts merged. Training changed from unclear to no (Loom excluded from data contribution); providers added."
     sources: []

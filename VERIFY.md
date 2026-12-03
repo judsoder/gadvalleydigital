@@ -127,7 +127,12 @@ Use the batch 4 sign-off page (4 decisions, 17 quotes). What changed after compa
 - **Adobe**: Reader also on by default; IT lock key; 12-hour cache contradicts "not retained after the session."
 - **Canva**: named AI partners and terms URLs; Free/Pro training default still unconfirmed by both models.
 
-## 8. Batch 5 (Otter.ai, Gong, Loom, Intercom, GitHub Copilot): awaiting Jud's sign-off
+## 8. Batch 5 (Otter.ai, Gong, Loom, Intercom, GitHub Copilot): signed off by Jud, Dec 3, 2026
+
+> **Done.** Gong training "varies"; GitHub cloud agent "on" (the "disabled" page predates the Oct 28 policy merge);
+> Copilot CLI advisories dropped (patched, no data exposure); Otter AI Chat "on"; Intercom Fin "off" until set live.
+> 22 of 24 quotes found; Otter's Enterprise quote corrected to the page's wording; GitHub's 28-day retention replaced
+> with the current Trust Center text (retained for the life of the account outside the IDE, app and CLI).
 
 Use the batch 5 sign-off page (5 decisions, 24 quotes). What changed after comparing with Gemini:
 - **Otter.ai**: Gemini found the Enterprise admin guide (Enterprise opted out of training by default; admins can turn

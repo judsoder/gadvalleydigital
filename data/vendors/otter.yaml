@@ -2,11 +2,11 @@ vendor: "Otter.ai"
 slug: "otter"
 category: "Meeting notes & transcription"
 website: "https://otter.ai"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Otter.ai records, transcribes and summarizes meetings, mostly through Otter Notetaker (formerly OtterPilot), a bot
   that joins calendar meetings on a user's behalf; auto-join is set by each user, and only Enterprise admins can switch
@@ -27,11 +27,11 @@ ai_features:
       - url: "https://help.otter.ai/hc/en-us/articles/360046039574-Stop-Otter-Notetaker-from-automatically-joining-your-meetings"
         quote: "On the Meetings tab, click on AI Notetaker settings and select Meetings I manually select."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
       - url: "https://help.otter.ai/hc/en-us/articles/41786738869911-Manage-Otter-Notetaker-for-your-workspace"
         quote: "Enterprise admins can control whether individual workspace members can use Notetaker, helping organizations manage meeting-recording policies, security, and compliance across the workspace."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
   - name: "Otter AI Chat"
     what_it_does: "Answers questions about meeting transcripts across a workspace."
     plans: "All plans."
@@ -43,7 +43,7 @@ ai_features:
       - url: "https://help.otter.ai/hc/en-us/articles/24361546990487-Opt-out-of-Otter-AI-Chat"
         quote: "Opting out of AI Chat will remove the AI Chat feature from your workspace."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
 training_on_customer_data:
   status: "varies"
   summary: >-
@@ -56,9 +56,9 @@ training_on_customer_data:
       found_by: "claude"
       confirmed: true
     - url: "https://help.otter.ai/hc/en-us/articles/360037372294-Enterprise-Admin-Controls-Overview"
-      quote: "Enterprise workspaces are opted out of AI model training by default."
-      found_by: "gemini"
-      confirmed: false
+      quote: "By default, Enterprise workspaces are opted out of AI model training."
+      found_by: "jud"
+      confirmed: true
     - url: "https://otter.ai/subprocessors"
       quote: "No Customer Data will be used to train or improve Anthropic’s artificial intelligence models."
       found_by: "gemini"
@@ -74,14 +74,14 @@ model_providers:
     - url: "https://otter.ai/subprocessors"
       quote: "OpenAI does not store Customer Data sent through the API on their platform"
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 ai_data_retention:
   summary: "AI providers don't store customer data sent through their APIs. Otter stores data in AWS US West. Default retention periods for recordings, transcripts and AI Chat weren't found."
   evidence:
     - url: "https://help.otter.ai/hc/en-us/articles/4405391480087-Data-security-and-privacy-policies"
       quote: "Otter uses AWS services for its data storage in the AWS region West, United States."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 subprocessor_list_url: "https://otter.ai/subprocessors"
 ai_terms_url: "https://otter.ai/privacy-policy"
 pages_to_monitor:
@@ -110,5 +110,5 @@ open_questions:
   - "Retention periods for recordings, transcripts and AI Chat; any Otter statement or consent-flow change after the August 2026 ruling."
 changelog:
   - date: "2026-12-03"
-    change: "Claude and Gemini drafts merged. Added Enterprise admin controls, AI Chat, AI providers and the August 13, 2026 ruling (court order)."
+    change: "Signed off by Jud; Enterprise training quote corrected to the page's wording. Claude and Gemini drafts merged. Added Enterprise admin controls, AI Chat, AI providers and the August 13, 2026 ruling (court order)."
     sources: []

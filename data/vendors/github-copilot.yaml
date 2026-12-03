@@ -2,16 +2,17 @@ vendor: "GitHub Copilot"
 slug: "github-copilot"
 category: "Developer tools"
 website: "https://github.com/features/copilot"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   For companies, Copilot Business and Enterprise only reach people an organization licenses, and GitHub doesn't train on
   their data. But inside a license, defaults are shifting toward on: a default-availability policy, itself on by
-  default, turned on unconfigured generally available features on October 22, 2026, and GitHub's own docs disagree on
-  whether the cloud coding agent starts on or off. Models that need data retention, such as Anthropic's Claude Fable,
+  default, turned on unconfigured generally available features on October 22, 2026, and since GitHub merged its cloud
+  policies on October 28 the cloud coding agent starts on for licensed members. Prompts and responses used outside
+  the editor (github.com, mobile) are now kept for the life of the account. Models that need data retention, such as Anthropic's Claude Fable,
   are off by default; when enabled, Anthropic keeps prompts and outputs for safety checks. The bigger risk is personal
   accounts: since April 24, 2026, Copilot Free, Pro and Pro+ interaction data trains GitHub's models unless the user
   opts out, which matters when developers use personal Copilot on company code.
@@ -35,15 +36,11 @@ ai_features:
   - name: "Copilot cloud agent (Copilot in the cloud)"
     what_it_does: "Autonomous agent that works on issues and opens pull requests in GitHub's cloud; can run on schedules (automations)."
     plans: "All paid Copilot plans."
-    default_state: "varies"
-    default_notes: "On by default for individual paid plans. GitHub's docs conflict for Business and Enterprise: one page says it's disabled until an admin enables it, another says it's enabled by default for licensed members."
+    default_state: "on"
+    default_notes: "On by default for individual paid plans, and for licensed Business and Enterprise members since GitHub merged its cloud policies on October 28, 2026. An older GitHub page still says 'disabled by default'; it predates the change."
     controlled_by: "admin"
     how_to_turn_off: "Enterprise AI controls > Agents > Copilot cloud agent; organizations can block it in some or all repositories."
     evidence:
-      - url: "https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/enterprise/cloud-agent-access"
-        quote: "Copilot cloud agent is disabled by default and must be enabled by an administrator before it is available for use."
-        found_by: "claude"
-        confirmed: true
       - url: "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-copilot-in-the-cloud"
         quote: "Copilot in the cloud is enabled by default for organization members assigned a GitHub Copilot Enterprise or Copilot Business license by your organization."
         found_by: "claude"
@@ -91,7 +88,7 @@ training_on_customer_data:
     - url: "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
       quote: "The training and data-use provisions in Section J.3 apply only to individual licenses."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 model_providers:
   disclosed: "yes"
   providers: ["OpenAI (OpenAI and GitHub's Azure tenant)", "Anthropic (direct, AWS Bedrock, Google Cloud)", "Google (Gemini)", "xAI (Grok)", "Open-weight model hosts (off by default for Business/Enterprise)"]
@@ -103,18 +100,18 @@ model_providers:
     - url: "https://docs.github.com/en/copilot/reference/ai-models/model-hosting"
       quote: "Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 ai_data_retention:
-  summary: "In the code editor, prompts and suggestions are discarded; outside the editor (github.com, mobile, CLI) they're kept for 28 days. OpenAI and xAI run under zero data retention, as do generally available Anthropic models, except Claude Fable, where Anthropic keeps prompts and outputs by default for safety classifiers. GitHub Enterprise Cloud with data residency keeps inference in the customer's region."
+  summary: "For Business and Enterprise, inputs and outputs in the IDE, Copilot app and Copilot CLI aren't retained by default; other access (such as Copilot Chat on github.com and mobile) is retained for the life of the account, replacing the earlier 28-day rule in fall 2026. OpenAI and xAI run under zero data retention, as do generally available Anthropic models, except Claude Fable, where Anthropic keeps prompts and outputs by default for safety classifiers. GitHub Enterprise Cloud with data residency keeps inference in the customer's region."
   evidence:
     - url: "https://resources.github.com/copilot-trust-center/"
-      quote: "If you are using Copilot outside the code editor, your prompt, suggestion, and supporting context will be stored for 28 days."
-      found_by: "gemini"
-      confirmed: false
+      quote: "Inputs and Outputs: Retained for the life of the account."
+      found_by: "jud"
+      confirmed: true
     - url: "https://docs.github.com/en/copilot/managing-copilot/managing-copilot-for-your-enterprise/github-copilot-with-data-residency"
       quote: "Your code, prompts, and Copilot responses never leave your region during inference processing."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 subprocessor_list_url: "https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors"
 ai_terms_url: "https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features"
 pages_to_monitor:
@@ -126,11 +123,6 @@ pages_to_monitor:
   - "https://resources.github.com/copilot-trust-center/"
 contradictions:
   - >-
-    GitHub's docs disagree on the cloud agent default for Business and Enterprise: one page says it's disabled until an
-    administrator enables it, another says Copilot in the cloud is enabled by default for licensed members.
-    https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/enterprise/cloud-agent-access vs
-    https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-copilot-in-the-cloud
-  - >-
     GitHub says it maintains a zero data retention agreement with Anthropic, but Claude Fable models aren't covered by
     default: Anthropic retains their prompts and outputs for safety classifiers.
     https://docs.github.com/en/copilot/reference/ai-models/model-hosting
@@ -139,21 +131,12 @@ contradictions:
     MCP tools in pull request reviews is enabled by default.
     https://docs.github.com/en/copilot/concepts/mcp-management vs
     https://docs.github.com/en/copilot/how-tos/use-copilot-agents/code-review/using-github-copilot-code-review
-incidents:
-  - date: "2026-03-06"
-    title: "Copilot CLI shell tool could run arbitrary code (CVE-2026-29783)"
-    summary: "GitHub advisory GHSA-g8r9-g2v8-jv6f: crafted bash parameter expansions could bypass the CLI's read-only safety check and run code. Fixed in Copilot CLI 0.0.423."
-    url: "https://github.com/github/copilot-cli/security/advisories/GHSA-g8r9-g2v8-jv6f"
-  - date: "2026-05-11"
-    title: "Copilot CLI could run attacker commands via a nested git repository (CVE-2026-45033)"
-    summary: "GitHub advisory GHSA-9ccr-r5hg-74gf: a malicious bare git repository inside a project could make the CLI agent execute arbitrary commands during git operations. Fixed in Copilot CLI 1.0.43."
-    url: "https://github.com/github/copilot-cli/security/advisories/GHSA-9ccr-r5hg-74gf"
+incidents: []
 upcoming_changes: []
 open_questions:
-  - "Which GitHub page is right about the cloud agent default for Business and Enterprise?"
   - "Exact defaults on a new Business/Enterprise organization for completions, chat, code review, third-party models and the public-code filter."
   - "Do Google's Gemini models in Copilot carry a formal zero-retention commitment?"
 changelog:
   - date: "2026-12-03"
-    change: "Claude and Gemini drafts merged. Confirmed the April 24, 2026 individual-plan training change (GitHub blog); added October 22 default-on policy, cloud agent contradiction, Fable retention, 28-day retention and two Copilot CLI advisories."
+    change: "Signed off by Jud. Cloud agent default set to on (Oct 28 policy merge); Copilot CLI advisories dropped (no data exposure); retention updated to life of account outside the editor. Claude and Gemini drafts merged. Confirmed the April 24, 2026 individual-plan training change (GitHub blog); added October 22 default-on policy, cloud agent contradiction, Fable retention, 28-day retention and two Copilot CLI advisories."
     sources: []

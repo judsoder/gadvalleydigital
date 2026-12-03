@@ -2,11 +2,11 @@ vendor: "Intercom"
 slug: "intercom"
 category: "Customer support"
 website: "https://www.intercom.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Intercom's AI includes the Fin AI agent (answers customers by chat, email and voice, priced per outcome), Copilot
   (helps support agents) and AI features in the inbox. Fin runs on a mix of OpenAI, Anthropic, Google and Intercom's own
@@ -18,15 +18,15 @@ ai_features:
   - name: "Fin AI agent and Fin Voice"
     what_it_does: "Resolves customer questions across chat, email and phone, escalating to humans when needed."
     plans: "All plans, $0.99 per outcome ($1.99 for Fin Voice); also sold standalone for other helpdesks."
-    default_state: "unknown"
-    default_notes: "Neither model could confirm Fin's default for a new workspace or its global off switch. New internal articles are off for Fin by default."
+    default_state: "off"
+    default_notes: "Fin doesn't answer customers until an admin accepts its terms, sets up content and clicks Set Fin Live (confirmed by Jud from Intercom's deployment guides). New internal articles are off for Fin by default."
     controlled_by: "admin"
-    how_to_turn_off: "Unknown; pause or remove Fin from channels in Fin settings."
+    how_to_turn_off: "N/A until set live; afterwards pause or remove Fin from channels in Fin settings."
     evidence:
       - url: "https://www.intercom.com/pricing"
         quote: "Fin AI Agent costs $0.99 per outcome on every plan. You only pay when Fin delivers a successful result."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
   - name: "Copilot and inbox AI (suggested replies, summaries, rewriting, AI inbox translation)"
     what_it_does: "Suggests answers to support agents, summarizes and rewrites, translates conversations in the inbox."
     plans: "Copilot: limited included usage per teammate, or $35 per teammate per month for unlimited."
@@ -38,11 +38,11 @@ ai_features:
       - url: "https://www.intercom.com/help/en/articles/9672322-copilot-included-and-unlimited-usage"
         quote: "For each teammate, you can decide whether they should have Copilot unlimited usage, included usage, or turn it off for them completely."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
       - url: "https://www.intercom.com/help/en/articles/10427352-create-and-manage-internal-articles"
         quote: "By default, new internal articles are automatically enabled for Copilot but disabled for Fin."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
 training_on_customer_data:
   status: "opt_out"
   summary: >-
@@ -79,7 +79,7 @@ model_providers:
     - url: "https://www.intercom.com/legal/subprocessors-list"
       quote: "OpenAI, L.L.C. • AI processing. USA or EU dependent upon customer's selected region."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 ai_data_retention:
   summary: "Third-party providers don't persistently store inputs or outputs. EU-hosted workspaces process Fin, Copilot and inbox AI data in the EU; AU-hosted workspaces send Fin processing to the US. Intercom-side retention of AI prompts and outputs isn't stated."
   evidence:
@@ -90,7 +90,7 @@ ai_data_retention:
     - url: "https://www.intercom.com/help/en/articles/9354060-changes-to-your-eu-au-hosted-workspace"
       quote: "AU hosted workspaces can use Fin AI Agent, but data processing is US-based. Regional data hosting for these workspaces is currently not planned."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 subprocessor_list_url: "https://www.intercom.com/legal/subprocessors-list"
 ai_terms_url: "https://www.intercom.com/legal/terms-and-policies/additional-product-terms"
 pages_to_monitor:
@@ -113,10 +113,10 @@ contradictions:
 incidents: []
 upcoming_changes: []
 open_questions:
-  - "Default on/off for Fin, Copilot and inbox AI when a workspace is created, and Fin's global off switch."
+  - "Default on/off for Copilot and inbox AI when a workspace is created."
   - "Does opting out remove a customer's data from already-trained Fin models?"
   - "Intercom-side retention for AI prompts, outputs and Fin memory; whether Anthropic and Google processing stays in the EU for EU workspaces."
 changelog:
   - date: "2026-12-03"
-    change: "Claude and Gemini drafts merged. Dropped Claude's Fin trust-page contradiction (the page does disclose fine-tuning and opt-out); added pricing, Copilot controls, regional processing."
+    change: "Signed off by Jud; Fin default set to off. Claude and Gemini drafts merged. Dropped Claude's Fin trust-page contradiction (the page does disclose fine-tuning and opt-out); added pricing, Copilot controls, regional processing."
     sources: []
