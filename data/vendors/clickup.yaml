@@ -2,11 +2,11 @@ vendor: "ClickUp"
 slug: "clickup"
 category: "Project management"
 website: "https://clickup.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   ClickUp's AI (Brain², Super Agents, AI fields, AI Notetaker, Brain MAX apps) now ships with every new plan and runs
   on a trial basis in existing workspaces, so it's effectively on. Owners and admins can turn the AI ClickApp off for
@@ -32,7 +32,7 @@ ai_features:
       - url: "https://help.clickup.com/hc/en-us/articles/44785478030615-Manage-ClickUp-AI-access-for-roles-and-people"
         quote: "Click the All AI Features in This Workspace toggle at the top of the page."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
   - name: "Model choice (ChatGPT, Claude, Gemini, ClickUp default)"
     what_it_does: "Users can switch models mid-conversation; admins choose which models each role can use."
     plans: "Varies by plan; premium models limited."
@@ -67,7 +67,7 @@ model_providers:
     - url: "https://help.clickup.com/hc/en-us/articles/35394510127127-ClickUp-AI-models-privacy-and-security-FAQ"
       quote: "Workspace owners and admins can turn these models off in AI settings."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 ai_data_retention:
   summary: >-
     Zero data retention with its main LLM partners, per ClickUp. Seedance (ByteDance) and ElevenLabs don't offer zero
@@ -101,6 +101,9 @@ open_questions:
   - "Brain Artifacts published to run.clickup.ai are reportedly viewable by anyone with the link (feature request, 2026). Confirm the default and any admin control."
   - "Does turning off the AI ClickApp also disable AI Notetaker, Brain MAX desktop/mobile apps and the BrainGPT Chrome extension?"
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified; AI shown as on by default."
+    sources: []
   - date: "2026-12-03"
     change: "Merged Gemini's blind pass: newer AI settings path, admin switch for Seedance/ElevenLabs, security-policy contradiction, EU processing note, subprocessor URL."
     sources: []

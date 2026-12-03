@@ -92,7 +92,11 @@ so you know what's coming:
 Most claims rest on vendor pages. Items from secondary sources are marked `confirmed: false` and listed as open
 questions on each vendor's draft page.
 
-## 6. Batch 3 (Asana, monday.com, ClickUp, Miro, Figma): merged with Gemini, ready for Jud
+## 6. Batch 3 (Asana, monday.com, ClickUp, Miro, Figma): signed off by Jud, Dec 3, 2026
+
+> **Done.** Decisions: ClickUp and Figma shown as on by default; Asana MCP incident included (10-K/10-Q risk
+> factors); monday training "No" with review opt-out noted. Quotes: 9 of 10 found; the Figma "temporarily retained at
+> OpenAI" quote was dropped and replaced with Jud's sub-processor-page quotes.
 
 Use the batch 3 sign-off page. What changed after comparing with Gemini:
 - **Asana**: Gemini found the privacy statement saying Asana trains its own ML models on domain *metadata* that power

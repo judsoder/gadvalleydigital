@@ -2,11 +2,11 @@ vendor: "monday.com"
 slug: "monday"
 category: "Project management"
 website: "https://monday.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   monday.com turns AI on automatically in every account; an admin can switch it off for the whole account on any plan,
   but finer controls (by role, workspace or feature) are Enterprise-only. Models run through Microsoft Azure and AWS
@@ -41,7 +41,7 @@ ai_features:
       - url: "https://support.monday.com/hc/articles/26110522716434-Executive-Sprint-Summary-with-AI"
         quote: "The sprint summary feature is turned on by default."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
   - name: "Service AI agents"
     what_it_does: "AI agents in monday service that handle tickets."
     plans: "monday service; role controls on Enterprise only."
@@ -103,7 +103,7 @@ ai_data_retention:
     - url: "https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs"
       quote: "Some models, for example Fable 5 by Anthropic, may retain input and output data for a limited 30-day period if enabled."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 subprocessor_list_url: "https://monday.com/l/privacy/subprocessors/"
 ai_terms_url: "https://monday.com/l/legal/ai/"
 pages_to_monitor:
@@ -130,6 +130,9 @@ open_questions:
   - "Which AI features cost credits vs. are included, and does turning AI off stop billing?"
   - "Confirm the AI terms URL (two versions appeared: /l/legal/ai/ and a beta-terms page)."
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified; training shown as no, with the email-only opt-out from improvement review noted."
+    sources: []
   - date: "2026-12-03"
     change: "Merged Gemini's blind pass. Training changed from opt-out to no after re-checking current terms (improvement review isn't training); added Fable 5 30-day retention exception, sprint summary default-on, more providers."
     sources: []

@@ -2,11 +2,11 @@ vendor: "Asana"
 slug: "asana"
 category: "Project management"
 website: "https://asana.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Asana AI (smart chat, summaries, smart fields, AI Studio workflows, AI Teammates) is controlled by one org-wide
   switch in the admin console, plus advanced toggles for each AI provider (OpenAI, Anthropic, Google, Fireworks.ai).
@@ -72,7 +72,7 @@ training_on_customer_data:
     - url: "https://asana.com/terms/privacy-statement"
       quote: "we use metadata related to your domain’s use of Asana to train machine learning models."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
     - url: "https://help.asana.com/s/article/ai-add-on-beta-services"
       quote: "Asana may review and analyze customer data, including input and output data, associated with interactions with the AI Add-On Beta Services"
       confirmed: true
@@ -109,17 +109,20 @@ contradictions:
 incidents:
   - date: "2025-06-01"
     title: "MCP server flaw exposed some data across customers"
-    summary: "Asana disclosed that a June 2025 flaw in its Model Context Protocol (MCP) feature potentially exposed certain customer data to other MCP users. Date shown is the month only."
+    summary: "Asana disclosed in the risk factors of its FY26 Form 10-K and FY27 Form 10-Qs that a June 2025 flaw in its Model Context Protocol (MCP) feature potentially exposed certain customer data to other MCP users. Date shown is the month only."
     url: "https://investors.asana.com/financial-information/sec-filings"
 upcoming_changes: []
 open_questions:
   - "Is Asana AI on or off when a paid domain starts? Help pages say customers 'choose to enable'; a 2023 forum thread asked Asana to make AI partners off by default, implying it was on."
   - "Customers report AI Studio's Dash agent used the web even with Web Access turned off in admin settings (forum, 2026). Is there an Asana statement?"
   - "Google and Fireworks.ai aren't on the subprocessor page excerpt we saw (OpenAI and Anthropic are); confirm the full list."
-  - "Gemini found the MCP incident in Asana's SEC filings; get the exact filing permalink and wording."
+  - "Add a direct link to the FY26 10-K (Item 1A) for the MCP incident instead of the SEC filings index."
   - "Can customers opt out of metadata-based ML training without turning off Asana AI entirely?"
   - "Which customers are enrolled in the AI Add-On Beta Services program, and is enrollment opt-in?"
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified, including Gemini's metadata-training quote; MCP incident included per Asana's 10-K and 10-Q risk factors."
+    sources: []
   - date: "2026-12-03"
     change: "Merged Gemini's blind pass: added metadata-training caveat and contradiction (privacy statement), Recall.ai provider, June 2025 MCP incident."
     sources: []
