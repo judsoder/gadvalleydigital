@@ -2,11 +2,11 @@ vendor: "Figma"
 slug: "figma"
 category: "Design"
 website: "https://www.figma.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Figma AI (Figma Make, AI generation, agents, search) is on by default for every paid plan. Organization and
   Enterprise admins can turn it off org-wide; on Professional, the old per-team AI switch was removed when AI became
@@ -40,7 +40,7 @@ ai_features:
       - url: "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls"
         quote: "Turn on Restrict AI traffic to Figma's AWS environment in the AI features modal."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
 training_on_customer_data:
   status: "varies"
   summary: >-
@@ -59,6 +59,10 @@ training_on_customer_data:
     - url: "https://www.figma.com/ai/our-approach/"
       quote: "Do not permit 3rd party model providers to use data that customers upload or create on the Figma platform for training their own models"
       confirmed: true
+    - url: "https://www.figma.com/sub-processors/"
+      quote: "All AI service providers are contractually prohibited from using Prompt Inputs and Outputs for training their own models."
+      found_by: "jud"
+      confirmed: true
 model_providers:
   disclosed: "partial"
   providers: ["OpenAI", "Anthropic", "Google Cloud", "AWS (Bedrock, SageMaker)"]
@@ -69,21 +73,21 @@ model_providers:
     - url: "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls"
       quote: "This means AI data won't be sent to APIs outside of Figma's AWS environment e.g. OpenAI, Anthropic, or Google Cloud Platform etc."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 ai_data_retention:
   summary: >-
-    Figma says it requires third-party providers to delete inputs and outputs after processing, but also says data is
-    temporarily retained in OpenAI's environment to provide the service. No retention period for Make or agent chats
-    found.
+    Figma says it requires third-party providers to delete inputs and outputs after processing. Its sub-processor page
+    adds that when a request is routed to another location, data is handled only in volatile memory and the cache is
+    cleared within two hours. No retention period for Make or agent chat history found.
   evidence:
     - url: "https://help.figma.com/hc/en-us/articles/33686459159447-Manage-AI-settings-content-training-for-your-team-or-organization"
       quote: "We take steps to require our 3rd party model providers to delete inputs and outputs after processing."
       found_by: "gemini"
-      confirmed: false
-    - url: "https://help.figma.com/hc/en-us/articles/17725942479127-Manage-AI-settings-and-content-training-for-your-team-or-organization"
-      quote: "Data is temporarily retained in OpenAI's environment to provide the services, however it is not used for model training."
-      found_by: "gemini"
-      confirmed: false
+      confirmed: true
+    - url: "https://www.figma.com/sub-processors/"
+      quote: "processed exclusively in volatile memory during the active request and the cache is automatically cleared within two hours."
+      found_by: "jud"
+      confirmed: true
 subprocessor_list_url: "https://www.figma.com/sub-processors/"
 ai_terms_url: "https://www.figma.com/legal/ai-terms/"
 pages_to_monitor:
@@ -92,11 +96,7 @@ pages_to_monitor:
   - "https://www.figma.com/legal/ai-terms/"
   - "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls"
   - "https://www.figma.com/sub-processors/"
-contradictions:
-  - >-
-    One Figma help article says Figma requires third-party providers to delete inputs and outputs after processing;
-    another says data is temporarily retained in OpenAI's environment.
-    https://help.figma.com/hc/en-us/articles/33686459159447 vs https://help.figma.com/hc/en-us/articles/17725942479127
+contradictions: []
 incidents: []
 upcoming_changes: []
 open_questions:
@@ -105,6 +105,9 @@ open_questions:
   - "Does Figma have formal zero data retention with OpenAI, Anthropic or Google, and how long is it kept otherwise?"
   - "Figma's S-1 reportedly notes most new Organization/Enterprise customers include people from Professional plans, whose earlier content may already have trained models. Worth a note?"
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified. Dropped a Gemini retention quote the page doesn't contain (and the contradiction built on it); added Jud's sub-processor-page quotes on training and two-hour cache clearing."
+    sources: []
   - date: "2026-12-03"
     change: "Merged Gemini's blind pass: AWS hosting control, more providers, retention statements and contradiction, subprocessor URL."
     sources: []
