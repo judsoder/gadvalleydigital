@@ -5,13 +5,15 @@ website: "https://asana.com"
 last_verified: null
 verification:
   claude: "2026-12-03"
-  gemini: null
+  gemini: "2026-12-03"
   jud: null
 summary: >-
   Asana AI (smart chat, summaries, smart fields, AI Studio workflows, AI Teammates) is controlled by one org-wide
   switch in the admin console, plus advanced toggles for each AI provider (OpenAI, Anthropic, Google, Fireworks.ai).
   Asana says neither it nor its AI partners train on customer data, and partners delete inputs and outputs after each
-  query. Models can run on AWS Bedrock inside Asana's cloud or on providers' own servers. Asana's help pages describe
+  query. Asana's privacy statement adds one caveat: with Asana AI on, Asana trains its own (non-generative) machine
+  learning models on metadata about how your domain uses Asana, and those models power features for other customers
+  too. Models can run on AWS Bedrock inside Asana's cloud or on providers' own servers. Asana's help pages describe
   AI as something customers "choose to enable," but its rollout notes say AI Studio Basic is switched on for all users
   in paid domains that use Asana AI, so the true starting state is unclear.
 ai_features:
@@ -52,10 +54,12 @@ ai_features:
         quote: "It's important to note that Asana AI features require at least one AI provider toggle (e.g., OpenAI, Anthropic, Google, or Fireworks.ai) to be enabled."
         confirmed: true
 training_on_customer_data:
-  status: "no"
+  status: "varies"
   summary: >-
-    Asana says neither it nor its AI partners train AI models of any kind on customer data, and its product terms bar
-    partners from training generative models on it. One exception: customers in Asana's AI Add-On Beta Services program
+    Asana says neither it nor its AI partners train generative AI models on customer data. Its privacy statement says
+    that when Asana AI is enabled, Asana uses metadata about your domain's use of Asana (not task content) to train its
+    own machine learning models, which can power features in other customers' domains too. No separate opt-out is
+    documented other than turning Asana AI off. One exception: customers in Asana's AI Add-On Beta Services program
     let Asana review inputs and outputs to improve its products (still not for training); opting out goes through the
     account executive or a help-center request.
   evidence:
@@ -65,12 +69,16 @@ training_on_customer_data:
     - url: "https://asana.com/terms/asana-product-specific-terms"
       quote: "Asana does not use or permit third-party AI partners to use Customer Data to train generative artificial intelligence models used to provide Asana AI."
       confirmed: true
+    - url: "https://asana.com/terms/privacy-statement"
+      quote: "we use metadata related to your domain’s use of Asana to train machine learning models."
+      found_by: "gemini"
+      confirmed: false
     - url: "https://help.asana.com/s/article/ai-add-on-beta-services"
       quote: "Asana may review and analyze customer data, including input and output data, associated with interactions with the AI Add-On Beta Services"
       confirmed: true
 model_providers:
   disclosed: "yes"
-  providers: ["OpenAI", "Anthropic", "Google (Gemini)", "Fireworks.ai (open-weight models)", "AWS Bedrock (hosting)"]
+  providers: ["OpenAI", "Anthropic", "Google (Gemini)", "Fireworks.ai (open-weight models)", "Recall.ai", "AWS Bedrock (hosting)"]
   evidence:
     - url: "https://help.asana.com/s/article/Asana-AI-customization"
       quote: "Unlike AWS Bedrock, models provided by OpenAI, Anthropic, Google, and Fireworks.ai are hosted on third-party servers outside our AWS network."
@@ -91,15 +99,30 @@ pages_to_monitor:
   - "https://help.asana.com/s/article/ai-add-on-beta-services"
   - "https://asana.com/terms/asana-product-specific-terms"
   - "https://asana.com/terms/subprocessors"
-contradictions: []
-incidents: []
+contradictions:
+  - >-
+    Asana's admin-controls page says neither Asana nor its partners use customer data "to train AI models of any kind,"
+    while its privacy statement says Asana trains machine learning models on domain usage metadata that power features
+    across other customers' domains. Metadata vs. content may explain it, but the wording conflicts.
+    https://help.asana.com/hc/en-us/articles/17035682875291-Asana-AI-features-and-admin-controls vs
+    https://asana.com/terms/privacy-statement
+incidents:
+  - date: "2025-06-01"
+    title: "MCP server flaw exposed some data across customers"
+    summary: "Asana disclosed that a June 2025 flaw in its Model Context Protocol (MCP) feature potentially exposed certain customer data to other MCP users. Date shown is the month only."
+    url: "https://investors.asana.com/financial-information/sec-filings"
 upcoming_changes: []
 open_questions:
   - "Is Asana AI on or off when a paid domain starts? Help pages say customers 'choose to enable'; a 2023 forum thread asked Asana to make AI partners off by default, implying it was on."
   - "Customers report AI Studio's Dash agent used the web even with Web Access turned off in admin settings (forum, 2026). Is there an Asana statement?"
   - "Google and Fireworks.ai aren't on the subprocessor page excerpt we saw (OpenAI and Anthropic are); confirm the full list."
+  - "Gemini found the MCP incident in Asana's SEC filings; get the exact filing permalink and wording."
+  - "Can customers opt out of metadata-based ML training without turning off Asana AI entirely?"
   - "Which customers are enrolled in the AI Add-On Beta Services program, and is enrollment opt-in?"
 changelog:
+  - date: "2026-12-03"
+    change: "Merged Gemini's blind pass: added metadata-training caveat and contradiction (privacy statement), Recall.ai provider, June 2025 MCP incident."
+    sources: []
   - date: "2026-12-03"
     change: "Initial draft from Asana help-center, terms and subprocessor pages (Claude). Awaiting Gemini's independent pass."
     sources: []
