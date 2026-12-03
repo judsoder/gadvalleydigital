@@ -2,17 +2,18 @@ vendor: "Atlassian (Jira, Confluence, Trello)"
 slug: "atlassian"
 category: "Project management & knowledge base"
 website: "https://www.atlassian.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-11-30"
-  gemini: null
-  jud: null
+  gemini: "2026-12-03"
+  jud: "2026-12-03"
 summary: >-
   Atlassian's AI (Rovo and the AI features in Jira, Confluence and its other cloud apps) is switched on automatically
   for Standard, Premium and Enterprise plans. Admins can turn AI off app by app, but Rovo Search, Studio and Bookmarks
   are always on. Since August 17, 2026, Atlassian uses "contributed" customer data to improve its apps and AI for all
   customers: metadata contribution is mandatory on every plan except Enterprise, and in-app data contribution is on by
-  default for Free and Standard. Third-party model providers (including OpenAI, Anthropic and Google) don't store or
+  default for Free and Standard. Atlassian counts phrases and topics pulled from Rovo Chat prompts and responses as
+  metadata, so Free, Standard and Premium customers can't opt out of that. Rovo Chat keeps conversations for 30 days. Third-party model providers (including OpenAI, Anthropic and Google) don't store or
   train on customer data.
 ai_features:
   - name: "AI in Atlassian apps (Rovo Chat, Agents and in-app AI in Jira, Confluence, etc.)"
@@ -43,6 +44,18 @@ ai_features:
       - url: "https://www.atlassian.com/hu/trust/ai"
         quote: "Rovo Search, Studio, and Bookmarks features are always available and always on, as they are now part of the Atlassian platform."
         confirmed: true
+  - name: "Trello AI"
+    what_it_does: "AI assistance inside Trello boards and cards."
+    plans: "Standard, Premium and Enterprise."
+    default_state: "on"
+    default_notes: "Automatically activated unless a workspace opted out before July 9, 2024."
+    controlled_by: "admin"
+    how_to_turn_off: "Workspace settings > AI > toggle off (Enterprise: Trello Enterprise Dashboard > AI)."
+    evidence:
+      - url: "https://support.atlassian.com/trello/docs/activate-ai-for-your-trello-workspace-or-enterprise/"
+        quote: "AI is automatically activated in all Standard and Premium Workspaces unless you have opted out of this experience before 9 July 2024."
+        found_by: "gemini"
+        confirmed: true
   - name: "Atlassian-hosted LLMs (keep AI processing inside Atlassian)"
     what_it_does: "Routes eligible AI features to open models Atlassian hosts, so no data goes to third-party model providers."
     plans: "Organizations that request it (aimed at customers with stricter requirements)."
@@ -72,10 +85,14 @@ training_on_customer_data:
       confirmed: true
     - url: "https://www.atlassian.com/trust/ai/data-contribution/faqs"
       quote: "If your Atlassian organization has an active Enterprise plan, you can opt-out of metadata contribution."
-      confirmed: false
+      confirmed: true
     - url: "https://www.atlassian.com/trust/ai/data-contribution/faqs"
       quote: "Data contribution default settings follow the highest active plan in each Atlassian cloud organization."
-      confirmed: false
+      confirmed: true
+    - url: "https://www.atlassian.com/trust/ai/data-contribution/faqs"
+      quote: "Common patterns are phrases, keywords, and topics we extract from search queries and results, Rovo Chat (conversations, prompts, and responses), and custom configuration data"
+      found_by: "gemini"
+      confirmed: true
 model_providers:
   disclosed: "yes"
   providers: ["Atlassian-hosted open models (e.g., Llama family)", "OpenAI", "Anthropic", "Google", "Others on sub-processor list"]
@@ -88,7 +105,8 @@ model_providers:
       confirmed: true
 ai_data_retention:
   summary: >-
-    Third-party model providers operate under zero-data-retention agreements. Contributed data is a separate matter: on
+    Third-party model providers operate under zero-data-retention agreements. Rovo Chat stores prompts and answers for
+    30 days so users can return to conversations. Contributed data is a separate matter: on
     opt-out, Atlassian says it removes in-app data within 30 days and metadata within 90 days and retrains affected models.
     Some providers (such as OpenAI) may process data outside the EU even with data residency on.
   evidence:
@@ -98,8 +116,12 @@ ai_data_retention:
     - url: "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features"
       quote: "certain AI providers like OpenAI may process data in non-EU regions."
       confirmed: true
+    - url: "https://support.atlassian.com/rovo/docs/open-and-manage-rovo-chat-conversations/"
+      quote: "Rovo Chat stores your prompts and the answers you receive for 30 days, allowing the opportunity to retrieve your conversation history."
+      found_by: "gemini"
+      confirmed: true
 subprocessor_list_url: "https://www.atlassian.com/legal/sub-processors"
-ai_terms_url: "https://www.atlassian.com/trust/ai/data-contribution"
+ai_terms_url: "https://www.atlassian.com/legal/ai-terms"
 pages_to_monitor:
   - "https://www.atlassian.com/trust/ai"
   - "https://www.atlassian.com/trust/ai/data-contribution"
@@ -110,6 +132,8 @@ pages_to_monitor:
   - "https://support.atlassian.com/security-and-access-policies/docs/understand-data-contribution/"
   - "https://support.atlassian.com/organization-administration/docs/atlassian-hosted-llms/"
   - "https://www.atlassian.com/legal/sub-processors"
+  - "https://www.atlassian.com/legal/ai-terms"
+  - "https://support.atlassian.com/rovo/docs/rovo-data-privacy-and-usage-guidelines/"
 contradictions:
   - >-
     A support article is still titled "Rovo and Atlassian Intelligence customer data is not used for AI model training"
@@ -118,14 +142,23 @@ contradictions:
     https://support.atlassian.com/rovo/kb/rovo-and-atlassian-intelligence-customer-data-is-not-used-for-ai-model/ vs
     https://www.atlassian.com/trust/ai/data-contribution/faqs
 incidents: []
-upcoming_changes: []
+upcoming_changes:
+  - date: "2026-12-03"
+    change: "Usage-based billing for Rovo credits begins, with pay-as-you-go overages enabled by default."
+    url: "https://www.atlassian.com/licensing/usage-pricing"
+    confirmed: false
 open_questions:
-  - "Two data-contribution FAQ quotes came through a page summarizer; copy them exactly from the FAQ (marked unconfirmed)."
-  - "Does data submitted to Rovo itself (prompts and outputs) count as 'in-app data' for contribution, or is it carved out?"
+  - "Are inline AI prompts in Jira, Confluence and Trello classified as metadata or in-app data?"
   - "Older Atlassian docs said AI was on by default only for new instances; confirm whether any existing instances still need manual activation."
   - "Community reports say Rovo could still reach data in apps where AI was disabled; is there an Atlassian statement?"
   - "Confirm the sub-processor page URL and which LLM providers it currently lists."
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified; Rovo usage billing kept as an announced change."
+    sources: []
+  - date: "2026-12-03"
+    change: "Merged Gemini's blind pass: exact data-contribution defaults confirmed by both; Rovo Chat patterns count as always-on metadata; 30-day Rovo Chat retention; Trello AI default-on; AI terms URL; Rovo usage billing from Dec 3, 2026."
+    sources: []
   - date: "2026-11-30"
     change: "Initial draft from Atlassian trust and support pages (Claude). Awaiting Gemini's independent pass."
     sources: []

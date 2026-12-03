@@ -2,52 +2,45 @@ vendor: "Salesforce (Agentforce / Einstein)"
 slug: "salesforce"
 category: "CRM"
 website: "https://www.salesforce.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-11-30"
-  gemini: null
-  jud: null
+  gemini: "2026-12-03"
+  jud: "2026-12-03"
 summary: >-
   Salesforce's AI comes in two kinds: older predictive Einstein features (lead and opportunity scoring and similar)
-  and generative AI and agents (Agentforce), which run through the Einstein Trust Layer. Starting with the Winter '27
-  release (rolled out from September 2026), the Agentforce platform is reportedly enabled by default in every org that
-  has Agentforce access through its licenses; individual agents still have to be built and activated. Separately, a
-  long-standing setting lets Salesforce use org data to train its global predictive models unless the customer opts
-  out (Setup > Opt Out of Customer Data Access). Generative features don't train on customer data, and LLM providers
-  have zero-retention agreements. Sales Cloud is being renamed Agentforce Sales.
+  and generative AI and agents (Agentforce), which run through the Einstein Trust Layer. Einstein generative AI is
+  switched on automatically for new orgs, and with the Winter '27 release Salesforce turns on the Agentforce platform
+  for every org with Agentforce access (Enterprise, Performance, Unlimited and Developer Editions with Foundations or
+  Agentforce 1), removing the Setup toggle. Individual agents still have to be built and activated. Separately,
+  Salesforce's access to customer data for training its global predictive models is on by default (except Government
+  Cloud) until an admin opts out. External LLM providers such as OpenAI have zero-retention agreements.
 ai_features:
   - name: "Agentforce platform and Einstein generative AI"
     what_it_does: "AI agents, prompt-based generation (e.g., service replies, field summaries) and the Agentforce builder inside Salesforce."
-    plans: "Orgs with Agentforce access through SKUs, licenses or editions (e.g., Enterprise, Performance and Unlimited with Agentforce Foundations; Agentforce 1 Editions)."
-    default_state: "varies"
-    default_notes: "Secondary sources quoting the Winter '27 release notes say the Agentforce platform is now on by default for orgs with Agentforce access (existing orgs enabled on a rolling basis from September 2026). Orgs without that access still turn Einstein on in Setup. Individual agents stay inactive until activated."
-    controlled_by: "admin"
-    how_to_turn_off: "Setup > Einstein Setup > turn off 'Turn on Einstein' (turns off the Agentforce platform); deactivate individual agents under Setup > Agentforce Agents."
-    evidence:
-      - url: "https://developer.salesforce.com/docs/ai/agentforce/guide/org-setup.html"
-        quote: "To access Einstein generative AI features in your org, you must turn on Einstein."
-        confirmed: true
-      - url: "https://salesforcedictionary.com/news/salesforce-news-september-2-2026-agentforce-auto-enable-default"
-        quote: "In Winter '27, the Agentforce platform is enabled by default for every org with Agentforce access"
-        found_by: "claude"
-        confirmed: false
-  - name: "Automated field updates for Agentforce Pipeline Management"
-    what_it_does: "Reads recent call transcripts and suggests or applies updates to opportunity Next Step and Stage."
-    plans: "Orgs with the Agentforce for Sales license and at least 10 call transcripts."
+    plans: "Einstein generative AI: new orgs. Agentforce platform: Lightning Experience in Enterprise, Performance, Unlimited and Developer Editions with Foundations or Agentforce 1 Editions; Starter and Pro Suite include packaged AI features."
     default_state: "on"
-    default_notes: "Reportedly auto-enabled November 14 to 16, 2026 for eligible orgs. Not yet confirmed on Salesforce's own pages."
+    default_notes: "Salesforce's help says the Einstein setting is automatically on for new orgs, and its Winter '27 release notes turn on the Agentforce platform for all orgs with Agentforce access. Individual agents stay inactive until activated."
     controlled_by: "admin"
-    how_to_turn_off: "Unknown; check Pipeline Management settings."
+    how_to_turn_off: "Setup > Einstein Setup > 'Turn on Einstein' off. The separate Agentforce toggle on the Agentforce Agents page is being removed in Winter '27; deactivate individual agents instead."
     evidence:
-      - url: "https://salesforcedictionary.com/releases/winter-27/top10"
-        quote: "Automated field updates for Agentforce Pipeline Management auto-enable from November 14 through November 16, 2026"
-        found_by: "claude"
-        confirmed: false
+      - url: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_enable.htm&type=5"
+        quote: "This step isn't needed for new orgs because the Einstein setting is automatically turned on."
+        found_by: "gemini"
+        confirmed: true
+      - url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm"
+        quote: "In Winter ʼ27, we plan to turn on the Agentforce platform for all orgs with Agentforce access."
+        found_by: "gemini"
+        confirmed: true
+      - url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm"
+        quote: "This change applies to Lightning Experience in Enterprise, Performance, Unlimited, and Developer Editions with Foundations or Agentforce 1 Editions."
+        found_by: "gemini"
+        confirmed: true
   - name: "Einstein predictive features using global models"
     what_it_does: "Scores and insights (e.g., lead scoring, opportunity insights) built on models trained across many Salesforce customers."
     plans: "Varies by feature and edition."
     default_state: "varies"
-    default_notes: "Salesforce says these features aren't enabled by default and admins must turn them on and choose the data they use. Whether your data trains the global models is a separate, default-on setting (see training)."
+    default_notes: "Salesforce says these features aren't enabled by default and admins must turn them on. Whether your data trains the global models is a separate, default-on setting (see training)."
     controlled_by: "admin"
     how_to_turn_off: "Per feature in Setup."
     evidence:
@@ -57,66 +50,74 @@ ai_features:
 training_on_customer_data:
   status: "opt_out"
   summary: >-
-    Generative AI and Agentforce don't use global models, and Salesforce says customer data won't be used to train
-    generative models without consent. But org data can be used, aggregated and de-identified, to train Salesforce's
-    global predictive models unless the customer opts out. Since Spring '26 that opt-out is a self-service toggle
-    (Setup > Einstein > Opt Out of Customer Data Access); before, it took a support case. Data already used before an
-    opt-out may stay in the models.
+    External LLM providers keep nothing. But Salesforce's own access to customer data to improve its AI (including its
+    global predictive models, trained on aggregated, de-identified data) is allowed by default unless the org uses
+    Government Cloud or has opted out. Admins turn it off at Setup > Einstein Setup > Opt Out of Customer Data Access
+    (self-service since Spring '26 for Enterprise, Performance, Unlimited and Developer Editions). Data already used
+    may stay in the models.
   evidence:
+    - url: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_consent_optout.htm&type=5"
+      quote: "Customer data access is allowed by default unless your organization"
+      found_by: "jud"
+      confirmed: true
     - url: "https://www.salesforce.com/blog/debunking-myths-salesforce-einstein-and-agentforce/"
       quote: "The global models are trained using anonymized, de-identified customer data that is aggregated into a broader dataset—only if the customer hasn’t explicitly opted out."
       confirmed: true
     - url: "https://www.salesforce.com/blog/debunking-myths-salesforce-einstein-and-agentforce/"
       quote: "Einstein Generative AI features, including Agentforce, do not rely on global models."
       confirmed: true
-    - url: "https://www.salesforce.com/blog/llm-data-masking/"
-      quote: "Regardless of which model you choose, customer data will never be stored or used to further train any generative AI models without your consent."
-      confirmed: true
 model_providers:
   disclosed: "partial"
-  providers: ["OpenAI", "Other major LLM providers (per Salesforce sub-processor list)", "Bring-your-own LLM"]
+  providers: ["OpenAI", "Microsoft Azure OpenAI", "Salesforce in-house models (e.g., xGen-Sales)", "Bring-your-own LLM"]
   evidence:
-    - url: "https://www.salesforce.com/blog/llm-data-masking/"
-      quote: "Our zero-retention agreements with major LLM providers are the first line of defense"
+    - url: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5"
+      quote: "We have a zero data retention policy in place with external partner model providers, such as OpenAI or Azure OpenAI."
+      found_by: "gemini"
       confirmed: true
 ai_data_retention:
   summary: >-
-    Salesforce says its zero-retention agreements stop LLM providers from keeping or training on customer data. Data
-    masking in the Trust Layer applies to many out-of-the-box generative features but is disabled for agents. Prompt and
-    response logs can be stored in Data 360 if "Einstein generative AI data collection and storage" is on.
+    Data sent to external LLMs isn't retained and is deleted once the response returns, per Salesforce. On Salesforce's
+    side, the generative AI audit trail (prompts, responses, masking, toxicity scores) and feedback are stored in Data
+    360 when that's enabled; retention period not stated. Data masking applies to many generative features but is
+    disabled for agents.
   evidence:
-    - url: "https://www.salesforce.com/blog/llm-data-masking/"
-      quote: "preventing customer data from being retained or used for training by the LLM provider."
+    - url: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5"
+      quote: "The policy states that data sent to the LLM from Salesforce isn't retained and is deleted after a response is sent back to Salesforce."
+      found_by: "gemini"
       confirmed: true
     - url: "https://help.tableau.com/current/online/en-us/tableau_next_setup_guide_enable_gen_ai.htm"
       quote: "Data Masking is disabled for agents."
       confirmed: true
-subprocessor_list_url: ""
+subprocessor_list_url: "https://www.salesforce.com/company/legal/trust-and-compliance-documentation/"
 ai_terms_url: "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/einstein-platform-notices-and-license-information.pdf"
 pages_to_monitor:
+  - "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm"
+  - "https://help.salesforce.com/s/articleView?id=ai.generative_ai_enable.htm&type=5"
+  - "https://help.salesforce.com/s/articleView?id=ai.generative_ai_consent_optout.htm&type=5"
+  - "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5"
   - "https://developer.salesforce.com/docs/ai/agentforce/guide/org-setup.html"
-  - "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html"
   - "https://www.salesforce.com/blog/debunking-myths-salesforce-einstein-and-agentforce/"
-  - "https://www.salesforce.com/blog/llm-data-masking/"
-  - "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/agentforce-privacy-FAQ.pdf"
 contradictions:
   - >-
-    Salesforce's developer setup guide still says you "must turn on Einstein" to get generative AI, while the Winter '27
-    release notes (as quoted by several outlets) say the Agentforce platform is now enabled by default in orgs with
-    Agentforce access. Probably both true for different orgs, but the docs don't reconcile them.
-    https://developer.salesforce.com/docs/ai/agentforce/guide/org-setup.html vs Winter '27 release note "Agentforce
-    Platform Enabled by Default"
+    Salesforce's developer setup guide says you "must turn on Einstein" to use generative AI, while its help center says
+    that step isn't needed for new orgs because Einstein is turned on automatically.
+    https://developer.salesforce.com/docs/ai/agentforce/guide/org-setup.html vs
+    https://help.salesforce.com/s/articleView?id=ai.generative_ai_enable.htm&type=5
 incidents: []
 upcoming_changes: []
 open_questions:
-  - "Winter '27 notes reportedly say the Agentforce setting will be removed from Setup 'later in Winter '27'; confirm and get a date (then add as an upcoming change)."
-  - "Confirm the 'Agentforce Platform Enabled by Default' release note on help.salesforce.com (sources so far are secondary) and capture its exact wording."
-  - "Confirm the Pipeline Management auto-enable dates and how to turn it off."
-  - "Find a help.salesforce.com page that states the default for 'Opt Out of Customer Data Access' (primary sources so far are Salesforce blog posts)."
-  - "Which LLM providers does Salesforce currently use by default (OpenAI, Anthropic, Google, Salesforce-hosted)? Find the sub-processor list URL."
+  - "Did Pipeline Management automated field updates auto-enable in November 2026? Only trade press says so; Salesforce's release notes describe admin setup."
+  - "Can Starter and Pro Suite orgs use the self-service 'Opt Out of Customer Data Access' toggle?"
+  - "Which other LLM providers (Anthropic, Google Gemini, AWS Bedrock) are on Salesforce's supported-models list today?"
+  - "How long is the generative AI audit trail kept in Data 360?"
   - "Is data masking still disabled for agents, and does Salesforce say when that will change?"
-  - "What do small and mid-sized Sales Cloud (Agentforce Sales) customers without Agentforce licenses actually get by default?"
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified; AI shown as on by default. Replaced a paraphrased Gemini quote with Salesforce's exact wording on customer data access."
+    sources: []
+  - date: "2026-12-03"
+    change: "Rebuilt after Gemini's blind pass: Winter '27 auto-enable now sourced to Salesforce's own release note; Einstein auto-on for new orgs; global-model training default sourced to help.salesforce.com; dropped the trade-press-only Pipeline Management feature; contradiction narrowed."
+    sources: []
   - date: "2026-11-30"
-    change: "Initial draft from Salesforce developer docs, blog and trade press (Claude). Several items rely on secondary sources and are marked unconfirmed. Awaiting Gemini's independent pass."
+    change: "Initial draft from Salesforce developer docs, blog and trade press (Claude)."
     sources: []

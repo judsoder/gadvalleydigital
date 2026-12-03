@@ -2,17 +2,18 @@ vendor: "HubSpot"
 slug: "hubspot"
 category: "CRM & marketing"
 website: "https://www.hubspot.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-11-30"
-  gemini: null
-  jud: null
+  gemini: "2026-12-03"
+  jud: "2026-12-03"
 summary: >-
   HubSpot's AI (Breeze: Breeze Assistant, agents and generative tools across the CRM) is controlled from one AI
   settings page that only Super Admins can change. If nobody has touched those settings, generative AI, access to CRM
   and conversation data, and Breeze Assistant are on; access to files is off. HubSpot also trains its own AI models on
   customer data by default unless a Super Admin opts out, and opting out doesn't remove data already used. Third-party
-  AI providers such as OpenAI are contractually barred from training on HubSpot customer data.
+  AI providers such as OpenAI are contractually barred from training on HubSpot customer data. Since October 16, 2026,
+  HubSpot also uses US-only web-search sub-processors (Bright Data, Exa) for AI features, even for EU-hosted accounts.
 ai_features:
   - name: "Generative AI tools and features (Breeze)"
     what_it_does: "Content generation, summaries, AI-assisted writing and other generative features across HubSpot tools."
@@ -69,6 +70,10 @@ training_on_customer_data:
     be removed from trained models. Accounts with HubSpot's Sensitive Data setting on are opted out and can't opt in.
     Third-party AI providers are not permitted to train on customer data.
   evidence:
+    - url: "https://knowledge.hubspot.com/account-management/manage-your-ai-settings"
+      quote: "Toggle the AI Model Training switch on or off. By default, this setting will be toggled on."
+      found_by: "gemini"
+      confirmed: true
     - url: "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training"
       quote: "Super Admins can opt out of AI model training at any time by configuring the AI model training option in your AI settings."
       confirmed: true
@@ -83,10 +88,14 @@ training_on_customer_data:
       confirmed: true
 model_providers:
   disclosed: "partial"
-  providers: ["OpenAI", "Others on HubSpot's sub-processor list", "HubSpot's own models"]
+  providers: ["OpenAI", "Google", "Amazon Web Services", "Baseten (from Oct 16, 2026)", "Bright Data and Exa (web search, from Oct 16, 2026)", "HubSpot's own models"]
   evidence:
     - url: "https://knowledge.hubspot.com/account-security/hubspot-ai-cloud-infrastructure-frequently-asked-questions"
       quote: "AI service providers are third parties, such as OpenAI, that HubSpot engages to help deliver its AI-powered features and functionality."
+      confirmed: true
+    - url: "https://legal.hubspot.com/sub-processors-page"
+      quote: "Bright Data Ltd. (Effective October 16, 2026). Web Search Results, HubSpot AI, United States, United States, United States, United States"
+      found_by: "gemini"
       confirmed: true
 ai_data_retention:
   summary: >-
@@ -97,7 +106,7 @@ ai_data_retention:
       quote: "we also have commitments to minimize data retention, including zero-day data retention where possible."
       confirmed: true
 subprocessor_list_url: "https://legal.hubspot.com/sub-processors-page"
-ai_terms_url: ""
+ai_terms_url: "https://legal.hubspot.com/product-specific-terms"
 pages_to_monitor:
   - "https://knowledge.hubspot.com/account-management/manage-your-ai-settings"
   - "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training"
@@ -105,15 +114,27 @@ pages_to_monitor:
   - "https://knowledge.hubspot.com/account-security/hubspot-ai-cloud-infrastructure-frequently-asked-questions"
   - "https://www.hubspot.com/ai-trust"
   - "https://legal.hubspot.com/sub-processors-page"
-contradictions: []
+  - "https://legal.hubspot.com/product-specific-terms"
+contradictions:
+  - >-
+    HubSpot's AI infrastructure FAQ points EU customers to EEA processing locations for its AI providers, but its
+    sub-processor page shows the web-search AI sub-processors added October 16, 2026 (Bright Data, Exa) process in the
+    United States for every data region.
+    https://knowledge.hubspot.com/account-security/hubspot-ai-cloud-infrastructure-frequently-asked-questions vs
+    https://legal.hubspot.com/sub-processors-page
 incidents: []
 upcoming_changes: []
 open_questions:
   - "Which HubSpot subscriptions get which Breeze features? Plans field is a placeholder."
   - "Which AI providers or features don't get zero-day retention ('where possible')?"
-  - "Confirm the sub-processor page URL and whether HubSpot has separate AI product terms worth monitoring."
   - "Does the 'by default' state apply to accounts created before the AI settings page existed, or only to accounts that never configured it?"
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified; US-only web-search sub-processors included with the contradiction."
+    sources: []
+  - date: "2026-12-03"
+    change: "Merged Gemini's blind pass: AI Model Training default-on quote, October 2026 AI sub-processors (Baseten, Bright Data, Exa) and US-only web search contradiction, product terms URL."
+    sources: []
   - date: "2026-11-30"
     change: "Initial draft from HubSpot's knowledge base and trust pages (Claude). Awaiting Gemini's independent pass."
     sources: []
