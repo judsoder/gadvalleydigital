@@ -1,0 +1,306 @@
+Ir para o conteúdo principal
+Visão geral
+Guias
+Documentação
+Comunidade
+Suporte
+Listas de verificação de segurança
+Visão geral
+Pequenas empresas
+Empresas de médio e grande porte
+Central de segurança: evitar, detectar e corrigir ameaças à segurança
+Sobre a Central de segurança
+Ver o painel de segurança, a ferramenta de investigação e a página de integridade da segurança
+Ferramenta de investigação de segurança
+Sobre a ferramenta de investigação de segurança
+Privilégios de administrador na ferramenta de investigação de segurança
+Usos comuns da ferramenta de investigação de segurança
+Realizar ações com base nos resultados da pesquisa
+Usar a ferramenta de investigação para encerrar reuniões
+Usar a ferramenta de investigação para ver o conteúdo sensível
+Investigar as mensagens do Chat para moderar conteúdo e proteger seus dados
+Investigar relatórios de e-mails maliciosos
+Investigar o compartilhamento de arquivos
+Investigar usuários em várias fontes de dados
+Transferir um arquivo do Drive de um proprietário desconhecido
+Pesquisar e investigar eventos de registro do usuário
+Investigar e tomar providências em relação a arquivos suspeitos
+Investigar e tomar providências em relação a cookies de sessão suspeitos
+Solicitar avaliadores para ações em massa
+Iniciar uma investigação na Central de alertas
+Ver relatórios do VirusTotal na ferramenta de investigação
+Criar e gerenciar regras de atividade
+Acesso de administrador às regras de relatórios e de atividades
+Página de integridade da segurança
+Comece a usar a página de integridade da segurança
+Tipos de ameaças
+Monitorar a integridade das configurações da Agenda
+Monitorar a integridade das configurações de gerenciamento de dispositivos
+Monitorar a integridade das configurações do Drive
+Monitorar a integridade das configurações do Gmail
+Monitorar a integridade das configurações do Grupos
+Monitorar a integridade das configurações dos apps do Marketplace
+Monitorar a integridade das configurações de segurança
+Monitorar a integridade das configurações do Sites
+Auditoria do administrador para a Central de segurança
+Privilégios de administrador da Central de segurança
+Consultor de segurança
+Consultor de segurança: ative as configurações recomendadas
+Consultor de segurança para proteção de acesso a apps
+Consultor de segurança para proteção de dados
+Proteção de dados para agentes e fluxos do Workspace
+Segurança da conta
+Gerenciar as configurações de segurança de um usuário
+Proteger contas do Google Workspace com comprovações de segurança
+Adicionar o código de funcionário como um desafio de login
+Desativar temporariamente os desafios de login de um usuário
+Evitar o roubo de cookies com a vinculação de sessão
+Bloquear o acesso a contas pessoais
+Definir a duração da sessão para os serviços do Google Cloud
+Definir a duração da sessão para serviços do Google
+Configurar a autenticação de e-mail
+Sobre os métodos de autenticação
+Relatório de autenticação
+Ajudar a evitar spam e phishing no Drive
+Ajudar a evitar phishing no Gmail
+Configurar o BIMI
+Configurar o DKIM
+Configurar o DMARC
+Configurar o SPF
+Gerenciar o Gemini e controlar o acesso aos agentes
+Como o Google ajuda a proteger os usuários do Gemini contra conteúdo malicioso e injeções de comandos
+Controlar o acesso aos agentes do Gemini Enterprise
+Gerenciar agentes do Gemini Enterprise para usuários do Workspace
+Configurar o gateway de agente para entrada do MCP do Workspace
+Injeções de comandos indiretas e a estratégia de defesa em camadas do Google para o Gemini
+Central de alertas
+Sobre a Central de alertas
+Configurar as notificações por e-mail da Central de alertas
+Excluir alertas
+Conceder acesso à Central de alertas
+Enviar feedback sobre alertas
+Ações recomendadas: responder a alertas
+Usar regras para ativar ou desativar alertas
+Usar a Central de alertas
+Exibir detalhes do alerta
+Ver e mudar os responsáveis por alertas
+Ver e mudar a gravidade de um alerta
+Ver e mudar o status do alerta
+Ver relatórios do VirusTotal na Central de alertas
+Assured Controls e Transparência no acesso
+Sobre o Assured Controls e o Assured Controls Plus
+Aprovações de acesso: exija que a equipe do Google solicite aprovação antes de visualizar os dados de suporte.
+Gerenciamento de acesso: limitar a equipe do Google que pode realizar ações de suporte relacionadas aos seus dados
+Regras do Assured Controls para o Gerenciamento de acesso e as Aprovações de acesso
+Eventos de registro da Transparência no acesso
+Transparência no Acesso: ver registros sobre o acesso do Google ao conteúdo do usuário
+Quais dados são cobertos pelo Gerenciamento de acesso e pelas Aprovações de acesso?
+Chrome Enterprise
+Relatório "Resumo da proteção de dados do Chrome"
+Relatório "Domínios de alto risco do Chrome"
+Relatório "Usuários de alto risco do Chrome"
+Relatório "Resumo da proteção de dados do Chrome"
+Relatório "Tipos de domínio com mais transferência de conteúdo no Chrome"
+Relatório "Domínios com mais transferência de conteúdo no Chrome"
+Aplicar o armazenamento em nuvem para downloads do Chrome
+Monitoramento de risco de pessoas com informações privilegiadas e perda de dados
+Proteger os usuários do Chrome com o Chrome Enterprise Premium
+Relatório "Transferências de conteúdo sensível no Chrome"
+Definir prazos de tempo limite para verificações de DLP e contra malware
+Usar o Chrome Enterprise Premium para integrar a DLP ao Chrome
+Usar listas de URLs personalizadas para DLP no Chrome
+Usar o mascaramento de dados para reforçar a DLP no Chrome
+Relatório "Usuários com mais transferência de conteúdo no Chrome"
+Configurar a criptografia do lado do cliente do Workspace
+Sobre a criptografia do lado do cliente
+Proteger os dados da sua organização com a CSE
+Configurar a criptografia do lado do cliente (método padrão)
+Configurar a criptografia do lado do cliente (método simplificado)
+Adicionar e gerenciar serviços de chaves para a criptografia do lado do cliente
+Atribuir criptografia do lado do cliente aos usuários
+Escolher seu serviço de chaves para usar a criptografia do lado do cliente
+Perguntas frequentes sobre a criptografia do lado do cliente
+Visão geral da experiência do usuário com criptografia do lado do cliente
+Conectar-se ao provedor de identidade para usar a criptografia do lado do cliente
+Converter arquivos do Google exportados e descriptografados em arquivos do Microsoft Office
+Descriptografar arquivos e e-mails criptografados do lado do cliente e exportados
+Somente no Gmail: configurar o S/MIME para usar a criptografia do lado do cliente
+Configurar e gerenciar chaves de hardware do Gmail
+Migrar mensagens para o Gmail como e-mails criptografados do lado do cliente
+Conceder acesso externo a conteúdo criptografado do lado do cliente
+Configurar o serviço de chaves externo para usar a criptografia do lado do cliente
+Ativar ou desativar a criptografia do lado do cliente para os usuários
+Acessar registros e relatórios sobre a criptografia do lado do cliente
+Rótulos de classificação
+Aplicar marcadores de classificação padrão a novos arquivos automaticamente
+Aplicar marcadores de classificação aos arquivos do Drive automaticamente com as regras da DLP
+Criar rótulos de classificação para sua organização
+Editar e monitorar os marcadores de classificação da sua organização
+Ativar ou desativar um rótulo de classificação
+Começar a usar os rótulos de classificação como admin
+Aplicar marcadores a arquivos do Google Drive automaticamente usando a classificação por IA
+Acesso baseado no contexto
+Sobre o acesso baseado no contexto
+Permitir que usuários desbloqueiem apps com mensagens de correção no acesso baseado no contexto
+Aplicar as políticas recomendadas de acesso baseado no contexto
+Exemplos de acesso baseado no contexto no Modo avançado
+Exemplos de acesso baseado no contexto no Modo básico
+Perguntas frequentes sobre o acesso baseado no contexto
+Controlar o acesso a ações em apps
+Criar uma política de acesso baseado no contexto para o Admin Console
+Criar uma política para todos os apps do Google
+Criar uma política para todos os apps SAML
+Criar uma política para apps de terceiros
+Criar condições contextuais de acesso baseado no contexto
+Criar políticas de acesso baseado no contexto
+Implantar o Acesso baseado no contexto
+Gerenciar políticas de acesso baseado no contexto e condições contextuais
+Proteja sua empresa com o acesso baseado no contexto
+Usar o acesso baseado no contexto com grupos de configuração
+Caso de uso: aplicação da política do dispositivo
+Caso de uso: aplicação obrigatória gerenciada do navegador Chrome
+Caso de uso: aplicação obrigatória de endereço IP público
+Caso de uso: exigir certificados empresariais
+Casos de uso: isentar apps confiáveis de terceiros de serem bloqueados
+Prevenção contra perda de dados
+Começar a usar a DLP
+Planejar regras de proteção de dados
+Criar regras de proteção de dados
+Manter regras de proteção de dados
+Combinar regras de proteção de dados com condições de acesso baseado no contexto
+Relatórios de insights sobre proteção de dados da DLP
+Regras de proteção de dados com operadores de condição aninhados
+Sobre os detectores de conteúdo predefinidos
+Sobre os detectores de conteúdo personalizados
+Impedir vazamentos com as regras recomendadas de proteção de dados
+Acessar o conteúdo que aciona as regras de proteção de dados
+Ver os limites de tamanho do conteúdo e das regras da DLP
+Sobre a DLP para Agentic Workflows
+Sobre a DLP para a Agenda
+Sobre a DLP do Chat
+Sobre a DLP para o Gemini
+Sobre a DLP para o Studio
+DLP do Drive
+Sobre a DLP do Drive
+Ver incidentes, alertas e eventos de auditoria no painel da DLP do Drive
+Impedir que os usuários baixem, imprimam ou copiem arquivos
+Configurar limites de compartilhamento em regras de proteção de dados
+Regras
+Criar e gerenciar regras de confiabilidade para o compartilhamento do Drive
+Criar e gerenciar regras na página "Regras"
+Suspensão automática de contas para logins de IP específicos
+Outros
+Configurações de firewall e proxy
+Diretrizes para configurar um CASB de terceiros no Google Workspace
+Gerenciar os recursos inteligentes do Google Workspace para seus usuários
+Moderar mensagens do Chat e do Gmail
+Aprovação de outra parte para ações sensíveis
+Acessar intervalos de endereços IP do Google
+Gerenciar os recursos inteligentes do Google Workspace para seus usuários
+Tenha mais controle sobre o conteúdo e os dados de atividade do Google Workspace da
+sua organização ativando ou desativando os recursos inteligentes e o compartilhamento de dados entre os produtos
+nos apps do Workspace. Essas configurações também controlam como o conteúdo e
+os dados de atividade do Workspace dos seus usuários são usados para oferecer recursos
+inteligentes em outros produtos do Google.
+Nesta página
+Saiba mais sobre as configurações e experiências dos recursos inteligentes
+Ativar ou desativar os controles e recursos inteligentes para os usuários
+Saiba mais sobre as configurações e experiências dos recursos inteligentes
+Cada configuração de recurso inteligente do Workspace funciona de forma independente e
+oferece experiências diferentes. Por exemplo, você pode ativar os recursos inteligentes no
+Workspace e desativá-los em outros produtos do Google. Para
+entender como cada configuração de recurso inteligente funciona, use a tabela abaixo.
+Configuração de recursos inteligentes
+Onde está a configuração
+Descrição
+Exemplo de experiência
+Recursos inteligentes no Gmail, Chat e Meet
+Gmail
+Controla o uso dos seus dados do Gmail, Chat e Meet para oferecer recursos inteligentes nesses produtos.
+Escrita Inteligente no Gmail
+Cards de resumo
+Recursos inteligentes no Google Workspace
+Gmail
+Agenda*
+Chat*
+Drive*
+Meet*
+Controla o uso dos seus dados do Workspace para oferecer recursos inteligentes nos produtos da plataforma.
+Essa configuração não afeta os recursos inteligentes que personalizam sua experiência no Gmail, Chat e Meet, que estão sujeitos ao controle descrito acima.
+Mostrar eventos do Gmail no Google Agenda, como itinerários de voos e convites
+Google Workspace com o Gemini
+Recursos inteligentes em outros produtos do Google
+Gmail
+Agenda*
+Chat*
+Drive*
+Meet*
+Controla o uso dos seus dados do Workspace para oferecer recursos inteligentes em outros produtos do Google.
+O compartilhamento e a personalização de dados em alguns produtos do Google podem estar sujeitos a mais controles, como a Atividade na web e de apps e os serviços vinculados à DMA (na UE).
+Reservas em restaurantes e pedidos para retirada no Google Maps (só contas pessoais)
+Dicas de bilhetes, passagens e cartões fidelidade na Carteira (só contas pessoais)
+* Só é possível ativar essa configuração em um navegador da web.
+Recursos inteligentes no Gmail, Chat e Meet
+Ao ativar os recursos inteligentes no Gmail, Chat e Meet, você permite que esses produtos usem seu conteúdo e atividade neles para personalizar sua experiência.
+Ao ativar essa configuração, você tem acesso a experiências no Gmail, Chat e Meet, como:
+Filtragem/categorização automática de e-mails (Principal, Social, Promoções)
+Escrita inteligente (sugestões de texto) em e-mails
+Resposta Inteligente (sugestões de respostas rápidas) em e-mails
+Cards de resumo acima de e-mails (viagens, rastreamento de encomendas etc.)
+A configuração controla os recursos inteligentes no nível do app, que personalizam sua experiência no Gmail, Chat ou Meet. Mudanças nessa configuração não afetam o controle dos recursos inteligentes no Google Workspace.
+Quando essa configuração é desativada, não é possível usar as experiências acima no Gmail, Chat e Meet. Para continuar usando essas experiências, você precisa reativar a configuração.
+Ainda que os recursos inteligentes globais sejam desabilitados no Gmail, Chat e Meet, funcionalidades específicas com parâmetros individuais de ativação vão continuar disponíveis. Estes são alguns exemplos:
+Resumos de conversas no Chat
+Resposta Inteligente no Chat
+Recursos inteligentes no Google Workspace
+Ativando os recursos inteligentes no Workspace, você permite que o Google Workspace use seu conteúdo e suas atividades na plataforma para personalizar sua experiência. O Workspace inclui apps para empresas e escolas, como Agenda, Gmail, Chat, Meet, Drive e outros. Para saber mais, acesse o site do Workspace.
+Com essa configuração ativada, você ganha acesso a experiências no Workspace, como:
+Mostrar eventos do Gmail na Agenda (por exemplo, itinerários de voos e convites).
+Pesquisa personalizada (sugestões de palavras-chave, sugestões de arquivos e resultados mais relevantes) em produtos como o Drive.
+Pedir ao Gemini para resumir conteúdo, criar rascunhos e encontrar informações importantes, além de ganhar acesso aos outros recursos do Google Workspace com o Gemini.
+Ao desativar essa configuração, não será possível usar as experiências listadas acima nos produtos do Google Workspace. Para continuar usando essas experiências, você precisa reativar a configuração.
+As mudanças nos recursos inteligentes nas configurações do Google Workspace não afetam o controle desses recursos no Gmail, Chat e Meet descrito acima.
+Recursos inteligentes em outros produtos do Google
+Ao ativar os recursos inteligentes em outros produtos do Google, você permite que o Google use seu conteúdo e sua atividade no Workspace para personalizar sua experiência neles.
+Com essa configuração ativada, você ganha acesso a experiências em outros produtos do Google, como:
+Reservas em restaurantes e pedidos para retirada no Google Maps (só contas pessoais)
+Dicas de ingressos, passagens e cartões fidelidade na Carteira (só contas pessoais)
+Inteligência Personalizada no app do Gemini (só contas pessoais)
+Inteligência Personalizada nos serviços da Pesquisa (só contas pessoais)
+Com essa configuração desativada, não é possível usar as experiências listadas acima em outros produtos do Google. Para continuar usando essas experiências, você precisa reativar a configuração.
+Além disso, o compartilhamento de dados e a personalização em outros produtos do Google podem estar sujeitos a mais controles, como a Atividade na web e de apps e os serviços vinculados à DMA (na UE).
+Mesmo com os recursos inteligentes desativados, se você compartilhar dados do Workspace por ações na tela, como capturas de tela, algumas funções inteligentes em outros produtos do Google ainda vão estar disponíveis. Por exemplo, quando você usa ações na tela para conversar com os apps do Gemini.
+Ativar ou desativar os controles e recursos inteligentes para os usuários
+Para realizar essa tarefa, você precisa fazer login como superadmin.
+No Admin Console, acesse Menu
+Conta
+Configurações da conta
+Recursos inteligentes do Google Workspace.
+Para realizar essa tarefa, você precisa fazer login como superadmin.
+Escolha se quer definir um padrão:
+Não definir uma experiência padrão: os usuários escolhem se querem ativar ou
+desativar os controles e recursos inteligentes. Compartilhe este
+artigo com eles: Controles e recursos inteligentes nos produtos do
+Google.
+Definir um padrão: você escolhe ativar ou desativar os controles e recursos inteligentes
+por padrão para os usuários. Selecione essa configuração e também
+as opções relevantes. Caso contrário, não haverá um padrão. Os usuários vão
+decidir as próprias configurações, podendo ativar ou desativar os recursos
+mais tarde.
+Observações:
+Depois de mudar a configuração, se você ou seus usuários tiverem várias janelas ou
+guias abertas, atualize o navegador para que a mudança seja aplicada
+em todas elas.
+As mudanças podem levar até 24 horas, mas costumam ser mais rápidas. Saiba mais
+No Google e no Workspace, temos adotado compromissos rigorosos de privacidade que descrevem como protegemos os dados dos usuários e priorizamos a privacidade. A IA generativa não muda nossos compromissos. Ela reafirma a importância deles. Para saber mais, leia este artigo: IA generativa na Central de Privacidade do Google Workspace.
+As novas configurações dos recursos inteligentes oferecem mais opções e
+controle aos usuários
+(post em inglês)
+Eventos de registro do administrador
+Definir privilégios de administrador para proteger a privacidade do usuário
+Para seus usuários: Saiba mais sobre os controles e recursos inteligentes do Workspace e
+de outros produtos do Google
+Exceto em caso de indicação contrária, o conteúdo desta página é licenciado de acordo com a Licença de atribuição 4.0 do Creative Commons, e as amostras de código são licenciadas de acordo com a Licença Apache 2.0. Para mais detalhes, consulte as políticas do site do Google Developers. Java é uma marca registrada da Oracle e/ou afiliadas.
+Última atualização 2026-07-16 UTC.
+Quer enviar seu feedback?
+[[["Fácil de entender","easyToUnderstand","thumb-up"],["Meu problema foi resolvido","solvedMyProblem","thumb-up"],["Outro","otherUp","thumb-up"]],[["Não contém as informações de que eu preciso","missingTheInformationINeed","thumb-down"],["Muito complicado / etapas demais","tooComplicatedTooManySteps","thumb-down"],["Desatualizado","outOfDate","thumb-down"],["Problema na tradução","translationIssue","thumb-down"],["Problema com as amostras / o código","samplesCodeIssue","thumb-down"],["Outro","otherDown","thumb-down"]],["Última atualização 2026-07-16 UTC."],[],[]]

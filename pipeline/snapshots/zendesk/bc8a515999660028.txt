@@ -1,0 +1,18 @@
+Zendesk builds AI features to help you support your customers and improve your team's experience. We use data responsibly and apply privacy, security and compliance safeguards by design to protect Service Data.
+Third-party large language models
+Some Zendesk AI features use third-party large language models (LLMs) to generate responses or other outputs. Zendesk may transiently expose Service Data to these third-party LLM providers as needed to deliver the feature to customers.
+Third-party LLM providers are contractually prohibited from using Service Data to train or improve their AI models or services. Zendesk's current LLM providers also apply zero data retention to Service Data they receive. When an LLM provider supports it, Zendesk endeavors to match the primary processing location of AI inference with your data locality region.
+Learn more: Generative AI at Zendesk.
+Zendesk proprietary AI models
+Zendesk strives to continually improve its AI features to enhance the experience and the value we provide to our customers. This may involve using Service Data to develop or refine Zendesk's proprietary AI models or to fine-tune AI models controlled by Zendesk, including models that generate content. Zendesk uses Service Data for this purpose to improve model performance and deliver faster, more accurate experiences for our customers, while reducing reliance on third-party LLMs and keeping Service Data inference within Zendesk-controlled infrastructure where possible.
+Protection of Service Data
+Zendesk applies multiple safeguards to protect Service Data when developing, refining, or fine-tuning AI models. These measures are designed to minimize the data used, protect sensitive information, and maintain the quality and security of our AI models. These safeguards include:
+Data minimization: Carefully selected datasets containing only the sanitized Service Data relevant to a specific AI development or improvement purpose, not all available Service Data.
+Data sanitization: Using advanced natural language processing techniques to detect and redact personal identifiers, such as names, usernames, and email addresses, from datasets before they are used for model development or fine-tuning.
+Data transformation: Where applicable, Service Data is converted into machine-readable formats, such as numerical representations (tokens or vectors) to facilitate model processing and help limit exposure to Service Data in its original, human-readable form.
+Rigorous testing and ongoing monitoring: Evaluating AI models against established performance and accuracy benchmarks, as well as performing adversarial testing to identify potential risks, including unintended Service Data exposure. A model will only be approved for deployment after expert validation, aligned with Zendesk's AI Governance certification standards. Following general release, we continue monitoring model performance through usage metrics and customer feedback to identify opportunities for improvement.
+Respect for contractual restrictions: Automatic exclusion of Service Data for customers with executed Business Associate Agreements (BAAs) or other contractual restrictions that prohibit Service Data use for AI model development or improvement.
+Agreements with Zendesk
+Using Zendesk AI features does not change your existing agreement(s) with Zendesk, including Data Processing Agreements. Zendesk will at all times honor any contractual commitments regarding Service Data use, including security, privacy and data locality commitments. Early Access Programs may be subject to separate terms.
+For more information, see Generative AI at Zendesk, the Trust Center, the Regional Data Hosting Policy, and the Service Data Deletion Policy.
+Powered by Zendesk

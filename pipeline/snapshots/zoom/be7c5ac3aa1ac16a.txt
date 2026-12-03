@@ -1,0 +1,191 @@
+Zoom Authorized Subprocessors
+Name
+Purpose
+Data Shared with Subprocessor
+Location
+International Transfer Mechanism
+Additional Safeguards
+(links to subprocessor resources)
+Amazon Web Services
+Cloud Service Provider
+Real-time meeting and webinar traffic
+Meeting and call recordings (if saved to the cloud by Customer
+Transcriptions of meeting or call recordings (if meeting recorded and saved to the cloud by Customer)
+Uploaded files
+Customer Content and context for AI processing if AI features are enabled
+Australia, Brazil, Canada, Europe, India, Japan, Singapore, Taiwan, United States
+SCCs
+Risk and Compliance whitepaper and AWS Security Center
+Anthropic
+Intelligent Features Service Provider
+Anthropic may process the following data if AI features are enabled:
+Customer Content and context
+United States
+SCCs
+Privacy Policy
+Authzed, Inc.
+Authorization / Permissions service (Developer tools)
+Customer Metadata
+Applications Logs
+Service identifiers (which may include email address)
+United States
+SCCs
+Privacy Policy
+Cloudflare
+Content Delivery Network
+Meeting and call recordings (if saved to the cloud by Customer)
+Transcriptions of meeting or call recordings (if meeting recorded and saved to the cloud by Customer)
+Uploaded files
+North America, Latin America, Europe, Middle East, Africa, Asia and Oceania.
+SCCs
+Cloudflare Compliance Page,
+GDPR Compliance Page
+Cloudflare
+Security
+IP address
+European Union, United States
+SCCs
+Cloudflare Compliance Page,
+GDPR Compliance Page
+Eleven Labs Inc.
+Intelligent Features Service Provider (Text to Speech,Voice Cloning, Dubbing)
+Audio files
+United States, European Union
+SCCs
+Privacy Policy
+Google Cloud Platform
+Cloud Service Provider, Intelligent Features Service Provider
+Real-time meeting and webinar traffic
+Customer Content and context for AI processing if AI features are enabled
+United States, European Union, Uruguay, Chile, Taiwan, Japan and Singapore
+SCCs
+Privacy Resource Center
+MaestroQA d/b/a Rippit
+Support Quality Assurance
+Support related Communications Content such as cloud recordings or in-meeting chat transcripts may be shared with Rippit but only if Customer chooses to provide it directly to a Zoom support agent through a support interaction, i.e., as an attachment to a support ticket.
+Ireland, United States
+SCCs
+Privacy Policy
+Microsoft
+Cloud Service Provider.
+Real-time meeting and webinar traffic
+Meeting and call recordings (if saved to the cloud by Customer
+Transcriptions of meeting or call recordings (if meeting recorded and saved to the cloud by Customer)
+Uploaded files
+Switzerland
+SCCs
+Microsoft Privacy Statement
+Microsoft
+Microsoft's Azure Speech (Speech-to-Text, Text-to-Speech, Speech Translation, Voice Cloning), Intelligent Features Service Provider.
+Speech-to-Text converts audio to text from a range of sources, including microphones and audio files.
+Text-to-Speech converts text to audio files.
+Speech Translation converts an audio stream to translated speech (speech-to-speech), and can use personal voice (voice cloning)
+Customer Content and context for AI processing if AI features are enabled
+Australia, Brazil, Canada, Europe, India, Japan, Singapore, Taiwan, United States
+SCCs
+Microsoft Privacy Statement
+MongoDB
+Developer Database Platform
+Customer Metadata
+Applications Logs
+United States
+SCCs
+Trust Center
+OneTrust
+Data Subject Requests Portal, Cookie Preference Center
+Name
+Email address
+Account type
+Country
+IP address
+DSAR reports
+United States
+SCCs
+Trust Page
+OpenAI
+Intelligent Features Service Provider
+OpenAI may process the following data if AI features are enabled:
+Customer Content and context
+United States, European Union
+SCCs
+OpenAI Privacy Statement
+Oracle
+Cloud Service Provider
+Real-time meeting and webinar traffic
+Meeting and call recordings address
+Transcriptions of meeting or call recordings
+Uploaded files
+Customer Content and context for AI processing if AI features are enabled
+Mexico, United States, Saudi Arabia
+Binding Corporate Rules (BCRs)
+Technical Brief Whitepaper
+Perplexity
+Intelligent Features Service Provider
+Perplexity may process the following data if AI features are enabled:
+Customer Content and context
+United States
+SCCs
+Perplexity Privacy Policy
+Qualtrics
+Feedback, Reviews, and Survey Responses
+If a customer chooses to provide feedback, reviews, or survey responses to Zoom, then Qualtrics may process:
+Email address
+IP address
+Account information
+Customer Content or any data the customer chooses to provide in the feedback, survey, or review
+Germany, United States
+SCCs
+Data Protection & Privacy
+Sendbird
+Chat Functionality for Workvivo Customers (Optional)
+If a customer chooses to use the Chat functionality in Workvivo, then Sendbird may process:
+User name
+Workvivo ID
+Customer Content or any data the Customer chooses to submit via the Chat functionality
+European Union, United States
+SCCs
+Sendbird Security
+SendSafely
+Encrypted file transfer service
+Communications Content such as attachments may be shared with SendSafely but only if Customer chooses to provide it directly to a Zoom support agent through a support interaction (i.e., as an attachment to a support ticket).
+United States
+SCCs
+Privacy Policy | SendSafely | End-to-End Encryption
+ServiceNow
+Cloud-based Customer Service Platform
+Communications Content such as cloud recordings or in-meeting chat transcripts may be shared with ServiceNow but only if Customer chooses to provide it directly to a Zoom support agent through a support interaction.
+Germany, United States
+SCCs
+Complying with the General Data Protection Regulation (GDPR)
+Suki AI
+Intelligent Features Service Provider
+Suki may process the following data if the AI Clinical Notes feature is enabled:
+Customer Content and context
+United States
+SCCs
+Privacy Policy
+Sumit-AI
+AI Speech, Speech-to-Text service
+Speech-to-Text feature converts audio to text from a range of sources, including microphones and audio files.
+Europe, United States
+SCCs
+Sumit-AI Website Privacy Policy
+TaskUS
+Support Providers
+Communications Content such as cloud recordings or in-meeting chat transcripts may be shared with TaskUS but only if Customer chooses to provide it directly to a Zoom support agent through a support interaction.
+Philippines, Croatia
+SCCs
+Content Security
+Twilio
+Notifications
+For notifications from Zoom such as those related to the services, phone authentication, meeting invites, meeting summaries and requests to enable AI features, Twilio may process the following data:
+Name
+Email address
+Phone number
+Meeting or webinar subject
+Meeting/webinar ID
+Meeting date and start time
+Meeting summary
+United States, European Union
+SCCs
+Twilio GDPR Whitepaper

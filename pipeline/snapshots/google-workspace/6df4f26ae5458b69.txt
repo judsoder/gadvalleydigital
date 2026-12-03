@@ -1,0 +1,33 @@
+Gérer l'accès aux fonctionnalités Gemini dans les services Workspace
+Éditions compatibles avec cette fonctionnalité : Enterprise Standard et Enterprise Plus ; module complémentaire Teaching and Learning Upgrade et Education Plus ; et Google AI Pro for Education. Comparer votre édition
+En tant qu'administrateur, vous pouvez choisir d'activer ou de désactiver les fonctionnalités Gemini et le panneau latéral dans les services Workspace suivants :
+Gmail
+Agenda
+Drive, Docs, Sheets, Slides, Forms, Drawings et Vids
+Meet
+Chat
+Google Workspace Studio
+Le paramètre par défaut pour les fonctionnalités Gemini dans les services Workspace est activé.
+Même si Gemini est désactivé pour une application spécifique, les utilisateurs peuvent toujours accéder à ses données lorsqu'ils utilisent Gemini dans d'autres applications. Par exemple, un utilisateur de Gmail peut demander à Gemini de l'aider avec un fichier Drive même si Gemini est désactivé pour Drive.
+Pour activer ou désactiver Gemini dans un service Google :
+Dans la console d'administration Google, accédez à Menu IA générative Gemini pour Workspace.
+Vous devez disposer du droit d'administrateur Paramètres de Gemini.
+Cliquez sur le panneau Accès aux fonctionnalités.
+Remarque : Disponible uniquement avec ces éditions.
+(Facultatif) Pour n'appliquer le paramètre qu'à certains utilisateurs, sur le côté, sélectionnez une unité organisationnelle (souvent utilisée pour des services) ou un groupe de configuration (avancé).
+Les paramètres de groupe remplacent ceux des unités organisationnelles. En savoir plus
+Cliquez sur Modifier à côté du service que vous souhaitez activer ou désactiver.
+Cliquez sur Activé ou Désactivé, puis sur Enregistrer.
+Remarque : Pour pouvoir accéder à Gemini dans les services Workspace, les utilisateurs doivent activer les fonctionnalités intelligentes et la personnalisation.
+Quelles sont les autres commandes disponibles ?
+Vous pouvez activer ou désactiver l'accès à l'appli Gemini (gemini.google.com). Notez que cela n'a aucune incidence sur les autres fonctionnalités d'IA dans les services Google Workspace.
+Vous pouvez activer ou désactiver l'accès à Google Vids.
+Vous pouvez décider si les utilisateurs peuvent autoriser l'IA de Google à prendre des notes lors des réunions.
+Vous pouvez activer ou désactiver les fonctionnalités intelligentes de Google Workspace.
+Les utilisateurs peuvent contrôler les fonctionnalités intelligentes dans les produits Google.
+Vous pouvez activer ou désactiver Gemini pour la création d'applications ou Gemini dans les solutions AppSheet.
+Vous pouvez activer ou désactiver Workspace Studio. Vous pouvez également empêcher Gemini d'accéder à Workspace Studio à l'aide des commandes des API.
+Sauf indication contraire, le contenu de cette page est régi par une licence Creative Commons Attribution 4.0, et les échantillons de code sont régis par une licence Apache 2.0. Pour en savoir plus, consultez les Règles du site Google Developers. Java est une marque déposée d'Oracle et/ou de ses sociétés affiliées.
+Dernière mise à jour le 2026/12/03 (UTC).
+Voulez-vous nous donner plus d'informations ?
+[[["Facile à comprendre","easyToUnderstand","thumb-up"],["J'ai pu résoudre mon problème","solvedMyProblem","thumb-up"],["Autre","otherUp","thumb-up"]],[["Il n'y a pas l'information dont j'ai besoin","missingTheInformationINeed","thumb-down"],["Trop compliqué/Trop d'étapes","tooComplicatedTooManySteps","thumb-down"],["Obsolète","outOfDate","thumb-down"],["Problème de traduction","translationIssue","thumb-down"],["Mauvais exemple/Erreur de code","samplesCodeIssue","thumb-down"],["Autre","otherDown","thumb-down"]],["Dernière mise à jour le 2026/12/03 (UTC)."],[],[]]

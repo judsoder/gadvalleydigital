@@ -1,0 +1,141 @@
+The Zendesk Suite includes a basic set of AI tools at no additional cost,
+and AI agent functionality with usage measured throughautomated resolutions.
+For more robust AI-powered tools, Zendesk offers the Copilot add-on. To learn
+more about Zendesk's AI features, seeOverview of Zendesk AI offerings.
+Summary: ◀▼
+Learn how to manage AI features included with your plan or the Copilot
+add-on, including writing assistance, ticket summaries, translations,
+intelligent triage, and agent tools. Check feature status and find guidance
+for turning individual features on or off. AI agents are managed separately
+by unpublishing them or removing their channel connections.
+The Zendesk Suite includes a basic set of AI tools at no additional cost,
+and AI agent
+functionality with usage measured through
+automated resolutions.
+For more robust AI-powered tools, Zendesk
+offers the Copilot add-on. To learn more about Zendesk's AI features,
+see
+Overview of Zendesk AI offerings.
+Some individual AI features are turned on by default, and others must
+be turned on. You can
+monitor the status of most of the AI features in your account from the
+Overview page in Admin
+Center. See
+Opening the Overview page.
+This article covers AI features in Zendesk, excluding AI agents features.
+Table 1. Resources for managing Zendesk AI features
+Zendesk AI features
+(included in Suite)
+See the following articles for details on how to
+manage AI-powered tools
+included in the Suite:
+Admin copilot:
+Managing access to admin copilot
+conversational assistance
+Enhance writing:
+Turning the enhance writing generative AI
+feature off or on
+Turning the generative AI writing tools
+for Knowledge off or on
+Ticket summarization:
+Turning on and configuring AI-generated
+ticket summaries
+Suggested macros:
+Turning suggested macros on or
+off
+Quick answers:
+Turning quick answers on and off for Agent
+Workspace
+Translations:
+Turning on and off AI translations for
+articles
+Turning on and off AI translation for
+ticket conversations
+Summarize articles:
+Turning on and off AI-generated article
+summaries
+Intelligent triage:
+Automatically classifying tickets with
+intelligent triage
+Classifying unique information in tickets
+with entities
+Suggest tickets to merge:
+Turning on merging suggestions for
+tickets
+Similar tickets:
+Turning on similar tickets
+Zendesk Copilot
+(add-on for purchase)
+Zendesk Copilot
+includes all AI features in
+the Suite, as well as additional features that provide
+more robust AI
+assistance.
+See the following articles for details on how
+to manage AI features
+included in the Copilot-add-on:
+Auto assist:
+Turning on and configuring auto
+assist
+AI-generated procedures:
+Turning AI-generated procedures on or
+off
+Suggest first replies:
+Turning on suggested first
+replies
+Communication guidelines:
+Turning communication guidelines on or
+off
+Call summaries and transcripts:
+Using generative AI to create call summaries
+and transcripts on tickets
+Real-time AI suggestions for voice calls:
+Turning on real-time AI suggestions for voice
+calls
+Intelligent triage
+(workflows):
+Intelligent triage use cases and
+workflows
+Suggested assignees:
+Turning on suggested assignees
+Zendesk AI agents
+To turn off AI agents, you must unpublish each
+AI agent you're using:
+AI agent:
+Manage the AI agent's channels
+and
+remove any selected channels.
+Advanced AI agent:
+For a messaging AI agent,
+remove any routing rules for the AI
+agent.
+For an email AI agent,
+disconnect it from email.
+This applies
+only to customers who bough AI agents - Advanced
+before March 10, 2026.
+Legacy AI agent or essential AI agent:
+Republish the AI agent
+and remove it
+from all channels.
+Article Q&A
+Click to view
+What AI features do I get with Zendesk Suite, and what does Copilot add?
+Zendesk Suite includes basic AI tools at no additional cost, such
+as writing enhancement, ticket summaries, suggested macros, quick
+answers, translations, intelligent triage, and similar tickets. The
+Copilot add-on includes all Suite AI features plus additional tools,
+such as auto assist, suggested first replies, call summaries and
+transcripts, real-time voice suggestions, and suggested assignees.
+How do I check which AI features are turned on in my account?
+In Admin Center, open the Overview page to monitor the status of
+most AI features. Some features are on by default, while others must
+be turned on.
+How do I turn off an AI agent that I'm using?
+Unpublish each AI agent. For a standard AI agent, remove its selected
+channels. For an Advanced messaging AI agent, remove its routing
+rules; for an Advanced email AI agent, disconnect it from email.
+The Advanced AI agent instructions apply only to customers who bought
+AI agents - Advanced before March 10, 2026. For a legacy or essential
+AI agent, republish it and remove it from all channels.
+Powered by Zendesk

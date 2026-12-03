@@ -1,0 +1,329 @@
+Entity name
+Relevant Service(s)
+Activity
+Country where processing is performed
+Registered address
+Country of registration
+Company number
+Google Argentina S.R.L.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Argentina
+Alicia M. De Justo 350, 2º Floor Dique IV, Puerto Madero Buenos Aires, Argentina, C1107AAH
+Argentina
+IGJ 1766627
+Google Australia Pty Ltd.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Australia
+Tower One - International Towers Sydney Level 46, 100 Barangaroo Avenue Barangaroo, Australia, NSW 2000
+Australia
+102 417 032
+Crystal Computing SRL
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations
+Belgium
+Zone Industrielle de Ghlin Baudour Sud Rue de Ghlin 100 Baudour, Belgium, 7331
+Belgium
+0883.073.944
+Google Belgium NV
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Belgium
+Etterbeekstesteenweg 180 Brussels, Belgium, 1040
+Belgium
+878 065 378
+Google Brasil Internet LTDA.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Brazil
+Avenida Brigadeiro Faria Lima nº 3.477 17º, 18º, 19º e 20º andares Torre Sul Itaim Bibi, São Paulo, Estado de São Paulo, Brazil, Cep 04538-133
+Brazil
+35.219.399.204
+Google Cloud Brasil Computação e Serviços de Dados Ltda.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Brazil
+Avenida Brigadeiro Faria Lima 3729, 4o e 5o andares Itaim Bibi, São Paulo, SP, Brazil, CEP 04538-905
+Brazil
+35.229.923.517
+Google Canada Corporation
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Canada
+1741 Lower Street, Suite 600 Halifax, CAN_NS, Canada, B3J 0J2
+Canada
+3333676
+Google Cloud Canada Corporation
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations Service Maintenance Technical Support
+Canada
+1741 Lower Street, Suite 600 Halifax, CAN_NS, Canada, B3J 0J2
+Canada
+3300181
+Google Chile Limitada
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Chile
+Avda. Andres Bello 2711 Suite 1701 Las Condes, Santiago, Chile
+Chile
+76.714.140-8 (Tax ID)
+Inversiones y Servicios Dataluna Limitada
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations
+Chile
+Avda. Andres Bello 2711 Suite 1701 Las Condes, Santiago, Chile
+Chile
+76.117.026-0 (Tax ID)
+Dapsi International ApS
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations
+Denmark
+Prinsessens Kvarter 10 Fredericia, Denmark, DK-7000
+Denmark
+37246433
+Tuike Finland Oy
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations
+Finland
+Ensontie 1 Hamina, Finland, 49420
+Finland
+2206071-7
+Google Cloud France SARL
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+France
+8 Rue de Londres Paris, France, 75009
+France
+881 721 583
+Google France SARL
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+France
+8 Rue de Londres Paris, France, 75009
+France
+443 061 841
+Google Germany GmbH
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Germany
+ABC-Strasse 19 Hamburg, Germany, 20354
+Germany
+HRB 86891
+Google (Hong Kong) Limited
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Hong Kong
+14th Floor, One Taikoo Place 979 King's Road Quarry Bay Hong Kong, Hong Kong
+Hong Kong
+899340
+Google India Pvt. Ltd.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+India
+No. 3, RMZ Infinity – Tower E Old Madras Road 4th & 5th Floors Bangalore, India, 560 016
+India
+U72900KA2003PTC033028
+GOC Services India Private Limited
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+India
+Meenakshi Technova Survey No.116,117,119,128/AA, 129, Road No.2, Financial District, Nanakramguda Serilingampally Mandal Hyderabad (TG), India, 500032
+India
+U72900TG2019FTC129995
+Google IT Services India Private Limited
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+India
+Bagmane Constellation Business Park 11th-12th Floor, Carina-West Tower Bangalore 560048 India
+India
+U72900KA2020FTC131867
+Google Cloud EMEA Limited
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Ireland
+70 Sir John Rogersons Quay Dublin , Ireland, 2
+Ireland
+660412
+Google Ireland Ltd.
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations Service Maintenance Technical Support
+Ireland
+Gordon House, Barrow Street Dublin, Ireland, 4
+Ireland
+368047
+Google Israel Ltd.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Israel
+Electra Tower 98 Yigal Alon Street Tel Aviv, Israel, 6789141
+Israel
+513695478
+Google Cloud Italy S.r.l.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Italy
+Via Federico Confalonieri 4 Milano, Italy
+Italy
+MI- 2590058
+Google Italy S.r.l.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Italy
+Via Federico Confalonieri 4 Milano, Italy
+Italy
+3660670963
+Asa G.K.
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations
+Japan
+Roppongi Hills Mori Tower, 10-1 Roppongi 6-chome, Minato-ku Tokyo 106-6126 Japan
+Japan
+0100-03-027417
+Google Cloud Japan G.K.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Japan
+Roppongi Hills Mori Tower, 10-1 Roppongi 6-chome, Minato-ku Tokyo 106-6126 Japan
+Japan
+0100-03-022051
+Google Japan G.K.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Japan
+Shibuya Stream, 21-3, Shibuya 3-chome, Shibuya-ku Tokyo, Japan, 150-0002
+Japan
+0104-01-089234
+Google Korea, LLC.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+South Korea
+22nd Floor Gangnam Finance Center 152 Teheran-ro, Gangnam-gu Seoul, Korea, 06236
+South Korea
+110114-0047545
+Google Cloud Malaysia Sdn. Bhd
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Malaysia
+Level 21, Suite 21.01 Lingkaran Syed Putra The Gardens South Tower, Mid Valley City Kuala Lumpur 59200, Malaysia
+Malaysia
+202101015964 (1416264-D)
+Google Cloud Mexico, S. de R.L. de C.V.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Mexico
+Calle Montes Urales # 445 - Piso 5 Col. Lomas de Chapultepec Del. Miguel Hidalgo Ciudad de Mexico 11000 Mexico
+Mexico
+N-2022076965
+Opal Computing, S. de R.L. de C.V.
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations
+Mexico
+Calle Montes Urales # 445 - Piso 5 Col. Lomas de Chapultepec Del. Miguel Hidalgo Ciudad de México 11000 Mexico
+Mexico
+OCO221031KK8
+Google Netherlands B.V.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Netherlands
+Claude Debussylaan 34, 15th Floor Amsterdam, Netherlands, 1082 MD
+Netherlands
+34198589
+Green Box Computing B.V.
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations
+Netherlands
+Oostpolder 4 Eemshaven, Netherlands, 9979 XT
+Netherlands
+58465197
+Google New Zealand Limited
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+New Zealand
+Level 27, Lumley Centre 88 Shortland Street Auckland, New Zealand
+New Zealand
+1786635
+Google Cloud Poland Sp. z o.o.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Poland
+ul. Emilii Plater no. 53 Warsaw, Poland, 00-113
+Poland
+0000840059
+Google Poland SP.z.o.o.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Poland
+ul. Emilii Plater no. 53 Warsaw, Poland, 00-113
+Poland
+0000240611
+Google Asia Pacific Pte Ltd.
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations Service Maintenance Technical Support
+Singapore
+8 Marina Boulevard #05-02 Marina Bay Financial Centre Singapore, Singapore, 018981
+Singapore
+200817984R
+Google Spain, S.L.U.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Spain
+Plaza Pablo Ruiz Picasso 1 Torre Picasso, Planta 26 Madrid, Spain, 28020
+Spain
+B-63272603
+Google Sweden AB
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Sweden
+Kungsbron 2 Stockholm, Sweden, 111 22
+Sweden
+556656 – 6880
+Google Switzerland GmbH.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Switzerland
+Brandschenkestrasse 110 Zurich, Switzerland, 8002
+Switzerland
+CHE-110.474.423
+Charter Investments Limited
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations
+Taiwan
+15/F, 168 Dunhua North Road, Songshan District Taipei, Taiwan, 105
+Taiwan
+53104757
+Google Taiwan Limited
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+Taiwan
+15F., No. 168, Dunhua N. Rd. Songshan Dist. Taipei City, Taiwan R.O.C., 105
+Taiwan
+54670929
+Google UK Ltd.
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+United Kingdom
+Belgrave House, 76 Buckingham Palace Road London, United Kingdom, SW1W 9TQ
+United Kingdom
+3977902
+Design, LLC
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations
+United States of America
+Corporation Service Company 251 Little Falls Drive Wilmington DE, 19808, United States
+United States of America
+3888193
+GOC International LLC
+All Google Workspace Core Services and Cloud Identity Services
+Service Maintenance Technical Support
+United States of America
+251 Little Falls Drive Wilmington DE, 19808, United States
+United States of America
+7119843
+Google LLC
+All Google Workspace Core Services and Cloud Identity Services
+Data Center Operations Service Maintenance Technical Support
+United States of America
+Corporation Service Company 251 Little Falls Drive Wilmington, DE, United States, 19808
+United States of America
+3582691

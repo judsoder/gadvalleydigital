@@ -1,0 +1,542 @@
+{
+  "https://www.atlassian.com/trust/ai": {
+    "slug": "atlassian",
+    "file": "atlassian/7be77bc34858f1e6.txt",
+    "hash": "a59351a27bac017ee48af24529adb2cad89322c807e0b9baec7fa9c1abd5bdce",
+    "firstSeen": "2026-12-03T16:12:54.054Z",
+    "lastChanged": "2026-12-03T16:12:54.054Z",
+    "lastChecked": "2026-12-03T16:12:54.054Z",
+    "method": "fetch"
+  },
+  "https://www.atlassian.com/trust/ai/data-contribution": {
+    "slug": "atlassian",
+    "file": "atlassian/9eeeffd989c8534e.txt",
+    "hash": "263b3ef4d11af2f0846fff20b7b7a2a14896f33e837c36a930a4f80c802d62af",
+    "firstSeen": "2026-12-03T16:12:57.006Z",
+    "lastChanged": "2026-12-03T16:12:57.006Z",
+    "lastChecked": "2026-12-03T16:12:57.006Z",
+    "method": "fetch"
+  },
+  "https://www.atlassian.com/trust/ai/data-contribution/faqs": {
+    "slug": "atlassian",
+    "file": "atlassian/b5298e2c6695f8de.txt",
+    "hash": "5aa6f461ad3bddf607ce59f8af0c52463cbd9595c5c3eb19a2b4a781ffe505ea",
+    "firstSeen": "2026-12-03T16:13:00.008Z",
+    "lastChanged": "2026-12-03T16:13:00.008Z",
+    "lastChecked": "2026-12-03T16:13:00.008Z",
+    "method": "fetch"
+  },
+  "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features": {
+    "slug": "atlassian",
+    "file": "atlassian/0267fa10d1789dbc.txt",
+    "hash": "10b18e4119e322348205405e89bf1275de626194b6381d22412db35496acbdc5",
+    "firstSeen": "2026-12-03T16:13:04.329Z",
+    "lastChanged": "2026-12-03T16:13:04.329Z",
+    "lastChecked": "2026-12-03T16:13:04.329Z",
+    "method": "fetch"
+  },
+  "https://support.atlassian.com/rovo/kb/How-Rovo-customer-data-is-handled/": {
+    "slug": "atlassian",
+    "file": "atlassian/a49bf41f22d6142f.txt",
+    "hash": "91bbd0a2e1fcd87c4415115748d64a72415f76d3643f93963b9e656cbfb29108",
+    "firstSeen": "2026-12-03T16:13:07.213Z",
+    "lastChanged": "2026-12-03T16:13:07.213Z",
+    "lastChecked": "2026-12-03T16:13:07.213Z",
+    "method": "fetch"
+  },
+  "https://support.atlassian.com/rovo/kb/rovo-and-atlassian-intelligence-customer-data-is-not-used-for-ai-model/": {
+    "slug": "atlassian",
+    "file": "atlassian/52a9596e9c20de5f.txt",
+    "hash": "91bbd0a2e1fcd87c4415115748d64a72415f76d3643f93963b9e656cbfb29108",
+    "firstSeen": "2026-12-03T16:13:09.985Z",
+    "lastChanged": "2026-12-03T16:13:09.985Z",
+    "lastChecked": "2026-12-03T16:13:09.985Z",
+    "method": "fetch"
+  },
+  "https://support.atlassian.com/security-and-access-policies/docs/understand-data-contribution/": {
+    "slug": "atlassian",
+    "file": "atlassian/afcba1e404d85331.txt",
+    "hash": "b1785a842c1752879dd68f4a2c672b14d646a21bcd764476c17ece666dc030f0",
+    "firstSeen": "2026-12-03T16:13:13.057Z",
+    "lastChanged": "2026-12-03T16:13:13.057Z",
+    "lastChecked": "2026-12-03T16:13:13.057Z",
+    "method": "fetch"
+  },
+  "https://support.atlassian.com/organization-administration/docs/atlassian-hosted-llms/": {
+    "slug": "atlassian",
+    "file": "atlassian/369fe6e97162f9aa.txt",
+    "hash": "c0222a30536099fb4cd019f1ebb8db831bc001020db1aa8fd80d35a9af2ef247",
+    "firstSeen": "2026-12-03T16:13:15.656Z",
+    "lastChanged": "2026-12-03T16:13:15.656Z",
+    "lastChecked": "2026-12-03T16:13:15.656Z",
+    "method": "fetch"
+  },
+  "https://www.atlassian.com/legal/sub-processors": {
+    "slug": "atlassian",
+    "file": "atlassian/84af85b136ba2cfd.txt",
+    "hash": "d4e94880dfa89329d36dee4cb84e8e5a2d6d146f09c776b33d3b411bc96b16e0",
+    "firstSeen": "2026-12-03T16:13:18.846Z",
+    "lastChanged": "2026-12-03T16:13:18.846Z",
+    "lastChecked": "2026-12-03T16:13:18.846Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en": {
+    "slug": "google-workspace",
+    "file": "google-workspace/a233adbbcae13f3b.txt",
+    "hash": "cec35fdae2667993e92ec5d7f461c3636bb61dab3b214565424945df90bf972e",
+    "firstSeen": "2026-12-03T16:13:21.854Z",
+    "lastChanged": "2026-12-03T16:13:21.854Z",
+    "lastChecked": "2026-12-03T16:13:21.854Z",
+    "method": "fetch"
+  },
+  "https://support.google.com/a/answer/15698295": {
+    "slug": "google-workspace",
+    "file": "google-workspace/6df4f26ae5458b69.txt",
+    "hash": "288e0beaecb0861ce90da070b3e72fa52290715a2799e784f127ad890d3d5596",
+    "firstSeen": "2026-12-03T16:13:25.504Z",
+    "lastChanged": "2026-12-03T16:13:25.504Z",
+    "lastChecked": "2026-12-03T16:13:25.504Z",
+    "method": "fetch"
+  },
+  "https://support.google.com/a/answer/14571493": {
+    "slug": "google-workspace",
+    "file": "google-workspace/66a9993ab44223eb.txt",
+    "hash": "266ec95ca41c08cb510f4cbe94d27b4f843ed1697033ba9f6b6853eb15d04786",
+    "firstSeen": "2026-12-03T16:13:28.754Z",
+    "lastChanged": "2026-12-03T16:13:28.754Z",
+    "lastChecked": "2026-12-03T16:13:28.754Z",
+    "method": "fetch"
+  },
+  "https://support.google.com/a/answer/10095404": {
+    "slug": "google-workspace",
+    "file": "google-workspace/1d13b60195ac877c.txt",
+    "hash": "f7216cf2f4a4ae8d4396a5ad099a1eb61e7fefc1b189fb6e099053c2f8040683",
+    "firstSeen": "2026-12-03T16:13:32.216Z",
+    "lastChanged": "2026-12-03T16:13:32.216Z",
+    "lastChecked": "2026-12-03T16:13:32.216Z",
+    "method": "fetch"
+  },
+  "https://support.google.com/a/answer/14620100": {
+    "slug": "google-workspace",
+    "file": "google-workspace/7bdfe2aed7f48dba.txt",
+    "hash": "3a38d7bc4f8af6fcc4d7776b6c6a58221116f582290e2c8115a9fb2e5bea286a",
+    "firstSeen": "2026-12-03T16:13:35.374Z",
+    "lastChanged": "2026-12-03T16:13:35.374Z",
+    "lastChecked": "2026-12-03T16:13:35.374Z",
+    "method": "fetch"
+  },
+  "https://workspace.google.com/terms/service-terms/": {
+    "slug": "google-workspace",
+    "file": "google-workspace/c63e91784711d1c5.txt",
+    "hash": "beacf6eeb2dbc492ee35264cb4b76d4081ba76e1999f6ab4ac8b3a0ab891da0c",
+    "firstSeen": "2026-12-03T16:13:38.241Z",
+    "lastChanged": "2026-12-03T16:13:38.241Z",
+    "lastChecked": "2026-12-03T16:13:38.241Z",
+    "method": "fetch"
+  },
+  "https://workspace.google.com/intl/en/terms/subprocessors.html": {
+    "slug": "google-workspace",
+    "file": "google-workspace/02b6d14833a50e8a.txt",
+    "hash": "f65e90921ac8f28c639fd7e6f025dfdca8ca0e80db036c3b1bea08f2523865e0",
+    "firstSeen": "2026-12-03T16:13:41.132Z",
+    "lastChanged": "2026-12-03T16:13:41.132Z",
+    "lastChecked": "2026-12-03T16:13:41.132Z",
+    "method": "fetch"
+  },
+  "https://support.grammarly.com/hc/en-us/articles/25555503115277": {
+    "slug": "grammarly",
+    "file": "grammarly/8fddc8170da5174e.txt",
+    "hash": "fcae46f6a1df9e77927d03dd7b389bcd25076371b45f1d035c2f7349725d23bf",
+    "firstSeen": "2026-12-03T16:13:44.341Z",
+    "lastChanged": "2026-12-03T16:13:44.341Z",
+    "lastChecked": "2026-12-03T16:13:44.341Z",
+    "method": "fetch"
+  },
+  "https://support.grammarly.com/hc/en-us/articles/21530921234829": {
+    "slug": "grammarly",
+    "file": "grammarly/c9ff653a0cf83ea1.txt",
+    "lastAttempt": "2026-12-03T16:13:53.212Z",
+    "lastError": "page text too short (likely JavaScript-only)"
+  },
+  "https://www.grammarly.com/business/learn/grammarly-business-gen-ai": {
+    "slug": "grammarly",
+    "file": "grammarly/c9d915ca43638366.txt",
+    "hash": "93f3314cc61ff36e0fcea6c4278a22b31dddef4063cf229a6e8603e3dc0a1a15",
+    "firstSeen": "2026-12-03T16:13:56.531Z",
+    "lastChanged": "2026-12-03T16:13:56.531Z",
+    "lastChecked": "2026-12-03T16:13:56.531Z",
+    "method": "fetch"
+  },
+  "https://www.grammarly.com/responsible-ai": {
+    "slug": "grammarly",
+    "file": "grammarly/66d7aa7b6c93a926.txt",
+    "hash": "bd2171fc1ea2b22f8d4fc8a9965383fff08729d3af57a709225abb685078520a",
+    "firstSeen": "2026-12-03T16:13:59.249Z",
+    "lastChanged": "2026-12-03T16:13:59.249Z",
+    "lastChecked": "2026-12-03T16:13:59.249Z",
+    "method": "fetch"
+  },
+  "https://www.grammarly.com/enterprise": {
+    "slug": "grammarly",
+    "file": "grammarly/3ee4f8643ca123f2.txt",
+    "hash": "dc5abef9565a0b2e88c2efe95805f58aad01f60daf7dd655e8f5fb41c3d1b35d",
+    "firstSeen": "2026-12-03T16:14:01.962Z",
+    "lastChanged": "2026-12-03T16:14:01.962Z",
+    "lastChecked": "2026-12-03T16:14:01.962Z",
+    "method": "fetch"
+  },
+  "https://support.grammarly.com/hc/en-us/articles/360036884632": {
+    "slug": "grammarly",
+    "file": "grammarly/d13590bdb2e3c324.txt",
+    "lastAttempt": "2026-12-03T16:14:09.458Z",
+    "lastError": "page text too short (likely JavaScript-only)"
+  },
+  "https://knowledge.hubspot.com/account-management/manage-your-ai-settings": {
+    "slug": "hubspot",
+    "file": "hubspot/a780658fdf9bd974.txt",
+    "hash": "4e349272fc3cdb7d213a41ba4abb30e36f068463a9589feebc25f3b13bde15e8",
+    "firstSeen": "2026-12-03T16:14:12.306Z",
+    "lastChanged": "2026-12-03T16:14:12.306Z",
+    "lastChecked": "2026-12-03T16:14:12.306Z",
+    "method": "fetch"
+  },
+  "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training": {
+    "slug": "hubspot",
+    "file": "hubspot/8665837ddbd4a269.txt",
+    "hash": "d05b356c753b4c6130f7945e027bc6c40b34c8e294d15d26227cfe86e22eeba1",
+    "firstSeen": "2026-12-03T16:14:15.041Z",
+    "lastChanged": "2026-12-03T16:14:15.041Z",
+    "lastChecked": "2026-12-03T16:14:15.041Z",
+    "method": "fetch"
+  },
+  "https://knowledge.hubspot.com/account-management/hubspot-machine-learning-data": {
+    "slug": "hubspot",
+    "file": "hubspot/10478c7bae6711f4.txt",
+    "hash": "d05b356c753b4c6130f7945e027bc6c40b34c8e294d15d26227cfe86e22eeba1",
+    "firstSeen": "2026-12-03T16:14:18.099Z",
+    "lastChanged": "2026-12-03T16:14:18.099Z",
+    "lastChecked": "2026-12-03T16:14:18.099Z",
+    "method": "fetch"
+  },
+  "https://knowledge.hubspot.com/account-security/hubspot-ai-cloud-infrastructure-frequently-asked-questions": {
+    "slug": "hubspot",
+    "file": "hubspot/f409f3e57504ac97.txt",
+    "hash": "78b2d0d9c4b08dacbb76b9c7513a56bb3ea2c1fce2f91cc49b011afd57975dd7",
+    "firstSeen": "2026-12-03T16:14:20.781Z",
+    "lastChanged": "2026-12-03T16:14:20.781Z",
+    "lastChecked": "2026-12-03T16:14:20.781Z",
+    "method": "fetch"
+  },
+  "https://www.hubspot.com/ai-trust": {
+    "slug": "hubspot",
+    "file": "hubspot/18e0ba512509a0a9.txt",
+    "hash": "fd06a9a5e5dc485de3644f7624d5b63022826d5f866c32252cb604a1381bf032",
+    "firstSeen": "2026-12-03T16:14:24.272Z",
+    "lastChanged": "2026-12-03T16:14:24.272Z",
+    "lastChecked": "2026-12-03T16:14:24.272Z",
+    "method": "fetch"
+  },
+  "https://legal.hubspot.com/sub-processors-page": {
+    "slug": "hubspot",
+    "file": "hubspot/0484cd868e184d6f.txt",
+    "hash": "1129abc7627e3a68305566f71628117833a6073064ac9401d22581b61dbd8a35",
+    "firstSeen": "2026-12-03T16:14:27.172Z",
+    "lastChanged": "2026-12-03T16:14:27.172Z",
+    "lastChecked": "2026-12-03T16:14:27.172Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/002996855c5ff05d.txt",
+    "hash": "f35a51d97c61547da545356346ea8c5fe392bc4b46b017feab39e933d09adbc0",
+    "firstSeen": "2026-12-03T16:14:30.240Z",
+    "lastChanged": "2026-12-03T16:14:30.240Z",
+    "lastChecked": "2026-12-03T16:14:30.240Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/copilot/manage": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/c0b480e19804681e.txt",
+    "hash": "241cfb666e9ddb3076a0163d94b8f28a08c3a86493efea572cf67da839e32684",
+    "firstSeen": "2026-12-03T16:14:33.665Z",
+    "lastChanged": "2026-12-03T16:14:33.665Z",
+    "lastChecked": "2026-12-03T16:14:33.665Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/0e2d5fbe3c7728dd.txt",
+    "hash": "c0a85048332f6e1fad90561f34eb69cc56ec7b762db6103776369286b52d6c89",
+    "firstSeen": "2026-12-03T16:14:36.374Z",
+    "lastChanged": "2026-12-03T16:14:36.374Z",
+    "lastChecked": "2026-12-03T16:14:36.374Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/32c9065e7ef000bc.txt",
+    "hash": "642c74e133c5d4f12c6b1d61d63a0a1743ce39c8a9e49d317714d580bc01650b",
+    "firstSeen": "2026-12-03T16:14:39.342Z",
+    "lastChanged": "2026-12-03T16:14:39.342Z",
+    "lastChecked": "2026-12-03T16:14:39.342Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/8ed2f8b01327083b.txt",
+    "hash": "8f88bb1ff3538e8086023b97756db23f2d37a4ea9b8f9b3683fc089ad298b90b",
+    "firstSeen": "2026-12-03T16:14:42.295Z",
+    "lastChanged": "2026-12-03T16:14:42.295Z",
+    "lastChecked": "2026-12-03T16:14:42.295Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/purview/retention-policies-copilot": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/bc920a61c860e161.txt",
+    "hash": "ecd337223ef2c02e22f7e9db400511220e61228be2a074521324a01c85db49cc",
+    "firstSeen": "2026-12-03T16:14:44.917Z",
+    "lastChanged": "2026-12-03T16:14:44.917Z",
+    "lastChecked": "2026-12-03T16:14:44.917Z",
+    "method": "fetch"
+  },
+  "https://www.notion.com/help/notion-ai-security-practices": {
+    "slug": "notion",
+    "file": "notion/66c1f78be38392e4.txt",
+    "hash": "809ea8e59686347d4a58f956e66ede72609cc9545dac6eec6ccd7aa56096b663",
+    "firstSeen": "2026-12-03T16:14:47.964Z",
+    "lastChanged": "2026-12-03T16:14:47.964Z",
+    "lastChecked": "2026-12-03T16:14:47.964Z",
+    "method": "fetch"
+  },
+  "https://www.notion.com/help/notion-ai-faqs": {
+    "slug": "notion",
+    "file": "notion/886d48e3dff07f79.txt",
+    "hash": "0b12a8dc03e716c0153a7ad331aeb4c821cd2c8329539dec6d0c901b4cc0aeef",
+    "firstSeen": "2026-12-03T16:14:50.752Z",
+    "lastChanged": "2026-12-03T16:14:50.752Z",
+    "lastChecked": "2026-12-03T16:14:50.752Z",
+    "method": "fetch"
+  },
+  "https://www.notion.com/help/manage-ai-models-and-member-credit-spend": {
+    "slug": "notion",
+    "file": "notion/2c50f82a71f23b98.txt",
+    "hash": "53eb96524933d82cf8fe50fcca5cfe5804e2ce7067874b3cd5643d58ee8cc4c1",
+    "firstSeen": "2026-12-03T16:14:54.367Z",
+    "lastChanged": "2026-12-03T16:14:54.367Z",
+    "lastChecked": "2026-12-03T16:14:54.367Z",
+    "method": "fetch"
+  },
+  "https://www.notion.com/help/data-residency": {
+    "slug": "notion",
+    "file": "notion/edd90620987fcefd.txt",
+    "hash": "82d25d70bc536a1fe8185e5d576c9d3bf1a962e591ce9894ccf6c3d7e20c507b",
+    "firstSeen": "2026-12-03T16:14:57.823Z",
+    "lastChanged": "2026-12-03T16:14:57.823Z",
+    "lastChecked": "2026-12-03T16:14:57.823Z",
+    "method": "fetch"
+  },
+  "https://www.notion.com/help/ai-safety": {
+    "slug": "notion",
+    "file": "notion/8cf9bf6d2763601f.txt",
+    "hash": "6d1aad7901c118e91041822aa58e67688806c370adb7d820f155a3b3b5075c8f",
+    "firstSeen": "2026-12-03T16:15:00.719Z",
+    "lastChanged": "2026-12-03T16:15:00.719Z",
+    "lastChecked": "2026-12-03T16:15:00.719Z",
+    "method": "fetch"
+  },
+  "https://www.notion.com/legal/notion-ai-and-notion-credit-supplementary-terms": {
+    "slug": "notion",
+    "file": "notion/78daa429ceaf7f3a.txt",
+    "lastAttempt": "2026-12-03T16:16:03.677Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.notion.com/legal/notion-ai-and-notion-credit-supplementary-terms\", waiting until \"networkidle\"\n"
+  },
+  "https://notion.notion.site/Notion-s-List-of-Subprocessors-268fa5bcfa0f46b6bc29436b21676734": {
+    "slug": "notion",
+    "file": "notion/f215e2dba2ceb2db.txt",
+    "hash": "fbad07b34f57f8c0a5e85b878b78c3d3a18a32bfcae8f70e376e3f1442e42518",
+    "firstSeen": "2026-12-03T16:16:06.481Z",
+    "lastChanged": "2026-12-03T16:16:06.481Z",
+    "lastChecked": "2026-12-03T16:16:06.481Z",
+    "method": "fetch"
+  },
+  "https://developer.salesforce.com/docs/ai/agentforce/guide/org-setup.html": {
+    "slug": "salesforce",
+    "file": "salesforce/208e57cff2fb8eaf.txt",
+    "hash": "a4d814a7c34ddc51886f8b90d0fd1880f4b25df720b1167442af0cdc807ea0df",
+    "firstSeen": "2026-12-03T16:16:11.779Z",
+    "lastChanged": "2026-12-03T16:16:11.779Z",
+    "lastChecked": "2026-12-03T16:16:11.779Z",
+    "method": "browser"
+  },
+  "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html": {
+    "slug": "salesforce",
+    "file": "salesforce/5ab982b3a2c04c3c.txt",
+    "hash": "4de9e30e0e5a14907f792c39995b32595813b0e44d62aa3e390b452bc9075d26",
+    "firstSeen": "2026-12-03T16:16:16.778Z",
+    "lastChanged": "2026-12-03T16:16:16.778Z",
+    "lastChecked": "2026-12-03T16:16:16.778Z",
+    "method": "browser"
+  },
+  "https://www.salesforce.com/blog/debunking-myths-salesforce-einstein-and-agentforce/": {
+    "slug": "salesforce",
+    "file": "salesforce/573adffc08eecc3c.txt",
+    "hash": "ec29ab0bb312e02d7d035c50ddae9ee45df889e94f7ebc4e1f4ba46a2daac373",
+    "firstSeen": "2026-12-03T16:16:20.162Z",
+    "lastChanged": "2026-12-03T16:16:20.162Z",
+    "lastChecked": "2026-12-03T16:16:20.162Z",
+    "method": "fetch"
+  },
+  "https://www.salesforce.com/blog/llm-data-masking/": {
+    "slug": "salesforce",
+    "file": "salesforce/a79dbcc89ddee090.txt",
+    "hash": "a7dbea83c479a9251cd37fe31f3ef94a8b071e1d2dd1c9508a68e87f62134ce4",
+    "firstSeen": "2026-12-03T16:16:23.744Z",
+    "lastChanged": "2026-12-03T16:16:23.744Z",
+    "lastChecked": "2026-12-03T16:16:23.744Z",
+    "method": "fetch"
+  },
+  "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/agentforce-privacy-FAQ.pdf": {
+    "slug": "salesforce",
+    "file": "salesforce/23f4e67d8ba4f797.txt",
+    "hash": "933ab31089fa2b4a251d14b06a3b7ce90c52e2724cf0bfa4c394c126aebc7a33",
+    "firstSeen": "2026-12-03T16:16:27.047Z",
+    "lastChanged": "2026-12-03T16:16:27.047Z",
+    "lastChecked": "2026-12-03T16:16:27.047Z",
+    "method": "fetch"
+  },
+  "https://slack.com/trust/ai-principles": {
+    "slug": "slack",
+    "file": "slack/fc467eab4c55593b.txt",
+    "hash": "279df754dd2be3a54c543228b812b640e5f0e35b7b750b032d576eacaf545a2c",
+    "firstSeen": "2026-12-03T16:16:29.799Z",
+    "lastChanged": "2026-12-03T16:16:29.799Z",
+    "lastChecked": "2026-12-03T16:16:29.799Z",
+    "method": "fetch"
+  },
+  "https://slack.com/trust/data-management/privacy-principles": {
+    "slug": "slack",
+    "file": "slack/b803d8eb9e4f5962.txt",
+    "hash": "008d61658828e5f3bf20d1921f42f6b0bb77b83e25f3bc96d218545383d3125b",
+    "firstSeen": "2026-12-03T16:16:32.419Z",
+    "lastChanged": "2026-12-03T16:16:32.419Z",
+    "lastChecked": "2026-12-03T16:16:32.419Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack": {
+    "slug": "slack",
+    "file": "slack/03f54364ed4a864d.txt",
+    "hash": "db1238936a0a31a14a2e84878302df6481572b1c1b0b543ed42e210b99a1152c",
+    "firstSeen": "2026-12-03T16:16:35.042Z",
+    "lastChanged": "2026-12-03T16:16:35.042Z",
+    "lastChecked": "2026-12-03T16:16:35.042Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/28310650165907-Security-for-Slack-AI": {
+    "slug": "slack",
+    "file": "slack/33f56b0026ee7f8b.txt",
+    "hash": "248401ad5169495a1fdbdcaace3b2ed788d7a1d8d027d54d437e097a4957ac0d",
+    "firstSeen": "2026-12-03T16:16:37.815Z",
+    "lastChanged": "2026-12-03T16:16:37.815Z",
+    "lastChecked": "2026-12-03T16:16:37.815Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/33498045392659": {
+    "slug": "slack",
+    "file": "slack/67b7dc4f120e37ab.txt",
+    "hash": "6eb76ec34218953ada8732b1ece51075afa46728a9254d97b48007160ecb426e",
+    "firstSeen": "2026-12-03T16:16:43.223Z",
+    "lastChanged": "2026-12-03T16:16:43.223Z",
+    "lastChecked": "2026-12-03T16:16:43.223Z",
+    "method": "browser"
+  },
+  "https://slack.com/slack-subprocessors": {
+    "slug": "slack",
+    "file": "slack/68b1c958bdeed8a9.txt",
+    "hash": "b52a5736d603874e3c33b1e393c0f1cb49ad6fc16d2a4127f85fd531eb996eb2",
+    "firstSeen": "2026-12-03T16:16:46.901Z",
+    "lastChanged": "2026-12-03T16:16:46.901Z",
+    "lastChecked": "2026-12-03T16:16:46.901Z",
+    "method": "fetch"
+  },
+  "https://slack.com/slack-supplemental-terms": {
+    "slug": "slack",
+    "file": "slack/65ea9a0e64c1758a.txt",
+    "hash": "5fd1fbf654321cc13cd628bb461927dcd17a6e8ceab4e89bdcca47675b65c5b9",
+    "firstSeen": "2026-12-03T16:16:49.536Z",
+    "lastChanged": "2026-12-03T16:16:49.536Z",
+    "lastChecked": "2026-12-03T16:16:49.536Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/10519557362202": {
+    "slug": "zendesk",
+    "file": "zendesk/39adde3606403e46.txt",
+    "hash": "3a00f0686b43baf580869b4e1e14e59885fd82d35adada6ad892349d693cba8a",
+    "firstSeen": "2026-12-03T16:16:52.624Z",
+    "lastChanged": "2026-12-03T16:16:52.624Z",
+    "lastChecked": "2026-12-03T16:16:52.624Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/5729714731290": {
+    "slug": "zendesk",
+    "file": "zendesk/bc8a515999660028.txt",
+    "hash": "a09808341b2688bd7f0aa3251ac2be3a8e6c183524f84443c6982c2110c0af9f",
+    "firstSeen": "2026-12-03T16:16:55.497Z",
+    "lastChanged": "2026-12-03T16:16:55.497Z",
+    "lastChecked": "2026-12-03T16:16:55.497Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/9196781863578": {
+    "slug": "zendesk",
+    "file": "zendesk/6e425602355abee1.txt",
+    "hash": "fd1bc2c91d898e895bd9349a9ce586f4d3f87e96e911d7d3359f56a6ee4bc403",
+    "firstSeen": "2026-12-03T16:16:58.284Z",
+    "lastChanged": "2026-12-03T16:16:58.284Z",
+    "lastChecked": "2026-12-03T16:16:58.284Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/6059285322522": {
+    "slug": "zendesk",
+    "file": "zendesk/f41fea44252c1df6.txt",
+    "hash": "542de2fa0abc9f12c6d74c634970b77baf5ec628881a4362be9e147b69075f5b",
+    "firstSeen": "2026-12-03T16:17:01.119Z",
+    "lastChanged": "2026-12-03T16:17:01.119Z",
+    "lastChecked": "2026-12-03T16:17:01.119Z",
+    "method": "fetch"
+  },
+  "https://www.zoom.com/en/lp/zoom-ai-whitepaper": {
+    "slug": "zoom",
+    "file": "zoom/590a17784f5e146d.txt",
+    "hash": "0abb083af711e7ed204278e6e5cad2014e5e3e0a8e77a7283d3ea996f3408c32",
+    "firstSeen": "2026-12-03T16:17:04.911Z",
+    "lastChanged": "2026-12-03T16:17:04.911Z",
+    "lastChecked": "2026-12-03T16:17:04.911Z",
+    "method": "fetch"
+  },
+  "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md": {
+    "slug": "zoom",
+    "file": "zoom/9e4469009c96949a.txt",
+    "hash": "75808836d798ae1643063961715dd418668544a1becd734933aca432557a9b99",
+    "firstSeen": "2026-12-03T16:17:07.756Z",
+    "lastChanged": "2026-12-03T16:17:07.756Z",
+    "lastChecked": "2026-12-03T16:17:07.756Z",
+    "method": "fetch"
+  },
+  "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage.md": {
+    "slug": "zoom",
+    "file": "zoom/35039cdb863d0448.txt",
+    "hash": "47243520419bc2fee1dc16f03984a32a9b6d169d56f375796167dc10da56a26c",
+    "firstSeen": "2026-12-03T16:17:10.397Z",
+    "lastChanged": "2026-12-03T16:17:10.397Z",
+    "lastChecked": "2026-12-03T16:17:10.397Z",
+    "method": "fetch"
+  },
+  "https://www.zoom.com/en/trust/subprocessors/": {
+    "slug": "zoom",
+    "file": "zoom/be7c5ac3aa1ac16a.txt",
+    "hash": "5fc38b86d21f500067da0923db25cb1d8b2e8ff65afa86176da819f444437d34",
+    "firstSeen": "2026-12-03T16:17:13.438Z",
+    "lastChanged": "2026-12-03T16:17:13.438Z",
+    "lastChecked": "2026-12-03T16:17:13.438Z",
+    "method": "fetch"
+  }
+}

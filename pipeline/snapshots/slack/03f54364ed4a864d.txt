@@ -1,0 +1,88 @@
+NextPrevious
+Actions,activity,access logs,accessibility,add,add an app,Add members,Add to Slack,administrators,all passwords,analytics,android,announcement,announcements,App Directory,app icon,Apple Watch,approving apps,archive,Asana,Atlassian,Automation apps,badge,billing details,billing,Bitbucket,bot user,box,browse,calls,Calls:,cancel,changes,channels,channel instantly,channel management,channel notification,channel suggestions,claim domains,close,company culture,compliance exports,compose,computers,conversations,convert,connect,connected accounts,connection,connecting,copy messages,create,customization,customize,custom SAML,custom,customer support teams,data exports,data security,deactivate,default channels,delete,deletion,deploy slack,desktop,direct messages,directory,disable,discover and join,Discovery APIs,display name,DMs,Do Not Disturb,domain,domains,downgrade,dropbox,duplicate accounts,edit,editing,education,email address,email,emoji,emoticons,Enterprise Grid,Enterprise Mobility Management,executives,export,failed payments,Fair Billing,faqs,finding,format,formatting,framework for apps,free trials,general,getting started,giphy,github integration,github organization,github,glossary,google apps,google calendar,google drive,guests,highlights,hipchat,human resources,IFTTT,import,Incoming WebHooks,integrations,ios,invite,IT teams,JIRA,join,Keep up,keyboard layout,keyboard shortcuts,Keychain Access,keyword notifications,language,languages,leave,link previews,loading,limits,links,linux,mac,manage a workspace,manage apps,manage members,marketing,mention,merge,message actions,messages are displayed,message display,microsoft products,mobile,mobile push,move channels,moving workspaces,multiple,mute,name,names,noise,nonprofits,notify,OneDrive,onboard,owners,password,payment,payments,permissions,phones,pin,plan,plans,plus plan,polls,primary ownership,privacy policies,prioritize tasks,private,private channel,private notes and files,project management,public channel,purpose,Quick Switcher,quote,reactivate,read,recruitment,referrer information,reminder,remove,rename,retention,Request a new workspace,role,roles,RSS,sales,Salesforce,SAML,SCIM,SCIM provisioning,screen reader,search,send,session duration,share messages,share,shared channel,shared channels,sidebar,sign in,sign out,signup mode,single sign-on,Slack Day,Slack for Teams,Slack notifications,Save notes and files,Service Level Agreements,ServiceNow,sign up,slack status,slackbot,slash commands,snippet,snooze,software developers,star,statistics,Stride,sync,tablets,tax,threads,time zone,tips,to-do lists,topic,triage channels,Terms of Service,Trello,troubleshoot,trouble receiving,tour,twitter,two-factor authentication,unread messages,updates,upgrade,upload,username,user groups,URL,vacation,Vendor and remittance,video,voice call,voice,what is,what's important,whitelisting,windows phone,windows,working in,workspace apps,workspace creation requests,workspace discovery,workspace's settings,wunderlist,your actions,Zapier,zoom,features,#general,File storage,posts,dark mode,theme,Workflow Builder,Voice,video,screen sharing,workflows,Outlook Calendar,Invited members,Transfer ownership,Whitelist,Enterprise Key Management,Transport Layer Security,Strong customer authentication,CSV,text file,work hours,
+Search for "[term]"See [n]+ more results →
+Slack offers a variety of AI features that allow people in your workspace or Enterprise organization to quickly summarize conversations, take notes during huddles, and more. Owners and admins can manage access to AI features to restrict usage or turn certain features off entirely.
+Feature availability
+The AI features available to you in Slack depend on your plan:
+Pro
+Business+
+Enterprise+
+Member feedback on AI responses*
+Suggested sidebar sections
+Conversation summaries
+Huddle notes
+Automatic search filters
+Search answers
+Recaps
+File summaries
+Translations
+Workflow automation
+AI workflow steps
+Canvas content generation
+Slackbot**
+May be available in a limited preview capacity
+Enterprise search
+*Members' ability to submit feedback to Slack on AI responses is blocked in some workspaces or Enterprise organizations by default. Owners and admins in these workspaces or orgs can override this setting to allow feedback submissions.
+**If Slackbot is enabled for your workspace or org, you won't see the admin settings for message explanations and search answers because Slackbot generates those responses.
+Manage AI feature access
+Pro, Business+, and Enterprise Select
+Enterprise Grid and Enterprise+
+From your desktop, click Admin in the sidebar.
+Select Workspace settings from the menu, then click Roles & permissions.
+Click Feature access and select AI.
+Next to the AI feature you'd like to manage, click Edit and choose whether Everyone or No one can use it. Some AI features include other settings you can manage in addition to deciding who can use them.
+Click Save.
+From the Home tab, click your organization name in the sidebar.
+Select Tools & settings from the menu, then click Organization settings.
+Click Roles & permissions and select Feature access.
+Click AI.
+Next to the AI feature you'd like to manage, click Edit and choose who can use it — No one, Only specific people and groups, Everyone except specific people and groups, or Everyone. Some AI features include other settings you can manage in addition to deciding who can use them.
+Select any groups you'd like, then click Next to select individual users.
+Click Save.
+Manage additional settings
+There are additional settings available for some AI features:
+Feature
+Settings
+Huddle notes
+Whether people can change the automatic huddle notes setting in channels
+Whether huddle notes come with a transcription
+Search
+Whether people can share responses
+Whether files can be used to generate responses
+AI workflow steps
+Whether files can be included in AI steps
+Whether third-party connectors can be used in AI steps
+Whether AI-generated content requires review and approval before it's sent to a third-party app
+Message explanations
+Whether people can share responses
+Slackbot
+Whether Slackbot can create and edit canvases
+Whether files can be used to generate responses
+Whether Slackbot can search the web
+Note: The additional file setting you choose for search answers will also apply to Slackbot responses (or vice versa).
+Manage future AI feature access
+Workspace Primary Owners and Org Primary Owners can decide whether newly-released AI features are automatically turned on in their workspace or Enterprise organization. To prevent generative AI from being used in your workspace or org entirely, make sure to turn all existing AI features off and block future AI features.
+Pro, Business+, and Enterprise Select
+Enterprise Grid and Enterprise+
+From your desktop, click Admin in the sidebar.
+Select Workspace settings from the menu, then click Roles & permissions.
+Click Feature access and select AI.
+Next to Future AI feature releases, click Edit.
+Check or uncheck the box next to Always allow access to new AI features.
+Click Save.
+From the Home tab, click your organization name in the sidebar.
+Select Tools & settings from the menu, then click Organization settings.
+Click Roles & permissions and select Feature access.
+Click AI.
+Next to Future AI feature releases, click Edit.
+Check or uncheck the box next to Always allow access to new AI features.
+Click Save.
+Note: This setting does not apply to future Slackbot releases. If Slackbot is enabled for your workspace or org, new functionality will be released automatically (though some may have their own separate admin setting, like web search).
+Who can use this feature?
+Workspace Owners/Admins and Org Owners/Admins
+Available on paid plans
+Awesome!
+Thanks so much for your feedback!
+For questions or support, go to the Slack Help Center.
+For questions or support, go to the Slack Help Center.
+Oops! We're having trouble. Please try again later!
