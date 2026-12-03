@@ -72,25 +72,19 @@ Google
   pages like it.
 - Defaults are the hardest fact to pin down and the one buyers care about most. Budget extra checking time for them.
 
-## 5. Batch 2 (HubSpot, Atlassian, Zendesk, Salesforce, Grammarly): Claude's draft, before Gemini
+## 5. Batch 2 (HubSpot, Atlassian, Zendesk, Salesforce, Grammarly): merged with Gemini, ready for Jud
 
-Nothing to verify yet. Your checklist for these comes after Gemini's blind pass and the comparison. Headlines so far,
-so you know what's coming:
-
-- **HubSpot** trains its own models on customer data by default; a Super Admin can opt out, but only going forward.
-  Generative AI, CRM-data access and Breeze Assistant are on by default.
-- **Atlassian** started using customer data to improve its AI for all customers on August 17, 2026. Metadata
-  contribution can't be turned off except on Enterprise; Free and Standard also contribute in-app data by default.
-  An older Atlassian support article still says customer data isn't used for training (logged as a contradiction).
-- **Salesforce** reportedly turned the Agentforce platform on by default (Winter '27, from September 2026) for orgs
-  with Agentforce licenses. So far that's only from trade press quoting the release notes, so it's marked unconfirmed.
-  Global predictive-model training is on unless the customer opts out.
-- **Zendesk** says some AI features are on by default and others aren't. We still need the per-feature list.
-- **Grammarly**: training is on by default for individuals and for teams bought on the website. Its own enterprise
-  page says business customers "always" have training off (logged as a contradiction).
-
-Most claims rest on vendor pages. Items from secondary sources are marked `confirmed: false` and listed as open
-questions on each vendor's draft page.
+Use the batch 2 sign-off page (5 decisions, 18 quotes). What changed after comparing with Gemini:
+- **Salesforce** rebuilt: Winter '27 Agentforce auto-enable now sourced to Salesforce's own release note; Einstein is
+  automatically on for new orgs; global-model data access on by default per help.salesforce.com. Trade-press-only
+  Pipeline Management item dropped.
+- **Atlassian**: exact data-contribution defaults confirmed by both models; Rovo Chat patterns count as always-on
+  metadata (no opt-out below Enterprise); Rovo Chat kept 30 days; Trello AI auto-on.
+- **Zendesk**: MSA 6.4 has customers instruct Zendesk to use service data to improve its own ML (contradiction with
+  trust-center messaging); full AI sub-processor list, Anthropic from Dec 10, 2026.
+- **HubSpot**: AI Model Training default-on confirmed; Oct 2026 US-only web-search sub-processors (contradiction).
+- **Grammarly**: company renamed Superhuman; Pro replaced Business; more providers; Azure no-retention now on a
+  Grammarly page; Authorship data 10 years.
 
 ## 6. Batch 3 (Asana, monday.com, ClickUp, Miro, Figma): signed off by Jud, Dec 3, 2026
 

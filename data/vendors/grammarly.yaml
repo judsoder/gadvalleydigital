@@ -5,27 +5,33 @@ website: "https://www.grammarly.com"
 last_verified: null
 verification:
   claude: "2026-11-30"
-  gemini: null
+  gemini: "2026-12-03"
   jud: null
 summary: >-
-  Grammarly's generative AI assistance is available to all Grammarly Business customers, and admins can switch it off
-  for the whole organization or for groups. Whether Grammarly trains on your content depends on how you bought it:
-  training ("Product Improvement and Training") is on by default for individual accounts and for team accounts bought
-  on Grammarly's website, and off for accounts bought through Grammarly's sales team and for Education. Generative AI
-  runs on Azure OpenAI, and Grammarly says third parties can't train on user content. Employees using personal
-  Grammarly accounts at work are under the individual default (training on).
+  Grammarly's company is now called Superhuman, and Grammarly Pro has replaced the Premium and Business plans
+  (Enterprise is sold through Superhuman Go). Team admins can switch generative AI features off for the whole
+  organization or for groups. Whether Grammarly trains its own models on your writing depends on how you bought it:
+  "Product Improvement and Training" starts on for individuals and for team accounts bought on Grammarly's website,
+  and off for Enterprise, Education and accounts bought through Grammarly's sales team. Grammarly's enterprise page
+  says business customers "always" have training off, which its own support article contradicts. Generative AI runs
+  on Azure OpenAI (with OpenAI, Anthropic and Google also listed as sub-processors), and Grammarly says providers can't
+  train on user content.
 ai_features:
   - name: "Generative AI assistance (AI assistant, rewrites, strategic suggestions)"
     what_it_does: "Drafts, rewrites and replies to text and gives higher-level writing suggestions wherever Grammarly runs."
-    plans: "All Grammarly Business customers; individual plans vary."
+    plans: "Grammarly Pro (2,000 AI prompts), which replaced Premium and Business; Enterprise via Superhuman Go."
     default_state: "unknown"
-    default_notes: "Available to all Business customers; the pages we read don't state whether it starts on or off for a new organization."
+    default_notes: "Grammarly says its generative features aren't 'turned on' by default in the sense that users invoke them on demand; it also says that when Grammarly docs are enabled, all AI agents are available by default. Neither page says whether the admin toggle starts on for a new team."
     controlled_by: "admin"
     how_to_turn_off: "Admin account hub > Organization > Feature access: switch generative AI features off for the organization or for groups."
     evidence:
       - url: "https://www.grammarly.com/business/learn/grammarly-business-gen-ai"
         quote: "Administrators can visit the account hub and switch access to Grammarly’s generative AI for the entire organization or for groups within the organization."
         confirmed: true
+      - url: "https://support.grammarly.com/hc/en-us/articles/360046889411-Manage-your-team-s-feature-access"
+        quote: "When docs are enabled, all AI agents are available by default."
+        found_by: "gemini"
+        confirmed: false
 training_on_customer_data:
   status: "varies"
   summary: >-
@@ -51,29 +57,40 @@ training_on_customer_data:
       confirmed: true
 model_providers:
   disclosed: "yes"
-  providers: ["Azure OpenAI (Microsoft)"]
+  providers: ["Azure OpenAI (Microsoft)", "OpenAI", "Anthropic", "Google", "Grammarly/Superhuman in-house models"]
   evidence:
     - url: "https://www.grammarly.com/business/learn/grammarly-business-gen-ai"
       quote: "we have selected Azure OpenAI as our LLM provider at this time."
       confirmed: true
+    - url: "https://support.grammarly.com/hc/en-us/articles/21045235805581-Bring-Your-Own-Key-FAQs"
+      quote: "Grammarly does not allow Microsoft Azure OpenAI, our large language model provider, to retain any data we send"
+      found_by: "gemini"
+      confirmed: false
 ai_data_retention:
   summary: >-
-    A Grammarly trust FAQ (a PDF hosted by a reseller, not on Grammarly's site) says Microsoft Azure retains no data
-    from generative AI requests. We haven't found the same statement on a Grammarly-hosted page yet.
+    Grammarly says Azure OpenAI is contractually barred from retaining anything it sends; zero-retention terms for the
+    other listed providers aren't stated. Documents in the Grammarly editor are kept until the user deletes them, and
+    Authorship data stays on Grammarly's servers for up to 10 years. Data is stored on AWS in the US.
   evidence:
-    - url: "https://www.content.shi.com/cms-content/accelerator/media/pdfs/grammarly/grammarly-business-trust-faq-112524.pdf"
-      quote: "no data is retained by Microsoft Azure, the cloud service provider we use for secure subprocessing and large language model (LLM) support."
-      found_by: "claude"
+    - url: "https://support.grammarly.com/hc/en-us/articles/21045235805581-Bring-Your-Own-Key-FAQs"
+      quote: "Grammarly does not allow Microsoft Azure OpenAI, our large language model provider, to retain any data we send"
+      found_by: "gemini"
       confirmed: false
-subprocessor_list_url: "https://support.grammarly.com/hc/en-us/articles/360036884632"
-ai_terms_url: ""
+    - url: "https://support.grammarly.com/hc/en-us/articles/36003258786573-Introducing-Authorship"
+      quote: "The data remains on our servers for up to 10 years."
+      found_by: "gemini"
+      confirmed: false
+subprocessor_list_url: "https://superhuman.com/legal/subprocessors"
+ai_terms_url: "https://superhuman.com/terms"
 pages_to_monitor:
   - "https://support.grammarly.com/hc/en-us/articles/25555503115277"
   - "https://support.grammarly.com/hc/en-us/articles/21530921234829"
   - "https://www.grammarly.com/business/learn/grammarly-business-gen-ai"
   - "https://www.grammarly.com/responsible-ai"
   - "https://www.grammarly.com/enterprise"
-  - "https://support.grammarly.com/hc/en-us/articles/360036884632"
+  - "https://superhuman.com/legal/subprocessors"
+  - "https://support.grammarly.com/hc/en-us/articles/360046889411-Manage-your-team-s-feature-access"
+  - "https://support.grammarly.com/hc/en-us/articles/21045235805581-Bring-Your-Own-Key-FAQs"
 contradictions:
   - >-
     Grammarly's enterprise page says "business customers always have data training off by default," but its support
@@ -83,11 +100,11 @@ incidents: []
 upcoming_changes: []
 open_questions:
   - "Does generative AI start on or off for a new Grammarly Business organization?"
-  - "Find a Grammarly-hosted source for zero retention at Azure OpenAI (the only one found is a reseller-hosted PDF)."
-  - "Grammarly support articles now also appear on help.superhuman.com. Confirm the corporate naming (Grammarly vs Superhuman) before publishing and whether URLs will move."
-  - "Has Grammarly added providers beyond Azure OpenAI since the 'at this time' statement? Check the third-party provider list."
-  - "Is there an AI-specific terms page or addendum worth monitoring?"
+  - "Do OpenAI, Anthropic and Google carry the same no-retention terms for Grammarly as Azure OpenAI?"
 changelog:
+  - date: "2026-12-03"
+    change: "Merged Gemini's blind pass: Superhuman rename and Grammarly Pro plan change, more providers, Azure no-retention moved to a Grammarly-hosted source, Authorship 10-year retention, AI agents available by default when docs are on."
+    sources: []
   - date: "2026-11-30"
     change: "Initial draft from Grammarly support and business pages (Claude). Awaiting Gemini's independent pass."
     sources: []

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batch 2 sign-off</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm, exact worksheet for one person signing off research.
+   IDEA: an inspector's sign-off sheet: each item gets a stamp.
+   PICTURE: the live checklist itself, with a progress strip across the top band.
+   COLOUR and TYPE: oxford blue band, white panels, magenta only for "still to do"; Red Hat Display + Text.
+   LAYOUT: one centred column, four steps, sticky progress on wide screens. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6fb,#070f26);--panel:light-dark(#ffffff,#0e1a3a);--ink:light-dark(#0b1f4b,#e8ecf7);
+--soft:light-dark(#4a5a80,#a8b3d1);--line:light-dark(#d9dfec,#22305a);--band:#0b1f4b;--hot:#e0115f;
+--ok:light-dark(#0b7a4b,#4fd39a);--okbg:light-dark(#e6f6ee,#0f2e22);--warnbg:light-dark(#fde8ef,#3a0f20);--chip:light-dark(#eef1f8,#16244a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+a{color:inherit}
+.top{background:var(--band);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px) 22px}
+.top h1{font-size:clamp(30px,5vw,44px)}
+.top p{max-width:62ch;margin:10px 0 0;color:#cdd6ef}
+.prog{position:sticky;top:0;z-index:5;background:var(--band);color:#fff;padding:10px max(5vw,16px);display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-top:1px solid #1d3570}
+.bar{flex:1 1 220px;height:10px;background:#1d3570;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#fff;transition:width .3s}
+.prog b{font-family:"Red Hat Display";font-size:18px}
+.save{font-size:13px;color:#cdd6ef}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+section{margin-top:36px}
+.step{display:flex;gap:14px;align-items:baseline;margin-bottom:6px}
+.step span{font-family:"Red Hat Display";font-weight:700;color:var(--hot)}
+h2{font-size:26px}
+.lead{color:var(--soft);margin:4px 0 16px;max-width:66ch}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:12px 0}
+.card.done{border-color:var(--ok)}
+.card h3{font-size:18px;margin-bottom:6px}
+.meta{font-size:14px;color:var(--soft)}
+.ctx{margin:8px 0 12px;font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.links a,.btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--chip);text-decoration:none;font:600 14px "Red Hat Text";color:var(--ink);cursor:pointer}
+.links a:hover,.btn:hover{border-color:var(--ink)}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.opt input{margin-top:4px;width:18px;height:18px;flex:none}
+.opt:has(input:checked){border-color:var(--ink);background:var(--chip)}
+.rec{font-size:12px;font-weight:600;color:var(--ok);margin-left:6px}
+blockquote{margin:10px 0;padding:12px 14px;border-left:4px solid var(--band);background:var(--chip);border-radius:0 8px 8px 0;font-size:15px}
+:root[data-theme=dark] blockquote{border-left-color:#8ea2e0}
+.stamps{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.stamp{min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:transparent;font:600 14px "Red Hat Text";color:var(--ink);cursor:pointer}
+.stamp[aria-pressed=true].found{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.stamp[aria-pressed=true].miss,.stamp[aria-pressed=true].noload{background:var(--warnbg);border-color:var(--hot);color:var(--hot)}
+textarea{width:100%;margin-top:10px;min-height:44px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:16px "Red Hat Text";resize:vertical}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.sign{display:flex;gap:12px;align-items:flex-start}
+.sign input{width:22px;height:22px;margin-top:2px;flex:none}
+.todo{font-size:13px;color:var(--hot);font-weight:600}
+.okt{font-size:13px;color:var(--ok);font-weight:600}
+.finish{background:var(--band);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.finish p{color:#cdd6ef;margin:6px 0 12px}
+.finish .btn{background:#fff;color:#0b1f4b;border-color:#fff}
+pre{white-space:pre-wrap;background:#0a1838;color:#e8ecf7;padding:12px;border-radius:8px;font-size:13px;max-height:220px;overflow:auto}
+.tip{font-size:14px;color:var(--soft)}
+@media(max-width:600px){.prog{position:static}h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Batch 2 sign-off: 5 vendors</h1>
+  <p>Five quick decisions, 18 quotes to eyeball, then a sign-off per vendor. Your answers save as you go, and Claude can read them directly when you're done. About 25 minutes.</p>
+</header>
+<div class="prog" role="status"><b id="pct">0 of 0</b><div class="bar"><i id="barfill"></i></div><span class="save" id="save">Loading saved answers…</span></div>
+<main>
+  <section>
+    <div class="step"><span>Step 1</span><h2>Make four calls</h2></div>
+    <p class="lead">These are calls where Claude and Gemini disagreed or where the evidence is thin. Each one changes what the public page says. Claude's suggestion is marked, but it's your call.</p>
+    <div id="decisions"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 2</span><h2>Check 18 quotes only one model has seen</h2></div>
+    <p class="lead">Claude couldn't open these pages, so the wording rests on Gemini alone. Click <b>Jump to quote</b>: in Chrome the page opens with the quote highlighted. If nothing highlights, press Ctrl+F (Cmd+F on a Mac) and paste a few distinctive words. Then stamp it.</p>
+    <p class="tip">"Close enough" counts as <b>not found</b>. Quotes on the site must be word for word, so Claude will fix the wording or drop the quote.</p>
+    <div id="quotes"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 3</span><h2>Sign off each vendor</h2></div>
+    <p class="lead">Your sign-off is what publishes a vendor. You're vouching that you looked at the draft and the sourcing process held up, not that you personally re-checked every line. Skim the summary and the at-a-glance facts in each file first.</p>
+    <div id="vendors"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 4</span><h2>Hand it back</h2></div>
+    <div class="finish">
+      <h3>When you're done, tell Claude "verify answers are in."</h3>
+      <p>Claude reads your answers from this page, edits the vendor files, sets your sign-off dates and opens the change for you to merge. If saving isn't working, copy your answers and paste them into the chat instead.</p>
+      <button class="btn" id="copy" type="button">Copy my answers</button>
+      <span class="save" id="copied"></span>
+      <pre id="summary"></pre>
+    </div>
+  </section>
+</main>
+<script>
+{
+const GH = "https://github.com/judsoder/gadvalleydigital/blob/vaw/batch-2-merge/data/vendors/";
+const DECISIONS = [
+  {id:"sfdefault", vendor:"salesforce", title:"Salesforce: show AI as on by default?",
+   ctx:"Claude had “varies” because the only sources for Winter '27 auto-enable were trade press. Gemini found Salesforce's own release note (Agentforce platform turned on for all orgs with Agentforce access) and a help page saying Einstein is automatically on for new orgs.",
+   links:[["Winter '27 release note","https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm"],["Einstein setup help","https://help.salesforce.com/s/articleView?id=ai.generative_ai_enable.htm&type=5"]],
+   opts:[["on","Show “On by default” (with the editions it applies to)",true],["varies","Keep “Varies”"]]},
+  {id:"zdtrain", vendor:"zendesk", title:"Zendesk: how to label training?",
+   ctx:"Third-party LLMs don't train on Zendesk data. But Zendesk's own ML models may train on customer data 'to the extent instructed,' and its standard Main Services Agreement (6.4) gives that instruction. Neither model found an opt-out.",
+   links:[["Zendesk MSA","https://www.zendesk.com/company/agreements-and-terms/main-services-agreement/"],["Zendesk AI data use","https://support.zendesk.com/hc/en-us/articles/9196781863578"]],
+   opts:[["varies","“Varies”: no third-party training; Zendesk's own ML trains by default under the MSA (contradiction logged)",true],["yes","“Yes” (Zendesk trains its own models by default, no opt-out found)"]]},
+  {id:"hsweb", vendor:"hubspot", title:"HubSpot: include the US-only web-search sub-processors?",
+   ctx:"Gemini found that on October 16, 2026 HubSpot added Bright Data and Exa as AI web-search sub-processors that process in the US for every data region, including EU-hosted accounts, while HubSpot's AI FAQ points EU customers to EEA processing.",
+   links:[["HubSpot sub-processors","https://legal.hubspot.com/sub-processors-page"]],
+   opts:[["include","Include it, with the contradiction",true],["leave","Leave it out"]]},
+  {id:"atlbill", vendor:"atlassian", title:"Atlassian: list Rovo usage billing as an announced change?",
+   ctx:"Gemini found that usage-based billing for Rovo credits starts December 3, 2026, with pay-as-you-go overages on by default. It's about cost, not data, but buyers will care.",
+   links:[["Atlassian usage pricing","https://www.atlassian.com/licensing/usage-pricing"]],
+   opts:[["include","Include it",true],["leave","Leave it out (not a data issue)"]]},
+  {id:"gname", vendor:"grammarly", title:"Grammarly: how to name it?",
+   ctx:"Grammarly's company renamed itself Superhuman; the Grammarly product continues, and its legal pages moved to superhuman.com.",
+   links:[["Grammarly announcement","https://www.grammarly.com/blog/company/becoming-superhuman"]],
+   opts:[["grammarly","“Grammarly” (note the Superhuman rename in the summary)",true],["both","“Grammarly (Superhuman)”"]]}
+];
+const QUOTES = [
+  {id:"hs1",vendor:"hubspot",what:"AI model training on by default",url:"https://knowledge.hubspot.com/account-management/manage-your-ai-settings",q:"Toggle the AI Model Training switch on or off. By default, this setting will be toggled on."},
+  {id:"hs2",vendor:"hubspot",what:"Bright Data processes in the US",url:"https://legal.hubspot.com/sub-processors-page",q:"Bright Data Ltd. (Effective October 16, 2026). Web Search Results, HubSpot AI, United States, United States, United States, United States"},
+  {id:"at1",vendor:"atlassian",what:"Defaults follow highest plan",url:"https://www.atlassian.com/trust/ai/data-contribution/faqs",q:"Data contribution default settings follow the highest active plan in each Atlassian cloud organization."},
+  {id:"at2",vendor:"atlassian",what:"Rovo Chat patterns count as metadata",url:"https://www.atlassian.com/trust/ai/data-contribution/faqs",q:"Common patterns are phrases, keywords, and topics we extract from search queries and results, Rovo Chat (conversations, prompts, and responses), and custom configuration data"},
+  {id:"at3",vendor:"atlassian",what:"Rovo Chat kept 30 days",url:"https://support.atlassian.com/rovo/docs/open-and-manage-rovo-chat-conversations/",q:"Rovo Chat stores your prompts and the answers you receive for 30 days, allowing the opportunity to retrieve your conversation history."},
+  {id:"at4",vendor:"atlassian",what:"Trello AI auto-activated",url:"https://support.atlassian.com/trello/docs/activate-ai-for-your-trello-workspace-or-enterprise/",q:"AI is automatically activated in all Standard and Premium Workspaces unless you have opted out of this experience before 9 July 2024."},
+  {id:"zd1",vendor:"zendesk",what:"MSA instructs Zendesk to improve services",url:"https://www.zendesk.com/company/agreements-and-terms/main-services-agreement/",q:"6.4 Service Data. Zendesk will, and Subscriber hereby instructs Zendesk to, access Service Data to provide, secure and improve the Services."},
+  {id:"zd2",vendor:"zendesk",what:"Anthropic added as sub-processor",url:"https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy",q:"This Sub-processor Policy has been updated to add Anthropic, PBC as a new Sub-processor, reflect the applicability of existing Sub-processors to AI Agents"},
+  {id:"zd3",vendor:"zendesk",what:"No hosting by GenAI providers",url:"https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy",q:"GenAI Functionality, No hosting of Service Data."},
+  {id:"sf1",vendor:"salesforce",what:"Einstein auto-on for new orgs",url:"https://help.salesforce.com/s/articleView?id=ai.generative_ai_enable.htm&type=5",q:"This step isn't needed for new orgs because the Einstein setting is automatically turned on."},
+  {id:"sf2",vendor:"salesforce",what:"Agentforce turned on in Winter '27",url:"https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm",q:"In Winter ʼ27, we plan to turn on the Agentforce platform for all orgs with Agentforce access."},
+  {id:"sf3",vendor:"salesforce",what:"Which editions it applies to",url:"https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm",q:"This change applies to Lightning Experience in Enterprise, Performance, Unlimited, and Developer Editions with Foundations or Agentforce 1 Editions."},
+  {id:"sf4",vendor:"salesforce",what:"Global-model data access on by default",url:"https://help.salesforce.com/s/articleView?id=ai.generative_ai_consent_optout.htm&type=5",q:"Access to Customer Data is on by default unless you’re using Government Cloud"},
+  {id:"sf5",vendor:"salesforce",what:"Zero retention with OpenAI and Azure OpenAI",url:"https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5",q:"We have a zero data retention policy in place with external partner model providers, such as OpenAI or Azure OpenAI."},
+  {id:"sf6",vendor:"salesforce",what:"Data deleted after the response",url:"https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5",q:"The policy states that data sent to the LLM from Salesforce isn't retained and is deleted after a response is sent back to Salesforce."},
+  {id:"gr1",vendor:"grammarly",what:"AI agents on when docs are enabled",url:"https://support.grammarly.com/hc/en-us/articles/360046889411-Manage-your-team-s-feature-access",q:"When docs are enabled, all AI agents are available by default."},
+  {id:"gr2",vendor:"grammarly",what:"Azure OpenAI can't retain data",url:"https://support.grammarly.com/hc/en-us/articles/21045235805581-Bring-Your-Own-Key-FAQs",q:"Grammarly does not allow Microsoft Azure OpenAI, our large language model provider, to retain any data we send"},
+  {id:"gr3",vendor:"grammarly",what:"Authorship data kept up to 10 years",url:"https://support.grammarly.com/hc/en-us/articles/36003258786573-Introducing-Authorship",q:"The data remains on our servers for up to 10 years."}
+];
+const VENDORS = [
+  {id:"hubspot",name:"HubSpot",gist:"Generative AI, CRM data access and Breeze Assistant on by default; HubSpot trains its own models by default (Super Admin opt-out, not retroactive). US-only web-search sub-processors since Oct 2026."},
+  {id:"atlassian",name:"Atlassian",gist:"AI auto-on for paid plans (Trello too). Data contribution since Aug 17, 2026: metadata always on except Enterprise, including Rovo Chat patterns. Rovo Chat kept 30 days."},
+  {id:"zendesk",name:"Zendesk",gist:"Some AI features on by default, others not. Third-party LLMs don't train; Zendesk's own ML trains under the MSA by default. Anthropic added Dec 10, 2026."},
+  {id:"salesforce",name:"Salesforce",gist:"Einstein auto-on for new orgs; Agentforce platform on for Agentforce-access orgs in Winter '27. Global predictive-model training on by default until opted out. Zero retention at OpenAI/Azure."},
+  {id:"grammarly",name:"Grammarly",gist:"Company now Superhuman; Pro replaced Business. Training on by default for individuals and website-bought teams; enterprise-page contradiction. Azure OpenAI no-retention; Authorship data 10 years."}
+];
+const vname = id => VENDORS.find(v=>v.id===id).name;
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const enc = s => encodeURIComponent(s).replace(/-/g,"%2D");
+const frag = q => { const w=q.replace(/[.]$/,"").split(/\s+/); return w.length<=8 ? enc(w.join(" ")) : enc(w.slice(0,4).join(" "))+","+enc(w.slice(-3).join(" ")); };
+
+let state = {decisions:{},quotes:{},signoff:{},notes:{}};
+let ref = null, timer = null, ready = false;
+
+function render(){
+  document.getElementById("decisions").innerHTML = DECISIONS.map(d=>`
+    <div class="card${state.decisions[d.id]?" done":""}" id="d-${d.id}">
+      <div class="meta">${esc(vname(d.vendor))}</div><h3>${esc(d.title)}</h3>
+      <p class="ctx">${esc(d.ctx)}</p>
+      <div class="links">${d.links.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join("")}</div>
+      <div class="opts" role="radiogroup">${d.opts.map(([v,t,rec])=>`<label class="opt"><input type="radio" name="${d.id}" value="${v}" ${state.decisions[d.id]===v?"checked":""} data-dec="${d.id}"><span>${esc(t)}${rec?'<span class="rec">Claude suggests</span>':""}</span></label>`).join("")}</div>
+      <textarea placeholder="Note for Claude (optional)" data-note="${d.id}">${esc(state.notes[d.id]||"")}</textarea>
+    </div>`).join("");
+  document.getElementById("quotes").innerHTML = QUOTES.map((q,i)=>`
+    <div class="card${state.quotes[q.id]?" done":""}">
+      <div class="meta">${i+1} of ${QUOTES.length} · ${esc(vname(q.vendor))}</div><h3>${esc(q.what)}</h3>
+      <blockquote>${esc(q.q)}</blockquote>
+      <div class="links"><a href="${esc(q.url)}#:~:text=${frag(q.q)}" target="_blank" rel="noopener">Jump to quote ↗</a><button class="btn" type="button" data-cq="${q.id}">Copy quote</button></div>
+      <div class="stamps">${[["found","Found, word for word"],["miss","Not found / different wording"],["noload","Page won't load"]].map(([v,t])=>`<button class="stamp ${v}" type="button" aria-pressed="${state.quotes[q.id]===v}" data-q="${q.id}" data-v="${v}">${t}</button>`).join("")}</div>
+      ${state.quotes[q.id]&&state.quotes[q.id]!=="found"?`<textarea placeholder="What did the page say instead? (optional)" data-note="${q.id}">${esc(state.notes[q.id]||"")}</textarea>`:""}
+    </div>`).join("");
+  document.getElementById("vendors").innerHTML = VENDORS.map(v=>{
+    const open = openItems(v.id);
+    return `<div class="card${state.signoff[v.id]?" done":""}">
+      <h3>${esc(v.name)}</h3><p class="ctx">${esc(v.gist)}</p>
+      <div class="links"><a href="${GH}${v.id}.yaml" target="_blank" rel="noopener">Open the draft file ↗</a></div>
+      <label class="sign"><input type="checkbox" data-sign="${v.id}" ${state.signoff[v.id]?"checked":""}><span>I've skimmed it and I'm comfortable publishing ${esc(v.name)}.<br>${open?`<span class="todo">${open} item${open>1?"s":""} above still open for this vendor</span>`:`<span class="okt">Steps 1 and 2 done for this vendor</span>`}</span></label>
+    </div>`}).join("");
+  progress();
+}
+function openItems(vid){
+  return DECISIONS.filter(d=>d.vendor===vid&&!state.decisions[d.id]).length + QUOTES.filter(q=>q.vendor===vid&&!state.quotes[q.id]).length;
+}
+function progress(){
+  const total = DECISIONS.length+QUOTES.length+VENDORS.length;
+  const done = Object.keys(state.decisions).length+Object.keys(state.quotes).length+Object.values(state.signoff).filter(Boolean).length;
+  document.getElementById("pct").textContent = `${done} of ${total} done`;
+  document.getElementById("barfill").style.width = (100*done/total)+"%";
+  document.getElementById("summary").textContent = summary();
+}
+function summary(){
+  const L=["VERIFY ANSWERS (batch 2)"];
+  DECISIONS.forEach(d=>{const o=d.opts.find(x=>x[0]===state.decisions[d.id]); L.push(`- ${d.title} ${o?o[1]:"(not answered)"}${state.notes[d.id]?" | note: "+state.notes[d.id]:""}`)});
+  QUOTES.forEach((q,i)=>{const v={found:"found",miss:"NOT found",noload:"page won't load"}[state.quotes[q.id]]||"(not checked)"; L.push(`- Quote ${i+1} (${vname(q.vendor)}, ${q.what}): ${v}${state.notes[q.id]?" | "+state.notes[q.id]:""}`)});
+  VENDORS.forEach(v=>L.push(`- Sign off ${v.name}: ${state.signoff[v.id]?"YES":"no"}`));
+  return L.join("\n");
+}
+function setSave(t){document.getElementById("save").textContent=t}
+function persist(){
+  try{localStorage.setItem("vaw-verify-batch2",JSON.stringify(state))}catch(e){}
+  if(!ready) return;
+  clearTimeout(timer);
+  timer=setTimeout(async()=>{
+    if(!ref){setSave("Saved in this browser only. Use Copy my answers at the end.");return}
+    try{ state.updated=new Date().toString(); await ref.set(state); setSave("Saved. Claude can read these answers."); }
+    catch(e){ setSave("Couldn't save online. Use Copy my answers at the end."); }
+  },500);
+}
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.dataset.dec){state.decisions[t.dataset.dec]=t.value;render();persist()}
+  if(t.dataset.sign){state.signoff[t.dataset.sign]=t.checked;render();persist()}
+});
+document.addEventListener("input",e=>{
+  const t=e.target; if(t.dataset.note){state.notes[t.dataset.note]=t.value;progress();persist()}
+});
+document.addEventListener("click",async e=>{
+  const t=e.target.closest("button"); if(!t) return;
+  if(t.dataset.q){const cur=state.quotes[t.dataset.q]; if(cur===t.dataset.v) delete state.quotes[t.dataset.q]; else state.quotes[t.dataset.q]=t.dataset.v; render();persist()}
+  if(t.dataset.cq){const q=QUOTES.find(x=>x.id===t.dataset.cq); try{await navigator.clipboard.writeText(q.q);t.textContent="Copied"}catch(err){t.textContent="Select the quote and copy it"}}
+  if(t.id==="copy"){try{await navigator.clipboard.writeText(summary());document.getElementById("copied").textContent=" Copied. Paste it into the chat."}catch(err){document.getElementById("copied").textContent=" Copy blocked: select the text below instead."}}
+});
+try{const s=JSON.parse(localStorage.getItem("vaw-verify-batch2")||"null"); if(s) state=Object.assign(state,s)}catch(e){}
+render();
+(async()=>{
+  const fail=setTimeout(()=>{ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.")},10000);
+  try{
+    const c=window.claude; const db=c&&c.use?await c.use("db"):null;
+    if(!db){clearTimeout(fail);ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.");return}
+    ref=db.doc("verify/batch2");
+    const snap=await ref.get();
+    const data=snap&&(typeof snap.data==="function"?snap.data():(snap.data!==undefined?snap.data:snap));
+    if(data&&typeof data==="object"&&data.decisions){state=Object.assign({decisions:{},quotes:{},signoff:{},notes:{}},data);render()}
+    clearTimeout(fail);ready=true;setSave("Answers save automatically. Claude can read them.");
+  }catch(e){clearTimeout(fail);ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.")}
+})();
+}
+</script>
+</body>
+</html>
