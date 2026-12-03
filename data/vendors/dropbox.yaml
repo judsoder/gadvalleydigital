@@ -1,0 +1,111 @@
+vendor: "Dropbox"
+slug: "dropbox"
+category: "File storage"
+website: "https://www.dropbox.com"
+last_verified: "2026-12-03"
+verification:
+  claude: "2026-12-03"
+  gemini: "2026-12-03"
+  jud: "2026-12-03"
+summary: >-
+  Dropbox is building AI into dropbox.com (the "new Dropbox experience": search, summaries, Q&A, file actions) and sells
+  Dash for cross-app search. On team plans, admins turn the new experience on or off in the Admin console. Third-party
+  model providers (OpenAI, Google, AWS, Microsoft, Groq and others on Dropbox's sub-processor list) don't train on
+  customer data and delete it within 30 days. Dropbox's own commitment is narrower: it won't build generative models
+  on customer content without consent, but its privacy FAQ says it may train keyword- and topic-detection models on
+  your documents and metadata, with no plan carve-outs or self-serve opt-out stated.
+ai_features:
+  - name: "New Dropbox experience (AI search, summaries, Q&A, file actions)"
+    what_it_does: "Ask questions about files, find images by description, summarize and act on content inside Dropbox."
+    plans: "Included with Standard and Advanced team plans, no add-on; some team plans include 250 AI credits per person per month. Other plans unconfirmed."
+    default_state: "varies"
+    default_notes: "Dropbox's admin guide tells admins to turn the toggle on to give the team access; a separate early-access page describes teams already enrolled who can opt out. No single default stated."
+    controlled_by: "both"
+    how_to_turn_off: "Team admin: Admin console > Settings > Products and features > 'New Dropbox experience' toggle (or dropbox.com > Settings > Account settings > Preferences during early access). Members can switch back to classic."
+    evidence:
+      - url: "https://help.dropbox.com/teams-admins/admin-permissions/manage-new-dropbox-experience"
+        quote: "Turn on the toggle next to it to give your team access."
+        found_by: "gemini"
+        confirmed: true
+      - url: "https://help.dropbox.com/installs/dropbox-new-experience"
+        quote: "Under Preferences, toggle the New Dropbox experience to Off."
+        confirmed: true
+  - name: "Dropbox Dash (universal search, Stacks, AI answers)"
+    what_it_does: "Searches across connected apps and Dropbox, groups content into Stacks, generates AI answers."
+    plans: "Dash for Teams / Business on eligible team plans (US, UK, Australia, English). Not available to individual Plus, Professional or Essentials users."
+    default_state: "off"
+    default_notes: "Requires a team to try or buy Dash."
+    controlled_by: "admin"
+    how_to_turn_off: "Disconnect apps in Dash, or cancel the trial and disband Dash in the Dash admin console."
+    evidence: []
+training_on_customer_data:
+  status: "varies"
+  summary: >-
+    Third-party AI partners never train on Dropbox customer data. Dropbox says it won't build generative AI models on
+    customer content without consent, but its privacy FAQ says it may build models that identify keywords and topics,
+    trained on users' documents and metadata (for search, sorting and summaries). The FAQ doesn't name plan exclusions
+    or a self-serve opt-out.
+  evidence:
+    - url: "https://www.dropbox.com/privacy_faq"
+      quote: "These models may be trained on your documents and metadata"
+      found_by: "claude"
+      confirmed: true
+    - url: "https://www.dropbox.com/privacy_faq"
+      quote: "We may build models that identify keywords and topics from a given document."
+      found_by: "gemini"
+      confirmed: true
+    - url: "https://www.dropbox.com/ai-principles"
+      quote: "We will not build generative AI models using customer content without consent."
+      found_by: "gemini"
+      confirmed: true
+model_providers:
+  disclosed: "yes"
+  providers: ["OpenAI", "Google", "Amazon Web Services", "Microsoft", "Groq", "Parallel Web Systems"]
+  evidence:
+    - url: "https://www.dropbox.com/legal/sub-processor-list"
+      quote: "Large Language Model Processing (e.g. video captioning, summarization, enhanced search)"
+      found_by: "gemini"
+      confirmed: true
+ai_data_retention:
+  summary: >-
+    Dropbox says data sent to third-party AI partners is deleted from their servers within 30 days (no zero-retention
+    claim). When an app is disconnected from Dash, Dropbox starts deleting its index immediately and finishes within
+    30 days. Dropbox-side prompt history retention not found.
+  evidence:
+    - url: "https://help.dropbox.com/dash/manage-stacks-teams"
+      quote: "Your data is never used to train their internal models, and is deleted from third-party servers within 30 days."
+      found_by: "gemini"
+      confirmed: true
+subprocessor_list_url: "https://www.dropbox.com/legal/sub-processor-list"
+ai_terms_url: "https://assets.dropbox.com/documents/en-us/legal/service-specific-terms.pdf"
+pages_to_monitor:
+  - "https://help.dropbox.com/teams-admins/admin-permissions/manage-new-dropbox-experience"
+  - "https://help.dropbox.com/installs/dropbox-new-experience"
+  - "https://www.dropbox.com/privacy_faq"
+  - "https://www.dropbox.com/ai-principles"
+  - "https://www.dropbox.com/legal/sub-processor-list"
+  - "https://help.dropbox.com/dash/manage-stacks-teams"
+contradictions:
+  - >-
+    Dropbox's AI principles promise no generative models built on customer content without consent, but its privacy
+    FAQ says keyword- and topic-detection models may be trained on users' documents and metadata, with no opt-out
+    described. Generative vs. non-generative may explain it, but customers are unlikely to read it that way.
+    https://www.dropbox.com/ai-principles vs https://www.dropbox.com/privacy_faq
+incidents:
+  - date: "2023-12-13"
+    title: "Third-party AI toggle found switched on by default"
+    summary: "Users discovered Dropbox's third-party AI setting was on by default; Dropbox's CEO apologized and said no data is sent unless a user engages a labeled AI feature."
+    url: "https://dropboxforum.com/discussions/101001013/attn-third-party-ai-is-toggled-to-on-automatically/736867"
+upcoming_changes: []
+open_questions:
+  - "Does the privacy-FAQ training clause apply to business and team plans, or only individual accounts? Is there any opt-out?"
+  - "Does the old 'Third-party AI' toggle still exist, and what's its default?"
+  - "Is the new Dropbox experience on or off for a new team by default?"
+  - "How long does Dropbox keep AI prompt and chat history on its own side?"
+changelog:
+  - date: "2026-12-03"
+    change: "Jud verified; training shown as varies (no generative training; Dropbox's own topic models may train on documents)."
+    sources: []
+  - date: "2026-12-03"
+    change: "Rebuilt after Gemini's blind pass: privacy FAQ moved to dropbox.com/privacy_faq, AI principles, sub-processor list with named LLM providers, 30-day partner deletion, admin toggle path, Dash plan limits."
+    sources: []

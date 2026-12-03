@@ -1,0 +1,88 @@
+vendor: "Canva"
+slug: "canva"
+category: "Design"
+website: "https://www.canva.com"
+last_verified: "2026-12-03"
+verification:
+  claude: "2026-12-03"
+  gemini: "2026-12-03"
+  jud: "2026-12-03"
+summary: >-
+  Canva's AI (Magic Studio: Magic Write, Magic Design, Dream Lab, Canva Code, Canva AI chat) is on by default on every
+  plan. Teams, Business and Enterprise admins can switch AI permissions off for members; since November 2026, Free and
+  Pro users can also turn generative AI off for their own account. Canva says content from Teams, Business, Enterprise
+  and Education accounts is never used to improve its AI, and that can't be turned on. Free and Pro accounts are
+  governed by two personal privacy settings. On a Free account we tested in December 2026, using your content to
+  improve AI started off (opt-in), while using general usage data started on (opt-out). Canva names OpenAI, Anthropic, Google and others among its AI technology partners.
+ai_features:
+  - name: "Magic Studio and Canva AI"
+    what_it_does: "Generates text, designs, images, code and edits; AI chat assistant."
+    plans: "All plans; limits vary."
+    default_state: "on"
+    default_notes: "Enabled for all team members by default on Teams and Business; on by default for Free and Pro accounts. Education: admins and teachers by default, students only a few features."
+    controlled_by: "both"
+    how_to_turn_off: "Teams/Business/Enterprise: admin manages Magic and AI permissions for the team (group permissions). Free/Pro: More > Settings > Controls and permissions > Permissions > turn off 'Enable generative AI features' (rolling out from November 2026). Background Remover and Magic Grab stay on."
+    evidence:
+      - url: "https://www.canva.com/help/magic-features-admin-controls/"
+        quote: "Canva Teams or Canva Business: Magic features are enabled for all team members by default."
+        confirmed: true
+      - url: "https://www.canva.com/help/manage-ai-features/"
+        quote: "AI features are on by default, so nothing changes unless you turn this off."
+        confirmed: true
+training_on_customer_data:
+  status: "varies"
+  summary: >-
+    Canva says Teams, Business, Enterprise and Education content is never used to improve AI-powered features and can't
+    be opted in. Free and Pro accounts are covered by personal Privacy Settings that control whether content and usage
+    improve Canva's AI. On a Free account we tested (December 2026), the content setting started off (opt-in) and
+    the general-usage setting started on (opt-out). Turning AI permissions on for a team doesn't allow
+    training. Canva also pays creators who consent to train its proprietary models.
+  evidence:
+    - url: "https://canva.com/newsroom/news/safe-ai-canva-shield"
+      quote: "Content from Canva Teams, Business, Enterprise, and Education users is not used to improve AI-powered features, and this cannot be turned on."
+      confirmed: true
+    - url: "https://www.canva.com/en_in/trust/privacy/"
+      quote: "Canva won’t use your user content to improve AI-powered features unless this is consistent with your Privacy Settings"
+      confirmed: true
+    - url: "https://www.canva.com/policies/terms-of-use/"
+      quote: "Your Privacy Settings allow you to control whether your general usage data and/or User Content can improve AI-powered features."
+      found_by: "gemini"
+      confirmed: true
+model_providers:
+  disclosed: "partial"
+  providers: ["OpenAI", "Anthropic", "Google", "ElevenLabs", "Amazon Web Services", "Leonardo.AI (Canva-owned)", "Black Forest Labs"]
+  evidence:
+    - url: "https://www.canva.com/policies/ai-product-terms/"
+      quote: "Canva uses technology provided by third party service providers (“Technology Partners”) to provide some of our AI Products."
+      found_by: "gemini"
+      confirmed: true
+ai_data_retention:
+  summary: "Not found on the pages reviewed."
+  evidence: []
+subprocessor_list_url: "https://www.canva.com/policies/subprocessors/"
+ai_terms_url: "https://www.canva.com/policies/ai-product-terms/"
+pages_to_monitor:
+  - "https://www.canva.com/help/magic-features-admin-controls/"
+  - "https://www.canva.com/help/manage-ai-features/"
+  - "https://www.canva.com/help/manage-privacy-settings/"
+  - "https://www.canva.com/trust/privacy/"
+  - "https://canva.com/newsroom/news/safe-ai-canva-shield"
+  - "https://www.canva.com/policies/ai-product-terms/"
+  - "https://www.canva.com/policies/subprocessors/"
+contradictions: []
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Canva says Business, Teams and Enterprise admins will 'soon' be able to opt in to AI improvement with team content (canva.com/trust/privacy). Track for a date."
+  - "Confirm the provider list against canva.com/policies/subprocessors (Gemini's list; canva.com blocked direct fetches)."
+  - "Retention of prompts and generated content."
+changelog:
+  - date: "2026-12-03"
+    change: "Jud verified. Free-account test: content-for-AI setting starts off (opt-in), general-usage setting starts on (opt-out)."
+    sources: []
+  - date: "2026-12-03"
+    change: "Merged Gemini's blind pass: providers, subprocessor and AI terms URLs, Free/Pro turn-off path, admin opt-in 'coming soon'. Free/Pro training default still unconfirmed by both models."
+    sources: []
+  - date: "2026-12-03"
+    change: "Initial draft from Canva help, newsroom and trust pages (Claude). Awaiting Gemini's independent pass."
+    sources: []

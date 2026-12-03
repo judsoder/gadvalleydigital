@@ -113,3 +113,18 @@ Use the batch 3 sign-off page. What changed after comparing with Gemini:
   (delete after processing vs. temporarily retained at OpenAI).
 
 Decisions and 10 Gemini-only quotes to check are on the sign-off page.
+
+## 7. Batch 4 (Dropbox, Box, Docusign, Adobe Acrobat, Canva): signed off by Jud, Dec 3, 2026
+
+> **Done.** Dropbox training "varies"; Docusign "opt-out" (eSignature exception); Box date Sept 8, 2026; Canva
+> Free account tested by Jud: content-for-AI starts off, general usage starts on. All 17 quotes found.
+
+Use the batch 4 sign-off page (4 decisions, 17 quotes). What changed after comparing with Gemini:
+- **Dropbox** rebuilt: the "may be trained on your documents and metadata" clause now lives on dropbox.com/privacy_faq
+  and covers Dropbox's own keyword/topic models; Dropbox's AI principles promise no *generative* training without
+  consent (contradiction logged). Named LLM sub-processors (OpenAI, Google, AWS, Microsoft, Groq, Parallel Web).
+- **Docusign** rebuilt: Iris assistant and signing AI are on by default; July 8, 2026 AI terms; Google Vertex AI added
+  as an AI sub-processor (contradiction with the FAQ naming only Azure). Training changed to opt-out.
+- **Box**: agree on defaults; new contradiction (no-storage FAQ vs. AI Home session history); Sept 8 vs. 11 date.
+- **Adobe**: Reader also on by default; IT lock key; 12-hour cache contradicts "not retained after the session."
+- **Canva**: named AI partners and terms URLs; Free/Pro training default still unconfirmed by both models.

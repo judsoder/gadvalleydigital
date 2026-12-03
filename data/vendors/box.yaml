@@ -1,0 +1,114 @@
+vendor: "Box"
+slug: "box"
+category: "File storage"
+website: "https://www.box.com"
+last_verified: "2026-12-03"
+verification:
+  claude: "2026-12-03"
+  gemini: "2026-12-03"
+  jud: "2026-12-03"
+summary: >-
+  Box AI (Q&A and summaries on documents and Notes, AI Studio agents, Extract, the AI API) is enabled for all managed
+  users by default in Box's current admin settings, except Box AI Home, which stays off until an admin turns it on.
+  On September 8, 2026, Box also moved its ChatGPT and Claude integrations to "Added by Default," with "Ask ChatGPT"
+  and "Ask Claude" actions in file previews switched on. Box says neither it nor its model providers train on customer
+  content, and providers don't log or store what's sent.
+ai_features:
+  - name: "Box AI for Documents and Notes, Official Integrations and the AI API"
+    what_it_does: "Ask questions about and summarize files and Notes; extend Box AI through official integrations and the API."
+    plans: "Business and above (features vary by plan)."
+    default_state: "on"
+    default_notes: "Box's current 'Configuring Box AI' page lists 'Enable for all managed users' as the default for each of these. An older Box page listed 'Disable for all managed users' as the default."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin Console > Box AI > Settings: 'Disable for all managed users' (or enable for selected users and groups) for each Box AI service."
+    evidence:
+      - url: "https://support.box.com/hc/en-us/articles/22166647877011"
+        quote: "Enable for all managed users (Default)"
+        confirmed: true
+  - name: "Box AI Home and the Box Agent"
+    what_it_does: "A central AI workspace and agent across files, Notes and Hubs, with admin-chosen models."
+    plans: "Varies by plan."
+    default_state: "off"
+    default_notes: "Off by default for anyone who hasn't previously enabled it, so admins can pick approved models first."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin Console > Box AI > Settings > Box AI for AI Home."
+    evidence:
+      - url: "https://support.box.com/hc/en-us/articles/54760227120787-Admin-model-controls-for-the-Box-Agent"
+        quote: "Box AI Home remains off by default for everyone who has not previously enabled it"
+        confirmed: true
+  - name: "ChatGPT and Claude integrations (Ask ChatGPT / Ask Claude in previews)"
+    what_it_does: "Lets users send a file from Box preview to ChatGPT or Claude."
+    plans: "All enterprise accounts with integrations enabled."
+    default_state: "on"
+    default_notes: "Moved to 'Added by Default' on September 8, 2026, with preview actions enabled by default."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin Console > Integrations: disable the ChatGPT or Claude integration, or Configure > toggle off individual file-type actions."
+    evidence:
+      - url: "https://support.box.com/hc/en-us/articles/54344125154067-ChatGPT-and-Claude-moving-to-Added-by-Default-on-September-8"
+        quote: "Starting September 8, 2026, the ChatGPT and Claude integrations will move from “Available” to “Added by Default” in the Admin Console."
+        confirmed: true
+training_on_customer_data:
+  status: "no"
+  summary: >-
+    Box says it doesn't train AI models on customer data and its model providers don't train on anything Box sends.
+    Box's AI principles allow training only with a customer's explicit authorization (e.g., a custom model).
+  evidence:
+    - url: "https://support.box.com/hc/en-us/articles/45720614801171"
+      quote: "Box’s model providers do not train on any data that they receive from Box. Box also does not train AI models based on customer data."
+      confirmed: true
+model_providers:
+  disclosed: "partial"
+  providers: ["Microsoft Azure (OpenAI models)", "Google Cloud (Gemini)", "Others selectable by admins"]
+  evidence:
+    - url: "https://support.box.com/hc/en-us/articles/45720053287315-How-to-leverage-Box-AI-for-intelligent-content-management"
+      quote: "one of Box supported AI providers (GCP, Azure, based on which AI model is being used)."
+      confirmed: true
+ai_data_retention:
+  summary: >-
+    Box says providers keep data in memory only long enough to answer. Box logs that a query happened but doesn't store
+    the query or response. Embeddings for search are stored in Box's own index. Box AI Home, however, keeps a session
+    history and prompt library, which Box's no-storage FAQ doesn't address.
+  evidence:
+    - url: "https://support.box.com/hc/en-us/articles/45720614801171"
+      quote: "Box model providers do not log or store any information that a customer submits."
+      confirmed: true
+    - url: "https://docs.box.com/docs/accessing-box-ai"
+      quote: "AI Home offers a comprehensive session history, a central prompt library, and the ability to aggregate context from files, folders, and Hubs"
+      found_by: "gemini"
+      confirmed: true
+subprocessor_list_url: "https://www.box.com/legal/subprocessors"
+ai_terms_url: "https://www.box.com/legal/boxaiprinciples"
+pages_to_monitor:
+  - "https://support.box.com/hc/en-us/articles/22166647877011"
+  - "https://support.box.com/hc/en-us/articles/45720614801171"
+  - "https://support.box.com/hc/en-us/articles/54760227120787-Admin-model-controls-for-the-Box-Agent"
+  - "https://support.box.com/hc/en-us/articles/54344125154067-ChatGPT-and-Claude-moving-to-Added-by-Default-on-September-8"
+  - "https://www.box.com/legal/boxaiprinciples"
+  - "https://docs.box.com/docs/configuring-box-ai"
+  - "https://docs.box.com/docs/accessing-box-ai"
+  - "https://www.box.com/legal/subprocessors"
+contradictions:
+  - >-
+    Box's current "Configuring Box AI" page lists "Enable for all managed users (Default)," while an older Box AI
+    settings article still lists "Disable for all managed users (default)." The older page may predate a change.
+    https://support.box.com/hc/en-us/articles/22166647877011 vs https://support.box.com/hc/en-us/articles/22128919716371
+  - >-
+    Box's AI FAQ says model providers don't log or store anything customers submit and Box doesn't store queries, while
+    Box AI Home offers a "comprehensive session history" and prompt library. The FAQ may cover only providers.
+    https://support.box.com/hc/en-us/articles/45720614801171 vs https://docs.box.com/docs/accessing-box-ai
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "When did Box AI's default flip from disabled to enabled (Gemini saw a reference to Nov 4, 2025), and did it apply to existing enterprises?"
+  - "When users send files via Ask ChatGPT / Ask Claude, whose terms govern the data (Box's or OpenAI's/Anthropic's)? Box's no-training promise may not cover it."
+  - "Full list of Box AI model providers (Anthropic? IBM? others) and the subprocessor list URL."
+changelog:
+  - date: "2026-12-03"
+    change: "Jud verified; ChatGPT/Claude 'Added by Default' date confirmed as September 8, 2026."
+    sources: []
+  - date: "2026-12-03"
+    change: "Merged Gemini's blind pass: AI Home session-history contradiction, second no-training quote, subprocessor URL. Both models agree Box AI is enabled by default except AI Home."
+    sources: []
+  - date: "2026-12-03"
+    change: "Initial draft from Box support and legal pages (Claude). Awaiting Gemini's independent pass."
+    sources: []
