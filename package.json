@@ -6,9 +6,15 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "monitor": "node pipeline/run.mjs",
+    "monitor:test": "node pipeline/test/selftest.mjs"
   },
   "dependencies": {
-    "astro": "^7.4.13"
+    "@mozilla/readability": "^0.6.0",
+    "astro": "^7.4.13",
+    "diff": "^9.0.0",
+    "linkedom": "^0.18.15",
+    "yaml": "^2.9.1"
   }
 }
