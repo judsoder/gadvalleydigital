@@ -55,7 +55,7 @@ async function renderWithBrowser(url) {
   }
   const browser = await chromium.launch();
   try {
-    const page = await browser.newPage({ userAgent: USER_AGENT });
+    const page = await browser.newPage({ userAgent: USER_AGENT, locale: 'en-US', extraHTTPHeaders: { 'accept-language': 'en-US,en;q=0.9' } });
     await page.goto(url, { waitUntil: 'networkidle', timeout: 60_000 });
     return await page.content();
   } finally {
@@ -70,7 +70,7 @@ export async function fetchPage(url) {
   let text = '';
   try {
     const res = await fetch(url, {
-      headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml,text/plain,text/markdown' },
+      headers: { 'user-agent': USER_AGENT, 'accept-language': 'en-US,en;q=0.9', accept: 'text/html,application/xhtml+xml,text/plain,text/markdown' },
       redirect: 'follow',
       signal: AbortSignal.timeout(TIMEOUT_MS),
     });
