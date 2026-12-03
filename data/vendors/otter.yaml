@@ -5,62 +5,110 @@ website: "https://otter.ai"
 last_verified: null
 verification:
   claude: "2026-12-03"
-  gemini: null
+  gemini: "2026-12-03"
   jud: null
 summary: >-
-  Otter.ai records, transcribes and summarizes meetings, mostly through its OtterPilot / Otter Meeting Agent bot, which
-  joins calendar meetings on a user's behalf. Each user controls auto-join in their own settings, and other attendees
-  can't stop the bot except by removing it. Otter's privacy policy says it trains its own AI on de-identified audio
-  and on transcripts, which may contain personal information; enterprise workspaces are reportedly opted out by
-  default. Otter faces a consolidated federal class action (In re Otter.AI Privacy Litigation, N.D. Cal.) alleging it
-  records and trains on meetings without participants' consent. Otter denies wrongdoing; the case is pending.
+  Otter.ai records, transcribes and summarizes meetings, mostly through Otter Notetaker (formerly OtterPilot), a bot
+  that joins calendar meetings on a user's behalf; auto-join is set by each user, and only Enterprise admins can switch
+  Notetaker off for their members. Otter's privacy policy says it trains its own AI on de-identified audio and
+  transcripts, which may contain personal information; Enterprise workspaces are opted out by default, and no opt-out
+  for other plans is documented. Its AI model providers (Anthropic, OpenAI) don't train on or store customer data. In
+  August 2026 a federal judge let the core wiretap, California privacy and Illinois biometric claims in a consolidated
+  class action proceed; the case is ongoing and Otter denies wrongdoing.
 ai_features:
-  - name: "OtterPilot / Otter Meeting Agent (auto-join, recording, live transcript, summaries)"
-    what_it_does: "Joins Zoom, Teams and Google Meet calls from a connected calendar, records, transcribes, takes screenshots and emails summaries."
-    plans: "All plans, with limits by plan."
+  - name: "Otter Notetaker (auto-join, recording, live transcript, summaries)"
+    what_it_does: "Joins Zoom, Teams and Google Meet calls from a connected calendar, records, transcribes and emails summaries."
+    plans: "All plans; workspace-level Notetaker controls are Enterprise-only."
     default_state: "unknown"
-    default_notes: "Auto-join is a per-user setting tied to the connected calendar. Many organizations report the bot joining meetings automatically after a user connects a calendar; Otter's own page on the default wasn't confirmed."
-    controlled_by: "user"
-    how_to_turn_off: "Otter user: Account Settings > Meetings > OtterPilot: toggle off 'Auto-join all meetings'. Meeting hosts outside Otter can remove the bot or block the app in Zoom/Teams admin settings."
-    evidence: []
+    default_notes: "Auto-join applies once a user connects a calendar. Neither model could confirm the default auto-join option on an Otter page."
+    controlled_by: "both"
+    how_to_turn_off: "User: Meetings tab > AI Notetaker settings > 'Meetings I manually select'. Enterprise admin: Workspace > Manage Workspace > Members > turn Notetaker off. Hosts outside Otter can remove the bot or block the app in Zoom/Teams admin settings."
+    evidence:
+      - url: "https://help.otter.ai/hc/en-us/articles/360046039574-Stop-Otter-Notetaker-from-automatically-joining-your-meetings"
+        quote: "On the Meetings tab, click on AI Notetaker settings and select Meetings I manually select."
+        found_by: "gemini"
+        confirmed: false
+      - url: "https://help.otter.ai/hc/en-us/articles/41786738869911-Manage-Otter-Notetaker-for-your-workspace"
+        quote: "Enterprise admins can control whether individual workspace members can use Notetaker, helping organizations manage meeting-recording policies, security, and compliance across the workspace."
+        found_by: "gemini"
+        confirmed: false
+  - name: "Otter AI Chat"
+    what_it_does: "Answers questions about meeting transcripts across a workspace."
+    plans: "All plans."
+    default_state: "on"
+    default_notes: "Available unless a workspace submits Otter's opt-out form. No data goes to AI providers until someone asks a question."
+    controlled_by: "admin"
+    how_to_turn_off: "Submit Otter's 'Opt out of Otter AI Chat' form (help center)."
+    evidence:
+      - url: "https://help.otter.ai/hc/en-us/articles/24361546990487-Opt-out-of-Otter-AI-Chat"
+        quote: "Opting out of AI Chat will remove the AI Chat feature from your workspace."
+        found_by: "gemini"
+        confirmed: false
 training_on_customer_data:
   status: "varies"
   summary: >-
-    Otter's privacy policy says it improves its services by training its proprietary AI on de-identified audio
-    recordings and on transcripts, which may contain personal information. Third parties reportedly report that Otter
-    Enterprise workspaces are opted out by default and that other customers can arrange an opt-out; we haven't
-    confirmed that on Otter's own pages yet.
+    Otter's privacy policy says it trains its own AI on de-identified audio recordings and on transcripts, which may
+    contain personal information. Enterprise workspaces are opted out by default; no opt-out is documented for Basic,
+    Pro or Business. Otter's AI model providers (Anthropic, OpenAI) are barred from training on customer data.
   evidence:
     - url: "https://otter.ai/privacy-policy"
       quote: "Improve and monitor the Services, including training our proprietary AI technology on de-identified audio recordings and on transcriptions (which may contain Personal Information)"
+      found_by: "claude"
+      confirmed: true
+    - url: "https://help.otter.ai/hc/en-us/articles/360037372294-Enterprise-Admin-Controls-Overview"
+      quote: "Enterprise workspaces are opted out of AI model training by default."
+      found_by: "gemini"
+      confirmed: false
+    - url: "https://otter.ai/subprocessors"
+      quote: "No Customer Data will be used to train or improve Anthropic’s artificial intelligence models."
+      found_by: "gemini"
       confirmed: true
 model_providers:
-  disclosed: "no"
-  providers: []
-  evidence: []
+  disclosed: "yes"
+  providers: ["Anthropic", "OpenAI", "Otter (in-house speech and AI models)", "Amazon Web Services (infrastructure)"]
+  evidence:
+    - url: "https://otter.ai/subprocessors"
+      quote: "Anthropic does not store Customer Data sent through the API on their platform."
+      found_by: "gemini"
+      confirmed: true
+    - url: "https://otter.ai/subprocessors"
+      quote: "OpenAI does not store Customer Data sent through the API on their platform"
+      found_by: "gemini"
+      confirmed: false
 ai_data_retention:
-  summary: "Not found on Otter's pages yet. Third-party reviews say custom auto-deletion is Enterprise-only."
-  evidence: []
-subprocessor_list_url: ""
+  summary: "AI providers don't store customer data sent through their APIs. Otter stores data in AWS US West. Default retention periods for recordings, transcripts and AI Chat weren't found."
+  evidence:
+    - url: "https://help.otter.ai/hc/en-us/articles/4405391480087-Data-security-and-privacy-policies"
+      quote: "Otter uses AWS services for its data storage in the AWS region West, United States."
+      found_by: "gemini"
+      confirmed: false
+subprocessor_list_url: "https://otter.ai/subprocessors"
 ai_terms_url: "https://otter.ai/privacy-policy"
 pages_to_monitor:
   - "https://otter.ai/privacy-policy"
-  - "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-OtterPilot-from-automatically-joining-your-meetings"
+  - "https://otter.ai/subprocessors"
   - "https://otter.ai/terms-of-service"
-contradictions: []
+  - "https://help.otter.ai/hc/en-us/articles/360046039574-Stop-Otter-Notetaker-from-automatically-joining-your-meetings"
+  - "https://help.otter.ai/hc/en-us/articles/360037372294-Enterprise-Admin-Controls-Overview"
+  - "https://help.otter.ai/hc/en-us/articles/24361546990487-Opt-out-of-Otter-AI-Chat"
+contradictions:
+  - >-
+    Otter's privacy policy permits training its own AI on de-identified recordings and transcripts, while its Enterprise
+    admin guide says Enterprise workspaces are opted out by default, and its AI Chat FAQ stresses that third-party
+    providers don't train. Non-Enterprise customers get no documented opt-out.
+    https://otter.ai/privacy-policy vs
+    https://help.otter.ai/hc/en-us/articles/360037372294-Enterprise-Admin-Controls-Overview
 incidents:
-  - date: "2025-08-15"
-    title: "Class action over recording and training without consent"
-    summary: "Brewer v. Otter.ai, filed in the Northern District of California, was later consolidated with three similar suits as In re Otter.AI Privacy Litigation (5:25-cv-06911-EKL). Plaintiffs allege Otter's notetaker records participants and trains on their conversations without consent. Otter's motion to dismiss was set for argument in August 2026; outcome not confirmed."
-    url: "https://storage.courtlistener.com/recap/gov.uscourts.cand.454675/gov.uscourts.cand.454675.35.0.pdf"
+  - date: "2026-08-13"
+    title: "Judge lets core privacy claims proceed in In re Otter.AI Privacy Litigation"
+    summary: "In the consolidated class action (N.D. Cal. 5:25-cv-06911-EKL, first filed August 15, 2025), Judge Eumi K. Lee granted Otter's motion to dismiss in part. Federal wiretap, California Invasion of Privacy Act and Illinois biometric claims proceed; computer-access and some other claims were dismissed. The ruling doesn't decide whether Otter broke the law. Otter's terms put recording-consent responsibility on the user."
+    url: "https://storage.courtlistener.com/recap/gov.uscourts.cand.454675/gov.uscourts.cand.454675.68.0.pdf"
 upcoming_changes: []
 open_questions:
-  - "Does connecting a calendar turn on 'Auto-join all meetings' by default? Find Otter's own statement."
-  - "Confirm on an Otter page that Enterprise workspaces are opted out of model training by default, and how other plans opt out."
-  - "Which AI model providers does Otter use for summaries and chat? Find the subprocessor list."
-  - "Status of In re Otter.AI Privacy Litigation after the August 2026 hearing."
-  - "Can a company admin stop all its users' OtterPilots from joining meetings (enterprise admin controls)?"
+  - "What is the default auto-join setting when a user connects a calendar, by plan? Find it on an Otter page."
+  - "Do Basic, Pro or Business customers have any opt-out from Otter's own AI training?"
+  - "Retention periods for recordings, transcripts and AI Chat; any Otter statement or consent-flow change after the August 2026 ruling."
 changelog:
   - date: "2026-12-03"
-    change: "Initial draft from Otter's privacy policy, court filings and press coverage (Claude). Thin on Otter's own pages; awaiting Gemini's independent pass."
+    change: "Claude and Gemini drafts merged. Added Enterprise admin controls, AI Chat, AI providers and the August 13, 2026 ruling (court order)."
     sources: []

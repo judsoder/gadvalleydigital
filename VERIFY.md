@@ -127,18 +127,21 @@ Use the batch 4 sign-off page (4 decisions, 17 quotes). What changed after compa
 - **Adobe**: Reader also on by default; IT lock key; 12-hour cache contradicts "not retained after the session."
 - **Canva**: named AI partners and terms URLs; Free/Pro training default still unconfirmed by both models.
 
-## 8. Batch 5 (Otter.ai, Gong, Loom, Intercom, GitHub Copilot): Claude draft, awaiting Gemini
+## 8. Batch 5 (Otter.ai, Gong, Loom, Intercom, GitHub Copilot): awaiting Jud's sign-off
 
-Claude's first pass is on branch `vaw/batch-5`. A sign-off page follows once Gemini's blind pass is merged in.
-Headlines so far:
-- **Otter.ai**: privacy policy says Otter trains its own AI on de-identified audio and transcripts; pending federal
-  class action (In re Otter.AI Privacy Litigation, N.D. Cal.). Auto-join default and Enterprise opt-out still need
-  Otter's own pages.
-- **Gong**: "never used to train generative models" (trust page) vs. "fine-tuned on real sales conversations" (blog);
-  contradiction logged. Thin: no providers or opt-out found yet.
-- **Loom**: Loom AI on by default on Business + AI and Enterprise; auto titles on all plans; settings moving to
-  Atlassian Administration (English page says Oct 2026, Japanese says Aug 2026). Training and providers unknown.
-- **Intercom**: trains its own Fin models on anonymized customer data unless you opt out (BAA, EU and AU workspaces
-  excluded); third-party providers zero-retention. Fin's trust page answers only for third parties (contradiction).
-- **GitHub Copilot**: no training on Business/Enterprise data; retention-requiring and open-weight models off by
-  default since Aug 2026. Individual-plan training change (April 2026) is from trade press, still to confirm.
+Use the batch 5 sign-off page (5 decisions, 24 quotes). What changed after comparing with Gemini:
+- **Otter.ai**: Gemini found the Enterprise admin guide (Enterprise opted out of training by default; admins can turn
+  Notetaker off) and the AI providers (Anthropic, OpenAI; no training, no storage). Claude confirmed from the court
+  order that on Aug 13, 2026 the judge let the wiretap, California privacy and Illinois biometric claims proceed.
+- **Gong**: Gemini found the deal-likelihood model is pre-trained across many customers, which strengthens the
+  training contradiction (Claude confirmed the wording). Added AI sub-processors, 3-year retention, and an EU vs
+  global AI endpoints contradiction.
+- **Loom**: training changed from "unclear" to "no": Atlassian's data-contribution program excludes Loom for now
+  (Claude confirmed). Gemini's "OpenAI keeps transcripts 30 days" source looks like an archived Loom page, so it's an
+  open question rather than a contradiction. Providers: OpenAI (text), Google Gemini (video/audio).
+- **Intercom**: Claude's contradiction was wrong: Fin's trust page does disclose fine-tuning and the opt-out.
+  Replaced with "deleted within 30 days" vs "processed within 30 days". Added the pre-Sept 2025 contract exclusion,
+  pricing, Copilot controls and AU-to-US processing.
+- **GitHub Copilot**: the April 24, 2026 individual-plan training change is now confirmed on GitHub's blog. New: the
+  default-availability policy turned unconfigured features on from Oct 22, 2026; docs contradict each other on the
+  cloud agent default; Anthropic keeps Claude Fable prompts by default; two patched Copilot CLI advisories.

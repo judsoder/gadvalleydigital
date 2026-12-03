@@ -5,37 +5,60 @@ website: "https://github.com/features/copilot"
 last_verified: null
 verification:
   claude: "2026-12-03"
-  gemini: null
+  gemini: "2026-12-03"
   jud: null
 summary: >-
-  For companies, GitHub Copilot Business and Enterprise only reach people an organization assigns a license to, and
-  admins control features and models through policies. GitHub says it doesn't use Business or Enterprise data to train
-  its models. Since a 2026 default-model policy, open-weight models and models that need data retention (such as
-  Anthropic's Fable 5) are off by default for Business and Enterprise. The bigger risk is individual accounts:
-  developers using personal Free, Pro or Pro+ plans are under different terms, and trade press reports that since
-  April 2026 their interaction data can train models unless they opt out.
+  For companies, Copilot Business and Enterprise only reach people an organization licenses, and GitHub doesn't train on
+  their data. But inside a license, defaults are shifting toward on: a default-availability policy, itself on by
+  default, turned on unconfigured generally available features on October 22, 2026, and GitHub's own docs disagree on
+  whether the cloud coding agent starts on or off. Models that need data retention, such as Anthropic's Claude Fable,
+  are off by default; when enabled, Anthropic keeps prompts and outputs for safety checks. The bigger risk is personal
+  accounts: since April 24, 2026, Copilot Free, Pro and Pro+ interaction data trains GitHub's models unless the user
+  opts out, which matters when developers use personal Copilot on company code.
 ai_features:
-  - name: "Copilot Business / Enterprise (completions, chat, agents, code review)"
-    what_it_does: "Code suggestions, chat, cloud coding agent, code review and CLI across IDEs and github.com."
-    plans: "Copilot Business; Copilot Enterprise (requires GitHub Enterprise Cloud)."
-    default_state: "off"
-    default_notes: "Users only get Copilot once an organization assigns them a license. Within a license, a default policy decides whether unconfigured generally available features and models start enabled."
+  - name: "Copilot Business / Enterprise (completions, chat, code review, CLI)"
+    what_it_does: "Code suggestions, chat, pull request review and command-line help across IDEs and github.com."
+    plans: "Copilot Business ($19/user/month); Copilot Enterprise ($39/user/month, requires GitHub Enterprise Cloud)."
+    default_state: "varies"
+    default_notes: "Users get Copilot only once an organization assigns a license. Within a license, a default-availability policy, enabled by default, switched unconfigured generally available features on from October 22, 2026, unless admins chose otherwise."
     controlled_by: "admin"
-    how_to_turn_off: "Enterprise or organization settings > Copilot > Policies / AI controls; unassign licenses; disable the default enablement policies."
+    how_to_turn_off: "Enterprise: Enterprises > [enterprise] > AI controls. Organization: Settings > Code, planning, and automation > Copilot > Policies; set 'Default policy for new features' to disabled; unassign licenses."
     evidence:
+      - url: "https://docs.github.com/en/copilot/concepts/enterprise/default-availability"
+        quote: "This policy is enabled by default. If you don't take action, unconfigured features will be enabled on October 22."
+        found_by: "claude"
+        confirmed: true
       - url: "https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/enterprise/default-availability"
         quote: "To disable default enablement entirely, disable the default policies in your enterprise or organization's settings."
+        found_by: "claude"
+        confirmed: true
+  - name: "Copilot cloud agent (Copilot in the cloud)"
+    what_it_does: "Autonomous agent that works on issues and opens pull requests in GitHub's cloud; can run on schedules (automations)."
+    plans: "All paid Copilot plans."
+    default_state: "varies"
+    default_notes: "On by default for individual paid plans. GitHub's docs conflict for Business and Enterprise: one page says it's disabled until an admin enables it, another says it's enabled by default for licensed members."
+    controlled_by: "admin"
+    how_to_turn_off: "Enterprise AI controls > Agents > Copilot cloud agent; organizations can block it in some or all repositories."
+    evidence:
+      - url: "https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/enterprise/cloud-agent-access"
+        quote: "Copilot cloud agent is disabled by default and must be enabled by an administrator before it is available for use."
+        found_by: "claude"
+        confirmed: true
+      - url: "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-copilot-in-the-cloud"
+        quote: "Copilot in the cloud is enabled by default for organization members assigned a GitHub Copilot Enterprise or Copilot Business license by your organization."
+        found_by: "claude"
         confirmed: true
   - name: "Models that retain data or are open-weight"
-    what_it_does: "Optional models in Copilot Chat and agents beyond GitHub's default set."
-    plans: "Copilot Business and Enterprise."
+    what_it_does: "Optional models in Copilot Chat and agents, such as Anthropic's Claude Fable, beyond GitHub's zero-retention set."
+    plans: "Copilot Business and Enterprise (some also on individual plans)."
     default_state: "off"
-    default_notes: "Excluded from default enablement under the 2026 global model policy."
+    default_notes: "Excluded from default enablement under the August 2026 global model policy."
     controlled_by: "admin"
     how_to_turn_off: "N/A (opt-in per model in model settings)."
     evidence:
       - url: "https://github.blog/changelog/2026-08-26-global-model-policy-generally-available"
         quote: "Open-weight models and any models that require data retention are disabled by default."
+        found_by: "claude"
         confirmed: true
   - name: "Web search in Copilot Chat"
     what_it_does: "Lets Copilot Chat search the web."
@@ -47,40 +70,90 @@ ai_features:
     evidence:
       - url: "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies"
         quote: "You can enable web search for GitHub Copilot Chat. This setting is disabled by default."
+        found_by: "claude"
         confirmed: true
 training_on_customer_data:
   status: "varies"
   summary: >-
-    GitHub says it doesn't use Copilot Business or Enterprise data to train its models, and that restriction covers
-    third-party models too. Individual plans are different: trade press reports that since April 2026, Free, Pro and
-    Pro+ users' interaction data can be used for training unless they opt out. That matters for companies whose
-    developers use personal Copilot accounts on company code.
+    Copilot Business and Enterprise: GitHub doesn't train on customer inputs or outputs unless instructed, and that
+    covers third-party models too. Individual plans (Free, Pro, Pro+, Max): since April 24, 2026, GitHub and its
+    affiliates, including Microsoft, may train on interaction data (inputs, outputs, code snippets and context) unless
+    the user turns off "Allow GitHub to use my data for AI model training" in Copilot settings.
   evidence:
     - url: "https://github.com/features/copilot/copilot-business"
       quote: "GitHub does not use either Copilot Business or Enterprise data to train its models."
+      found_by: "claude"
       confirmed: true
+    - url: "https://github.blog/news-insights/product-news/updates-to-github-copilot-interaction-data-usage-policy/"
+      quote: "will be used to train and improve our AI models unless they opt out."
+      found_by: "claude"
+      confirmed: true
+    - url: "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+      quote: "The training and data-use provisions in Section J.3 apply only to individual licenses."
+      found_by: "gemini"
+      confirmed: false
 model_providers:
   disclosed: "yes"
-  providers: ["OpenAI", "Anthropic", "Google", "Microsoft", "Open-weight models (off by default for Business/Enterprise)"]
-  evidence: []
+  providers: ["OpenAI (OpenAI and GitHub's Azure tenant)", "Anthropic (direct, AWS Bedrock, Google Cloud)", "Google (Gemini)", "xAI (Grok)", "Open-weight model hosts (off by default for Business/Enterprise)"]
+  evidence:
+    - url: "https://docs.github.com/en/copilot/reference/ai-models/model-hosting"
+      quote: "GitHub maintains a zero data retention agreement with OpenAI."
+      found_by: "gemini"
+      confirmed: true
+    - url: "https://docs.github.com/en/copilot/reference/ai-models/model-hosting"
+      quote: "Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use."
+      found_by: "gemini"
+      confirmed: false
 ai_data_retention:
-  summary: "For Business and Enterprise in the IDE, prompts and suggestions aren't retained by default, per GitHub. Other surfaces (CLI, cloud agent) keep data longer; exact periods to confirm on GitHub's docs."
-  evidence: []
+  summary: "In the code editor, prompts and suggestions are discarded; outside the editor (github.com, mobile, CLI) they're kept for 28 days. OpenAI and xAI run under zero data retention, as do generally available Anthropic models, except Claude Fable, where Anthropic keeps prompts and outputs by default for safety classifiers. GitHub Enterprise Cloud with data residency keeps inference in the customer's region."
+  evidence:
+    - url: "https://resources.github.com/copilot-trust-center/"
+      quote: "If you are using Copilot outside the code editor, your prompt, suggestion, and supporting context will be stored for 28 days."
+      found_by: "gemini"
+      confirmed: false
+    - url: "https://docs.github.com/en/copilot/managing-copilot/managing-copilot-for-your-enterprise/github-copilot-with-data-residency"
+      quote: "Your code, prompts, and Copilot responses never leave your region during inference processing."
+      found_by: "gemini"
+      confirmed: false
 subprocessor_list_url: "https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors"
-ai_terms_url: "https://github.com/customer-terms/github-copilot-product-specific-terms"
+ai_terms_url: "https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features"
 pages_to_monitor:
   - "https://github.com/features/copilot/copilot-business"
   - "https://docs.github.com/en/copilot/concepts/enterprise/default-availability"
-  - "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies"
-  - "https://github.blog/changelog/2026-08-26-global-model-policy-generally-available"
-contradictions: []
-incidents: []
+  - "https://docs.github.com/en/copilot/reference/ai-models/model-hosting"
+  - "https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/enterprise/cloud-agent-access"
+  - "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  - "https://resources.github.com/copilot-trust-center/"
+contradictions:
+  - >-
+    GitHub's docs disagree on the cloud agent default for Business and Enterprise: one page says it's disabled until an
+    administrator enables it, another says Copilot in the cloud is enabled by default for licensed members.
+    https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/enterprise/cloud-agent-access vs
+    https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-copilot-in-the-cloud
+  - >-
+    GitHub says it maintains a zero data retention agreement with Anthropic, but Claude Fable models aren't covered by
+    default: Anthropic retains their prompts and outputs for safety classifiers.
+    https://docs.github.com/en/copilot/reference/ai-models/model-hosting
+  - >-
+    Organization and enterprise MCP server policy is disabled by default, but the repository setting letting Copilot use
+    MCP tools in pull request reviews is enabled by default.
+    https://docs.github.com/en/copilot/concepts/mcp-management vs
+    https://docs.github.com/en/copilot/how-tos/use-copilot-agents/code-review/using-github-copilot-code-review
+incidents:
+  - date: "2026-03-06"
+    title: "Copilot CLI shell tool could run arbitrary code (CVE-2026-29783)"
+    summary: "GitHub advisory GHSA-g8r9-g2v8-jv6f: crafted bash parameter expansions could bypass the CLI's read-only safety check and run code. Fixed in Copilot CLI 0.0.423."
+    url: "https://github.com/github/copilot-cli/security/advisories/GHSA-g8r9-g2v8-jv6f"
+  - date: "2026-05-11"
+    title: "Copilot CLI could run attacker commands via a nested git repository (CVE-2026-45033)"
+    summary: "GitHub advisory GHSA-9ccr-r5hg-74gf: a malicious bare git repository inside a project could make the CLI agent execute arbitrary commands during git operations. Fixed in Copilot CLI 1.0.43."
+    url: "https://github.com/github/copilot-cli/security/advisories/GHSA-9ccr-r5hg-74gf"
 upcoming_changes: []
 open_questions:
-  - "Confirm on GitHub's own pages the April 2026 change for individual plans (training on interaction data unless opted out). GitHub's account-policy doc says training 'cannot be enabled' for some users; which users?"
-  - "Retention periods for Copilot CLI, cloud agent and code review on Business and Enterprise."
-  - "Confirm the subprocessor and product-specific terms URLs."
+  - "Which GitHub page is right about the cloud agent default for Business and Enterprise?"
+  - "Exact defaults on a new Business/Enterprise organization for completions, chat, code review, third-party models and the public-code filter."
+  - "Do Google's Gemini models in Copilot carry a formal zero-retention commitment?"
 changelog:
   - date: "2026-12-03"
-    change: "Initial draft from GitHub docs, product page and changelog (Claude). Awaiting Gemini's independent pass."
+    change: "Claude and Gemini drafts merged. Confirmed the April 24, 2026 individual-plan training change (GitHub blog); added October 22 default-on policy, cloud agent contradiction, Fable retention, 28-day retention and two Copilot CLI advisories."
     sources: []

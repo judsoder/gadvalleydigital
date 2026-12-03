@@ -5,66 +5,101 @@ website: "https://www.loom.com"
 last_verified: null
 verification:
   claude: "2026-12-03"
-  gemini: null
+  gemini: "2026-12-03"
   jud: null
 summary: >-
-  Loom, now part of Atlassian, includes Loom AI (titles, summaries, chapters, tasks, semantic search, AI workflows) on
-  Business + AI and Enterprise plans, where it's on unless a workspace admin turns it off; auto titles now run on all
-  plans. For workspaces linked to an Atlassian organization, AI settings are moving to Atlassian Administration, the
-  same place Atlassian runs its data-contribution program. Whether that program now covers Loom content isn't clear
-  from Atlassian's pages.
+  Loom, now part of Atlassian, includes Loom AI (titles, summaries, chapters, tasks, AI workflows) on Business + AI and
+  Enterprise plans, where it's on unless a workspace admin turns it off; auto titles run on every plan. OpenAI receives
+  transcripts as text (not video or audio), and Google Gemini receives video and audio for some agent features.
+  Atlassian's data-contribution program, which lets Atlassian use customer data to improve its AI, doesn't currently
+  cover Loom, and Atlassian's AI terms bar its model providers from training on customer content. Atlassian says it
+  will notify organizations if data-contribution settings come to Loom.
 ai_features:
-  - name: "Loom AI (titles, summaries, chapters, tasks, semantic search, AI workflows, AI comments)"
-    what_it_does: "Generates titles, summaries and chapters for videos, turns videos into documents, bug reports and messages."
-    plans: "Business + AI and Enterprise; auto titles on all plans."
+  - name: "Loom AI (titles, summaries, chapters, tasks, AI workflows, Rovo integration)"
+    what_it_does: "Generates titles, summaries and chapters for videos, and turns videos into documents, messages and Jira work items."
+    plans: "Business + AI, Enterprise and Atlassian's Teamwork Collection; auto titles on all plans, including Starter (Free)."
     default_state: "on"
-    default_notes: "Included automatically on Business + AI and Enterprise. Loom AI in the Confluence integration is enabled automatically when Loom is turned on in Confluence."
-    controlled_by: "both"
-    how_to_turn_off: "Atlassian-linked workspaces: Atlassian Administration > AI and Rovo > Access > select Loom > remove AI access. Other workspaces: Workspace settings > Loom AI tab. Users can change defaults for their own videos in the video side panel."
+    default_notes: "Included automatically on Business + AI and Enterprise; admins choose whether to keep it on. Loom AI in the Confluence integration turns on automatically when Loom is enabled in Confluence."
+    controlled_by: "admin"
+    how_to_turn_off: "Atlassian-linked workspaces: Atlassian Administration > AI and Rovo > Access > Loom > remove AI access. Standalone workspaces: Workspace settings > Loom AI tab."
     evidence:
       - url: "https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/"
         quote: "Our Business + AI and Enterprise plans automatically include Loom AI functionality. However, workspace admins can easily disable Loom AI for workspace members."
+        found_by: "claude"
         confirmed: true
+      - url: "https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/"
+        quote: "Choose whether to keep AI on or turn it off for all workspace members."
+        found_by: "gemini"
+        confirmed: false
       - url: "https://support.atlassian.com/loom/docs/loom-ai-features/"
         quote: "Auto titles are now available on all plans for any new videos that you record."
+        found_by: "claude"
         confirmed: true
       - url: "https://support.atlassian.com/confluence-cloud/docs/enable-loom-in-confluence-for-your-team"
         quote: "are automatically enabled for your workspace when you enable Loom in Confluence."
+        found_by: "claude"
         confirmed: true
 training_on_customer_data:
-  status: "unclear"
+  status: "no"
   summary: >-
-    Loom's own training terms weren't found. Atlassian's data-contribution program (in effect since August 17, 2026)
-    lets Atlassian use metadata and in-app data to improve its AI, and Loom workspaces are being folded into Atlassian
-    organizations; whether Loom content is in scope isn't stated. Community posts say Trello isn't covered yet.
-  evidence: []
+    Atlassian's data-contribution program (in effect since August 17, 2026) doesn't use metadata or in-app data from
+    apps without data-contribution settings, and Loom has none yet. Atlassian's AI terms bar its model providers from
+    training on customer inputs or outputs. Atlassian says it will notify organizations when settings come to Loom.
+  evidence:
+    - url: "https://support.atlassian.com/security-and-access-policies/docs/data-contribution-settings-availability/"
+      quote: "Atlassian doesn’t use metadata or in-app data from apps that do not yet have data contribution settings available, such as Loom or Bitbucket."
+      found_by: "gemini"
+      confirmed: true
+    - url: "https://www.atlassian.com/legal/ai-terms"
+      quote: "Atlassian must not permit its subcontractors to use Input or Output to train or improve their models."
+      found_by: "gemini"
+      confirmed: false
 model_providers:
-  disclosed: "no"
-  providers: []
-  evidence: []
+  disclosed: "yes"
+  providers: ["OpenAI (transcript text only)", "Google Gemini (video and audio, for agent action plans)", "Anthropic (via Atlassian AI)", "Amazon Web Services (infrastructure)", "Speechmatics (transcription)"]
+  evidence:
+    - url: "https://support.atlassian.com/loom/docs/loom-ai-features/"
+      quote: "OpenAI receives transcript data as text files to generate titles, summaries, chapters, and text documents."
+      found_by: "claude"
+      confirmed: true
+    - url: "https://support.atlassian.com/loom/docs/loom-ai-features/"
+      quote: "Google Gemini receives video and audio content to generate Action Plans"
+      found_by: "claude"
+      confirmed: true
+    - url: "https://www.atlassian.com/trust/ai"
+      quote: "Our third-party hosted LLM partners, including OpenAI, Anthropic, and Google, operate under strict zero data retention (ZDR) agreements."
+      found_by: "gemini"
+      confirmed: false
 ai_data_retention:
-  summary: "Not found."
-  evidence: []
-subprocessor_list_url: ""
-ai_terms_url: ""
+  summary: "Atlassian says its hosted LLM partners operate under zero data retention. Admins on Business + AI and Enterprise can set automatic deletion rules for videos. EU data residency is set when a new workspace is provisioned through Atlassian Administration."
+  evidence:
+    - url: "https://support.atlassian.com/loom/docs/configure-data-retention-rules-for-your-team/"
+      quote: "You can set how long Loom videos should remain in your Workspace or a Space before automatic deletion."
+      found_by: "gemini"
+      confirmed: false
+subprocessor_list_url: "https://www.atlassian.com/legal/sub-processors"
+ai_terms_url: "https://www.atlassian.com/legal/ai-terms"
 pages_to_monitor:
   - "https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/"
   - "https://support.atlassian.com/loom/docs/loom-ai-features/"
-  - "https://support.atlassian.com/loom/docs/loom-customer-integration-with-atlassian-faq/"
+  - "https://support.atlassian.com/security-and-access-policies/docs/data-contribution-settings-availability/"
   - "https://www.atlassian.com/trust/ai/data-contribution/faqs"
+  - "https://www.atlassian.com/legal/ai-terms"
+  - "https://www.atlassian.com/trust/ai"
 contradictions:
   - >-
-    The English version of Loom's "Turn off Loom AI" page says AI settings "will begin moving" to Atlassian
-    Administration as of October 2026, while the Japanese version says they moved as of August 2026.
+    The English version of Loom's "Turn off Loom AI" page says AI settings will begin moving to Atlassian Administration
+    in October 2026, while the Japanese version says they moved in August 2026.
     https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/ vs
     https://support.atlassian.com/ja/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/
 incidents: []
 upcoming_changes: []
 open_questions:
-  - "Does Atlassian's data-contribution program cover Loom videos and transcripts?"
-  - "Does Loom train any models on customer videos, and which AI providers power Loom AI? Find Loom's product-specific terms and subprocessor list."
-  - "How long are Loom AI outputs and transcripts kept, separately from videos?"
+  - "When will data-contribution settings (and Atlassian training on Loom data) come to Loom? Watch the availability page."
+  - "Does Google Gemini's processing of Loom video and audio fall under the same zero-retention terms as OpenAI's?"
+  - "An older Loom 'Privacy for Humans' page said OpenAI kept transcripts for up to 30 days; confirm it's superseded by Atlassian's ZDR statement."
+  - "Does EU data residency keep Loom AI processing in the EU?"
 changelog:
   - date: "2026-12-03"
-    change: "Initial draft from Atlassian's Loom support pages (Claude). Training and providers unknown; awaiting Gemini's independent pass."
+    change: "Claude and Gemini drafts merged. Training changed from unclear to no (Loom excluded from data contribution); providers added."
     sources: []
