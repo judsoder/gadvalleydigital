@@ -2,11 +2,11 @@ vendor: "Adobe Acrobat"
 slug: "adobe-acrobat"
 category: "Documents & PDF"
 website: "https://www.adobe.com/acrobat.html"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Acrobat's generative AI (AI Assistant, generative summaries, PDF Spaces) is on by default for individual users,
   including free Acrobat Reader, who can switch it off in Preferences; IT can lock it off with a registry or plist key. Enterprise users get it only when an admin assigns a paid or trial license. Adobe
@@ -28,7 +28,7 @@ ai_features:
       - url: "https://www.adobe.com/devnet-docs/acrobatetk/tools/PrefRef/Windows/FeatureLockDown.html"
         quote: "Default, Generative AI features are enabled."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
       - url: "https://helpx.adobe.com/lv/acrobat/using/data-usage-and-handling.html"
         quote: "Users with Enterprise entitlements may only receive Acrobat generative AI features when their admin assigns them with a paid or trial license"
         confirmed: true
@@ -57,7 +57,7 @@ training_on_customer_data:
     - url: "https://helpx.adobe.com/content/dam/help/en/document-cloud/pdf-ai-assistant-security-whitepaper/jcr%3acontent/renditions/pdf1/original/PDF_AI_Assistant_Security_Whitepaper.pdf"
       quote: "Adobe has disabled Azure OpenAI's abuse monitoring service so that Microsoft cannot access or use Adobe customer data to train LLMs."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 model_providers:
   disclosed: "yes"
   providers: ["Microsoft Azure OpenAI"]
@@ -75,7 +75,7 @@ ai_data_retention:
     - url: "https://helpx.adobe.com/acrobat/using/generative-ai-overview.html"
       quote: "The encrypted data is temporarily cached in Adobe Cloud Storage for up to 12 hours to ensure a fast response time."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 subprocessor_list_url: "https://www.adobe.com/go/processing"
 ai_terms_url: "https://www.adobe.com/legal/licenses-terms/adobe-gen-ai-user-guidelines.html"
 pages_to_monitor:
@@ -98,6 +98,9 @@ open_questions:
   - "Adobe's help page says 'LLM-agnostic' while the 2024 enterprise blog names only Azure OpenAI. Which providers are used today?"
   - "How long are AI Assistant chats retained in Adobe's cloud, and at Azure OpenAI?"
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified."
+    sources: []
   - date: "2026-12-03"
     change: "Merged Gemini's blind pass: Reader on by default, IT lock key, 12-hour cache and its contradiction, abuse monitoring disabled, content-analysis opt-out, subprocessor URL."
     sources: []

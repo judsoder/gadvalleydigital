@@ -2,11 +2,11 @@ vendor: "Dropbox"
 slug: "dropbox"
 category: "File storage"
 website: "https://www.dropbox.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Dropbox is building AI into dropbox.com (the "new Dropbox experience": search, summaries, Q&A, file actions) and sells
   Dash for cross-app search. On team plans, admins turn the new experience on or off in the Admin console. Third-party
@@ -26,7 +26,7 @@ ai_features:
       - url: "https://help.dropbox.com/teams-admins/admin-permissions/manage-new-dropbox-experience"
         quote: "Turn on the toggle next to it to give your team access."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
       - url: "https://help.dropbox.com/installs/dropbox-new-experience"
         quote: "Under Preferences, toggle the New Dropbox experience to Off."
         confirmed: true
@@ -49,15 +49,15 @@ training_on_customer_data:
     - url: "https://www.dropbox.com/privacy_faq"
       quote: "These models may be trained on your documents and metadata"
       found_by: "claude"
-      confirmed: false
+      confirmed: true
     - url: "https://www.dropbox.com/privacy_faq"
       quote: "We may build models that identify keywords and topics from a given document."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
     - url: "https://www.dropbox.com/ai-principles"
       quote: "We will not build generative AI models using customer content without consent."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 model_providers:
   disclosed: "yes"
   providers: ["OpenAI", "Google", "Amazon Web Services", "Microsoft", "Groq", "Parallel Web Systems"]
@@ -65,7 +65,7 @@ model_providers:
     - url: "https://www.dropbox.com/legal/sub-processor-list"
       quote: "Large Language Model Processing (e.g. video captioning, summarization, enhanced search)"
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 ai_data_retention:
   summary: >-
     Dropbox says data sent to third-party AI partners is deleted from their servers within 30 days (no zero-retention
@@ -75,7 +75,7 @@ ai_data_retention:
     - url: "https://help.dropbox.com/dash/manage-stacks-teams"
       quote: "Your data is never used to train their internal models, and is deleted from third-party servers within 30 days."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 subprocessor_list_url: "https://www.dropbox.com/legal/sub-processor-list"
 ai_terms_url: "https://assets.dropbox.com/documents/en-us/legal/service-specific-terms.pdf"
 pages_to_monitor:
@@ -103,6 +103,9 @@ open_questions:
   - "Is the new Dropbox experience on or off for a new team by default?"
   - "How long does Dropbox keep AI prompt and chat history on its own side?"
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified; training shown as varies (no generative training; Dropbox's own topic models may train on documents)."
+    sources: []
   - date: "2026-12-03"
     change: "Rebuilt after Gemini's blind pass: privacy FAQ moved to dropbox.com/privacy_faq, AI principles, sub-processor list with named LLM providers, 30-day partner deletion, admin toggle path, Dash plan limits."
     sources: []

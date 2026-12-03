@@ -2,11 +2,11 @@ vendor: "Box"
 slug: "box"
 category: "File storage"
 website: "https://www.box.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Box AI (Q&A and summaries on documents and Notes, AI Studio agents, Extract, the AI API) is enabled for all managed
   users by default in Box's current admin settings, except Box AI Home, which stays off until an admin turns it on.
@@ -75,7 +75,7 @@ ai_data_retention:
     - url: "https://docs.box.com/docs/accessing-box-ai"
       quote: "AI Home offers a comprehensive session history, a central prompt library, and the ability to aggregate context from files, folders, and Hubs"
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 subprocessor_list_url: "https://www.box.com/legal/subprocessors"
 ai_terms_url: "https://www.box.com/legal/boxaiprinciples"
 pages_to_monitor:
@@ -100,10 +100,12 @@ incidents: []
 upcoming_changes: []
 open_questions:
   - "When did Box AI's default flip from disabled to enabled (Gemini saw a reference to Nov 4, 2025), and did it apply to existing enterprises?"
-  - "Was the ChatGPT/Claude 'Added by Default' date September 8 (Claude's source) or September 11, 2026 (Gemini's source)?"
   - "When users send files via Ask ChatGPT / Ask Claude, whose terms govern the data (Box's or OpenAI's/Anthropic's)? Box's no-training promise may not cover it."
   - "Full list of Box AI model providers (Anthropic? IBM? others) and the subprocessor list URL."
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified; ChatGPT/Claude 'Added by Default' date confirmed as September 8, 2026."
+    sources: []
   - date: "2026-12-03"
     change: "Merged Gemini's blind pass: AI Home session-history contradiction, second no-training quote, subprocessor URL. Both models agree Box AI is enabled by default except AI Home."
     sources: []

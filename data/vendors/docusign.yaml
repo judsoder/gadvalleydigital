@@ -2,11 +2,11 @@ vendor: "Docusign"
 slug: "docusign"
 category: "E-signature & contracts"
 website: "https://www.docusign.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Docusign's AI (Iris) powers agreement summaries and Q&A during signing on every plan, plus an AI assistant, agents,
   AI-assisted review and contract data extraction on IAM plans. The Iris assistant and agent setting is on by default,
@@ -26,7 +26,7 @@ ai_features:
       - url: "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=pik1583277475390.html"
         quote: "This setting is turned on by default."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
   - name: "AI tools in signing (agreement summary and Q&A for signers)"
     what_it_does: "Lets signers summarize an agreement and ask questions about it before signing."
     plans: "All plans, eSignature and IAM."
@@ -38,7 +38,7 @@ ai_features:
       - url: "https://support.docusign.com/s/document-item?bundleId=centric-repos-g-v1&topicId=haf1759779313463.html"
         quote: "These summarization and Q&A features are available in all Docusign plans, including both eSignature and IAM plans."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
   - name: "AI-assisted review, Agreement Manager extractions and Agreement Desk agents"
     what_it_does: "Flags contract risks, extracts key terms and obligations, runs agreement-desk AI agents."
     plans: "IAM Professional, IAM for Enterprise, IAM Platform, IAM for Sales."
@@ -63,7 +63,7 @@ training_on_customer_data:
     - url: "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=gyp1715878482433.html"
       quote: "If your organization has consented to sharing data, the AI data controls setting is turned on by default."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
     - url: "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services"
       quote: "Docusign will continue to have Docusign’s AI Training rights to AI Improvement Data created prior to Customer’s opt-out."
       confirmed: true
@@ -80,7 +80,7 @@ model_providers:
     - url: "https://www.docusign.com/trust/alerts/update-subprocessor-list-for-docusign-services-august-5-2026"
       quote: "Microsoft Corporation (Azure AI Services), DocuSmart, Inc. dba Lexion, and Google, LLC (Google Cloud Platform (Vertex AI))"
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 ai_data_retention:
   summary: >-
     Docusign says customer data isn't persistently stored in Azure OpenAI during AI processing, and AI runs regionally
@@ -90,7 +90,7 @@ ai_data_retention:
     - url: "https://support.docusign.com/s/article/Docusign-FAQs-for-AI"
       quote: "No persistent data storage during AI processing: Data from Docusign customers is not persistently stored in the Azure OpenAI Service."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 subprocessor_list_url: "https://www.docusign.com/trust/privacy/subprocessors"
 ai_terms_url: "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services"
 pages_to_monitor:
@@ -113,6 +113,9 @@ open_questions:
   - "How long does Docusign keep signer prompts, Q&A and extractions, and does Google Vertex AI carry the same no-storage commitment?"
   - "Defaults for AI-assisted review and standard Agreement Manager extractions."
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified; training shown as opt-out with the standalone eSignature exception."
+    sources: []
   - date: "2026-12-03"
     change: "Rebuilt after Gemini's blind pass: Iris and signing AI defaults (on), July 8, 2026 AI terms, Google Vertex AI as a sub-processor (Lexion removed Nov 13, 2026), Azure no-storage statement. Training status changed from varies to opt-out."
     sources: []

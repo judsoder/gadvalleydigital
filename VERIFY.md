@@ -114,7 +114,10 @@ Use the batch 3 sign-off page. What changed after comparing with Gemini:
 
 Decisions and 10 Gemini-only quotes to check are on the sign-off page.
 
-## 7. Batch 4 (Dropbox, Box, Docusign, Adobe Acrobat, Canva): merged with Gemini, ready for Jud
+## 7. Batch 4 (Dropbox, Box, Docusign, Adobe Acrobat, Canva): signed off by Jud, Dec 3, 2026
+
+> **Done.** Dropbox training "varies"; Docusign "opt-out" (eSignature exception); Box date Sept 8, 2026; Canva
+> Free account tested by Jud: content-for-AI starts off, general usage starts on. All 17 quotes found.
 
 Use the batch 4 sign-off page (4 decisions, 17 quotes). What changed after comparing with Gemini:
 - **Dropbox** rebuilt: the "may be trained on your documents and metadata" clause now lives on dropbox.com/privacy_faq
