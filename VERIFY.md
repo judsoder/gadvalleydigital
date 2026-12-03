@@ -103,3 +103,15 @@ Headlines:
   improve Miro AI since Feb 2025, which contradicts another Miro page saying it doesn't use customer data for training.
 - **Figma** trains on Starter and Professional teams' content by default; Organization and Enterprise default to off.
 - **Asana** says no training by anyone; its default on/off state for AI is unclear.
+
+## 7. Batch 4 (Dropbox, Box, Docusign, Adobe Acrobat, Canva): Claude's draft, before Gemini
+
+Headlines:
+- **Box** now enables Box AI for all managed users by default (AI Home excepted), and on Sept 8, 2026 switched its
+  ChatGPT and Claude integrations to "Added by Default." An older Box page still says disabled by default.
+- **Docusign** trains on agreements from customers who consented by contract, including anyone who bought an IAM plan
+  on its website. Their AI Data Controls toggle starts on, and opting out doesn't claw back data already collected.
+- **Dropbox** is the thinnest file: one Dropbox privacy page says some models "may be trained on your documents and
+  metadata." Needs a full read before anything is published.
+- **Adobe Acrobat** AI is on by default for individuals and needs an admin-assigned license on enterprise; no training.
+- **Canva** AI is on by default on every plan; business-tier content is never used for training.

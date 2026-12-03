@@ -1,0 +1,76 @@
+vendor: "Adobe Acrobat"
+slug: "adobe-acrobat"
+category: "Documents & PDF"
+website: "https://www.adobe.com/acrobat.html"
+last_verified: null
+verification:
+  claude: "2026-12-03"
+  gemini: null
+  jud: null
+summary: >-
+  Acrobat's generative AI (AI Assistant, generative summaries, PDF Spaces) is on by default for individual users, who
+  can switch it off in Preferences. Enterprise users get it only when an admin assigns a paid or trial license. Adobe
+  says customer content isn't used to train the models behind Acrobat's AI, which runs on Microsoft Azure OpenAI.
+  AI Assistant chat history is saved in the cloud; individual users can't turn that off, but enterprise admins can.
+ai_features:
+  - name: "AI Assistant and generative summaries"
+    what_it_does: "Chat with and summarize PDFs and other documents; create PDF Spaces from multiple files."
+    plans: "Add-on or included in some Acrobat plans; enterprise by admin assignment."
+    default_state: "varies"
+    default_notes: "On by default for individual users; enterprise users only get it when an admin assigns a paid or trial license."
+    controlled_by: "both"
+    how_to_turn_off: "Desktop: Menu (Windows) or View (macOS) > Preferences > Generative AI > uncheck 'Enable generative AI features'. Web: profile > Settings. Enterprise: remove the AI Assistant entitlement in the Admin Console or contact Adobe Customer Care; IT can also lock settings with the Enterprise Toolkit."
+    evidence:
+      - url: "https://helpx.adobe.com/ro/acrobat/using/disable-generative-ai.html"
+        quote: "Generative AI features are enabled by default, but you have control over their use."
+        confirmed: true
+      - url: "https://helpx.adobe.com/lv/acrobat/using/data-usage-and-handling.html"
+        quote: "Users with Enterprise entitlements may only receive Acrobat generative AI features when their admin assigns them with a paid or trial license"
+        confirmed: true
+  - name: "AI Assistant chat history (cloud)"
+    what_it_does: "Saves AI Assistant conversations to Adobe's cloud."
+    plans: "All AI Assistant users."
+    default_state: "on"
+    default_notes: "End users can't disable saving chat history; enterprise admins can."
+    controlled_by: "admin"
+    how_to_turn_off: "Adobe Admin Console (enterprise admins): disable saving AI Assistant chat history on cloud."
+    evidence:
+      - url: "https://helpx.adobe.com/ph_fil/acrobat/using/data-usage-and-handling.html"
+        quote: "Enterprise admins can disable saving AI Assistant chat history on cloud from the Adobe Admin Console."
+        confirmed: true
+training_on_customer_data:
+  status: "no"
+  summary: "Adobe says your content isn't used to train any LLM that delivers Acrobat's generative AI, and Azure OpenAI is contractually barred from training on it."
+  evidence:
+    - url: "https://helpx.adobe.com/ph_fil/acrobat/using/data-usage-and-handling.html"
+      quote: "Your content will not be used to train any LLMs that deliver Acrobat’s generative AI capability."
+      confirmed: true
+model_providers:
+  disclosed: "yes"
+  providers: ["Microsoft Azure OpenAI"]
+  evidence:
+    - url: "https://business.adobe.com/blog/adobe-acrobat-ai-assistant-enterprise-our-commitment-data-governance-security"
+      quote: "For Adobe Acrobat’s generative AI features, we currently leverage Microsoft Azure OpenAI Service"
+      confirmed: true
+ai_data_retention:
+  summary: "Chat history is stored in Adobe's cloud unless an enterprise admin disables it. Retention periods for prompts at Azure OpenAI not found yet."
+  evidence: []
+subprocessor_list_url: ""
+ai_terms_url: "https://www.adobe.com/legal/licenses-terms/adobe-gen-ai-user-guidelines.html"
+pages_to_monitor:
+  - "https://helpx.adobe.com/acrobat/using/disable-generative-ai.html"
+  - "https://helpx.adobe.com/acrobat/using/data-usage-and-handling.html"
+  - "https://helpx.adobe.com/acrobat/using/administer-acrobat-ai-assistant-for-enterprises.html"
+  - "https://business.adobe.com/blog/adobe-acrobat-ai-assistant-enterprise-our-commitment-data-governance-security"
+contradictions: []
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Quotes came from non-English locale copies of Adobe's help pages (same English text); re-confirm on the en-US URLs."
+  - "Adobe's help page says 'LLM-agnostic' while the 2024 enterprise blog names only Azure OpenAI. Which providers are used today?"
+  - "Does the free Acrobat Reader also have generative AI on by default?"
+  - "How long are AI Assistant chats retained in Adobe's cloud, and at Azure OpenAI?"
+changelog:
+  - date: "2026-12-03"
+    change: "Initial draft from Adobe HelpX and business blog pages (Claude). Awaiting Gemini's independent pass."
+    sources: []

@@ -1,0 +1,80 @@
+vendor: "Dropbox"
+slug: "dropbox"
+category: "File storage"
+website: "https://www.dropbox.com"
+last_verified: null
+verification:
+  claude: "2026-12-03"
+  gemini: null
+  jud: null
+summary: >-
+  Dropbox is folding its Dash AI search and chat into dropbox.com as a "new Dropbox experience," now in early access for
+  selected teams; admins can opt the team out. Third-party AI (historically OpenAI) is only used when someone actively
+  uses a feature labeled as powered by a third party, and Dropbox's long-standing "Third-party AI" toggle was on by
+  default outside the EEA and UK when it launched in late 2023. A Dropbox privacy page also says some models "may be
+  trained on your documents and metadata" to power search, sorting and summaries; we haven't yet confirmed which
+  models and plans that covers.
+ai_features:
+  - name: "New Dropbox experience (AI search, image search, chat; formerly Dash)"
+    what_it_does: "Ask questions about your files and connected apps, find images by description."
+    plans: "Early access for selected teams."
+    default_state: "varies"
+    default_notes: "On for teams enrolled in early access; admins and members can switch back to classic during early access."
+    controlled_by: "both"
+    how_to_turn_off: "Team admin: dropbox.com > Settings > Account settings > Preferences: toggle 'New Dropbox experience' off. Members: 'Switch to Classic'."
+    evidence:
+      - url: "https://help.dropbox.com/installs/dropbox-new-experience"
+        quote: "Under Preferences, toggle the New Dropbox experience to Off."
+        confirmed: true
+  - name: "Third-party AI features (Dropbox AI)"
+    what_it_does: "Answers, summaries and transcripts using third-party models, only when a user invokes a labeled feature."
+    plans: "Paid plans (originally Professional, Essentials, Business, Business Plus)."
+    default_state: "on"
+    default_notes: "At launch (Dec 2023) the toggle was on by default outside the EEA and UK, per Dropbox's FAQ as quoted in its forum; Dropbox says no data is sent unless a user uses the feature. Current default not re-confirmed."
+    controlled_by: "both"
+    how_to_turn_off: "Settings > Third-party AI: toggle off (team admins can manage for teams)."
+    evidence:
+      - url: "https://help.dropbox.com/installs/dropbox-new-experience"
+        quote: "Dropbox only sends relevant content to third-party AI providers when you actively use a feature clearly labeled as powered by a third-party AI"
+        confirmed: true
+training_on_customer_data:
+  status: "unclear"
+  summary: >-
+    Dropbox says data sent to third-party AI partners isn't used to train their models. Separately, a Dropbox privacy
+    page says certain models may be trained on users' documents and metadata to power search, sorting and summaries.
+    We need to read that page in full to see which models, which plans and what controls apply.
+  evidence:
+    - url: "https://help.dropbox.com/view-edit/privacy-settings-dropbox-ai"
+      quote: "These models may be trained on your documents and metadata"
+      confirmed: false
+model_providers:
+  disclosed: "partial"
+  providers: ["OpenAI (historically)", "Others not confirmed"]
+  evidence: []
+ai_data_retention:
+  summary: >-
+    At launch Dropbox said third-party AI partners delete data within 30 days (reported widely in December 2023). Not
+    re-confirmed on a current Dropbox page.
+  evidence: []
+subprocessor_list_url: ""
+ai_terms_url: ""
+pages_to_monitor:
+  - "https://help.dropbox.com/installs/dropbox-new-experience"
+  - "https://help.dropbox.com/view-edit/privacy-settings-dropbox-ai"
+  - "https://help.dropbox.com/view-edit/dropbox-ai-how-to"
+contradictions: []
+incidents:
+  - date: "2023-12-13"
+    title: "Third-party AI toggle found switched on by default"
+    summary: "Users discovered Dropbox's third-party AI setting was on by default; Dropbox's CEO apologized and said no data is sent unless a user engages a labeled AI feature."
+    url: "https://dropboxforum.com/discussions/101001013/attn-third-party-ai-is-toggled-to-on-automatically/736867"
+open_questions:
+  - "Read help.dropbox.com/view-edit/privacy-settings-dropbox-ai in full: which 'models may be trained on your documents and metadata,' on which plans, and is there an opt-out? This is the most important open item for Dropbox."
+  - "Which third-party providers power the new Dropbox experience chat today (OpenAI, Anthropic, others)? Find the subprocessor list."
+  - "Is the 30-day third-party retention still current?"
+  - "Is the 'Third-party AI' toggle still on by default for new paid accounts outside the EEA/UK?"
+upcoming_changes: []
+changelog:
+  - date: "2026-12-03"
+    change: "Initial draft from Dropbox help-center pages and the Dec 2023 forum record (Claude). Thin on current primary sources; awaiting Gemini's independent pass."
+    sources: []

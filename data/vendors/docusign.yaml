@@ -1,0 +1,75 @@
+vendor: "Docusign"
+slug: "docusign"
+category: "E-signature & contracts"
+website: "https://www.docusign.com"
+last_verified: null
+verification:
+  claude: "2026-12-03"
+  gemini: null
+  jud: null
+summary: >-
+  Docusign's AI (Iris: agreement summaries and Q&A for signers, AI-assisted review, data extraction, contract agents)
+  runs on Azure OpenAI plus Docusign's own models. Whether Docusign trains on your agreements depends on your contract:
+  customers who gave contractual consent, including anyone who bought an IAM plan on Docusign's website, start with the
+  in-product "AI Data Controls" setting on, and admins can turn it off going forward. Docusign keeps training rights to
+  data it already collected. Standalone eSignature isn't covered by the training terms. If the setting doesn't appear
+  in your account, Docusign says your data isn't used.
+ai_features:
+  - name: "Docusign Iris features (agreement summary and Q&A for signers, AI-assisted review, extractions, agents)"
+    what_it_does: "Summarizes agreements for signers, extracts and analyzes contract data, flags risks, runs contract agents."
+    plans: "Select IAM, CLM and eSignature plans."
+    default_state: "unknown"
+    default_notes: "Signers see an agreement-summary option and can simply not use it; senders' account admins control it in signing settings where the plan supports it. Docusign doesn't publish a single default for all features."
+    controlled_by: "admin"
+    how_to_turn_off: "Account admin: Settings > Signing Settings > AI tools (signing experience): disable Agreement Summary, if your subscription allows."
+    evidence:
+      - url: "https://www.docusign.com/en-ca/products/platform/ai"
+        quote: "AI features are included in select IAM, CLM, and eSignature plans."
+        confirmed: true
+training_on_customer_data:
+  status: "varies"
+  summary: >-
+    Docusign trains its AI on anonymized, aggregated customer data from customers who consented by contract, including
+    IAM plans bought on its website. For them, the in-product AI Data Controls toggle (Admin > Account > AI Data
+    Controls) starts on; turning it off stops new use but Docusign keeps rights to data already collected. Customers
+    without contractual consent see the toggle off and locked, or don't see it at all. Standalone eSignature is excluded.
+  evidence:
+    - url: "https://docusign.com/blog/ai-powered-future-customer-control"
+      quote: "from customers who have given consent via their contract, including those who purchase an IAM plan on Docusign’s website."
+      confirmed: true
+    - url: "https://docusign.com/blog/ai-powered-future-customer-control"
+      quote: "For customers who provide contractual consent, the in-product setting will be set to “on”"
+      confirmed: true
+    - url: "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services"
+      quote: "Docusign will continue to have Docusign’s AI Training rights to AI Improvement Data created prior to Customer’s opt-out."
+      confirmed: true
+    - url: "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services"
+      quote: "For Docusign eSignature, when used as a standalone service, Section 4 below will not apply"
+      confirmed: true
+model_providers:
+  disclosed: "partial"
+  providers: ["Microsoft Azure OpenAI", "Docusign in-house models"]
+  evidence:
+    - url: "https://www.docusign.com/en-au/blog/ai-globalisation-at-docusign-empowering-customers-with-multilingual-ai"
+      quote: "This involves leveraging third-party large language models like Azure Open AI alongside in-house models specifically designed for contract processing and agreement intelligence."
+      confirmed: true
+ai_data_retention:
+  summary: "Not found on the pages reviewed. Docusign has no obligation to delete AI Improvement Data when the agreement ends."
+  evidence: []
+subprocessor_list_url: ""
+ai_terms_url: "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services"
+pages_to_monitor:
+  - "https://docusign.com/blog/ai-powered-future-customer-control"
+  - "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services"
+  - "https://www.docusign.com/products/platform/ai/ai-trust"
+contradictions: []
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Which signing-experience AI features (summary, Q&A) are on by default for senders on standard eSignature plans?"
+  - "How long are signer prompts and AI outputs retained, and where?"
+  - "Find Docusign's subprocessor list URL."
+changelog:
+  - date: "2026-12-03"
+    change: "Initial draft from Docusign blog, AI terms and community admin answers (Claude). Awaiting Gemini's independent pass."
+    sources: []
