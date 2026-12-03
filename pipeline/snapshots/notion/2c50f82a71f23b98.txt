@@ -1,0 +1,75 @@
+In this help docLearn how workspace owners can choose which AI models their team can use with Notion Agent, set how many Notion credits each person can spend, and see where those credits go.
+Jump to FAQs
+High credit consumption models are designed for complex, long-running work and cost substantially more than the models included in your plan. When a member picks a high credit consumption model with Notion Agent, it draws on Notion credits from the start. High credit consumption models stay switched off in every workspace until a workspace owner turns them on, so nothing spends credits until you decide to allow it. Until then, they aren't available for Notion Agent.
+This article is for workspace owners. If you're a member and a model you want is unavailable, read the section on what members see below.
+You need to be a workspace owner to change model and provider settings.
+To set up model controls, your workspace needs to be on the Enterprise plan. Model controls cover restricting models and providers, choosing a default model for agents, and requiring Auto. Paid Business workspaces that already saved one of these controls keep access to them. Business trials, Plus, and Free can't set up model controls.
+Your workspace needs Notion credits available to use high credit consumption models.
+Note: If your Business workspace already saved a model control, you keep the controls you set up. If you remove your last saved control, Notion asks you to confirm first, because you'd need to move to the Enterprise plan to turn the controls back on.
+Workspace owners can turn a high credit consumption model on or off for the workspace. Switching off an individual model stops members from picking that model for Notion Agent.
+To turn off a high credit consumption model for your workspace:
+In your sidebar, go to Settings → Notion AI.
+Open the Controls tab.
+Find the model you want under the model controls.
+Uncheck the model to turn it off.
+Select Save.
+Once a high credit consumption model is switched off, it becomes unavailable in the model picker and members can't select it for Notion Agent. Workspace owners can switch on a high credit consumption model at any time.
+Turning off a whole provider also narrows what Auto can choose from and may lower quality, so you'll see a warning. Turning off a single model only hides it from the picker people choose from. It doesn't change Auto.
+Organizations on the Enterprise plan can use the Admin API to update high credit consumption model settings across workspaces programmatically. Learn more about Notion's Admin API →
+Restricting a model provider is part of model controls, so it needs the Enterprise plan (or a Business workspace that already set these controls up).
+Choose which model providers your whole workspace can use. This ensures your team can only work with certain providers. Restricting a model provider applies to your whole workspace at once, and changes the quality and efficiency of Auto.
+To restrict a model provider:
+In your sidebar, go to Settings → Notion AI.
+Open the model provider settings.
+Turn off any provider you don't want your workspace to use.
+Save your changes.
+Once you save, restricted model providers will disappear from the model picker for Notion Agent and Custom Agents. To let the workspace select models from these providers again, you'll need to re-add them.
+How provider restrictions affect Auto
+Restricting model providers will obstructs the way Auto works, and may lead to your workspace consuming credits faster. Before saving a change, workspace owners will see a notification that restricting a model provider will affect Auto's efficiency.
+On November 16, 2026, we changed where you turn model providers on and off. Before, you managed providers from the model controls, right next to the checkboxes for each model. Now providers have their own setting that covers your whole workspace.
+Your earlier choices still apply. Any provider you turned off either for Notion AI or Custom Agent before stays off, and any single model you unchecked stays unchecked. You'll find them in the restricted models list, so you don't need to set them up again.
+That provider setting used to have separate model switches for Notion AI and Custom Agents. The new experience functions as a master switch for all model providers. So if you turned off a provider like Anthropic before, all of its models now show as unchecked in that list, and you won't see a separate provider switch for it.
+One thing to watch: the new provider setting might show a provider as on, even if you turned it off before. Try not to turn that provider off and on again. Doing that clears your earlier choice and turns all of that provider's models back on. To check what's restricted, look at the models list instead of re-toggling the provider.
+Requiring Auto is part of model controls, so it needs the Enterprise plan. Paid Business workspaces that already set these controls up keep access.
+Workspace owners can require Auto for every Notion Agent chat in the workspace. While it's on, members can't pick a model for Notion Agent. The model picker shows Auto and explains that your workspace requires it. This setting covers Notion Agent only.
+To require Auto for Notion Agent:
+In your sidebar, go to Settings → Notion AI → Controls.
+Find Require Auto for Notion Agent just above the list of models members can choose for Notion Agent.
+Turn it on.
+Read the confirmation, then confirm. It explains that any chat already using another model switches to Auto, and that Custom Agents, Notion Notetaker, and Translate aren't affected.
+Requiring Auto doesn't change which models Auto can use. Auto still draws from the providers your workspace allows. The list of models members can choose isn't the same as the models Auto picks from.
+Workspace owners can cap how many Notion credits a person or group can spend using a high credit consumption model, so a single member or group can't use up the workspace's credits.
+In your sidebar, go to Settings → Notion AI.
+Open the Credits tab.
+Set the default credit limit. This applies to everyone in your workspace.
+To give a person or group more room, find the name and set a higher limit for them.
+Owners can change a limit at any time. Raising someone's limit takes effect right away.
+You can set a custom limit for a single member, a whole group, or an agent, so you don't have to raise the default for everyone.
+If you don't set a default limit, your workspace can't use purchased Notion credits once members run out of their included credits. Set a default limit to give the workspace access.
+Workspace owners can go to Settings → Notion AI → Usage to see how many Notion credits each member can spend.
+Each member's credit spend shows up as its own row, so you can see who is using credits and how much.
+The usage chart shows where your workspace is pacing for the month, so you can act before credits run low.
+The model picker shows only models your workspace allows. Models your owner has restricted appear under
+Restricted models and can't be selected. If a model isn't listed at all, its provider may be turned off. Ask a workspace owner.
+If your workspace requires Auto for Notion Agent, the picker shows Auto and you can't choose another model. Ask a workspace admin if you need to pick a model.
+When you choose a high credit consumption model in Notion Agent, it uses Notion credits, not your Select credits.
+If you use up your Select credits and your credit limit, you can keep using the models included in your plan on Auto, as long as you still have Standard credits available. Ask a workspace owner if you need a higher credit limit. Learn more about Standard and Select credits →
+High credit consumption models are available on Business and Enterprise plans.
+A workspace owner needs to turn on each model before anyone can use it for Notion Agent.
+More resources:
+FAQs
+Will my workspace start spending Notion credits on its own?
+No. High credit consumption models are switched off for Notion Agent in every workspace. Nothing spends credits until a workspace owner turns a model on.
+Why can't I pick a high credit consumption model for Notion Agent?
+Usually one of these things:
+A workspace owner hasn't turned that model on yet.
+You've used up your Select usage and reached your own credit limit.
+Your workspace is out of Notion credits.
+An owner can check these in Settings → Notion AI.
+Who can change these settings?
+Workspace owners. Model controls (restricting models and providers, setting a default model, and requiring Auto) need the Enterprise plan, though paid Business workspaces that already set one up keep access. Credit limits and high credit consumption model settings are available to workspace owners on the Business and Enterprise plans.
+I used Claude Fable 5 before. What changed?
+Why did a model disappear from my model picker?
+A workspace owner may have restricted that model's provider for your whole workspace. When a provider is restricted, its models leave the picker for everyone. Ask an owner if you still need that provider.
+I hid a model. Why is Auto still using it?
+Hiding a model only stops people from picking it by hand. Auto can still use it on its own. To keep Auto from using a provider at all, restrict the provider instead.

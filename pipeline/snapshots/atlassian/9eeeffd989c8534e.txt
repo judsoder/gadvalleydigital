@@ -1,0 +1,18 @@
+Learn how Atlassian uses customer data to power AI capabilities with clear control and protections for your organization.
+Delivering enhanced AI capabilities that unlock greater value across your organization
+We use metadata and in-app data to deliver improved apps and AI experiences for all customers. When you contribute data, we apply extensive safeguards and provide in-app settings that give you control - so you can adopt AI confidently.
+Your data is protected every step of the way
+Learn about the safeguards we apply before using contributed data to improve our apps and experiences for all customers.
+Data contribution resources
+Learn more about data contribution, what it means for your organization, and the actions you can take – so you can stay in control while using Atlassian's AI capabilities.
+Understand data contribution
+Review the data types, in-app data contribution settings, and how Atlassian safely uses your organization's corresponding data.
+Manage your data contribution
+Configure your organization's data contribution settings in Atlassian Administration using this demo for step-by-step guidance.
+Access more information
+Visit our Frequently Asked Questions (FAQs) for more information on managing data contribution and our safeguards.
+Review our terms
+Refer to our legal terms to understand how they apply to your organization's use of Atlassian apps and services.
+Frequently asked questions
+We're here to help
+If you have questions that aren't covered in the documentation or FAQs, our team is here to help you navigate this change.

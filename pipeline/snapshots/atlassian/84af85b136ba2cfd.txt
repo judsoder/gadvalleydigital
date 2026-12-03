@@ -1,0 +1,546 @@
+Effective Starting December 19, 2026
+Third-Party Sub-processors
+Atlassian uses the third-party entities listed below (each, a "Sub-processor") to process Customer Personal Data on behalf of Atlassian customers and developers in accordance with agreements between Atlassian and the Sub-processor to uphold Atlassian's commitments in Atlassian's Data Processing Addendum, or for Forge, Atlassian's Forge Data Processing Addendum.
+Atlassian carries out annual compliance reviews of its Sub-processors, and where the engagement of a Sub-processor requires the cross-border transfer of Personal Data, Atlassian conducts Transfer Impact Assessments in accordance with Applicable Data Protection Law for these data transfers. Atlassian imposes obligations on its Sub-processors to implement appropriate technical and organizational measures ensuring that the sub-processing of Personal Data is protected to the standards required by Applicable Data Protection Law and the same standard provided by Atlassian's Data Processing Addendum, or for Forge, the Forge Data Processing Addendum, as the case may be.
+The list below contains Sub-processors for each of Atlassian's generally available Cloud Products and related Support or Advisory Services, as well as Forge. If a Beta or EAP service uses a new Sub-processor, Atlassian may use an alternative notification mechanism. For each Sub-processor below, processing of Personal Data will be for the duration of use of the applicable service(s) by the customer or the developer, and for the retention periods as set out in the customer's agreement with Atlassian and any product documentation. Further information about Sub-processor security measures can be found via the external links below.
+Sign up for emails to be notified when we add new Atlassian Sub-processors
+Hosting and Infrastructure Service Providers
+Sub-processor
+Applicable Cloud Products
+Nature and Purpose of Processing
+Categories of personal data
+Location of Processing
+Security Measures
+Amazon Web Services, Inc.
+Admin
+Atlassian Analytics
+Atlassian Guard (Access/Guard family)
+Bitbucket Cloud (including Bitbucket Pipelines)
+Compass
+Confluence Cloud
+Data Lake
+Focus
+Insights
+Jira Align
+Jira Cloud (including Jira Software and Jira Work Managemenxt)
+Jira Product Discovery
+Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations)
+Loom
+Opsgenie
+Platform Apps (Goals, Projects, Teams, Home)
+Rovo
+Rovo Dev
+Statuspage
+Talent
+Teamwork Graph
+Trello
+Cloud hosting provider
+Content delivery network provider
+Provision of Atlassian support
+Customer Personal Data created by customer and stored in Applicable Cloud Products, or shared with Atlassian during the provision of support
+EEA (Sweden, Ireland and Germany), Switzerland, UK, Canada, Australia, Singapore, South Korea, USA, India, Japan, Brazil
+If you've enabled Atlassian's Data Residency feature, certain (in-scope) data is hosted in your chosen region. For details on supported regions and how Data Residency works, see Data Residency: Manage Where Your Data is Hosted and Understand data residency.
+AWS Compliance Programs
+Amazon Web Services, Inc.
+DX
+Cloud hosting provider
+Customer Personal Data created by customer and stored in DX
+USA
+AWS Compliance Programs
+Clumio, Inc.
+Admin
+Atlassian Analytics
+Atlassian Guard (Access/Guard family)
+Bitbucket Cloud (including Bitbucket Pipelines)
+Compass
+Confluence Cloud
+Data Lake
+Focus
+Insights
+Jira Align
+Jira Cloud (including Jira Software and Jira Work Management)
+Jira Product Discovery
+Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations)
+Opsgenie
+Platform Apps (Goals, Projects, Teams, Home)
+Rovo
+Rovo Dev
+Statuspage
+Talent
+Teamwork Graph
+Trello
+Backup solutions provider for Amazon Simple Storage Service (S3), DynamoDB, and SQL stores
+Customer Personal Data created by customer and stored in Applicable Cloud Products, or shared with Atlassian during the provision of support
+EEA (Sweden, Ireland and Germany), Switzerland, UK, Canada, Australia, Singapore, South Korea, USA, India, Japan, Brazil
+Commvault Legal
+Databricks, Inc.
+Atlassian Guard (Access/Guard family)
+Bitbucket Cloud (including Bitbucket Pipelines)
+Compass
+Confluence Cloud
+Talent
+Infrastructure provider to enable customer data querying, and analytics product features
+Customer Personal Data created by customer and stored in Applicable Cloud Products
+USA
+Security & Trust Center
+Databricks, Inc.
+Forge
+Infrastructure provider to enable End User Personal Data querying and analytics features for Forge Apps.
+End User Personal Data created by developers and stored in Forge
+USA
+Security & Trust Center
+Google LLC
+DX
+File storage
+Customer Personal Data created by customer and stored in DX
+USA
+Google Privacy Terms & Security Measures
+Microsoft Corporation
+Jira Align
+Cloud hosting provider
+Customer Personal Data created by customer and stored in Applicable Cloud Products
+USA, Australia, Netherlands
+Microsoft Trust Center
+MongoDB, Inc.
+Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations)
+Cloud hosting provider for JSM Chat (formerly Halp)
+Customer Personal Data created by customer and stored in Applicable Cloud Products
+USA
+Trust Center
+NetApp, Inc.
+Bitbucket Cloud (including Bitbucket Pipelines)
+Cloud hosting provider
+Customer Personal Data created by customer and stored in Applicable Cloud Products
+USA
+NetApp SaaS Backup
+Snowflake, Inc.
+DX
+Cloud database provider
+Customer Personal Data created by customer and stored in DX
+USA
+Snowflake Security Addendum
+Cantab Research Ltd (trading as Speechmatics)
+Loom
+Speech-to-text transcription of Loom recordings
+Customer Personal Data created by customer and stored in Loom, including audio from Loom recordings
+USA
+Speechmatics Security
+WorkOS, Inc.
+DX
+SCIM provisioning
+Customer Personal Data created by customer and stored in DX
+USA
+WorkOS Security
+Communications Technology Service Providers
+Sub-processor
+Applicable Cloud Products
+Nature and Purpose of Processing
+Categories of personal data
+Location of Processing
+Security Measures
+Mailgun Technologies, Inc.
+Compass
+Jira Cloud (including Jira Software and Jira Work Management)
+Jira Product Discovery
+Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations)
+Opsgenie
+Statuspage
+Communications technology provider for product notifications
+Customer Personal Data created by customer, in particular, personal data contained in product notice communications
+USA, EEA
+Mailgun's Commitment to Security and Compliance
+Mailchimp
+Loom
+Communications technology provider for product notifications and video sharing over email
+Customer Personal Data created by customer, in particular, personal data contained in product notice communications and user-initiated shared video recordings including associated comments and email messages
+USA
+Mailchimp Security
+MessageBird USA, Inc. (d/b/a Bird)
+Bitbucket Cloud (including Bitbucket Pipelines)
+Compass
+Confluence Cloud
+Jira Cloud (including Jira Software and Jira Work Management)
+Statuspage
+Trello
+Communications technology provider for product notifications
+Customer Personal Data created by customer, in particular, personal data contained in product notice communications
+USA, EEA
+Bird Security Overview
+MessageBird USA, Inc, (d/b/a Bird)
+Forge
+Communications technology provider for product notifications
+End User Personal Data created by developers and stored in Forge
+USA, EEA
+Bird Security Overview
+Meta Platforms, Inc. (WhatsApp LLC)
+Customer Service Management
+Communications technology provider for WhatsApp messaging in CSM omnichannel support
+Customer Personal Data, in particular, personal data contained in WhatsApp messages exchanged between customer's end users and customer's agents (including AI agents), such as phone numbers, message content, voice, and attachments
+EEA (Denmark, Ireland, Sweden), USA
+WhatsApp Business Data Security Terms
+Vonage APIs (formerly Nexmo, Inc.)
+JSM (Operations)
+Opsgenie
+Communications technology provider
+Customer Personal Data created by customer, in particular, personal data contained in text and voice communications
+USA, UK, Singapore
+Vonage Security & Trust
+OneSignal
+Loom
+Communications technology provider for mobile product notifications and video sharing
+Customer Personal Data created by customer, in particular, personal data contained in product notice communications and user-initiated shared video recordings including associated comments and SMS/MMS messages
+USA
+Data and Security Questions
+Plivo, Inc.
+Statuspage
+Communications technology provider for product notifications
+Customer Personal Data created by customer, in particular, personal data contained in product notice communications
+USA
+Security for Cloud Communications
+Twilio Inc.
+Bitbucket Cloud (including Bitbucket Pipelines)
+Compass
+Confluence Cloud
+Jira Cloud (including Jira Software and Jira Work Management)
+Jira Service Management (JSM,
+Customer Service Management
+Jira Product Discovery
+Opsgenie
+Statuspage
+Trello
+Communications technology provider for product notifications and omnichannel support features for Customer Service Management (CSM)
+Customer Personal Data created by customer, in particular, personal data contained in product notice communications
+Customer Personal Data created by customer, in particular, personal data contained in voice, SMS, and messaging communications submitted through CSM omnichannel support, and personal data provided in regulatory bundles for phone number provisioning
+USA
+Twilio Trust Center
+Twilio Inc.
+Forge
+Communications technology provider for product notifications
+End User Personal Data created by developers and stored in Forge
+USA
+Twilio Trust Center
+Content Delivery Network Providers
+Sub-processor
+Applicable Cloud Products
+Nature and Purpose of Processing
+Categories of personal data
+Location of Processing
+Security Measures
+Cloudflare, Ltd.
+Atlassian Guard (Access/Guard family)
+Confluence Cloud
+Jira Align
+Content delivery network provider
+Customer Personal Data created by customer and stored in Applicable Cloud Products
+Customer traffic is processed globally at the data center closest to the end user.
+Certifications and Compliance Resources
+Cloudflare, Ltd.
+Atlassian Cloud Products accessed through the Atlassian MCP server (Jira, Confluence, Compass, Jira Service Management, Bitbucket, Teamwork Graph)
+Hosting, edge proxy, and authentication services for the Atlassian MCP server
+Customer Personal Data created by customer and stored in Applicable Cloud Products, as transmitted in requests to and responses from the Atlassian MCP server, and user account and authentication data (such as user identifiers, OAuth access and refresh tokens, and authorization grants) used to authenticate users of the Atlassian MCP server
+Customer traffic is processed globally at the data center closest to the end user.
+Certifications and Compliance Resources
+Cloudflare, Ltd.
+Forge
+Content delivery network provider
+End User Personal Data created by developers and stored in Forge
+Customer traffic is processed globally at the data center closest to the end user.
+Certifications and Compliance Resources
+Cloudflare, Ltd.
+DX
+Content delivery network provider
+Customer Personal Data created by customer and stored in DX
+Customer traffic is processed globally at the data center closest to the end user.
+Certifications and Compliance Resources
+Support Service Providers
+Sub-processor
+Applicable Cloud Products
+Nature and Purpose of Processing
+Categories of personal data
+Location of Processing
+Security Measures
+e-Core Soluções em Tecnologia da Informação Ltda.
+Admin
+Atlassian Analytics
+Atlassian Guard (Access/Guard family)
+Bitbucket Cloud (including Bitbucket Pipelines)
+Compass
+Confluence Cloud
+Data Lake
+Focus
+Insights
+Jira Align
+Jira Cloud (including Jira Software and Jira Work Management)
+Jira Product Discovery
+Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations)
+Loom
+Opsgenie
+Platform Apps (Goals, Projects, Teams, Home)
+Rovo
+Rovo Dev
+Statuspage
+Talent
+Teamwork Graph
+Trello
+Customer service, support, and cloud migration service provider
+Customer Personal Data created by customer if shared with Atlassian via attachments in support tickets
+Brazil, Mexico
+Access only through Atlassian managed VPN, VDI, and MDM for computing devices
+Infosys Limited
+Admin
+Atlassian Analytics
+Atlassian Guard (Access/Guard family)
+Bitbucket Cloud (including Bitbucket Pipelines)
+Compass
+Confluence Cloud
+Data Lake
+Focus
+Insights
+Jira Align
+Jira Cloud (including Jira Software and Jira Work Management)
+Jira Product Discovery
+Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations)
+Loom
+Opsgenie
+Platform Apps (Goals, Projects, Teams, Home)
+Rovo
+Rovo Dev
+Statuspage
+Talent
+Teamwork Graph
+Trello
+Customer service, support, and cloud migration service provider
+Customer Personal Data created by customer if shared with Atlassian via attachments in support tickets
+US, Canada, Mexico, and India
+Access only through Atlassian managed VPN, VDI, and MDM for computing devices
+SoftServe, Inc.
+Bitbucket Cloud (including Bitbucket Pipelines)
+Compass
+Confluence Cloud
+Jira Cloud (including Jira Software and Jira Work Management)
+Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations)
+Jira Product Discovery
+Statuspage
+Customer service, outsourced engineering and technical support
+Customer Personal Data created by customer and stored in Applicable Cloud Products
+Bulgaria, Poland, USA
+Access only through Atlassian managed laptops and systems
+SoftServe, Inc.
+Forge
+Customer service, outsourced engineering and technical support
+End User Personal Data created by developers and stored in Forge
+Bulgaria, Poland, USA
+Access only through Atlassian managed laptops and systems
+Telus, Inc.
+Admin
+Atlassian Analytics
+Atlassian Guard (Access/Guard family)
+Bitbucket Cloud (including Bitbucket Pipelines)
+Compass
+Confluence Cloud
+Data Lake
+Focus
+Insights
+Jira Align
+Jira Cloud (including Jira Software and Jira Work Management)
+Jira Product Discovery
+Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations)
+Loom
+Opsgenie
+Platform Apps (Goals, Projects, Teams, Home)
+Rovo
+Rovo Dev
+Statuspage
+Talent
+Teamwork Graph
+Trello
+Customer service
+Customer Personal Data created by customer if shared with Atlassian via attachments in support tickets
+Romania
+Access only through Atlassian managed VPN, VDI, and MDM for computing devices
+AI and Analytics Service Providers
+Sub-processor
+Applicable Cloud Products
+Nature and Purpose of Processing
+Categories of personal data
+Location of Processing
+Security Measures
+Amazon Web Services, Inc. (AWS Bedrock)
+All Atlassian Cloud Products with Rovo enabled
+Generative AI services provider for Generative AI features
+Customer Personal Data created by customer and stored in Applicable Cloud Products
+USA, EEA (Germany, Sweden, Italy, Spain, Ireland, France), South Africa, Japan, South Korea, India, Singapore, Australia, Indonesia, Canada, Switzerland, UK, Bahrain, Mexico, Brazil
+AWS Compliance Programs
+Amazon Web Services, Inc. (AWS Bedrock)
+Admin
+Atlassian Analytics
+Atlassian Guard (Access/Guard family)
+Bitbucket Cloud (including Bitbucket Pipelines)
+Compass
+Confluence Cloud
+Data Lake
+Focus
+Insights
+Jira Align
+Jira Cloud (including Jira Software and Jira Work Management)
+Jira Product Discovery
+Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations)
+Loom
+Opsgenie
+Platform Apps (Goals, Projects, Teams, Home)
+Rovo
+Rovo Dev
+Statuspage
+Talent
+Teamwork Graph
+Trello
+Provision of Atlassian support
+Maintenance of service, safety, and security
+Customer Personal Data created by customer and stored in Applicable Cloud Products, or shared with Atlassian during the provision of support
+USA, EEA (Germany, Sweden, Italy, Spain, Ireland, France), South Africa, Japan, South Korea, India, Singapore, Australia, Indonesia, Canada, Switzerland, UK, Bahrain, Mexico, Brazil
+AWS Compliance Programs
+Amazon Web Services, Inc. (AWS Bedrock)
+Forge
+Generative AI services provider for Generative AI developer features
+End User Personal Data processed by Forge Apps
+USA, EEA (Germany, Sweden, Italy, Spain, Ireland, France), South Africa, Japan, South Korea, India, Singapore, Australia, Indonesia, Canada, Switzerland, UK, Bahrain, Mexico, Brazil
+AWS Compliance Programs
+Amazon Web Services, Inc. (AWS Bedrock)
+DX
+Generative AI services provider for Generative AI features
+Customer Personal Data created by customer and stored in DX
+USA
+AWS Compliance Programs
+Google LLC (Vertex AI)
+All Atlassian Cloud Products with Rovo enabled
+Generative AI services provider for Generative AI features
+Customer Personal Data created by customer and stored in Applicable Cloud Products
+USA, EEA (Belgium, Netherlands, Finland), Singapore, Taiwan
+Google Privacy Terms & Security Measures
+Google LLC (Vertex AI)
+Admin
+Atlassian Analytics
+Atlassian Guard (Access/Guard family)
+Bitbucket Cloud (including Bitbucket Pipelines)
+Compass
+Confluence Cloud
+Data Lake
+Focus
+Insights
+Jira Align
+Jira Cloud (including Jira Software and Jira Work Management)
+Jira Product Discovery
+Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations)
+Loom
+Opsgenie
+Platform Apps (Goals, Projects, Teams, Home)
+Rovo
+Rovo Dev
+Statuspage
+Talent
+Teamwork Graph
+Trello
+Provision of Atlassian support
+Maintenance of service, safety, and security
+Customer Personal Data created by customer and stored in Applicable Cloud Products, or shared with Atlassian during the provision of support
+USA, EEA (Belgium, Netherlands, Finland), Singapore, Taiwan
+Google Privacy Terms & Security Measures
+Databricks, Inc.
+Admin
+Atlassian Analytics
+Atlassian Guard (Access/Guard family)
+Bitbucket Cloud (including Bitbucket Pipelines)
+Compass
+Confluence Cloud
+Data Lake
+Focus
+Insights
+Jira Cloud (including Jira Software and Jira Work Management)
+Jira Product Discovery
+Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations)
+Loom
+Opsgenie
+Platform Apps (Goals, Projects, Teams, Home)
+Rovo
+Rovo Dev
+Statuspage
+Talent
+Teamwork Graph
+Trello
+Infrastructure provider for machine learning development, processing and training
+Customer Personal Data created by customer and stored in Applicable Cloud Products
+USA
+Security & Trust Center
+Lakeside Software LLC
+Jira Service Management Cloud
+Device telemetry, analytics, and remediation provider for Proactive Service Management
+Customer Personal Data collected from customer's managed devices, in particular, device and user identifiers, IP addresses, and other telemetry data
+Australia, Canada, EU
+(France, Germany, Sweden), India, UK
+Trust Center
+OpenAI, L.L.C.
+All Atlassian Cloud Products with Rovo enabled; Loom AI
+Generative AI services provider for Generative AI features
+Provision of Atlassian support
+Customer Personal Data created by customer and stored in Applicable Cloud Products, or shared with Atlassian during the provision of support
+USA
+Security & Trust
+Twilio Inc. (Twilio-Segment)
+Loom
+Data analytics service
+Customer Personal Data created by customer and stored in Applicable Cloud Products
+USA
+Segment Trust Center
+Typesafe AI, Inc.
+All Atlassian Cloud Products with Rovo enabled
+Generative AI services provider for Generative AI features
+Customer Personal Data created by customer and stored in Applicable Cloud Products
+USA
+Typesafe Trust Center
+Atlassian Government Cloud Sub-processors
+Sub-processor
+Location of Processing
+Amazon Web Services, Inc.
+USA
+Crowd Strike
+USA
+Google LLC
+USA
+Okta, Inc.
+USA
+Tenable Holdings, Inc.
+USA
+Atlassian Group Sub-processors
+The Atlassian Group companies below may also act as Sub-processors to the extent that these Atlassian Group companies process Customer Personal Data when providing technical and operational support to customers.
+Entity
+Location
+Atlassian B.V.
+Kingdom of the Netherlands
+Atlassian Canada Inc.
+Canada
+Atlassian France S.A.S.
+French Republic
+Atlassian Germany GmbH
+Federal Republic of Germany
+Atlassian India LLP
+Republic of India
+Atlassian K.K.
+Japan
+Atlassian Korea Ltd.
+Republic of Korea
+Atlassian New Zealand
+New Zealand
+Atlassian Philippines, Inc.
+Republic of the Philippines
+Atlassian Poland sp. z o.o.
+Republic of Poland
+Atlassian Pte. Ltd.
+Republic of Singapore
+Atlassian Pty. Ltd.
+Commonwealth of Australia
+Atlassian (UK) Operations Ltd.
+United Kingdom of Great Britain and Northern Ireland
+Atlassian US, Inc.
+United States of America
+Opsgenie Yazılım Anonim Şirketi
+Republic of Türkiye
