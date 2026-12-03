@@ -91,3 +91,25 @@ so you know what's coming:
 
 Most claims rest on vendor pages. Items from secondary sources are marked `confirmed: false` and listed as open
 questions on each vendor's draft page.
+
+## 6. Batch 3 (Asana, monday.com, ClickUp, Miro, Figma): signed off by Jud, Dec 3, 2026
+
+> **Done.** Decisions: ClickUp and Figma shown as on by default; Asana MCP incident included (10-K/10-Q risk
+> factors); monday training "No" with review opt-out noted. Quotes: 9 of 10 found; the Figma "temporarily retained at
+> OpenAI" quote was dropped and replaced with Jud's sub-processor-page quotes.
+
+Use the batch 3 sign-off page. What changed after comparing with Gemini:
+- **Asana**: Gemini found the privacy statement saying Asana trains its own ML models on domain *metadata* that power
+  features for other customers, against "no training of any kind" elsewhere. Training now "varies"; contradiction
+  logged. Gemini also found a June 2025 MCP data-exposure flaw disclosed in Asana's SEC filings.
+- **monday.com**: Claude had training as "opt-out"; re-checking the current AI terms and FAQ showed monday's
+  improvement review is explicitly *not* training, so it's now "no," with the email-only opt-out noted. Gemini found
+  that opt-in Anthropic Fable 5 can keep data 30 days, contradicting the zero-retention line on the same page.
+- **ClickUp**: agreed on the ByteDance/ElevenLabs exception; Gemini added that admins can switch those two off and
+  that ClickUp's security policy also promises zero retention (second source for the contradiction).
+- **Miro**: Gemini found Miro's AI terms let it use non-Enterprise inputs/outputs for training with a way to object
+  (Claude confirmed the clause). New contradiction logged.
+- **Figma**: Gemini added the Enterprise AWS-only hosting control, more providers, and a retention contradiction
+  (delete after processing vs. temporarily retained at OpenAI).
+
+Decisions and 10 Gemini-only quotes to check are on the sign-off page.
