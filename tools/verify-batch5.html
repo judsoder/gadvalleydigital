@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batch 5 sign-off</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm, exact worksheet for one person signing off research.
+   IDEA: an inspector's sign-off sheet: each item gets a stamp.
+   PICTURE: the live checklist itself, with a progress strip across the top band.
+   COLOUR and TYPE: oxford blue band, white panels, magenta only for "still to do"; Red Hat Display + Text.
+   LAYOUT: one centred column, four steps, sticky progress on wide screens. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6fb,#070f26);--panel:light-dark(#ffffff,#0e1a3a);--ink:light-dark(#0b1f4b,#e8ecf7);
+--soft:light-dark(#4a5a80,#a8b3d1);--line:light-dark(#d9dfec,#22305a);--band:#0b1f4b;--hot:#e0115f;
+--ok:light-dark(#0b7a4b,#4fd39a);--okbg:light-dark(#e6f6ee,#0f2e22);--warnbg:light-dark(#fde8ef,#3a0f20);--chip:light-dark(#eef1f8,#16244a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+a{color:inherit}
+.top{background:var(--band);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px) 22px}
+.top h1{font-size:clamp(30px,5vw,44px)}
+.top p{max-width:62ch;margin:10px 0 0;color:#cdd6ef}
+.prog{position:sticky;top:0;z-index:5;background:var(--band);color:#fff;padding:10px max(5vw,16px);display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-top:1px solid #1d3570}
+.bar{flex:1 1 220px;height:10px;background:#1d3570;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#fff;transition:width .3s}
+.prog b{font-family:"Red Hat Display";font-size:18px}
+.save{font-size:13px;color:#cdd6ef}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+section{margin-top:36px}
+.step{display:flex;gap:14px;align-items:baseline;margin-bottom:6px}
+.step span{font-family:"Red Hat Display";font-weight:700;color:var(--hot)}
+h2{font-size:26px}
+.lead{color:var(--soft);margin:4px 0 16px;max-width:66ch}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:12px 0}
+.card.done{border-color:var(--ok)}
+.card h3{font-size:18px;margin-bottom:6px}
+.meta{font-size:14px;color:var(--soft)}
+.ctx{margin:8px 0 12px;font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.links a,.btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--chip);text-decoration:none;font:600 14px "Red Hat Text";color:var(--ink);cursor:pointer}
+.links a:hover,.btn:hover{border-color:var(--ink)}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.opt input{margin-top:4px;width:18px;height:18px;flex:none}
+.opt:has(input:checked){border-color:var(--ink);background:var(--chip)}
+.rec{font-size:12px;font-weight:600;color:var(--ok);margin-left:6px}
+blockquote{margin:10px 0;padding:12px 14px;border-left:4px solid var(--band);background:var(--chip);border-radius:0 8px 8px 0;font-size:15px}
+:root[data-theme=dark] blockquote{border-left-color:#8ea2e0}
+.stamps{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.stamp{min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:transparent;font:600 14px "Red Hat Text";color:var(--ink);cursor:pointer}
+.stamp[aria-pressed=true].found{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.stamp[aria-pressed=true].miss,.stamp[aria-pressed=true].noload{background:var(--warnbg);border-color:var(--hot);color:var(--hot)}
+textarea{width:100%;margin-top:10px;min-height:44px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:16px "Red Hat Text";resize:vertical}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.sign{display:flex;gap:12px;align-items:flex-start}
+.sign input{width:22px;height:22px;margin-top:2px;flex:none}
+.todo{font-size:13px;color:var(--hot);font-weight:600}
+.okt{font-size:13px;color:var(--ok);font-weight:600}
+.finish{background:var(--band);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.finish p{color:#cdd6ef;margin:6px 0 12px}
+.finish .btn{background:#fff;color:#0b1f4b;border-color:#fff}
+pre{white-space:pre-wrap;background:#0a1838;color:#e8ecf7;padding:12px;border-radius:8px;font-size:13px;max-height:220px;overflow:auto}
+.tip{font-size:14px;color:var(--soft)}
+@media(max-width:600px){.prog{position:static}h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Batch 5 sign-off: 5 vendors</h1>
+  <p>Five quick decisions, 24 quotes to eyeball, then a sign-off per vendor. Your answers save as you go, and Claude can read them directly when you're done. About 30 minutes.</p>
+</header>
+<div class="prog" role="status"><b id="pct">0 of 0</b><div class="bar"><i id="barfill"></i></div><span class="save" id="save">Loading saved answers…</span></div>
+<main>
+  <section>
+    <div class="step"><span>Step 1</span><h2>Make five calls</h2></div>
+    <p class="lead">These are calls where Claude and Gemini disagreed or where the evidence is thin. Each one changes what the public page says. Claude's suggestion is marked, but it's your call.</p>
+    <div id="decisions"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 2</span><h2>Check 24 quotes only Gemini has seen</h2></div>
+    <p class="lead">Claude couldn't confirm these on the vendor's page, so the wording rests on Gemini alone. (Claude did confirm 6 other Gemini quotes through search.) Click <b>Jump to quote</b>: in Chrome the page opens with the quote highlighted. If nothing highlights, press Ctrl+F (Cmd+F on a Mac) and paste a few distinctive words. Then stamp it.</p>
+    <p class="tip">"Close enough" counts as <b>not found</b>. Quotes on the site must be word for word, so Claude will fix the wording or drop the quote.</p>
+    <div id="quotes"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 3</span><h2>Sign off each vendor</h2></div>
+    <p class="lead">Your sign-off is what publishes a vendor. You're vouching that you looked at the draft and the sourcing process held up, not that you personally re-checked every line. Skim the summary and the at-a-glance facts in each file first.</p>
+    <div id="vendors"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 4</span><h2>Hand it back</h2></div>
+    <div class="finish">
+      <h3>When you're done, tell Claude "verify answers are in."</h3>
+      <p>Claude reads your answers from this page, edits the vendor files, sets your sign-off dates and opens the change for you to merge. If saving isn't working, copy your answers and paste them into the chat instead.</p>
+      <button class="btn" id="copy" type="button">Copy my answers</button>
+      <span class="save" id="copied"></span>
+      <pre id="summary"></pre>
+    </div>
+  </section>
+</main>
+<script>
+{
+const GH = "https://github.com/judsoder/gadvalleydigital/blob/vaw/batch-5/data/vendors/";
+const DECISIONS = [
+  {"id": "gongtrain", "vendor": "gong", "title": "Gong: how to label training?", "ctx": "Gong promises customer data never trains generative models. But its deal-likelihood model is pre-trained on deals across a large number of customers, a Gong blog says its models are fine-tuned on real sales conversations, and no opt-out is published. Same pattern as Dropbox, which you labeled “varies.”", "links": [["Gong trust page", "https://gong.io/platform/trust"], ["Deal-likelihood explainer", "https://help.gong.io/docs/explainer-under-the-hood-of-deal-likelihood-scores"]], opts: [["varies", "“Varies”: no generative training; own models train across customers (contradiction logged)", true], ["yes", "“Yes”: trains on customer data, no opt-out"], ["unclear", "“Unclear”"]]},
+  {"id": "ghcloud", "vendor": "github-copilot", "title": "GitHub: cloud coding agent default for Business/Enterprise?", "ctx": "Two GitHub docs pages disagree. One says the cloud agent is disabled until an admin enables it; another says Copilot in the cloud is enabled by default for licensed members. GitHub's August changelog also said the new unified cloud experience (rolled out Oct 28) would be enabled by default. Gemini said “enabled by default for all paid plans.”", "links": [["“Disabled by default” page", "https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/enterprise/cloud-agent-access"], ["“Enabled by default” page", "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-copilot-in-the-cloud"]], opts: [["varies", "Show “Varies” and log the contradiction", true], ["on", "Show “On” (newer pages and the Oct 28 rollout)"]]},
+  {"id": "ghinc", "vendor": "github-copilot", "title": "GitHub: list two Copilot CLI security advisories as incidents?", "ctx": "Gemini found two GitHub advisories (March 6 and May 11, 2026) where Copilot CLI could be tricked into running attacker code; both are patched. They're security bugs in an AI agent rather than data-use problems. We listed Asana's MCP data exposure as an incident.", "links": [["Advisory GHSA-g8r9-g2v8-jv6f", "https://github.com/github/copilot-cli/security/advisories/GHSA-g8r9-g2v8-jv6f"], ["Advisory GHSA-9ccr-r5hg-74gf", "https://github.com/github/copilot-cli/security/advisories/GHSA-9ccr-r5hg-74gf"]], opts: [["keep", "Keep both (agent security matters to buyers)", true], ["drop", "Drop them; incidents are for data-use events"]]},
+  {"id": "otterchat", "vendor": "otter", "title": "Otter: show AI Chat as on by default?", "ctx": "Otter's help center says workspaces turn AI Chat off by submitting an opt-out form, and that opting out removes the feature. That implies it's on unless you act, but no page says “on by default” outright.", "links": [["Opt out of Otter AI Chat", "https://help.otter.ai/hc/en-us/articles/24361546990487-Opt-out-of-Otter-AI-Chat"]], opts: [["on", "“On” (opt-out form implies it)", true], ["unknown", "“Unknown”"]]},
+  {"id": "finoff", "vendor": "intercom", "title": "Intercom: Fin AI agent default?", "ctx": "Claude's first draft said “off” (Fin answers customers only after a workspace sets it live), but that had no source. Gemini said “unknown.” The merged draft says “unknown.” If you've used Intercom, you may know.", "links": [["Intercom pricing", "https://www.intercom.com/pricing"]], opts: [["unknown", "Keep “Unknown”", true], ["off", "I know: Fin starts off until you set it live"]]}
+];
+const QUOTES = [
+  {"id": "ot1", "vendor": "otter", "url": "https://help.otter.ai/hc/en-us/articles/360046039574-Stop-Otter-Notetaker-from-automatically-joining-your-meetings", "q": "On the Meetings tab, click on AI Notetaker settings and select Meetings I manually select.", "what": "Turn off auto-join"},
+  {"id": "ot2", "vendor": "otter", "url": "https://help.otter.ai/hc/en-us/articles/41786738869911-Manage-Otter-Notetaker-for-your-workspace", "q": "Enterprise admins can control whether individual workspace members can use Notetaker, helping organizations manage meeting-recording policies, security, and compliance across the workspace.", "what": "Enterprise admins control Notetaker"},
+  {"id": "ot3", "vendor": "otter", "url": "https://help.otter.ai/hc/en-us/articles/24361546990487-Opt-out-of-Otter-AI-Chat", "q": "Opting out of AI Chat will remove the AI Chat feature from your workspace.", "what": "AI Chat opt-out removes the feature"},
+  {"id": "ot4", "vendor": "otter", "url": "https://help.otter.ai/hc/en-us/articles/360037372294-Enterprise-Admin-Controls-Overview", "q": "Enterprise workspaces are opted out of AI model training by default.", "what": "Enterprise opted out of training by default"},
+  {"id": "ot5", "vendor": "otter", "url": "https://otter.ai/subprocessors", "q": "OpenAI does not store Customer Data sent through the API on their platform", "what": "OpenAI doesn't store data"},
+  {"id": "ot6", "vendor": "otter", "url": "https://help.otter.ai/hc/en-us/articles/4405391480087-Data-security-and-privacy-policies", "q": "Otter uses AWS services for its data storage in the AWS region West, United States.", "what": "Data stored in AWS US West"},
+  {"id": "gg1", "vendor": "gong", "url": "https://help.gong.io/docs/about-gong-credits", "q": "A Gong credit is a usage unit for select AI-powered features.", "what": "Gong Credits power AI features"},
+  {"id": "gg2", "vendor": "gong", "url": "https://www.gong.io/privacy-policy", "q": "including through the utilization and optimization of Artificial Intelligence and Machine Learning capabilities (Legitimate Interests)", "what": "Privacy policy: AI/ML as legitimate interest"},
+  {"id": "gg3", "vendor": "gong", "url": "https://www.gong.io/sub-processors/", "q": "Cloud services, language transcription, and application AI functionality", "what": "Sub-processors provide application AI"},
+  {"id": "gg4", "vendor": "gong", "url": "https://help.gong.io/docs/data-retention-policy", "q": "Gong's standard data retention period for existing customers is the lesser of three years and the period you are a customer.", "what": "3-year standard retention"},
+  {"id": "gg5", "vendor": "gong", "url": "https://www.gong.io/sub-processors/", "q": "USA, EU; and USA, EU, and global endpoints for application AI services", "what": "Global endpoints for AI services"},
+  {"id": "lm1", "vendor": "loom", "url": "https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/", "q": "Choose whether to keep AI on or turn it off for all workspace members.", "what": "Admins choose to keep AI on"},
+  {"id": "lm2", "vendor": "loom", "url": "https://www.atlassian.com/legal/ai-terms", "q": "Atlassian must not permit its subcontractors to use Input or Output to train or improve their models.", "what": "AI terms bar subcontractor training"},
+  {"id": "lm3", "vendor": "loom", "url": "https://www.atlassian.com/trust/ai", "q": "Our third-party hosted LLM partners, including OpenAI, Anthropic, and Google, operate under strict zero data retention (ZDR) agreements.", "what": "LLM partners under zero retention"},
+  {"id": "lm4", "vendor": "loom", "url": "https://support.atlassian.com/loom/docs/configure-data-retention-rules-for-your-team/", "q": "You can set how long Loom videos should remain in your Workspace or a Space before automatic deletion.", "what": "Admins set auto-deletion rules"},
+  {"id": "ic1", "vendor": "intercom", "url": "https://www.intercom.com/pricing", "q": "Fin AI Agent costs $0.99 per outcome on every plan. You only pay when Fin delivers a successful result.", "what": "Fin priced per outcome"},
+  {"id": "ic2", "vendor": "intercom", "url": "https://www.intercom.com/help/en/articles/9672322-copilot-included-and-unlimited-usage", "q": "For each teammate, you can decide whether they should have Copilot unlimited usage, included usage, or turn it off for them completely.", "what": "Copilot set per teammate"},
+  {"id": "ic3", "vendor": "intercom", "url": "https://www.intercom.com/help/en/articles/10427352-create-and-manage-internal-articles", "q": "By default, new internal articles are automatically enabled for Copilot but disabled for Fin.", "what": "Internal articles: on for Copilot, off for Fin"},
+  {"id": "ic4", "vendor": "intercom", "url": "https://www.intercom.com/legal/subprocessors-list", "q": "OpenAI, L.L.C. • AI processing. USA or EU dependent upon customer's selected region.", "what": "OpenAI processing region"},
+  {"id": "ic5", "vendor": "intercom", "url": "https://www.intercom.com/help/en/articles/9354060-changes-to-your-eu-au-hosted-workspace", "q": "AU hosted workspaces can use Fin AI Agent, but data processing is US-based. Regional data hosting for these workspaces is currently not planned.", "what": "AU workspaces: Fin processed in US"},
+  {"id": "gh1", "vendor": "github-copilot", "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service", "q": "The training and data-use provisions in Section J.3 apply only to individual licenses.", "what": "Section J.3 training terms only for individual licenses"},
+  {"id": "gh2", "vendor": "github-copilot", "url": "https://docs.github.com/en/copilot/reference/ai-models/model-hosting", "q": "Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use.", "what": "Anthropic retains Fable prompts by default"},
+  {"id": "gh3", "vendor": "github-copilot", "url": "https://resources.github.com/copilot-trust-center/", "q": "If you are using Copilot outside the code editor, your prompt, suggestion, and supporting context will be stored for 28 days.", "what": "28-day retention outside the editor"},
+  {"id": "gh4", "vendor": "github-copilot", "url": "https://docs.github.com/en/copilot/managing-copilot/managing-copilot-for-your-enterprise/github-copilot-with-data-residency", "q": "Your code, prompts, and Copilot responses never leave your region during inference processing.", "what": "Data residency keeps inference in region"}
+];
+const VENDORS = [
+  {"id": "otter", "name": "Otter.ai", "gist": "Notetaker auto-join set per user; Enterprise admins can switch it off. Trains own AI on de-identified recordings; Enterprise opted out by default, no opt-out for others. Core claims in the class action survived dismissal (Aug 13, 2026)."},
+  {"id": "gong", "name": "Gong", "gist": "AI agents throughout, no company-wide off switch. No generative training, but cross-customer training of its own models (contradiction). AWS/Google/Microsoft AI with global endpoints."},
+  {"id": "loom", "name": "Loom (Atlassian)", "gist": "Loom AI on by default on Business + AI and Enterprise; auto titles everywhere. Not in Atlassian's data-contribution program, so no training. OpenAI (text) and Google Gemini (video/audio)."},
+  {"id": "intercom", "name": "Intercom", "gist": "Trains its own Fin models on anonymized conversations unless you opt out (BAA, EU/AU and pre-Sept 2025 contracts excluded). Third-party providers zero-retention. Two contradictions."},
+  {"id": "github-copilot", "name": "GitHub Copilot", "gist": "No training on Business/Enterprise; individual plans train unless opted out (since April 24, 2026). Unconfigured features defaulted on Oct 22. Cloud agent default contradiction. Fable retention."}
+];
+const vname = id => VENDORS.find(v=>v.id===id).name;
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const enc = s => encodeURIComponent(s).replace(/-/g,"%2D");
+const frag = q => { const w=q.replace(/[.]$/,"").split(/\s+/); return w.length<=8 ? enc(w.join(" ")) : enc(w.slice(0,4).join(" "))+","+enc(w.slice(-3).join(" ")); };
+
+let state = {decisions:{},quotes:{},signoff:{},notes:{}};
+let ref = null, timer = null, ready = false;
+
+function render(){
+  document.getElementById("decisions").innerHTML = DECISIONS.map(d=>`
+    <div class="card${state.decisions[d.id]?" done":""}" id="d-${d.id}">
+      <div class="meta">${esc(vname(d.vendor))}</div><h3>${esc(d.title)}</h3>
+      <p class="ctx">${esc(d.ctx)}</p>
+      <div class="links">${d.links.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join("")}</div>
+      <div class="opts" role="radiogroup">${d.opts.map(([v,t,rec])=>`<label class="opt"><input type="radio" name="${d.id}" value="${v}" ${state.decisions[d.id]===v?"checked":""} data-dec="${d.id}"><span>${esc(t)}${rec?'<span class="rec">Claude suggests</span>':""}</span></label>`).join("")}</div>
+      <textarea placeholder="Note for Claude (optional)" data-note="${d.id}">${esc(state.notes[d.id]||"")}</textarea>
+    </div>`).join("");
+  document.getElementById("quotes").innerHTML = QUOTES.map((q,i)=>`
+    <div class="card${state.quotes[q.id]?" done":""}">
+      <div class="meta">${i+1} of ${QUOTES.length} · ${esc(vname(q.vendor))}</div><h3>${esc(q.what)}</h3>
+      <blockquote>${esc(q.q)}</blockquote>
+      <div class="links"><a href="${esc(q.url)}#:~:text=${frag(q.q)}" target="_blank" rel="noopener">Jump to quote ↗</a><button class="btn" type="button" data-cq="${q.id}">Copy quote</button></div>
+      <div class="stamps">${[["found","Found, word for word"],["miss","Not found / different wording"],["noload","Page won't load"]].map(([v,t])=>`<button class="stamp ${v}" type="button" aria-pressed="${state.quotes[q.id]===v}" data-q="${q.id}" data-v="${v}">${t}</button>`).join("")}</div>
+      ${state.quotes[q.id]&&state.quotes[q.id]!=="found"?`<textarea placeholder="What did the page say instead? (optional)" data-note="${q.id}">${esc(state.notes[q.id]||"")}</textarea>`:""}
+    </div>`).join("");
+  document.getElementById("vendors").innerHTML = VENDORS.map(v=>{
+    const open = openItems(v.id);
+    return `<div class="card${state.signoff[v.id]?" done":""}">
+      <h3>${esc(v.name)}</h3><p class="ctx">${esc(v.gist)}</p>
+      <div class="links"><a href="${GH}${v.id}.yaml" target="_blank" rel="noopener">Open the draft file ↗</a></div>
+      <label class="sign"><input type="checkbox" data-sign="${v.id}" ${state.signoff[v.id]?"checked":""}><span>I've skimmed it and I'm comfortable publishing ${esc(v.name)}.<br>${open?`<span class="todo">${open} item${open>1?"s":""} above still open for this vendor</span>`:`<span class="okt">Steps 1 and 2 done for this vendor</span>`}</span></label>
+    </div>`}).join("");
+  progress();
+}
+function openItems(vid){
+  return DECISIONS.filter(d=>d.vendor===vid&&!state.decisions[d.id]).length + QUOTES.filter(q=>q.vendor===vid&&!state.quotes[q.id]).length;
+}
+function progress(){
+  const total = DECISIONS.length+QUOTES.length+VENDORS.length;
+  const done = Object.keys(state.decisions).length+Object.keys(state.quotes).length+Object.values(state.signoff).filter(Boolean).length;
+  document.getElementById("pct").textContent = `${done} of ${total} done`;
+  document.getElementById("barfill").style.width = (100*done/total)+"%";
+  document.getElementById("summary").textContent = summary();
+}
+function summary(){
+  const L=["VERIFY ANSWERS (batch 5)"];
+  DECISIONS.forEach(d=>{const o=d.opts.find(x=>x[0]===state.decisions[d.id]); L.push(`- ${d.title} ${o?o[1]:"(not answered)"}${state.notes[d.id]?" | note: "+state.notes[d.id]:""}`)});
+  QUOTES.forEach((q,i)=>{const v={found:"found",miss:"NOT found",noload:"page won't load"}[state.quotes[q.id]]||"(not checked)"; L.push(`- Quote ${i+1} (${vname(q.vendor)}, ${q.what}): ${v}${state.notes[q.id]?" | "+state.notes[q.id]:""}`)});
+  VENDORS.forEach(v=>L.push(`- Sign off ${v.name}: ${state.signoff[v.id]?"YES":"no"}`));
+  return L.join("\n");
+}
+function setSave(t){document.getElementById("save").textContent=t}
+function persist(){
+  try{localStorage.setItem("vaw-verify-batch5",JSON.stringify(state))}catch(e){}
+  if(!ready) return;
+  clearTimeout(timer);
+  timer=setTimeout(async()=>{
+    if(!ref){setSave("Saved in this browser only. Use Copy my answers at the end.");return}
+    try{ state.updated=new Date().toString(); await ref.set(state); setSave("Saved. Claude can read these answers."); }
+    catch(e){ setSave("Couldn't save online. Use Copy my answers at the end."); }
+  },500);
+}
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.dataset.dec){state.decisions[t.dataset.dec]=t.value;render();persist()}
+  if(t.dataset.sign){state.signoff[t.dataset.sign]=t.checked;render();persist()}
+});
+document.addEventListener("input",e=>{
+  const t=e.target; if(t.dataset.note){state.notes[t.dataset.note]=t.value;progress();persist()}
+});
+document.addEventListener("click",async e=>{
+  const t=e.target.closest("button"); if(!t) return;
+  if(t.dataset.q){const cur=state.quotes[t.dataset.q]; if(cur===t.dataset.v) delete state.quotes[t.dataset.q]; else state.quotes[t.dataset.q]=t.dataset.v; render();persist()}
+  if(t.dataset.cq){const q=QUOTES.find(x=>x.id===t.dataset.cq); try{await navigator.clipboard.writeText(q.q);t.textContent="Copied"}catch(err){t.textContent="Select the quote and copy it"}}
+  if(t.id==="copy"){try{await navigator.clipboard.writeText(summary());document.getElementById("copied").textContent=" Copied. Paste it into the chat."}catch(err){document.getElementById("copied").textContent=" Copy blocked: select the text below instead."}}
+});
+try{const s=JSON.parse(localStorage.getItem("vaw-verify-batch5")||"null"); if(s) state=Object.assign(state,s)}catch(e){}
+render();
+(async()=>{
+  const fail=setTimeout(()=>{ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.")},10000);
+  try{
+    const c=window.claude; const db=c&&c.use?await c.use("db"):null;
+    if(!db){clearTimeout(fail);ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.");return}
+    ref=db.doc("verify/batch5");
+    const snap=await ref.get();
+    const data=snap&&(typeof snap.data==="function"?snap.data():(snap.data!==undefined?snap.data:snap));
+    if(data&&typeof data==="object"&&data.decisions){state=Object.assign({decisions:{},quotes:{},signoff:{},notes:{}},data);render()}
+    clearTimeout(fail);ready=true;setSave("Answers save automatically. Claude can read them.");
+  }catch(e){clearTimeout(fail);ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.")}
+})();
+}
+</script>
+</body>
+</html>

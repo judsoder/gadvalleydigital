@@ -1,0 +1,122 @@
+vendor: "Intercom"
+slug: "intercom"
+category: "Customer support"
+website: "https://www.intercom.com"
+last_verified: "2026-12-03"
+verification:
+  claude: "2026-12-03"
+  gemini: "2026-12-03"
+  jud: "2026-12-03"
+summary: >-
+  Intercom's AI includes the Fin AI agent (answers customers by chat, email and voice, priced per outcome), Copilot
+  (helps support agents) and AI features in the inbox. Fin runs on a mix of OpenAI, Anthropic, Google and Intercom's own
+  models, including its new Apex model; third-party providers have zero data retention and can't train on customer
+  data. Intercom itself trains and fine-tunes its own Fin models on anonymized conversations Fin is involved in, by
+  default. Customers can request an opt-out in workspace security settings; BAA customers, EU- and AU-hosted
+  workspaces, and customers with negotiated contracts signed before September 2025 are excluded automatically.
+ai_features:
+  - name: "Fin AI agent and Fin Voice"
+    what_it_does: "Resolves customer questions across chat, email and phone, escalating to humans when needed."
+    plans: "All plans, $0.99 per outcome ($1.99 for Fin Voice); also sold standalone for other helpdesks."
+    default_state: "off"
+    default_notes: "Fin doesn't answer customers until an admin accepts its terms, sets up content and clicks Set Fin Live (confirmed by Jud from Intercom's deployment guides). New internal articles are off for Fin by default."
+    controlled_by: "admin"
+    how_to_turn_off: "N/A until set live; afterwards pause or remove Fin from channels in Fin settings."
+    evidence:
+      - url: "https://www.intercom.com/pricing"
+        quote: "Fin AI Agent costs $0.99 per outcome on every plan. You only pay when Fin delivers a successful result."
+        found_by: "gemini"
+        confirmed: true
+  - name: "Copilot and inbox AI (suggested replies, summaries, rewriting, AI inbox translation)"
+    what_it_does: "Suggests answers to support agents, summarizes and rewrites, translates conversations in the inbox."
+    plans: "Copilot: limited included usage per teammate, or $35 per teammate per month for unlimited."
+    default_state: "unknown"
+    default_notes: "New internal articles are on for Copilot by default; default teammate access not confirmed. AI inbox translation is a toggle admins turn on."
+    controlled_by: "admin"
+    how_to_turn_off: "Copilot: Settings > Workspace > Teammates > Copilot access column > off per teammate. AI inbox translation: Settings > Workspace > Multilingual."
+    evidence:
+      - url: "https://www.intercom.com/help/en/articles/9672322-copilot-included-and-unlimited-usage"
+        quote: "For each teammate, you can decide whether they should have Copilot unlimited usage, included usage, or turn it off for them completely."
+        found_by: "gemini"
+        confirmed: true
+      - url: "https://www.intercom.com/help/en/articles/10427352-create-and-manage-internal-articles"
+        quote: "By default, new internal articles are automatically enabled for Copilot but disabled for Fin."
+        found_by: "gemini"
+        confirmed: true
+training_on_customer_data:
+  status: "opt_out"
+  summary: >-
+    Intercom trains and fine-tunes its own Fin models ("fin-cx", including Apex) on anonymized customer data from
+    conversations Fin is involved in, unless the customer opts out. Customers request the opt-out in workspace security
+    settings (or via legal@intercom.io), and Intercom processes requests within 30 days. BAA customers, EU- and
+    AU-hosted workspaces, earlier opt-outs and negotiated contracts signed before September 2025 are excluded
+    automatically. Third-party AI providers are contractually barred from training on customer data.
+  evidence:
+    - url: "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning"
+      quote: "We use anonymised customer data to improve our Services by training and fine-tuning custom AI models for Fin."
+      found_by: "claude"
+      confirmed: true
+    - url: "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning-opt-out"
+      quote: "Customers with a BAA, those using EU or AU regionally hosted workspaces, or customers previously granted an opt-out are automatically excluded"
+      found_by: "claude"
+      confirmed: true
+    - url: "https://fin.ai/trust-reliability"
+      quote: "Fin uses anonymized customer data for fine-tuning. Opt out anytime—data is deleted within 30 days."
+      found_by: "gemini"
+      confirmed: true
+    - url: "https://www.intercom.com/en/security"
+      quote: "Third-party AI providers are contractually barred from training on your data, with zero retention once a response is generated."
+      found_by: "claude"
+      confirmed: true
+model_providers:
+  disclosed: "yes"
+  providers: ["OpenAI", "Anthropic (direct and via AWS Bedrock)", "Google (Vertex)", "Microsoft Azure OpenAI", "Intercom Fin models (including Apex)"]
+  evidence:
+    - url: "https://www.fin.ai/trust-reliability"
+      quote: "Fin uses OpenAI, Anthropic, Google, and Intercom models, switching automatically to maintain performance."
+      found_by: "claude"
+      confirmed: true
+    - url: "https://www.intercom.com/legal/subprocessors-list"
+      quote: "OpenAI, L.L.C. • AI processing. USA or EU dependent upon customer's selected region."
+      found_by: "gemini"
+      confirmed: true
+ai_data_retention:
+  summary: "Third-party providers don't persistently store inputs or outputs. EU-hosted workspaces process Fin, Copilot and inbox AI data in the EU; AU-hosted workspaces send Fin processing to the US. Intercom-side retention of AI prompts and outputs isn't stated."
+  evidence:
+    - url: "https://www.intercom.com/help/en/articles/10213899-intercom-ai-products-a-guide-for-customer-legal-and-security-teams"
+      quote: "Zero Data Retention: Inputs and Outputs are not persistently stored by our third party AI providers."
+      found_by: "claude"
+      confirmed: true
+    - url: "https://www.intercom.com/help/en/articles/9354060-changes-to-your-eu-au-hosted-workspace"
+      quote: "AU hosted workspaces can use Fin AI Agent, but data processing is US-based. Regional data hosting for these workspaces is currently not planned."
+      found_by: "gemini"
+      confirmed: true
+subprocessor_list_url: "https://www.intercom.com/legal/subprocessors-list"
+ai_terms_url: "https://www.intercom.com/legal/terms-and-policies/additional-product-terms"
+pages_to_monitor:
+  - "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning"
+  - "https://www.intercom.com/help/en/articles/10213899-intercom-ai-products-a-guide-for-customer-legal-and-security-teams"
+  - "https://www.intercom.com/legal/terms-and-policies/additional-product-terms"
+  - "https://www.intercom.com/legal/subprocessors-list"
+  - "https://www.fin.ai/trust-reliability"
+  - "https://www.intercom.com/help/en/articles/9354060-changes-to-your-eu-au-hosted-workspace"
+contradictions:
+  - >-
+    Fin's trust page says opted-out data "is deleted within 30 days," while Intercom's help center says opt-out requests
+    are processed within 30 days and data won't be used for further training data; it doesn't say existing training
+    data or trained models are deleted. https://www.fin.ai/trust-reliability vs
+    https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning-opt-out
+  - >-
+    Intercom lists Australia as a regional hosting option, but Fin processing for AU-hosted workspaces runs in the US.
+    https://www.intercom.com/help/en/articles/8657497-regional-data-hosting vs
+    https://www.intercom.com/help/en/articles/9354060-changes-to-your-eu-au-hosted-workspace
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Default on/off for Copilot and inbox AI when a workspace is created."
+  - "Does opting out remove a customer's data from already-trained Fin models?"
+  - "Intercom-side retention for AI prompts, outputs and Fin memory; whether Anthropic and Google processing stays in the EU for EU workspaces."
+changelog:
+  - date: "2026-12-03"
+    change: "Signed off by Jud; Fin default set to off. Claude and Gemini drafts merged. Dropped Claude's Fin trust-page contradiction (the page does disclose fine-tuning and opt-out); added pricing, Copilot controls, regional processing."
+    sources: []

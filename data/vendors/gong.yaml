@@ -1,0 +1,110 @@
+vendor: "Gong"
+slug: "gong"
+category: "Sales calls & revenue intelligence"
+website: "https://www.gong.io"
+last_verified: "2026-12-03"
+verification:
+  claude: "2026-12-03"
+  gemini: "2026-12-03"
+  jud: "2026-12-03"
+summary: >-
+  Gong records and analyzes sales calls, emails and deals, and runs a growing set of AI agents (AI Briefer, AI Deal
+  Predictor, AI Call Reviewer and more) managed in Agent Studio, with heavier agents paid for in Gong Credits. AI is the
+  core of the product, and there's no single company-wide switch to turn it off. Gong says customer data is never used
+  to train generative AI models, but its deal-likelihood model is pre-trained on deals across a large number of
+  customers, and Gong describes its models as fine-tuned on real sales conversations; no opt-out is published. AI
+  processing uses AWS, Google Cloud and Microsoft, including global endpoints. Call data is kept for the lesser of
+  three years or the customer relationship, unless the customer sets its own retention.
+ai_features:
+  - name: "Gong AI agents (AI Briefer, AI Deal Predictor, AI Call Reviewer, Smart Trackers, Call Spotlight and more)"
+    what_it_does: "Summarizes calls and deals, finds topics across calls, scores deal likelihood, drafts outreach and answers questions about deals."
+    plans: "Gong Foundation license plus add-ons (Engage, Forecast); advanced or autonomous agents use Gong Credits."
+    default_state: "varies"
+    default_notes: "Core analysis runs by design. Some agents need admin setup; for example, automatic call review stays off until an admin turns on 'Allow automatic review'. Gong doesn't publish a single default."
+    controlled_by: "admin"
+    how_to_turn_off: "No company-wide AI switch is documented. Admin center > Agent studio (per agent); Settings > People > Permission profiles; Settings > Data capture > Data protection & privacy."
+    evidence:
+      - url: "https://help.gong.io/hc/en-us/sections/360009895272-General-settings"
+        quote: "Turn on Allow automatic review to allow your company to automatically review calls with Gong AI."
+        found_by: "claude"
+        confirmed: true
+      - url: "https://help.gong.io/docs/about-gong-credits"
+        quote: "A Gong credit is a usage unit for select AI-powered features."
+        found_by: "gemini"
+        confirmed: true
+training_on_customer_data:
+  status: "varies"
+  summary: >-
+    Gong says customer data is never used to train generative AI models. Its non-generative models are a different
+    story: the deal-likelihood base model is trained on won and lost deals across a large number of customers, a Gong
+    blog says its models are fine-tuned on real sales conversations, and the privacy policy claims a legitimate
+    interest in optimizing AI and machine learning. No opt-out is published.
+  evidence:
+    - url: "https://gong.io/platform/trust"
+      quote: "trust that your data is never used to train generative models."
+      found_by: "claude"
+      confirmed: true
+    - url: "https://help.gong.io/docs/explainer-under-the-hood-of-deal-likelihood-scores"
+      quote: "Our base model is lab-trained on the complete life cycle and behavior of both won and lost deals, across a large number of customers."
+      found_by: "gemini"
+      confirmed: true
+    - url: "https://www.gong.io/blog/evaluating-ai-tech-security-leader-advice-gong-ciso"
+      quote: "Gong’s AI models are fine-tuned based on real sales conversations, leading to more relevant results for revenue teams."
+      found_by: "claude"
+      confirmed: true
+    - url: "https://www.gong.io/privacy-policy"
+      quote: "including through the utilization and optimization of Artificial Intelligence and Machine Learning capabilities (Legitimate Interests)"
+      found_by: "gemini"
+      confirmed: true
+model_providers:
+  disclosed: "partial"
+  providers: ["Gong (in-house models)", "Amazon Web Services (application AI)", "Google Cloud (application AI)", "Microsoft (application AI)"]
+  evidence:
+    - url: "https://www.gong.io/sub-processors/"
+      quote: "Cloud services, language transcription, and application AI functionality"
+      found_by: "gemini"
+      confirmed: true
+ai_data_retention:
+  summary: "Standard retention is the lesser of three years or the customer relationship, configurable by the customer; data is deleted 30 days after a customer leaves; calls saved to the library are kept indefinitely. AI services can use global endpoints even for EU customers. Retention of AI prompts and outputs, and provider retention, aren't stated."
+  evidence:
+    - url: "https://help.gong.io/docs/summary-of-security-features"
+      quote: "Data retention is determined by the customer and can be configured at any time."
+      found_by: "claude"
+      confirmed: true
+    - url: "https://help.gong.io/docs/data-retention-policy"
+      quote: "Gong's standard data retention period for existing customers is the lesser of three years and the period you are a customer."
+      found_by: "gemini"
+      confirmed: true
+    - url: "https://www.gong.io/sub-processors/"
+      quote: "USA, EU; and USA, EU, and global endpoints for application AI services"
+      found_by: "gemini"
+      confirmed: true
+subprocessor_list_url: "https://www.gong.io/sub-processors/"
+ai_terms_url: ""
+pages_to_monitor:
+  - "https://gong.io/platform/trust"
+  - "https://www.gong.io/sub-processors/"
+  - "https://www.gong.io/privacy-policy"
+  - "https://help.gong.io/docs/summary-of-security-features"
+  - "https://help.gong.io/docs/data-retention-policy"
+  - "https://help.gong.io/docs/explainer-under-the-hood-of-deal-likelihood-scores"
+contradictions:
+  - >-
+    Gong's trust page says customer data is never used to train generative models, while its deal-likelihood explainer
+    says the base model is trained across a large number of customers and a Gong blog says its models are fine-tuned
+    on real sales conversations. The promise may cover only generative models, but Gong doesn't say.
+    https://gong.io/platform/trust vs https://help.gong.io/docs/explainer-under-the-hood-of-deal-likelihood-scores
+  - >-
+    Gong says EU-instance communications data is processed and stored in the EU, while its sub-processor list shows
+    global endpoints for application AI services.
+    https://help.gong.io/docs/about-the-gong-dialer-in-the-eu-data-center vs https://www.gong.io/sub-processors/
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Can customers opt out of cross-customer training of Gong's own (non-generative) models, by contract or setting?"
+  - "Does Gong have published AI terms, and zero-retention commitments from AWS, Google and Microsoft for AI processing?"
+  - "Which agents are on for a new customer, and how long are AI Briefer and Ask Anything prompts kept?"
+changelog:
+  - date: "2026-12-03"
+    change: "Signed off by Jud. Claude and Gemini drafts merged. Added cross-customer deal-likelihood training, AI sub-processors, retention policy and EU vs global endpoints contradiction."
+    sources: []

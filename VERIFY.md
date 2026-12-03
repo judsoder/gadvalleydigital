@@ -126,3 +126,27 @@ Use the batch 4 sign-off page (4 decisions, 17 quotes). What changed after compa
 - **Box**: agree on defaults; new contradiction (no-storage FAQ vs. AI Home session history); Sept 8 vs. 11 date.
 - **Adobe**: Reader also on by default; IT lock key; 12-hour cache contradicts "not retained after the session."
 - **Canva**: named AI partners and terms URLs; Free/Pro training default still unconfirmed by both models.
+
+## 8. Batch 5 (Otter.ai, Gong, Loom, Intercom, GitHub Copilot): signed off by Jud, Dec 3, 2026
+
+> **Done.** Gong training "varies"; GitHub cloud agent "on" (the "disabled" page predates the Oct 28 policy merge);
+> Copilot CLI advisories dropped (patched, no data exposure); Otter AI Chat "on"; Intercom Fin "off" until set live.
+> 22 of 24 quotes found; Otter's Enterprise quote corrected to the page's wording; GitHub's 28-day retention replaced
+> with the current Trust Center text (retained for the life of the account outside the IDE, app and CLI).
+
+Use the batch 5 sign-off page (5 decisions, 24 quotes). What changed after comparing with Gemini:
+- **Otter.ai**: Gemini found the Enterprise admin guide (Enterprise opted out of training by default; admins can turn
+  Notetaker off) and the AI providers (Anthropic, OpenAI; no training, no storage). Claude confirmed from the court
+  order that on Aug 13, 2026 the judge let the wiretap, California privacy and Illinois biometric claims proceed.
+- **Gong**: Gemini found the deal-likelihood model is pre-trained across many customers, which strengthens the
+  training contradiction (Claude confirmed the wording). Added AI sub-processors, 3-year retention, and an EU vs
+  global AI endpoints contradiction.
+- **Loom**: training changed from "unclear" to "no": Atlassian's data-contribution program excludes Loom for now
+  (Claude confirmed). Gemini's "OpenAI keeps transcripts 30 days" source looks like an archived Loom page, so it's an
+  open question rather than a contradiction. Providers: OpenAI (text), Google Gemini (video/audio).
+- **Intercom**: Claude's contradiction was wrong: Fin's trust page does disclose fine-tuning and the opt-out.
+  Replaced with "deleted within 30 days" vs "processed within 30 days". Added the pre-Sept 2025 contract exclusion,
+  pricing, Copilot controls and AU-to-US processing.
+- **GitHub Copilot**: the April 24, 2026 individual-plan training change is now confirmed on GitHub's blog. New: the
+  default-availability policy turned unconfigured features on from Oct 22, 2026; docs contradict each other on the
+  cloud agent default; Anthropic keeps Claude Fable prompts by default; two patched Copilot CLI advisories.
