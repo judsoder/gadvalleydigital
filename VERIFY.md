@@ -1,5 +1,10 @@
 # Pilot verification (for Jud)
 
+> **Done.** Jud signed off all five pilot vendors on Dec 2, 2026 (via the sign-off page). Decisions: Zoom shown as off
+> (per Zoom, 2023); Microsoft Dec 9 change kept as reported; new Microsoft names with "formerly" on first mention;
+> Notion on, with caveat. Quotes: 7 of 9 found. The Microsoft retention quote was replaced with Learn's own wording,
+> and the Slack plan quote was dropped. The rest of this file is kept for the record.
+
 Claude and Gemini researched all five vendors separately, then Claude compared the results field by field and
 re-checked every disagreement it could against the vendor's own pages. **What's left for you is short.**
 
@@ -13,34 +18,34 @@ publishes it.
 
 ## 1. Decisions only you can make (about 10 minutes)
 
-- [ ] **Zoom default.** Claude says "off" (Zoom's 2023 launch statement, plus a 2026 Zoom community answer). Gemini says
+- [x] **Zoom default.** Claude says "off" (Zoom's 2023 launch statement, plus a 2026 Zoom community answer). Gemini says
       "unknown" (no current official statement). Options: (a) show "Off by default (Zoom, 2023)," (b) show "Not stated,"
       or (c) ask Zoom support. This changes the public table.
-- [ ] **Microsoft, Dec 9 change.** A Message Center notice (MC1546438, seen only on a third-party mirror) says Claude
+- [x] **Microsoft, Dec 9 change.** A Message Center notice (MC1546438, seen only on a third-party mirror) says Claude
       models will be **on by default for EU/EFTA tenants on Dec 9, 2026**; the UK reportedly gets the same. The page
       currently shows it as "reported, not yet confirmed." Keep it, or hold it until Microsoft's Learn page reflects it?
       (It's timely. It could be the launch post.)
-- [ ] **Microsoft product names.** Microsoft renamed "Microsoft 365 Copilot" to "Microsoft Copilot" and "Microsoft 365
+- [x] **Microsoft product names.** Microsoft renamed "Microsoft 365 Copilot" to "Microsoft Copilot" and "Microsoft 365
       Copilot Chat" to "Microsoft Copilot Chat." The page uses the new names. OK?
-- [ ] **Notion default.** Gemini says "on" for Business/Enterprise (bundled); Claude had "unknown." Both agree there's no
+- [x] **Notion default.** Gemini says "on" for Business/Enterprise (bundled); Claude had "unknown." Both agree there's no
       documented master off switch. Now set to "on," with that caveat. OK?
 
 ## 2. Gemini-only quotes to spot-check (9 total, one click each)
 
 Microsoft
-- [ ] E7 includes Copilot → learn.microsoft.com/en-us/copilot/microsoft-365/licensing
-- [ ] Copilot data "retained indefinitely by default" → learn.microsoft.com/en-us/copilot/microsoft-365/privacy-compliance (wouldn't load for Claude)
-- [ ] Teams meeting Copilot policy options → learn.microsoft.com/en-us/microsoftteams/manage-copilot-meetings
+- [x] E7 includes Copilot → https://learn.microsoft.com/en-us/copilot/microsoft-365/licensing
+- [x] Copilot data "retained indefinitely by default" → https://learn.microsoft.com/en-us/copilot/microsoft-365/privacy-compliance (wouldn't load for Claude)
+- [x] Teams meeting Copilot policy options → https://learn.microsoft.com/en-us/microsoftteams/manage-copilot-meetings
 
 Slack
-- [ ] Summaries and huddle notes on all paid plans → slack.com/help/articles/33498045392659
-- [ ] Advanced AI in new Business+/Enterprise+ → same page
-- [ ] Google Vertex AI added early 2026 → slack.engineering/slack-ai-the-path-to-multi-cloud/
+- [x] Summaries and huddle notes on all paid plans → https://slack.com/help/articles/33498045392659
+- [x] Advanced AI in new Business+/Enterprise+ → same page
+- [x] Google Vertex AI added early 2026 → https://slack.engineering/slack-ai-the-path-to-multi-cloud/
 
 Google
-- [ ] Gemini Notebook admin path → support.google.com/a/answer/15077274
-- [ ] Service terms: no training on Customer Data → workspace.google.com/terms/service-terms/
-- [ ] Gemini app history saved 18 months by default → support.google.com/a/answer/14620100
+- [x] Gemini Notebook admin path → https://support.google.com/a/answer/15077274
+- [x] Service terms: no training on Customer Data → https://workspace.google.com/terms/service-terms/
+- [x] Gemini app history saved 18 months by default → https://support.google.com/a/answer/14620100
 
 ## 3. Resolved by Claude (FYI, no action)
 
@@ -66,3 +71,23 @@ Google
 - Notion's subprocessor list is a JavaScript page our fetcher can't read. The monitor needs a headless browser for
   pages like it.
 - Defaults are the hardest fact to pin down and the one buyers care about most. Budget extra checking time for them.
+
+## 5. Batch 2 (HubSpot, Atlassian, Zendesk, Salesforce, Grammarly): Claude's draft, before Gemini
+
+Nothing to verify yet. Your checklist for these comes after Gemini's blind pass and the comparison. Headlines so far,
+so you know what's coming:
+
+- **HubSpot** trains its own models on customer data by default; a Super Admin can opt out, but only going forward.
+  Generative AI, CRM-data access and Breeze Assistant are on by default.
+- **Atlassian** started using customer data to improve its AI for all customers on August 17, 2026. Metadata
+  contribution can't be turned off except on Enterprise; Free and Standard also contribute in-app data by default.
+  An older Atlassian support article still says customer data isn't used for training (logged as a contradiction).
+- **Salesforce** reportedly turned the Agentforce platform on by default (Winter '27, from September 2026) for orgs
+  with Agentforce licenses. So far that's only from trade press quoting the release notes, so it's marked unconfirmed.
+  Global predictive-model training is on unless the customer opts out.
+- **Zendesk** says some AI features are on by default and others aren't. We still need the per-feature list.
+- **Grammarly**: training is on by default for individuals and for teams bought on the website. Its own enterprise
+  page says business customers "always" have training off (logged as a contradiction).
+
+Most claims rest on vendor pages. Items from secondary sources are marked `confirmed: false` and listed as open
+questions on each vendor's draft page.

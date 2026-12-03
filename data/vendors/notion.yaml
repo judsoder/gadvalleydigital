@@ -2,11 +2,11 @@ vendor: "Notion"
 slug: "notion"
 category: "Docs & knowledge management"
 website: "https://www.notion.com"
-last_verified: null
+last_verified: "2026-12-02"
 verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
-  jud: null
+  jud: "2026-12-02"
 summary: >-
   Notion AI (Notion Agent, workspace Q&A, research mode, meeting notes, connectors) is bundled into the Business and
   Enterprise plans, with a limited free trial on Free and Plus. Owners get granular controls, but neither research pass
@@ -123,6 +123,9 @@ open_questions:
   - "Gemini reports Notion's trust page says user data is 'never' used to train Notion AI, which conflicts with the opt-in data-sharing setting. Confirm."
   - "The subprocessor list is a JavaScript-rendered Notion page our fetcher can't read; monitor it with a headless browser or monthly manual check."
 changelog:
+  - date: "2026-12-02"
+    change: "Jud verified; default shown as on for Business and Enterprise, with the no-master-switch caveat."
+    sources: []
   - date: "2026-11-30"
     change: "Initial draft from primary sources; merged with Gemini's independent research; key disagreements re-checked against Notion's pages."
     sources: []

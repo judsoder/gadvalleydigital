@@ -1,0 +1,91 @@
+vendor: "Zendesk"
+slug: "zendesk"
+category: "Customer support"
+website: "https://www.zendesk.com"
+last_verified: null
+verification:
+  claude: "2026-11-30"
+  gemini: null
+  jud: null
+summary: >-
+  Zendesk Suite includes a basic set of AI tools; more advanced ones (Copilot) are a paid add-on, and AI agents are
+  configured separately. Zendesk says some AI features are on by default and others must be turned on, and it tracks
+  the status feature by feature rather than offering one master switch. Its generative features run on third-party
+  models (OpenAI) that aren't trained on customer data and don't store it. Zendesk's own, non-generative models may be
+  trained on customer data "to the extent instructed by the customer."
+ai_features:
+  - name: "Zendesk AI features in the Suite and Copilot add-on (e.g., intelligent triage, summaries, auto assist)"
+    what_it_does: "Classifies tickets, summarizes conversations, suggests replies and actions to agents and powers other agent-assist tools."
+    plans: "Basic AI tools included in Zendesk Suite; more advanced tools need the Copilot add-on."
+    default_state: "varies"
+    default_notes: "Zendesk says some individual features are on by default and others must be turned on; its help center lists the status per feature."
+    controlled_by: "admin"
+    how_to_turn_off: "Feature by feature in Admin Center (e.g., Admin Center > AI > Agent Copilot > Auto assist), following Zendesk's 'Turning Zendesk AI features on or off' article."
+    evidence:
+      - url: "https://support.zendesk.com/hc/en-us/articles/10519557362202"
+        quote: "Some individual AI features are turned on by default, and others must be turned on."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10519557362202"
+        quote: "The Zendesk Suite includes a basic set of AI tools at no additional cost"
+        confirmed: true
+  - name: "AI agents (customer-facing bots)"
+    what_it_does: "Answer customers automatically across messaging, email and other channels."
+    plans: "Varies (Essential and Advanced tiers)."
+    default_state: "off"
+    default_notes: "AI agents must be built and published; they're managed separately from other AI features."
+    controlled_by: "admin"
+    how_to_turn_off: "Unpublish each AI agent or remove its channel connections."
+    evidence:
+      - url: "https://support.zendesk.com/hc/en-us/articles/10519557362202"
+        quote: "AI agents are managed separately by unpublishing them or removing their channel connections."
+        confirmed: true
+training_on_customer_data:
+  status: "varies"
+  summary: >-
+    Generative features use third-party models that are not trained on Zendesk customer data. Zendesk's own proprietary
+    (non-generative) models may be trained on customer data to the extent the customer instructs, with data
+    minimization and sanitization; for AI agents (Advanced), customers decide how training data is sanitized. The pages
+    we read don't say what the default instruction is or where an admin opts out.
+  evidence:
+    - url: "https://support.zendesk.com/hc/en-us/articles/9196781863578"
+      quote: "These models may be trained on customer data to the extent instructed by the customer."
+      confirmed: true
+    - url: "https://support.zendesk.com/hc/en-us/articles/5729714731290-Zendesk-AI-Data-Use-Information"
+      quote: "Zendesk offers features supported by third-party large language models (LLMs) that are generative in nature, but these features are not trained on Zendesk customer data."
+      confirmed: true
+model_providers:
+  disclosed: "partial"
+  providers: ["OpenAI", "Zendesk proprietary models"]
+  evidence:
+    - url: "https://support.zendesk.com/hc/en-us/articles/5729714731290"
+      quote: "Generative AI features provided through OpenAI"
+      confirmed: true
+ai_data_retention:
+  summary: >-
+    Zendesk says nothing is stored by the LLM provider after the output is delivered. Ticket and end-user data deletion
+    schedules apply to stored service data.
+  evidence:
+    - url: "https://support.zendesk.com/hc/en-us/articles/5729714731290"
+      quote: "No data is stored by the LLM provider following the delivery of the output"
+      confirmed: false
+subprocessor_list_url: ""
+ai_terms_url: "https://support.zendesk.com/hc/en-us/articles/6059285322522"
+pages_to_monitor:
+  - "https://support.zendesk.com/hc/en-us/articles/10519557362202"
+  - "https://support.zendesk.com/hc/en-us/articles/5729714731290"
+  - "https://support.zendesk.com/hc/en-us/articles/9196781863578"
+  - "https://support.zendesk.com/hc/en-us/articles/6059285322522"
+contradictions: []
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Which specific features are on by default? Pull the per-feature table from article 10519557362202 so customers can see the list."
+  - "Zendesk community threads (Feb and April 2026) report Copilot features such as ticket summaries being switched on without admins asking, with an external opt-out form; find Zendesk's own announcement."
+  - "For proprietary models, what is the default 'instruction'? Is customer data used for training unless an admin opts out, and where is that setting?"
+  - "Re-confirm the 'No data is stored by the LLM provider' quote on the current version of article 5729714731290 (taken from an earlier search)."
+  - "Find Zendesk's sub-processor list URL and confirm article 6059285322522 is the AI Services Addendum."
+  - "Does Zendesk use providers besides OpenAI (e.g., Anthropic, Google) for any features today?"
+changelog:
+  - date: "2026-11-30"
+    change: "Initial draft from Zendesk help-center pages (Claude). Awaiting Gemini's independent pass."
+    sources: []
