@@ -2,11 +2,11 @@ vendor: "Google Workspace"
 slug: "google-workspace"
 category: "Productivity suite"
 website: "https://workspace.google.com"
-last_verified: null
+last_verified: "2026-12-02"
 verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
-  jud: null
+  jud: "2026-12-02"
 summary: >-
   Gemini is now built into Google Workspace Business and Enterprise editions (the separate add-ons are no longer
   sold). Gemini features in Gmail, Docs, Drive, Meet and other apps are on by default in most regions; in the EEA, UK,
@@ -60,6 +60,7 @@ ai_features:
       - url: "https://support.google.com/a/answer/15077274"
         quote: "In the Google Admin console, go to Menu and then Generative AI and then Gemini Notebook."
         found_by: "gemini"
+        confirmed: true
   - name: "Gemini Alpha and Beta features"
     what_it_does: "Early-access Gemini features before general availability."
     plans: "Varies by feature and edition."
@@ -87,6 +88,7 @@ training_on_customer_data:
     - url: "https://workspace.google.com/terms/service-terms/"
       quote: "Google will not use Customer Data to train or fine-tune any of its generative artificial intelligence models supporting the Google Workspace Generative AI Services"
       found_by: "gemini"
+      confirmed: true
 model_providers:
   disclosed: "yes"
   providers: ["Google (in-house)"]
@@ -103,6 +105,7 @@ ai_data_retention:
     - url: "https://support.google.com/a/answer/14620100"
       quote: "When you use the Gemini web app or mobile app with your work or school account, conversation history is saved by default for 18 months."
       found_by: "gemini"
+      confirmed: true
     - url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en"
       quote: "90 days to indefinite, as determined by admins"
       confirmed: true
@@ -132,6 +135,9 @@ open_questions:
   - "How can Business Starter/Standard/Plus admins fully turn off Gemini in Workspace apps, given users can override the smart-features default?"
   - "Is Gemini Notebook on by default?"
 changelog:
+  - date: "2026-12-02"
+    change: "Jud verified, including three Gemini-found quotes."
+    sources: []
   - date: "2026-11-30"
     change: "Initial draft from primary sources; merged with Gemini's independent research; key disagreements re-checked against Google's pages."
     sources: []

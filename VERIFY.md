@@ -1,5 +1,10 @@
 # Pilot verification (for Jud)
 
+> **Done.** Jud signed off all five pilot vendors on Dec 2, 2026 (via the sign-off page). Decisions: Zoom shown as off
+> (per Zoom, 2023); Microsoft Dec 9 change kept as reported; new Microsoft names with "formerly" on first mention;
+> Notion on, with caveat. Quotes: 7 of 9 found. The Microsoft retention quote was replaced with Learn's own wording,
+> and the Slack plan quote was dropped. The rest of this file is kept for the record.
+
 Claude and Gemini researched all five vendors separately, then Claude compared the results field by field and
 re-checked every disagreement it could against the vendor's own pages. **What's left for you is short.**
 
@@ -13,34 +18,34 @@ publishes it.
 
 ## 1. Decisions only you can make (about 10 minutes)
 
-- [ ] **Zoom default.** Claude says "off" (Zoom's 2023 launch statement, plus a 2026 Zoom community answer). Gemini says
+- [x] **Zoom default.** Claude says "off" (Zoom's 2023 launch statement, plus a 2026 Zoom community answer). Gemini says
       "unknown" (no current official statement). Options: (a) show "Off by default (Zoom, 2023)," (b) show "Not stated,"
       or (c) ask Zoom support. This changes the public table.
-- [ ] **Microsoft, Dec 9 change.** A Message Center notice (MC1546438, seen only on a third-party mirror) says Claude
+- [x] **Microsoft, Dec 9 change.** A Message Center notice (MC1546438, seen only on a third-party mirror) says Claude
       models will be **on by default for EU/EFTA tenants on Dec 9, 2026**; the UK reportedly gets the same. The page
       currently shows it as "reported, not yet confirmed." Keep it, or hold it until Microsoft's Learn page reflects it?
       (It's timely. It could be the launch post.)
-- [ ] **Microsoft product names.** Microsoft renamed "Microsoft 365 Copilot" to "Microsoft Copilot" and "Microsoft 365
+- [x] **Microsoft product names.** Microsoft renamed "Microsoft 365 Copilot" to "Microsoft Copilot" and "Microsoft 365
       Copilot Chat" to "Microsoft Copilot Chat." The page uses the new names. OK?
-- [ ] **Notion default.** Gemini says "on" for Business/Enterprise (bundled); Claude had "unknown." Both agree there's no
+- [x] **Notion default.** Gemini says "on" for Business/Enterprise (bundled); Claude had "unknown." Both agree there's no
       documented master off switch. Now set to "on," with that caveat. OK?
 
 ## 2. Gemini-only quotes to spot-check (9 total, one click each)
 
 Microsoft
-- [ ] E7 includes Copilot → https://learn.microsoft.com/en-us/copilot/microsoft-365/licensing
-- [ ] Copilot data "retained indefinitely by default" → https://learn.microsoft.com/en-us/copilot/microsoft-365/privacy-compliance (wouldn't load for Claude)
-- [ ] Teams meeting Copilot policy options → https://learn.microsoft.com/en-us/microsoftteams/manage-copilot-meetings
+- [x] E7 includes Copilot → https://learn.microsoft.com/en-us/copilot/microsoft-365/licensing
+- [x] Copilot data "retained indefinitely by default" → https://learn.microsoft.com/en-us/copilot/microsoft-365/privacy-compliance (wouldn't load for Claude)
+- [x] Teams meeting Copilot policy options → https://learn.microsoft.com/en-us/microsoftteams/manage-copilot-meetings
 
 Slack
-- [ ] Summaries and huddle notes on all paid plans → https://slack.com/help/articles/33498045392659
-- [ ] Advanced AI in new Business+/Enterprise+ → same page
-- [ ] Google Vertex AI added early 2026 → https://slack.engineering/slack-ai-the-path-to-multi-cloud/
+- [x] Summaries and huddle notes on all paid plans → https://slack.com/help/articles/33498045392659
+- [x] Advanced AI in new Business+/Enterprise+ → same page
+- [x] Google Vertex AI added early 2026 → https://slack.engineering/slack-ai-the-path-to-multi-cloud/
 
 Google
-- [ ] Gemini Notebook admin path → https://support.google.com/a/answer/15077274
-- [ ] Service terms: no training on Customer Data → https://workspace.google.com/terms/service-terms/
-- [ ] Gemini app history saved 18 months by default → https://support.google.com/a/answer/14620100
+- [x] Gemini Notebook admin path → https://support.google.com/a/answer/15077274
+- [x] Service terms: no training on Customer Data → https://workspace.google.com/terms/service-terms/
+- [x] Gemini app history saved 18 months by default → https://support.google.com/a/answer/14620100
 
 ## 3. Resolved by Claude (FYI, no action)
 
