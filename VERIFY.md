@@ -114,14 +114,14 @@ Use the batch 3 sign-off page. What changed after comparing with Gemini:
 
 Decisions and 10 Gemini-only quotes to check are on the sign-off page.
 
-## 7. Batch 4 (Dropbox, Box, Docusign, Adobe Acrobat, Canva): Claude's draft, before Gemini
+## 7. Batch 4 (Dropbox, Box, Docusign, Adobe Acrobat, Canva): merged with Gemini, ready for Jud
 
-Headlines:
-- **Box** now enables Box AI for all managed users by default (AI Home excepted), and on Sept 8, 2026 switched its
-  ChatGPT and Claude integrations to "Added by Default." An older Box page still says disabled by default.
-- **Docusign** trains on agreements from customers who consented by contract, including anyone who bought an IAM plan
-  on its website. Their AI Data Controls toggle starts on, and opting out doesn't claw back data already collected.
-- **Dropbox** is the thinnest file: one Dropbox privacy page says some models "may be trained on your documents and
-  metadata." Needs a full read before anything is published.
-- **Adobe Acrobat** AI is on by default for individuals and needs an admin-assigned license on enterprise; no training.
-- **Canva** AI is on by default on every plan; business-tier content is never used for training.
+Use the batch 4 sign-off page (4 decisions, 17 quotes). What changed after comparing with Gemini:
+- **Dropbox** rebuilt: the "may be trained on your documents and metadata" clause now lives on dropbox.com/privacy_faq
+  and covers Dropbox's own keyword/topic models; Dropbox's AI principles promise no *generative* training without
+  consent (contradiction logged). Named LLM sub-processors (OpenAI, Google, AWS, Microsoft, Groq, Parallel Web).
+- **Docusign** rebuilt: Iris assistant and signing AI are on by default; July 8, 2026 AI terms; Google Vertex AI added
+  as an AI sub-processor (contradiction with the FAQ naming only Azure). Training changed to opt-out.
+- **Box**: agree on defaults; new contradiction (no-storage FAQ vs. AI Home session history); Sept 8 vs. 11 date.
+- **Adobe**: Reader also on by default; IT lock key; 12-hour cache contradicts "not retained after the session."
+- **Canva**: named AI partners and terms URLs; Free/Pro training default still unconfirmed by both models.

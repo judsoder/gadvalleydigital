@@ -5,13 +5,14 @@ website: "https://www.adobe.com/acrobat.html"
 last_verified: null
 verification:
   claude: "2026-12-03"
-  gemini: null
+  gemini: "2026-12-03"
   jud: null
 summary: >-
-  Acrobat's generative AI (AI Assistant, generative summaries, PDF Spaces) is on by default for individual users, who
-  can switch it off in Preferences. Enterprise users get it only when an admin assigns a paid or trial license. Adobe
+  Acrobat's generative AI (AI Assistant, generative summaries, PDF Spaces) is on by default for individual users,
+  including free Acrobat Reader, who can switch it off in Preferences; IT can lock it off with a registry or plist key. Enterprise users get it only when an admin assigns a paid or trial license. Adobe
   says customer content isn't used to train the models behind Acrobat's AI, which runs on Microsoft Azure OpenAI.
-  AI Assistant chat history is saved in the cloud; individual users can't turn that off, but enterprise admins can.
+  AI Assistant chat history is saved; individual users can't turn that off, but enterprise admins can. Adobe says AI
+  tools don't keep document content after a session, yet also caches encrypted data for up to 12 hours.
 ai_features:
   - name: "AI Assistant and generative summaries"
     what_it_does: "Chat with and summarize PDFs and other documents; create PDF Spaces from multiple files."
@@ -19,11 +20,15 @@ ai_features:
     default_state: "varies"
     default_notes: "On by default for individual users; enterprise users only get it when an admin assigns a paid or trial license."
     controlled_by: "both"
-    how_to_turn_off: "Desktop: Menu (Windows) or View (macOS) > Preferences > Generative AI > uncheck 'Enable generative AI features'. Web: profile > Settings. Enterprise: remove the AI Assistant entitlement in the Admin Console or contact Adobe Customer Care; IT can also lock settings with the Enterprise Toolkit."
+    how_to_turn_off: "Desktop: Menu (Windows) or View (macOS) > Preferences > Generative AI > uncheck 'Enable generative AI features'. Web: profile > Settings. Enterprise: remove the AI Assistant entitlement in the Admin Console or contact Adobe Customer Care. IT: set FeatureLockDown key bEnableGentech = 0 (registry on Windows, plist on macOS)."
     evidence:
       - url: "https://helpx.adobe.com/ro/acrobat/using/disable-generative-ai.html"
         quote: "Generative AI features are enabled by default, but you have control over their use."
         confirmed: true
+      - url: "https://www.adobe.com/devnet-docs/acrobatetk/tools/PrefRef/Windows/FeatureLockDown.html"
+        quote: "Default, Generative AI features are enabled."
+        found_by: "gemini"
+        confirmed: false
       - url: "https://helpx.adobe.com/lv/acrobat/using/data-usage-and-handling.html"
         quote: "Users with Enterprise entitlements may only receive Acrobat generative AI features when their admin assigns them with a paid or trial license"
         confirmed: true
@@ -40,11 +45,19 @@ ai_features:
         confirmed: true
 training_on_customer_data:
   status: "no"
-  summary: "Adobe says your content isn't used to train any LLM that delivers Acrobat's generative AI, and Azure OpenAI is contractually barred from training on it."
+  summary: >-
+    Adobe says it doesn't use customer content to train the generative models behind Acrobat, and it has disabled
+    Azure OpenAI's abuse monitoring so Microsoft can't access the data. Separately, Adobe's non-generative "content
+    analysis" for product improvement is opt-out for individual plans (account.adobe.com/privacy); Teams and
+    Enterprise profiles are opted out automatically.
   evidence:
     - url: "https://helpx.adobe.com/ph_fil/acrobat/using/data-usage-and-handling.html"
       quote: "Your content will not be used to train any LLMs that deliver Acrobat’s generative AI capability."
       confirmed: true
+    - url: "https://helpx.adobe.com/content/dam/help/en/document-cloud/pdf-ai-assistant-security-whitepaper/jcr%3acontent/renditions/pdf1/original/PDF_AI_Assistant_Security_Whitepaper.pdf"
+      quote: "Adobe has disabled Azure OpenAI's abuse monitoring service so that Microsoft cannot access or use Adobe customer data to train LLMs."
+      found_by: "gemini"
+      confirmed: false
 model_providers:
   disclosed: "yes"
   providers: ["Microsoft Azure OpenAI"]
@@ -53,24 +66,41 @@ model_providers:
       quote: "For Adobe Acrobat’s generative AI features, we currently leverage Microsoft Azure OpenAI Service"
       confirmed: true
 ai_data_retention:
-  summary: "Chat history is stored in Adobe's cloud unless an enterprise admin disables it. Retention periods for prompts at Azure OpenAI not found yet."
-  evidence: []
-subprocessor_list_url: ""
+  summary: >-
+    Encrypted document data is cached in Adobe cloud storage for up to 12 hours; Adobe also says AI tools don't keep
+    document content after the session. Chat history is stored locally on desktop and mobile and in Adobe's cloud on
+    the web, unless an enterprise admin disables it. EU enterprise data is cached in Ireland, with Azure OpenAI
+    processing in the EU.
+  evidence:
+    - url: "https://helpx.adobe.com/acrobat/using/generative-ai-overview.html"
+      quote: "The encrypted data is temporarily cached in Adobe Cloud Storage for up to 12 hours to ensure a fast response time."
+      found_by: "gemini"
+      confirmed: false
+subprocessor_list_url: "https://www.adobe.com/go/processing"
 ai_terms_url: "https://www.adobe.com/legal/licenses-terms/adobe-gen-ai-user-guidelines.html"
 pages_to_monitor:
   - "https://helpx.adobe.com/acrobat/using/disable-generative-ai.html"
   - "https://helpx.adobe.com/acrobat/using/data-usage-and-handling.html"
   - "https://helpx.adobe.com/acrobat/using/administer-acrobat-ai-assistant-for-enterprises.html"
   - "https://business.adobe.com/blog/adobe-acrobat-ai-assistant-enterprise-our-commitment-data-governance-security"
-contradictions: []
+  - "https://helpx.adobe.com/acrobat/using/generative-ai-overview.html"
+  - "https://helpx.adobe.com/acrobat/using/ai-assistant-chat-history.html"
+  - "https://www.adobe.com/devnet-docs/acrobatetk/tools/PrefRef/Windows/FeatureLockDown.html"
+contradictions:
+  - >-
+    Adobe's generative AI overview says Acrobat's AI tools "do not retain your document content after the session
+    ends," while the same page says encrypted data is cached for up to 12 hours.
+    https://helpx.adobe.com/acrobat/using/generative-ai-overview.html
 incidents: []
 upcoming_changes: []
 open_questions:
   - "Quotes came from non-English locale copies of Adobe's help pages (same English text); re-confirm on the en-US URLs."
   - "Adobe's help page says 'LLM-agnostic' while the 2024 enterprise blog names only Azure OpenAI. Which providers are used today?"
-  - "Does the free Acrobat Reader also have generative AI on by default?"
   - "How long are AI Assistant chats retained in Adobe's cloud, and at Azure OpenAI?"
 changelog:
+  - date: "2026-12-03"
+    change: "Merged Gemini's blind pass: Reader on by default, IT lock key, 12-hour cache and its contradiction, abuse monitoring disabled, content-analysis opt-out, subprocessor URL."
+    sources: []
   - date: "2026-12-03"
     change: "Initial draft from Adobe HelpX and business blog pages (Claude). Awaiting Gemini's independent pass."
     sources: []
