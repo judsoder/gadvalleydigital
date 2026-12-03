@@ -2,11 +2,11 @@ vendor: "Salesforce (Agentforce / Einstein)"
 slug: "salesforce"
 category: "CRM"
 website: "https://www.salesforce.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-11-30"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Salesforce's AI comes in two kinds: older predictive Einstein features (lead and opportunity scoring and similar)
   and generative AI and agents (Agentforce), which run through the Einstein Trust Layer. Einstein generative AI is
@@ -27,15 +27,15 @@ ai_features:
       - url: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_enable.htm&type=5"
         quote: "This step isn't needed for new orgs because the Einstein setting is automatically turned on."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
       - url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm"
         quote: "In Winter ʼ27, we plan to turn on the Agentforce platform for all orgs with Agentforce access."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
       - url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm"
         quote: "This change applies to Lightning Experience in Enterprise, Performance, Unlimited, and Developer Editions with Foundations or Agentforce 1 Editions."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
   - name: "Einstein predictive features using global models"
     what_it_does: "Scores and insights (e.g., lead scoring, opportunity insights) built on models trained across many Salesforce customers."
     plans: "Varies by feature and edition."
@@ -50,16 +50,16 @@ ai_features:
 training_on_customer_data:
   status: "opt_out"
   summary: >-
-    Generative AI and Agentforce don't use global models, and external LLM providers keep nothing. But Salesforce's
-    access to org data, aggregated and de-identified, for training its global predictive models is on by default
-    (except Government Cloud) until an admin turns it off: Setup > Einstein Setup > Opt Out of Customer Data Access
+    External LLM providers keep nothing. But Salesforce's own access to customer data to improve its AI (including its
+    global predictive models, trained on aggregated, de-identified data) is allowed by default unless the org uses
+    Government Cloud or has opted out. Admins turn it off at Setup > Einstein Setup > Opt Out of Customer Data Access
     (self-service since Spring '26 for Enterprise, Performance, Unlimited and Developer Editions). Data already used
     may stay in the models.
   evidence:
     - url: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_consent_optout.htm&type=5"
-      quote: "Access to Customer Data is on by default unless you’re using Government Cloud"
-      found_by: "gemini"
-      confirmed: false
+      quote: "Customer data access is allowed by default unless your organization"
+      found_by: "jud"
+      confirmed: true
     - url: "https://www.salesforce.com/blog/debunking-myths-salesforce-einstein-and-agentforce/"
       quote: "The global models are trained using anonymized, de-identified customer data that is aggregated into a broader dataset—only if the customer hasn’t explicitly opted out."
       confirmed: true
@@ -73,7 +73,7 @@ model_providers:
     - url: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5"
       quote: "We have a zero data retention policy in place with external partner model providers, such as OpenAI or Azure OpenAI."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 ai_data_retention:
   summary: >-
     Data sent to external LLMs isn't retained and is deleted once the response returns, per Salesforce. On Salesforce's
@@ -84,7 +84,7 @@ ai_data_retention:
     - url: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5"
       quote: "The policy states that data sent to the LLM from Salesforce isn't retained and is deleted after a response is sent back to Salesforce."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
     - url: "https://help.tableau.com/current/online/en-us/tableau_next_setup_guide_enable_gen_ai.htm"
       quote: "Data Masking is disabled for agents."
       confirmed: true
@@ -112,6 +112,9 @@ open_questions:
   - "How long is the generative AI audit trail kept in Data 360?"
   - "Is data masking still disabled for agents, and does Salesforce say when that will change?"
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified; AI shown as on by default. Replaced a paraphrased Gemini quote with Salesforce's exact wording on customer data access."
+    sources: []
   - date: "2026-12-03"
     change: "Rebuilt after Gemini's blind pass: Winter '27 auto-enable now sourced to Salesforce's own release note; Einstein auto-on for new orgs; global-model training default sourced to help.salesforce.com; dropped the trade-press-only Pipeline Management feature; contradiction narrowed."
     sources: []

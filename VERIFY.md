@@ -72,7 +72,11 @@ Google
   pages like it.
 - Defaults are the hardest fact to pin down and the one buyers care about most. Budget extra checking time for them.
 
-## 5. Batch 2 (HubSpot, Atlassian, Zendesk, Salesforce, Grammarly): merged with Gemini, ready for Jud
+## 5. Batch 2 (HubSpot, Atlassian, Zendesk, Salesforce, Grammarly): signed off by Jud, Dec 3, 2026
+
+> **Done.** Salesforce on by default; HubSpot web-search contradiction and Atlassian Rovo billing included;
+> Grammarly name kept. Jud corrected Zendesk to opt-out (contact support). 16 of 18 quotes found; the Salesforce
+> and Grammarly quotes were paraphrases and were replaced with Jud's exact wording.
 
 Use the batch 2 sign-off page (5 decisions, 18 quotes). What changed after comparing with Gemini:
 - **Salesforce** rebuilt: Winter '27 Agentforce auto-enable now sourced to Salesforce's own release note; Einstein is

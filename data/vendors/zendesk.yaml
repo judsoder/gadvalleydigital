@@ -2,11 +2,11 @@ vendor: "Zendesk"
 slug: "zendesk"
 category: "Customer support"
 website: "https://www.zendesk.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-11-30"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Zendesk Suite includes a basic set of AI tools; more advanced ones (Copilot) are a paid add-on, and AI agents are
   configured separately. Zendesk says some AI features are on by default and others must be turned on, and it tracks
@@ -14,7 +14,8 @@ summary: >-
   models (OpenAI, with Anthropic added as a sub-processor from December 10, 2026) that aren't trained on customer data
   and don't host it. Zendesk's own machine learning models may be trained on customer data "to the extent instructed by
   the customer," and Zendesk's standard Main Services Agreement contains that instruction: customers instruct Zendesk to
-  use service data to improve its services, including its ML models. No opt-out is documented.
+  use service data to improve its services, including its ML models. Customers can opt out by contacting Zendesk
+  support.
 ai_features:
   - name: "Zendesk AI features in the Suite and Copilot add-on (e.g., intelligent triage, summaries, auto assist)"
     what_it_does: "Classifies tickets, summarizes conversations, suggests replies and actions to agents and powers other agent-assist tools."
@@ -42,16 +43,20 @@ ai_features:
         quote: "AI agents are managed separately by unpublishing them or removing their channel connections."
         confirmed: true
 training_on_customer_data:
-  status: "varies"
+  status: "opt_out"
   summary: >-
     Generative features use third-party models that are not trained on Zendesk customer data, and LLM providers may use
     service data only to provide and secure the AI services. Zendesk's own machine learning models may be trained on
     customer data to the extent the customer instructs, and Zendesk's Main Services Agreement (section 6.4) gives that
     instruction by default: customers instruct Zendesk to use service data to improve its services, with safeguards so
-    data isn't reproduced to other customers. No self-serve opt-out is documented.
+    data isn't reproduced to other customers. Zendesk says customers control whether their data is used for model
+    training; there's no self-serve setting, so the opt-out is a request to Zendesk support naming your subdomains.
   evidence:
     - url: "https://support.zendesk.com/hc/en-us/articles/9196781863578"
       quote: "These models may be trained on customer data to the extent instructed by the customer."
+      confirmed: true
+    - url: "https://support.zendesk.com/hc/en-us/articles/9196781863578"
+      quote: "Customers control whether their data is used for model training"
       confirmed: true
     - url: "https://support.zendesk.com/hc/en-us/articles/5729714731290-Zendesk-AI-Data-Use-Information"
       quote: "Zendesk offers features supported by third-party large language models (LLMs) that are generative in nature, but these features are not trained on Zendesk customer data."
@@ -59,7 +64,7 @@ training_on_customer_data:
     - url: "https://www.zendesk.com/company/agreements-and-terms/main-services-agreement/"
       quote: "6.4 Service Data. Zendesk will, and Subscriber hereby instructs Zendesk to, access Service Data to provide, secure and improve the Services."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 model_providers:
   disclosed: "yes"
   providers: ["OpenAI", "Anthropic (from Dec 10, 2026)", "Microsoft (LLM hosting)", "Google", "Amazon Web Services", "Deepgram (voice)", "ElevenLabs (voice)", "Zendesk proprietary models"]
@@ -70,7 +75,7 @@ model_providers:
     - url: "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy"
       quote: "This Sub-processor Policy has been updated to add Anthropic, PBC as a new Sub-processor, reflect the applicability of existing Sub-processors to AI Agents"
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 ai_data_retention:
   summary: >-
     Zendesk says nothing is stored by the LLM provider after the output is delivered, and its sub-processor policy lists
@@ -80,7 +85,7 @@ ai_data_retention:
     - url: "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy"
       quote: "GenAI Functionality, No hosting of Service Data."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 subprocessor_list_url: "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy"
 ai_terms_url: "https://www.zendesk.com/company/agreements-and-terms/ai-services-addendum/"
 pages_to_monitor:
@@ -95,20 +100,22 @@ contradictions:
   - >-
     Zendesk's trust center stresses that its AI features use third-party models "not trained on Zendesk data," while its
     Main Services Agreement has customers instruct Zendesk to use service data to improve its services, including
-    Zendesk's own machine learning models, with no opt-out described.
+    Zendesk's own machine learning models, with opting out left to a request to Zendesk support.
     https://www.zendesk.com/trust-center/ vs https://www.zendesk.com/company/agreements-and-terms/main-services-agreement/
 incidents: []
 upcoming_changes:
   - date: "2026-12-10"
     change: "Anthropic becomes a Zendesk generative AI sub-processor for existing customers (published Nov 10, 2026)."
     url: "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy"
-    confirmed: false
+    confirmed: true
 open_questions:
   - "Which specific features are on by default? Pull the per-feature table from article 10519557362202 so customers can see the list."
   - "Zendesk community threads (Feb and April 2026) report Copilot features such as ticket summaries being switched on without admins asking, with an external opt-out form; find Zendesk's own announcement."
-  - "For proprietary models, what is the default 'instruction'? Is customer data used for training unless an admin opts out, and where is that setting?"
-  - "Is there any way to opt out of service data being used to improve Zendesk's own ML models?"
+  - "Find a Zendesk page that describes the support-ticket opt-out process, and confirm whether HIPAA/BAA accounts are excluded from training automatically."
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified. Training changed to opt-out: Zendesk says customers control model training, and the opt-out is a request to Zendesk support (Jud's correction; both models had missed it)."
+    sources: []
   - date: "2026-12-03"
     change: "Merged Gemini's blind pass: MSA 6.4 improvement instruction and contradiction, full AI sub-processor list (Anthropic from Dec 10, 2026), no-hosting statement, AI Services Addendum URL. Default on/off still unconfirmed by both models."
     sources: []

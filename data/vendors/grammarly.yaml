@@ -2,11 +2,11 @@ vendor: "Grammarly"
 slug: "grammarly"
 category: "Writing assistant"
 website: "https://www.grammarly.com"
-last_verified: null
+last_verified: "2026-12-03"
 verification:
   claude: "2026-11-30"
   gemini: "2026-12-03"
-  jud: null
+  jud: "2026-12-03"
 summary: >-
   Grammarly's company is now called Superhuman, and Grammarly Pro has replaced the Premium and Business plans
   (Enterprise is sold through Superhuman Go). Team admins can switch generative AI features off for the whole
@@ -29,9 +29,9 @@ ai_features:
         quote: "Administrators can visit the account hub and switch access to Grammarly’s generative AI for the entire organization or for groups within the organization."
         confirmed: true
       - url: "https://support.grammarly.com/hc/en-us/articles/360046889411-Manage-your-team-s-feature-access"
-        quote: "When docs are enabled, all AI agents are available by default."
-        found_by: "gemini"
-        confirmed: false
+        quote: "If access to docs is enabled, all agents are available by default."
+        found_by: "jud"
+        confirmed: true
 training_on_customer_data:
   status: "varies"
   summary: >-
@@ -65,7 +65,7 @@ model_providers:
     - url: "https://support.grammarly.com/hc/en-us/articles/21045235805581-Bring-Your-Own-Key-FAQs"
       quote: "Grammarly does not allow Microsoft Azure OpenAI, our large language model provider, to retain any data we send"
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 ai_data_retention:
   summary: >-
     Grammarly says Azure OpenAI is contractually barred from retaining anything it sends; zero-retention terms for the
@@ -75,11 +75,11 @@ ai_data_retention:
     - url: "https://support.grammarly.com/hc/en-us/articles/21045235805581-Bring-Your-Own-Key-FAQs"
       quote: "Grammarly does not allow Microsoft Azure OpenAI, our large language model provider, to retain any data we send"
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
     - url: "https://support.grammarly.com/hc/en-us/articles/36003258786573-Introducing-Authorship"
       quote: "The data remains on our servers for up to 10 years."
       found_by: "gemini"
-      confirmed: false
+      confirmed: true
 subprocessor_list_url: "https://superhuman.com/legal/subprocessors"
 ai_terms_url: "https://superhuman.com/terms"
 pages_to_monitor:
@@ -102,6 +102,9 @@ open_questions:
   - "Does generative AI start on or off for a new Grammarly Business organization?"
   - "Do OpenAI, Anthropic and Google carry the same no-retention terms for Grammarly as Azure OpenAI?"
 changelog:
+  - date: "2026-12-03"
+    change: "Jud verified; corrected the AI-agents quote to Grammarly's exact wording."
+    sources: []
   - date: "2026-12-03"
     change: "Merged Gemini's blind pass: Superhuman rename and Grammarly Pro plan change, more providers, Azure no-retention moved to a Grammarly-hosted source, Authorship 10-year retention, AI agents available by default when docs are on."
     sources: []
