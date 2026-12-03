@@ -1,0 +1,66 @@
+vendor: "Otter.ai"
+slug: "otter"
+category: "Meeting notes & transcription"
+website: "https://otter.ai"
+last_verified: null
+verification:
+  claude: "2026-12-03"
+  gemini: null
+  jud: null
+summary: >-
+  Otter.ai records, transcribes and summarizes meetings, mostly through its OtterPilot / Otter Meeting Agent bot, which
+  joins calendar meetings on a user's behalf. Each user controls auto-join in their own settings, and other attendees
+  can't stop the bot except by removing it. Otter's privacy policy says it trains its own AI on de-identified audio
+  and on transcripts, which may contain personal information; enterprise workspaces are reportedly opted out by
+  default. Otter faces a consolidated federal class action (In re Otter.AI Privacy Litigation, N.D. Cal.) alleging it
+  records and trains on meetings without participants' consent. Otter denies wrongdoing; the case is pending.
+ai_features:
+  - name: "OtterPilot / Otter Meeting Agent (auto-join, recording, live transcript, summaries)"
+    what_it_does: "Joins Zoom, Teams and Google Meet calls from a connected calendar, records, transcribes, takes screenshots and emails summaries."
+    plans: "All plans, with limits by plan."
+    default_state: "unknown"
+    default_notes: "Auto-join is a per-user setting tied to the connected calendar. Many organizations report the bot joining meetings automatically after a user connects a calendar; Otter's own page on the default wasn't confirmed."
+    controlled_by: "user"
+    how_to_turn_off: "Otter user: Account Settings > Meetings > OtterPilot: toggle off 'Auto-join all meetings'. Meeting hosts outside Otter can remove the bot or block the app in Zoom/Teams admin settings."
+    evidence: []
+training_on_customer_data:
+  status: "varies"
+  summary: >-
+    Otter's privacy policy says it improves its services by training its proprietary AI on de-identified audio
+    recordings and on transcripts, which may contain personal information. Third parties reportedly report that Otter
+    Enterprise workspaces are opted out by default and that other customers can arrange an opt-out; we haven't
+    confirmed that on Otter's own pages yet.
+  evidence:
+    - url: "https://otter.ai/privacy-policy"
+      quote: "Improve and monitor the Services, including training our proprietary AI technology on de-identified audio recordings and on transcriptions (which may contain Personal Information)"
+      confirmed: true
+model_providers:
+  disclosed: "no"
+  providers: []
+  evidence: []
+ai_data_retention:
+  summary: "Not found on Otter's pages yet. Third-party reviews say custom auto-deletion is Enterprise-only."
+  evidence: []
+subprocessor_list_url: ""
+ai_terms_url: "https://otter.ai/privacy-policy"
+pages_to_monitor:
+  - "https://otter.ai/privacy-policy"
+  - "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-OtterPilot-from-automatically-joining-your-meetings"
+  - "https://otter.ai/terms-of-service"
+contradictions: []
+incidents:
+  - date: "2025-08-15"
+    title: "Class action over recording and training without consent"
+    summary: "Brewer v. Otter.ai, filed in the Northern District of California, was later consolidated with three similar suits as In re Otter.AI Privacy Litigation (5:25-cv-06911-EKL). Plaintiffs allege Otter's notetaker records participants and trains on their conversations without consent. Otter's motion to dismiss was set for argument in August 2026; outcome not confirmed."
+    url: "https://storage.courtlistener.com/recap/gov.uscourts.cand.454675/gov.uscourts.cand.454675.35.0.pdf"
+upcoming_changes: []
+open_questions:
+  - "Does connecting a calendar turn on 'Auto-join all meetings' by default? Find Otter's own statement."
+  - "Confirm on an Otter page that Enterprise workspaces are opted out of model training by default, and how other plans opt out."
+  - "Which AI model providers does Otter use for summaries and chat? Find the subprocessor list."
+  - "Status of In re Otter.AI Privacy Litigation after the August 2026 hearing."
+  - "Can a company admin stop all its users' OtterPilots from joining meetings (enterprise admin controls)?"
+changelog:
+  - date: "2026-12-03"
+    change: "Initial draft from Otter's privacy policy, court filings and press coverage (Claude). Thin on Otter's own pages; awaiting Gemini's independent pass."
+    sources: []

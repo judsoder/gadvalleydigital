@@ -1,0 +1,85 @@
+vendor: "Intercom"
+slug: "intercom"
+category: "Customer support"
+website: "https://www.intercom.com"
+last_verified: null
+verification:
+  claude: "2026-12-03"
+  gemini: null
+  jud: null
+summary: >-
+  Intercom's AI includes the Fin AI agent (answers customers), Copilot (helps support agents) and AI features in the
+  inbox. Fin runs on a mix of OpenAI, Anthropic, Google and Intercom's own models, and third-party providers have zero
+  data retention and can't train on customer data. Intercom itself trains and fine-tunes its own Fin models on
+  anonymized customer conversations by default; customers can opt out in workspace settings, and BAA customers and EU-
+  or AU-hosted workspaces are excluded automatically.
+ai_features:
+  - name: "Fin AI agent"
+    what_it_does: "Answers customer questions across chat, email and other channels, escalating to humans when unsure."
+    plans: "Usage-priced add-on; also sold standalone."
+    default_state: "off"
+    default_notes: "Fin answers customers only after a workspace sets it live."
+    controlled_by: "admin"
+    how_to_turn_off: "Pause or remove Fin from channels in Fin settings."
+    evidence: []
+  - name: "Copilot and inbox AI features"
+    what_it_does: "Suggests answers to support agents, summarizes and rewrites in the inbox."
+    plans: "Varies by plan and seat."
+    default_state: "unknown"
+    default_notes: "Default for new workspaces not confirmed."
+    controlled_by: "admin"
+    how_to_turn_off: "Unknown; check AI settings."
+    evidence: []
+training_on_customer_data:
+  status: "opt_out"
+  summary: >-
+    Third-party AI providers are contractually barred from training on Intercom data. Intercom trains and fine-tunes its
+    own Fin models (the "Fin CX" models, built on open-weight models in Intercom's AWS) on anonymized customer data from
+    Fin conversations, unless a customer opts out (Settings > Workspace > Security > AI model training and fine-tuning,
+    or by contacting legal@intercom.io). BAA customers and EU- or AU-hosted workspaces are excluded automatically.
+  evidence:
+    - url: "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning"
+      quote: "We use anonymised customer data to improve our Services by training and fine-tuning custom AI models for Fin."
+      confirmed: true
+    - url: "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning-opt-out"
+      quote: "Customers with a BAA, those using EU or AU regionally hosted workspaces, or customers previously granted an opt-out are automatically excluded"
+      confirmed: true
+    - url: "https://www.intercom.com/en/security"
+      quote: "Third-party AI providers are contractually barred from training on your data, with zero retention once a response is generated."
+      confirmed: true
+model_providers:
+  disclosed: "yes"
+  providers: ["OpenAI", "Anthropic (direct and via AWS Bedrock)", "Microsoft Azure OpenAI", "Google (Vertex)", "Intercom Fin CX models (open-weight, self-hosted)"]
+  evidence:
+    - url: "https://www.fin.ai/trust-reliability"
+      quote: "Fin uses OpenAI, Anthropic, Google, and Intercom models, switching automatically to maintain performance."
+      confirmed: true
+ai_data_retention:
+  summary: "Third-party providers don't persistently store inputs or outputs. EU-hosted workspaces use regional providers (Azure, AWS, OpenAI)."
+  evidence:
+    - url: "https://www.intercom.com/help/en/articles/10213899-intercom-ai-products-a-guide-for-customer-legal-and-security-teams"
+      quote: "Zero Data Retention: Inputs and Outputs are not persistently stored by our third party AI providers."
+      confirmed: true
+subprocessor_list_url: ""
+ai_terms_url: ""
+pages_to_monitor:
+  - "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning"
+  - "https://www.intercom.com/help/en/articles/10213899-intercom-ai-products-a-guide-for-customer-legal-and-security-teams"
+  - "https://www.fin.ai/trust-reliability"
+  - "https://www.intercom.com/en/security"
+contradictions:
+  - >-
+    Fin's trust page answers "Does Fin use my customer data to train its AI models?" only by saying third-party providers
+    can't train on it, while Intercom's help center says Intercom trains its own Fin models on anonymized customer data
+    unless the customer opts out. https://www.fin.ai/trust-reliability vs
+    https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "When did Intercom start training Fin CX models on customer data (an earlier article version is dated August 13, 2025), and were existing customers notified?"
+  - "Are Copilot and inbox AI features on by default for new workspaces?"
+  - "Find Intercom's AI product terms ('AI Product - Additional Product Terms') URL and subprocessor list."
+changelog:
+  - date: "2026-12-03"
+    change: "Initial draft from Intercom help-center, security and Fin trust pages (Claude). Awaiting Gemini's independent pass."
+    sources: []

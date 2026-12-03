@@ -1,0 +1,72 @@
+vendor: "Gong"
+slug: "gong"
+category: "Sales calls & revenue intelligence"
+website: "https://www.gong.io"
+last_verified: null
+verification:
+  claude: "2026-12-03"
+  gemini: null
+  jud: null
+summary: >-
+  Gong records and analyzes sales calls, emails and deals, and runs a growing set of AI agents (AI Tracker, AI Call
+  Reviewer, AI Deal Monitor, AI Briefer and others) managed from an Agent studio. AI is the core of the product rather
+  than an add-on. Gong says customer data is never used to train generative models, but it also says its AI models are
+  fine-tuned on real sales conversations "with active consent," and its public pages don't spell out which models,
+  what consent means, or how to opt out. Customers set their own data retention. This entry is thin and needs Gong's
+  AI trust documentation.
+ai_features:
+  - name: "Gong AI agents (AI Tracker, AI Call Reviewer, AI Deal Monitor, AI Briefer, AI Theme Spotter and more)"
+    what_it_does: "Detects topics in calls, scores calls, flags deal risks, writes briefs and summaries, answers questions about deals."
+    plans: "Varies by plan and seat; some agents use credits."
+    default_state: "varies"
+    default_notes: "Core analysis runs by design. Some agents need admin setup; for example, automatic call review is off until an admin turns on 'Allow automatic review'. Gong doesn't publish a single default."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin center > Agent studio (per agent); Admin center > General settings for automatic call review."
+    evidence:
+      - url: "https://help.gong.io/hc/en-us/sections/360009895272-General-settings"
+        quote: "Turn on Allow automatic review to allow your company to automatically review calls with Gong AI."
+        confirmed: true
+training_on_customer_data:
+  status: "unclear"
+  summary: >-
+    Gong says customer data is never used to train generative models. It also says its models are fine-tuned on real
+    sales conversations and rely on active consent. Which models train on customer data, what counts as consent, and
+    how a customer opts out aren't stated on the pages we found.
+  evidence:
+    - url: "https://gong.io/platform/trust"
+      quote: "trust that your data is never used to train generative models."
+      confirmed: true
+    - url: "https://www.gong.io/blog/evaluating-ai-tech-security-leader-advice-gong-ciso"
+      quote: "Gong’s AI models are fine-tuned based on real sales conversations, leading to more relevant results for revenue teams."
+      confirmed: true
+model_providers:
+  disclosed: "no"
+  providers: []
+  evidence: []
+ai_data_retention:
+  summary: "Customers configure their own retention for call data. AI-specific retention (prompts, briefs) and provider retention not found."
+  evidence:
+    - url: "https://help.gong.io/docs/summary-of-security-features"
+      quote: "Data retention is determined by the customer and can be configured at any time."
+      confirmed: true
+subprocessor_list_url: ""
+ai_terms_url: ""
+pages_to_monitor:
+  - "https://gong.io/platform/trust"
+  - "https://help.gong.io/docs/summary-of-security-features"
+  - "https://www.gong.io/privacy-policy/"
+contradictions:
+  - >-
+    Gong's trust page says customer data is never used to train generative models, while a Gong blog post says its AI
+    models are fine-tuned on real sales conversations. These may refer to different models, but Gong doesn't say.
+    https://gong.io/platform/trust vs https://www.gong.io/blog/evaluating-ai-tech-security-leader-advice-gong-ciso
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Read trust.gong.io's AI section: which models train on customer data, what 'active consent' means, and the opt-out."
+  - "Which LLM providers does Gong use, under what retention terms? Find the subprocessor list."
+  - "Which agents are on by default for a new customer?"
+changelog:
+  - date: "2026-12-03"
+    change: "Initial draft from Gong trust, help-center and blog pages (Claude). Thin; awaiting Gemini's independent pass."
+    sources: []

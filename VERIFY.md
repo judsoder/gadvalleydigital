@@ -126,3 +126,19 @@ Use the batch 4 sign-off page (4 decisions, 17 quotes). What changed after compa
 - **Box**: agree on defaults; new contradiction (no-storage FAQ vs. AI Home session history); Sept 8 vs. 11 date.
 - **Adobe**: Reader also on by default; IT lock key; 12-hour cache contradicts "not retained after the session."
 - **Canva**: named AI partners and terms URLs; Free/Pro training default still unconfirmed by both models.
+
+## 8. Batch 5 (Otter.ai, Gong, Loom, Intercom, GitHub Copilot): Claude draft, awaiting Gemini
+
+Claude's first pass is on branch `vaw/batch-5`. A sign-off page follows once Gemini's blind pass is merged in.
+Headlines so far:
+- **Otter.ai**: privacy policy says Otter trains its own AI on de-identified audio and transcripts; pending federal
+  class action (In re Otter.AI Privacy Litigation, N.D. Cal.). Auto-join default and Enterprise opt-out still need
+  Otter's own pages.
+- **Gong**: "never used to train generative models" (trust page) vs. "fine-tuned on real sales conversations" (blog);
+  contradiction logged. Thin: no providers or opt-out found yet.
+- **Loom**: Loom AI on by default on Business + AI and Enterprise; auto titles on all plans; settings moving to
+  Atlassian Administration (English page says Oct 2026, Japanese says Aug 2026). Training and providers unknown.
+- **Intercom**: trains its own Fin models on anonymized customer data unless you opt out (BAA, EU and AU workspaces
+  excluded); third-party providers zero-retention. Fin's trust page answers only for third parties (contradiction).
+- **GitHub Copilot**: no training on Business/Enterprise data; retention-requiring and open-weight models off by
+  default since Aug 2026. Individual-plan training change (April 2026) is from trade press, still to confirm.

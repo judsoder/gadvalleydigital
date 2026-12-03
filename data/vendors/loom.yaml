@@ -1,0 +1,70 @@
+vendor: "Loom (Atlassian)"
+slug: "loom"
+category: "Video messaging"
+website: "https://www.loom.com"
+last_verified: null
+verification:
+  claude: "2026-12-03"
+  gemini: null
+  jud: null
+summary: >-
+  Loom, now part of Atlassian, includes Loom AI (titles, summaries, chapters, tasks, semantic search, AI workflows) on
+  Business + AI and Enterprise plans, where it's on unless a workspace admin turns it off; auto titles now run on all
+  plans. For workspaces linked to an Atlassian organization, AI settings are moving to Atlassian Administration, the
+  same place Atlassian runs its data-contribution program. Whether that program now covers Loom content isn't clear
+  from Atlassian's pages.
+ai_features:
+  - name: "Loom AI (titles, summaries, chapters, tasks, semantic search, AI workflows, AI comments)"
+    what_it_does: "Generates titles, summaries and chapters for videos, turns videos into documents, bug reports and messages."
+    plans: "Business + AI and Enterprise; auto titles on all plans."
+    default_state: "on"
+    default_notes: "Included automatically on Business + AI and Enterprise. Loom AI in the Confluence integration is enabled automatically when Loom is turned on in Confluence."
+    controlled_by: "both"
+    how_to_turn_off: "Atlassian-linked workspaces: Atlassian Administration > AI and Rovo > Access > select Loom > remove AI access. Other workspaces: Workspace settings > Loom AI tab. Users can change defaults for their own videos in the video side panel."
+    evidence:
+      - url: "https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/"
+        quote: "Our Business + AI and Enterprise plans automatically include Loom AI functionality. However, workspace admins can easily disable Loom AI for workspace members."
+        confirmed: true
+      - url: "https://support.atlassian.com/loom/docs/loom-ai-features/"
+        quote: "Auto titles are now available on all plans for any new videos that you record."
+        confirmed: true
+      - url: "https://support.atlassian.com/confluence-cloud/docs/enable-loom-in-confluence-for-your-team"
+        quote: "are automatically enabled for your workspace when you enable Loom in Confluence."
+        confirmed: true
+training_on_customer_data:
+  status: "unclear"
+  summary: >-
+    Loom's own training terms weren't found. Atlassian's data-contribution program (in effect since August 17, 2026)
+    lets Atlassian use metadata and in-app data to improve its AI, and Loom workspaces are being folded into Atlassian
+    organizations; whether Loom content is in scope isn't stated. Community posts say Trello isn't covered yet.
+  evidence: []
+model_providers:
+  disclosed: "no"
+  providers: []
+  evidence: []
+ai_data_retention:
+  summary: "Not found."
+  evidence: []
+subprocessor_list_url: ""
+ai_terms_url: ""
+pages_to_monitor:
+  - "https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/"
+  - "https://support.atlassian.com/loom/docs/loom-ai-features/"
+  - "https://support.atlassian.com/loom/docs/loom-customer-integration-with-atlassian-faq/"
+  - "https://www.atlassian.com/trust/ai/data-contribution/faqs"
+contradictions:
+  - >-
+    The English version of Loom's "Turn off Loom AI" page says AI settings "will begin moving" to Atlassian
+    Administration as of October 2026, while the Japanese version says they moved as of August 2026.
+    https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/ vs
+    https://support.atlassian.com/ja/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Does Atlassian's data-contribution program cover Loom videos and transcripts?"
+  - "Does Loom train any models on customer videos, and which AI providers power Loom AI? Find Loom's product-specific terms and subprocessor list."
+  - "How long are Loom AI outputs and transcripts kept, separately from videos?"
+changelog:
+  - date: "2026-12-03"
+    change: "Initial draft from Atlassian's Loom support pages (Claude). Training and providers unknown; awaiting Gemini's independent pass."
+    sources: []
