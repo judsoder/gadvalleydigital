@@ -5,14 +5,15 @@ website: "https://www.figma.com"
 last_verified: null
 verification:
   claude: "2026-12-03"
-  gemini: null
+  gemini: "2026-12-03"
   jud: null
 summary: >-
   Figma AI (Figma Make, AI generation, agents, search) is on by default for every paid plan. Organization and
   Enterprise admins can turn it off org-wide; on Professional, the old per-team AI switch was removed when AI became
   generally available on July 24, 2025. Separately, Figma trains its own models on customer content by default for
   Starter and Professional teams unless an admin turns off "Content training"; Organization and Enterprise default to
-  off. Third-party providers such as OpenAI aren't allowed to train on Figma customer data.
+  off. Third-party providers such as OpenAI, Anthropic and Google aren't allowed to train on Figma customer data, and
+  Enterprise admins can keep all AI processing inside Figma's own AWS environment.
 ai_features:
   - name: "Figma AI (Make, generate, agents, rename layers, search)"
     what_it_does: "Generates designs, prototypes and code, edits content and helps search across files."
@@ -28,6 +29,18 @@ ai_features:
       - url: "https://www.figma.com/ai/our-approach/"
         quote: "As of July 24, 2025, Figma AI features became generally available and this beta setting was removed."
         confirmed: true
+  - name: "AI hosting controls (restrict AI traffic to Figma's AWS)"
+    what_it_does: "Keeps AI requests on models in Figma's AWS environment (Bedrock, SageMaker) instead of outside APIs."
+    plans: "Enterprise (Governance+)."
+    default_state: "off"
+    default_notes: "Admins must turn it on."
+    controlled_by: "admin"
+    how_to_turn_off: "N/A (opt-in): Admin > Settings > AI > AI controls > 'Restrict AI traffic to Figma's AWS environment'."
+    evidence:
+      - url: "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls"
+        quote: "Turn on Restrict AI traffic to Figma's AWS environment in the AI features modal."
+        found_by: "gemini"
+        confirmed: false
 training_on_customer_data:
   status: "varies"
   summary: >-
@@ -48,29 +61,53 @@ training_on_customer_data:
       confirmed: true
 model_providers:
   disclosed: "partial"
-  providers: ["OpenAI", "Other vendors (not all named)"]
+  providers: ["OpenAI", "Anthropic", "Google Cloud", "AWS (Bedrock, SageMaker)"]
   evidence:
     - url: "https://www.figma.com/ai/our-approach/"
       quote: "We work with multiple vendors, such as OpenAI"
       confirmed: true
+    - url: "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls"
+      quote: "This means AI data won't be sent to APIs outside of Figma's AWS environment e.g. OpenAI, Anthropic, or Google Cloud Platform etc."
+      found_by: "gemini"
+      confirmed: false
 ai_data_retention:
-  summary: "Not found on the pages reviewed so far."
-  evidence: []
-subprocessor_list_url: ""
+  summary: >-
+    Figma says it requires third-party providers to delete inputs and outputs after processing, but also says data is
+    temporarily retained in OpenAI's environment to provide the service. No retention period for Make or agent chats
+    found.
+  evidence:
+    - url: "https://help.figma.com/hc/en-us/articles/33686459159447-Manage-AI-settings-content-training-for-your-team-or-organization"
+      quote: "We take steps to require our 3rd party model providers to delete inputs and outputs after processing."
+      found_by: "gemini"
+      confirmed: false
+    - url: "https://help.figma.com/hc/en-us/articles/17725942479127-Manage-AI-settings-and-content-training-for-your-team-or-organization"
+      quote: "Data is temporarily retained in OpenAI's environment to provide the services, however it is not used for model training."
+      found_by: "gemini"
+      confirmed: false
+subprocessor_list_url: "https://www.figma.com/sub-processors/"
 ai_terms_url: "https://www.figma.com/legal/ai-terms/"
 pages_to_monitor:
   - "https://help.figma.com/hc/en-us/articles/17725942479127"
   - "https://www.figma.com/ai/our-approach/"
   - "https://www.figma.com/legal/ai-terms/"
-contradictions: []
+  - "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls"
+  - "https://www.figma.com/sub-processors/"
+contradictions:
+  - >-
+    One Figma help article says Figma requires third-party providers to delete inputs and outputs after processing;
+    another says data is temporarily retained in OpenAI's environment.
+    https://help.figma.com/hc/en-us/articles/33686459159447 vs https://help.figma.com/hc/en-us/articles/17725942479127
 incidents: []
 upcoming_changes: []
 open_questions:
   - "Can Professional teams turn AI features off at all since the beta switch was removed? Help pages and forum answers differ."
   - "How long do Figma and its providers retain AI prompts and outputs? Check the AI terms and DPA."
-  - "Which providers besides OpenAI (e.g., Anthropic, Google) power Figma Make and agents? Find the subprocessor list."
+  - "Does Figma have formal zero data retention with OpenAI, Anthropic or Google, and how long is it kept otherwise?"
   - "Figma's S-1 reportedly notes most new Organization/Enterprise customers include people from Professional plans, whose earlier content may already have trained models. Worth a note?"
 changelog:
+  - date: "2026-12-03"
+    change: "Merged Gemini's blind pass: AWS hosting control, more providers, retention statements and contradiction, subprocessor URL."
+    sources: []
   - date: "2026-12-03"
     change: "Initial draft from Figma help-center and AI approach pages (Claude). Awaiting Gemini's independent pass."
     sources: []

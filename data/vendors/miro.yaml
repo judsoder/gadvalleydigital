@@ -5,14 +5,16 @@ website: "https://miro.com"
 last_verified: null
 verification:
   claude: "2026-12-03"
-  gemini: null
+  gemini: "2026-12-03"
   jud: null
 summary: >-
   Miro AI (diagrams, summaries, sidekicks, prototyping, image generation) is on for everyone by default, and only
   Enterprise and Education admins can turn it off; Free, Starter and Business customers have no off switch.
   Enterprise admins can limit it by team, and with add-ons by feature or by data classification. Since February 3,
-  2025, Miro uses AI interaction data from Free plan users to improve Miro AI unless an admin turns that off. Models
-  are Miro's own or Microsoft Azure OpenAI, and AI processing can happen outside your chosen data-residency region.
+  2025, Miro uses AI interaction data from Free plan users to improve Miro AI unless an admin turns that off, and its
+  AI terms let it use inputs and outputs from any non-Enterprise plan to improve its AI, including training, as long as
+  customers get a way to object. Models run on Azure OpenAI, AWS Bedrock or providers' own infrastructure (OpenAI,
+  Anthropic), and AI processing can happen outside your chosen data-residency region.
 ai_features:
   - name: "Miro AI (create with AI, summaries, diagrams, sidekicks, images, prototyping)"
     what_it_does: "Generates and edits board content, summarizes boards, creates diagrams, images and prototypes."
@@ -45,8 +47,13 @@ training_on_customer_data:
     Miro says it doesn't train models on customer data and doesn't let partners do so without explicit consent. But
     since February 3, 2025, it collects AI interaction data from Free plan users to improve Miro AI features, unless an
     admin switches off "Use data for Miro AI improvements" (Admin Console > Security > Miro AI). Paid plans and guests
-    on paid plans are excluded.
+    on paid plans are excluded. Miro's binding AI terms go further: for Free, Starter, Business or equivalent plans, Miro
+    may use inputs and outputs to improve its AI, including training or fine-tuning, if it gives a reasonable means to
+    object. Enterprise plans are excluded from that clause.
   evidence:
+    - url: "https://miro.com/legal/ai-features-addendum/"
+      quote: "If your use of Miro’s Service is not through a subscription to a Miro enterprise plan"
+      confirmed: true
     - url: "https://help.miro.com/hc/articles/22874000865554"
       quote: "Only interaction data from users in the Free Plan are used to improve Miro AI."
       confirmed: true
@@ -54,12 +61,16 @@ training_on_customer_data:
       quote: "Miro neither trains models using customer data nor allows its partners to use customer data to train their models, without the customer’s explicit consent."
       confirmed: true
 model_providers:
-  disclosed: "partial"
-  providers: ["Microsoft Azure OpenAI", "Miro in-house models"]
+  disclosed: "yes"
+  providers: ["Microsoft Azure OpenAI", "OpenAI", "Anthropic", "AWS Bedrock", "Google (listed for AI functionality)", "Miro in-house models"]
   evidence:
     - url: "https://miro.com/trust/assist-practices/"
       quote: "Miro leverages both external models hosted by partners such as Microsoft Azure OpenAI Service and in-house models hosted by Miro."
       confirmed: true
+    - url: "https://help.miro.com/hc/en-us/articles/28765795797522-Miro-AI-reference"
+      quote: "Models are generally hosted on provider infrastructure, or Microsoft's Azure AI service or AWS Bedrock."
+      found_by: "gemini"
+      confirmed: false
 ai_data_retention:
   summary: >-
     Miro says it doesn't keep or cache AI prompts or outputs without explicit consent. Data at rest stays in your
@@ -68,29 +79,42 @@ ai_data_retention:
     - url: "https://help.miro.com/hc/en-us/articles/11277533556626-Miro-AI-Admin-security"
       quote: "your interactions with Miro AI may be processed outside your selected region, depending on model availability in-region."
       confirmed: true
-subprocessor_list_url: ""
-ai_terms_url: "https://www.miro.com/legal/miro-assist-terms"
+subprocessor_list_url: "https://miro.com/static/legal/Miro-Current-Subprocessors-List.pdf"
+ai_terms_url: "https://miro.com/legal/ai-features-addendum/"
 pages_to_monitor:
   - "https://help.miro.com/hc/articles/11277533556626"
   - "https://help.miro.com/hc/articles/35932375411346"
   - "https://help.miro.com/hc/articles/22874000865554"
   - "https://help.miro.com/hc/articles/32486862599442"
   - "https://miro.com/trust/assist-practices/"
-  - "https://www.miro.com/legal/miro-assist-terms"
+  - "https://miro.com/legal/ai-features-addendum/"
+  - "https://miro.com/static/legal/Miro-Current-Subprocessors-List.pdf"
+  - "https://help.miro.com/hc/en-us/articles/28765795797522-Miro-AI-reference"
 contradictions:
   - >-
     Miro's admin security page says "Miro doesn't use customer data for training or refining models," while a Miro help
     article says Free plan users' AI interaction data has been used to improve Miro AI since February 3, 2025.
     https://help.miro.com/hc/en-us/articles/11277533556626-Miro-AI-Admin-security vs
     https://help.miro.com/hc/articles/22874000865554
+  - >-
+    Miro's admin security page says it doesn't use AI interactions to train or fine-tune models, while its AI terms let
+    it use non-Enterprise customers' inputs and outputs to improve AI features, including training or fine-tuning, with
+    a means to object. https://help.miro.com/hc/en-us/articles/11277533556626-Miro-AI-Admin-security vs
+    https://miro.com/legal/ai-features-addendum/
+  - >-
+    Miro's subprocessor list names Google for "AI Functionality," but Google is missing from its list of third-party AI
+    model providers and its Miro AI reference page. https://miro.com/static/legal/Miro-Current-Subprocessors-List.pdf
 incidents: []
 upcoming_changes: []
 open_questions:
   - "Does 'improve Miro AI' with Free plan data mean model training? Miro's practices page treats consent as required; is a default-on toggle the consent?"
-  - "Which providers beyond Azure OpenAI does Miro use today (the AI overview page lists models per feature)? Find the subprocessor list URL."
+  - "Do OpenAI, Anthropic and AWS Bedrock run under zero data retention for Miro, or keep data for abuse monitoring?"
   - "Is there any way for Business-plan customers to turn AI off (community answers say no)?"
   - "Admin security page says 'Enterprise customers will be opt-out by default and need to explicitly opt in.' To what does that apply (beta features)?"
 changelog:
+  - date: "2026-12-03"
+    change: "Merged Gemini's blind pass: AI terms training clause (confirmed by Claude) and contradiction, more providers, subprocessor PDF, Google listing gap."
+    sources: []
   - date: "2026-12-03"
     change: "Initial draft from Miro help-center and trust pages (Claude). Awaiting Gemini's independent pass."
     sources: []

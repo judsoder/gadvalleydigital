@@ -5,14 +5,15 @@ website: "https://monday.com"
 last_verified: null
 verification:
   claude: "2026-12-03"
-  gemini: null
+  gemini: "2026-12-03"
   jud: null
 summary: >-
   monday.com turns AI on automatically in every account; an admin can switch it off for the whole account on any plan,
   but finer controls (by role, workspace or feature) are Enterprise-only. Models run through Microsoft Azure and AWS
   Bedrock, with Anthropic and OpenAI as providers, and monday says providers keep no data and can't train on it.
-  monday's own AI terms let it use customer data and content to improve its services, keep that data up to 60 days,
-  and offer an opt-out only by emailing ai-support@monday.com. External AI agents can reach account data through MCP,
+  monday may temporarily review AI inputs and outputs to improve its features, with an opt-out only by emailing
+  ai-support@monday.com. monday says that use is temporary review, never model
+  training. One exception to zero retention: opt-in models such as Anthropic's Fable 5 may keep data for 30 days. External AI agents can reach account data through MCP,
   which is on by default for members on all plans.
 ai_features:
   - name: "monday AI (AI columns, AI blocks, assistant, templates)"
@@ -29,6 +30,18 @@ ai_features:
       - url: "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions"
         quote: "All other settings within the AI permissions tab are available on the Enterprise plan only."
         confirmed: true
+  - name: "Executive Sprint Summary with AI (monday dev)"
+    what_it_does: "Automatically generates AI summaries of sprint progress."
+    plans: "monday dev paid plans."
+    default_state: "on"
+    default_notes: "monday's help page says the sprint summary is on by default."
+    controlled_by: "both"
+    how_to_turn_off: "Turn off account-wide with the AI toggle, or per board."
+    evidence:
+      - url: "https://support.monday.com/hc/articles/26110522716434-Executive-Sprint-Summary-with-AI"
+        quote: "The sprint summary feature is turned on by default."
+        found_by: "gemini"
+        confirmed: false
   - name: "Service AI agents"
     what_it_does: "AI agents in monday service that handle tickets."
     plans: "monday service; role controls on Enterprise only."
@@ -52,36 +65,45 @@ ai_features:
         quote: "By default, when MCP is enabled it works across all workspaces in your account."
         confirmed: true
 training_on_customer_data:
-  status: "opt_out"
+  status: "no"
   summary: >-
-    monday says its model providers can't train on customer data. monday's own AI terms, though, let it use customer data
-    and content to improve its services unless an admin opts out by emailing ai-support@monday.com or contacting
-    support; there's no self-serve setting. The terms don't say whether "improve" includes training monday's own models.
+    monday says neither it nor its providers train models on customer data. Separately, monday may temporarily access
+    and review AI interactions to improve its features; admins can opt out of that review only by emailing
+    ai-support@monday.com or asking their account rep (no self-serve setting). monday's terms say the data isn't used to
+    train models either way.
   evidence:
-    - url: "https://monday.com/l/legal/ai/"
-      quote: "An Admin can opt-out their Account from use of Customer Data and/or Content to improve our Services, by contacting our Support here or via ai-support@monday.com."
+    - url: "https://monday.com/w/ai-trust-center"
+      quote: "We do not use your input or output to train machine-learning models, and we don’t allow others to do so."
+      confirmed: true
+    - url: "https://monday.com/l/privacy/ai/"
+      quote: "To clarify, regardless of whether your Admin(s) opts-out, such data will not be used to train models."
+      confirmed: true
+    - url: "https://support.monday.com/hc/en-us/articles/23227256685842"
+      quote: "Can I opt out of monday.com's temporary access to my content for Improvement?"
       confirmed: true
     - url: "https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs"
       quote: "monday.com’s agreements explicitly prohibit the use of customer data for model training or any purpose other than processing the specific request."
       confirmed: true
 model_providers:
   disclosed: "yes"
-  providers: ["Anthropic", "OpenAI", "Microsoft Azure", "AWS Bedrock", "Google Vertex", "Self-hosted open models"]
+  providers: ["Anthropic (incl. opt-in Fable 5)", "OpenAI", "Google (Gemini)", "Microsoft Azure", "AWS Bedrock", "Self-hosted models (Sentence Transformers)"]
   evidence:
     - url: "https://monday.com/w/ai-trust-center"
       quote: "monday.com leverages LLMs through managed APIs from Microsoft Azure and AWS Bedrock, ensuring data privacy and security with zero retention policies."
       confirmed: true
 ai_data_retention:
   summary: >-
-    monday says its model providers operate under zero-data-retention commitments. monday itself may keep AI data it
-    uses to improve its services for up to 60 days.
+    monday says its model providers operate under zero-data-retention commitments, except certain opt-in models (e.g.,
+    Anthropic's Fable 5) that may keep inputs and outputs for 30 days. An older version of monday's AI terms said monday
+    may keep improvement data up to 60 days; not confirmed in the current terms.
   evidence:
     - url: "https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs"
       quote: "monday.com’s AI model providers operate under Zero Data Retention commitments."
       confirmed: true
-    - url: "https://monday.com/l/legal/ai/"
-      quote: "Such data will not be shared with third parties and may be retained by us for up to 60 days."
-      confirmed: true
+    - url: "https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs"
+      quote: "Some models, for example Fable 5 by Anthropic, may retain input and output data for a limited 30-day period if enabled."
+      found_by: "gemini"
+      confirmed: false
 subprocessor_list_url: "https://monday.com/l/privacy/subprocessors/"
 ai_terms_url: "https://monday.com/l/legal/ai/"
 pages_to_monitor:
@@ -93,17 +115,24 @@ pages_to_monitor:
   - "https://monday.com/l/privacy/subprocessors/"
 contradictions:
   - >-
+    monday's AI FAQ says its model providers operate under zero data retention and store no customer data, while the
+    same page says opt-in models such as Anthropic's Fable 5 may keep inputs and outputs for 30 days.
+    https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs
+  - >-
     monday's AI trust center says it uses LLMs through Microsoft Azure and AWS Bedrock managed APIs, while its
     sub-processor list names Anthropic PBC directly as an LLM provider processing board data.
     https://monday.com/w/ai-trust-center vs https://monday.com/l/privacy/subprocessors/
 incidents: []
 upcoming_changes: []
 open_questions:
-  - "Does 'improve our Services' in the AI terms include training monday's own models? The FAQ entry 'Will monday.com use my customer data or content to train AI models?' wasn't readable in full."
+  - "Is the 60-day retention for improvement data still in the current AI terms?"
   - "Is MCP/external AI agent access enabled by default for new accounts?"
   - "Which AI features cost credits vs. are included, and does turning AI off stop billing?"
   - "Confirm the AI terms URL (two versions appeared: /l/legal/ai/ and a beta-terms page)."
 changelog:
+  - date: "2026-12-03"
+    change: "Merged Gemini's blind pass. Training changed from opt-out to no after re-checking current terms (improvement review isn't training); added Fable 5 30-day retention exception, sprint summary default-on, more providers."
+    sources: []
   - date: "2026-12-03"
     change: "Initial draft from monday.com support, AI terms, trust center and sub-processor pages (Claude). Awaiting Gemini's independent pass."
     sources: []
