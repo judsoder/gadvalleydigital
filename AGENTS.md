@@ -4,7 +4,7 @@ Two agents work here: **Antigravity (Gemini)** builds the main Gad Valley Digita
 builds and maintains Vendor AI Watch. Jud approves everything that goes live.
 
 ## Stack (don't change without Jud's OK)
-- Astro, static output (`npm run build` → `dist/`), hosted on Cloudflare Pages.
+- Astro, static output (`npm run build` → `dist/`), hosted on Cloudflare Workers (static assets, `wrangler.jsonc`).
 - No server runtime, no client framework unless a page truly needs one. Plain CSS in `src/layouts/Base.astro` (global
   styles) or component `<style>` blocks.
 
@@ -21,7 +21,7 @@ builds and maintains Vendor AI Watch. Jud approves everything that goes live.
 - Never commit directly to `main`. Work on a branch (`site/...` for Antigravity, `vaw/...` for Claude) and open a pull
   request. Jud merges.
 - `npm run build` must pass before opening a PR. The build validates vendor data and fails on bad evidence.
-- Cloudflare preview deployments set `SHOW_DRAFTS=true`; production does not. Never set it in production.
+- Preview builds of non-`main` branches show drafts automatically; `main` never does. Never add `SHOW_DRAFTS` as a Cloudflare build variable.
 
 ## Content guardrails (public copy)
 - Jud is **not a practicing attorney**. Don't write "passed the NY Bar," don't offer contract redlines or legal advice.

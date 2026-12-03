@@ -17,11 +17,13 @@ npm run build                    # production build: verified vendors only
 ## Publishing rule
 
 A vendor appears on the production site only when `verification.jud` is set in its YAML. Drafts are visible
-when the `SHOW_DRAFTS=true` environment variable is set. Set it for **preview** deployments only.
+locally with `SHOW_DRAFTS=true`, and automatically on Cloudflare preview builds of any branch other than `main`.
 
-## Deploy (Cloudflare Pages)
+## Deploy (Cloudflare Workers Builds)
 
-The site is fully static, so it runs on Cloudflare Pages with no adapter: framework preset Astro, build command
-`npm run build`, output directory `dist`. Add `SHOW_DRAFTS=true` under the **Preview** environment variables only, so
-branch previews show drafts and production shows verified vendors only. How this joins the main gadvalleydigital.com
+The site is fully static. Cloudflare Workers Builds runs `npm run build` and deploys `dist/` as static assets using
+`wrangler.jsonc` (the Worker name there must match the dashboard: `gadvalleydigital`). Pushes to `main` deploy
+production; other branches get preview versions, which show drafts because Cloudflare sets `WORKERS_CI_BRANCH`.
+**Do not add `SHOW_DRAFTS` as a Cloudflare build variable**: build variables apply to every branch, production included.
+`main` builds ignore it anyway as a safeguard. How this joins the main gadvalleydigital.com
 site depends on how that site is built (same project vs. separate project routed at `/vendor-ai-watch`).
