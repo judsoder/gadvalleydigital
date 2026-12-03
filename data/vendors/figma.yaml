@@ -1,0 +1,76 @@
+vendor: "Figma"
+slug: "figma"
+category: "Design"
+website: "https://www.figma.com"
+last_verified: null
+verification:
+  claude: "2026-12-03"
+  gemini: null
+  jud: null
+summary: >-
+  Figma AI (Figma Make, AI generation, agents, search) is on by default for every paid plan. Organization and
+  Enterprise admins can turn it off org-wide; on Professional, the old per-team AI switch was removed when AI became
+  generally available on July 24, 2025. Separately, Figma trains its own models on customer content by default for
+  Starter and Professional teams unless an admin turns off "Content training"; Organization and Enterprise default to
+  off. Third-party providers such as OpenAI aren't allowed to train on Figma customer data.
+ai_features:
+  - name: "Figma AI (Make, generate, agents, rename layers, search)"
+    what_it_does: "Generates designs, prototypes and code, edits content and helps search across files."
+    plans: "All paid plans; not enabled for Figma for Education or Figma for Government."
+    default_state: "on"
+    default_notes: "On for all plans by default. Organization and Enterprise admins can turn it off; the team-level beta switch was removed on July 24, 2025."
+    controlled_by: "admin"
+    how_to_turn_off: "Organization/Enterprise: file browser > Admin > Settings > AI > toggle 'AI features' off (all-or-nothing, including Figma Make). Users can hide on-canvas agents via Preferences > 'Show Agents on canvas'."
+    evidence:
+      - url: "https://help.figma.com/hc/en-us/articles/30965302901527"
+        quote: "By default, Organization and Enterprise plans are automatically opted in to AI features, but are automatically opted out of content training settings."
+        confirmed: true
+      - url: "https://www.figma.com/ai/our-approach/"
+        quote: "As of July 24, 2025, Figma AI features became generally available and this beta setting was removed."
+        confirmed: true
+training_on_customer_data:
+  status: "varies"
+  summary: >-
+    Figma trains its own AI models on customer content when "Content training" is on. It's on by default for Starter
+    and Professional teams and off by default for Organization and Enterprise. Admins can change it any time (Admin >
+    Settings > AI); turning it off stops use of new content and edits from then on. Teams that switched off the old
+    "Figma and FigJam AI" setting before June 26, 2024 started with training off. Third-party model providers may not
+    train on Figma customer data.
+  evidence:
+    - url: "https://www.figma.com/ai/our-approach/"
+      quote: "For Starter and Professional, content training is set to ‘on’ by default — admins can opt out"
+      confirmed: true
+    - url: "https://help.figma.com/hc/en-us/articles/17725942479127"
+      quote: "By default, content training is turned off on Organization and Enterprise plans."
+      confirmed: true
+    - url: "https://www.figma.com/ai/our-approach/"
+      quote: "Do not permit 3rd party model providers to use data that customers upload or create on the Figma platform for training their own models"
+      confirmed: true
+model_providers:
+  disclosed: "partial"
+  providers: ["OpenAI", "Other vendors (not all named)"]
+  evidence:
+    - url: "https://www.figma.com/ai/our-approach/"
+      quote: "We work with multiple vendors, such as OpenAI"
+      confirmed: true
+ai_data_retention:
+  summary: "Not found on the pages reviewed so far."
+  evidence: []
+subprocessor_list_url: ""
+ai_terms_url: "https://www.figma.com/legal/ai-terms/"
+pages_to_monitor:
+  - "https://help.figma.com/hc/en-us/articles/17725942479127"
+  - "https://www.figma.com/ai/our-approach/"
+  - "https://www.figma.com/legal/ai-terms/"
+contradictions: []
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Can Professional teams turn AI features off at all since the beta switch was removed? Help pages and forum answers differ."
+  - "How long do Figma and its providers retain AI prompts and outputs? Check the AI terms and DPA."
+  - "Which providers besides OpenAI (e.g., Anthropic, Google) power Figma Make and agents? Find the subprocessor list."
+  - "Figma's S-1 reportedly notes most new Organization/Enterprise customers include people from Professional plans, whose earlier content may already have trained models. Worth a note?"
+changelog:
+  - date: "2026-12-03"
+    change: "Initial draft from Figma help-center and AI approach pages (Claude). Awaiting Gemini's independent pass."
+    sources: []

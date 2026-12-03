@@ -91,3 +91,15 @@ so you know what's coming:
 
 Most claims rest on vendor pages. Items from secondary sources are marked `confirmed: false` and listed as open
 questions on each vendor's draft page.
+
+## 6. Batch 3 (Asana, monday.com, ClickUp, Miro, Figma): Claude's draft, before Gemini
+
+Headlines:
+- **monday.com** turns AI on in every account, and its AI terms let it use customer data to improve its services
+  (kept up to 60 days) unless an admin emails ai-support@monday.com.
+- **ClickUp** says third-party providers never store your data, but its own FAQ says ByteDance (Seedance) and
+  ElevenLabs may keep it and ElevenLabs may train on it (logged as a contradiction).
+- **Miro** has AI on for everyone and only Enterprise/Education can turn it off. Free plan AI data has been used to
+  improve Miro AI since Feb 2025, which contradicts another Miro page saying it doesn't use customer data for training.
+- **Figma** trains on Starter and Professional teams' content by default; Organization and Enterprise default to off.
+- **Asana** says no training by anyone; its default on/off state for AI is unclear.

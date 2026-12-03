@@ -1,0 +1,109 @@
+vendor: "monday.com"
+slug: "monday"
+category: "Project management"
+website: "https://monday.com"
+last_verified: null
+verification:
+  claude: "2026-12-03"
+  gemini: null
+  jud: null
+summary: >-
+  monday.com turns AI on automatically in every account; an admin can switch it off for the whole account on any plan,
+  but finer controls (by role, workspace or feature) are Enterprise-only. Models run through Microsoft Azure and AWS
+  Bedrock, with Anthropic and OpenAI as providers, and monday says providers keep no data and can't train on it.
+  monday's own AI terms let it use customer data and content to improve its services, keep that data up to 60 days,
+  and offer an opt-out only by emailing ai-support@monday.com. External AI agents can reach account data through MCP,
+  which is on by default for members on all plans.
+ai_features:
+  - name: "monday AI (AI columns, AI blocks, assistant, templates)"
+    what_it_does: "Fills, rewrites and summarizes board content; AI-powered columns and automations; an AI assistant."
+    plans: "All plans; some features use AI credits."
+    default_state: "on"
+    default_notes: "monday says AI capabilities are automatically enabled in all accounts; its AI terms say some features may be on by default."
+    controlled_by: "admin"
+    how_to_turn_off: "Profile picture > Administration > AI governance > AI permissions: toggle 'Enable AI features' off (all plans). Role- and workspace-level controls are Enterprise-only."
+    evidence:
+      - url: "https://monday.com/w/faqs"
+        quote: "AI capabilities are automatically enabled in all monday.com accounts."
+        confirmed: true
+      - url: "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions"
+        quote: "All other settings within the AI permissions tab are available on the Enterprise plan only."
+        confirmed: true
+  - name: "Service AI agents"
+    what_it_does: "AI agents in monday service that handle tickets."
+    plans: "monday service; role controls on Enterprise only."
+    default_state: "varies"
+    default_notes: "Governed by the account-wide AI toggle; on non-Enterprise plans the role setting stays at its default, allow."
+    controlled_by: "admin"
+    how_to_turn_off: "Administration > AI governance > Settings > 'Enable monday AI' off (disables every Service AI agent immediately)."
+    evidence:
+      - url: "https://support.monday.com/hc/en-us/articles/38507028226066-Managing-permissions-for-monday-service-AI-agents"
+        quote: "Turning this off disables every Service AI agent immediately, whether it was active or not"
+        confirmed: true
+  - name: "AI connectors and MCP access (external AI agents)"
+    what_it_does: "Lets outside AI tools (e.g., Claude, ChatGPT) read and act on monday.com account data via MCP."
+    plans: "All plans; guest access configurable on Enterprise only (off by default)."
+    default_state: "unknown"
+    default_notes: "Available to admins and members on all tiers; once enabled it works across all workspaces unless scoped down. The pages we read don't state whether MCP starts enabled."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin panel: uncheck 'Allow external AI agents to access your monday.com account data'."
+    evidence:
+      - url: "https://support.monday.com/hc/en-us/articles/35696101067154"
+        quote: "By default, when MCP is enabled it works across all workspaces in your account."
+        confirmed: true
+training_on_customer_data:
+  status: "opt_out"
+  summary: >-
+    monday says its model providers can't train on customer data. monday's own AI terms, though, let it use customer data
+    and content to improve its services unless an admin opts out by emailing ai-support@monday.com or contacting
+    support; there's no self-serve setting. The terms don't say whether "improve" includes training monday's own models.
+  evidence:
+    - url: "https://monday.com/l/legal/ai/"
+      quote: "An Admin can opt-out their Account from use of Customer Data and/or Content to improve our Services, by contacting our Support here or via ai-support@monday.com."
+      confirmed: true
+    - url: "https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs"
+      quote: "monday.com’s agreements explicitly prohibit the use of customer data for model training or any purpose other than processing the specific request."
+      confirmed: true
+model_providers:
+  disclosed: "yes"
+  providers: ["Anthropic", "OpenAI", "Microsoft Azure", "AWS Bedrock", "Google Vertex", "Self-hosted open models"]
+  evidence:
+    - url: "https://monday.com/w/ai-trust-center"
+      quote: "monday.com leverages LLMs through managed APIs from Microsoft Azure and AWS Bedrock, ensuring data privacy and security with zero retention policies."
+      confirmed: true
+ai_data_retention:
+  summary: >-
+    monday says its model providers operate under zero-data-retention commitments. monday itself may keep AI data it
+    uses to improve its services for up to 60 days.
+  evidence:
+    - url: "https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs"
+      quote: "monday.com’s AI model providers operate under Zero Data Retention commitments."
+      confirmed: true
+    - url: "https://monday.com/l/legal/ai/"
+      quote: "Such data will not be shared with third parties and may be retained by us for up to 60 days."
+      confirmed: true
+subprocessor_list_url: "https://monday.com/l/privacy/subprocessors/"
+ai_terms_url: "https://monday.com/l/legal/ai/"
+pages_to_monitor:
+  - "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions"
+  - "https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs"
+  - "https://support.monday.com/hc/en-us/articles/35696101067154"
+  - "https://monday.com/l/legal/ai/"
+  - "https://monday.com/w/ai-trust-center"
+  - "https://monday.com/l/privacy/subprocessors/"
+contradictions:
+  - >-
+    monday's AI trust center says it uses LLMs through Microsoft Azure and AWS Bedrock managed APIs, while its
+    sub-processor list names Anthropic PBC directly as an LLM provider processing board data.
+    https://monday.com/w/ai-trust-center vs https://monday.com/l/privacy/subprocessors/
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Does 'improve our Services' in the AI terms include training monday's own models? The FAQ entry 'Will monday.com use my customer data or content to train AI models?' wasn't readable in full."
+  - "Is MCP/external AI agent access enabled by default for new accounts?"
+  - "Which AI features cost credits vs. are included, and does turning AI off stop billing?"
+  - "Confirm the AI terms URL (two versions appeared: /l/legal/ai/ and a beta-terms page)."
+changelog:
+  - date: "2026-12-03"
+    change: "Initial draft from monday.com support, AI terms, trust center and sub-processor pages (Claude). Awaiting Gemini's independent pass."
+    sources: []

@@ -1,0 +1,105 @@
+vendor: "Asana"
+slug: "asana"
+category: "Project management"
+website: "https://asana.com"
+last_verified: null
+verification:
+  claude: "2026-12-03"
+  gemini: null
+  jud: null
+summary: >-
+  Asana AI (smart chat, summaries, smart fields, AI Studio workflows, AI Teammates) is controlled by one org-wide
+  switch in the admin console, plus advanced toggles for each AI provider (OpenAI, Anthropic, Google, Fireworks.ai).
+  Asana says neither it nor its AI partners train on customer data, and partners delete inputs and outputs after each
+  query. Models can run on AWS Bedrock inside Asana's cloud or on providers' own servers. Asana's help pages describe
+  AI as something customers "choose to enable," but its rollout notes say AI Studio Basic is switched on for all users
+  in paid domains that use Asana AI, so the true starting state is unclear.
+ai_features:
+  - name: "Asana AI (smart chat, summaries, smart fields, smart editor, smart projects, AI Teammates)"
+    what_it_does: "Generative features across tasks, projects, goals and the inbox, plus AI Teammates that act on work."
+    plans: "Paid plans (Starter, Advanced, Enterprise, Enterprise+). Guests don't get AI features."
+    default_state: "unknown"
+    default_notes: "Asana's help center says customers choose to enable Asana AI; it doesn't say whether new paid domains start with it on."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin console > Settings > Asana AI: turn off Asana AI for the organization or workspace (super admins, or billing owners for workspaces). AI Teammates can't be turned off separately."
+    evidence:
+      - url: "https://help.asana.com/s/article/asana-ai-features-and-admin-controls"
+        quote: "Customers can choose to enable Asana AI features for their domain (i.e., organization or workspace)."
+        confirmed: true
+      - url: "https://help.asana.com/s/article/asana-ai-features-and-admin-controls"
+        quote: "After disabling, Asana AI experiences will no longer appear or process data from your organization."
+        confirmed: true
+  - name: "AI Studio (AI workflows / automations)"
+    what_it_does: "No-code AI workflows and rules that read and act on Asana work, with optional web access."
+    plans: "All paid tiers using Asana AI get AI Studio Basic; Pro credits are licensed separately."
+    default_state: "on"
+    default_notes: "On for all members by default wherever Asana AI is enabled; Asana says it may disable the default for certain customers."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin console AI settings: turn off 'AI Automations', or restrict specific members with a custom role that lacks the AI Automations permission."
+    evidence:
+      - url: "https://help.asana.com/s/article/ai-studio-admin"
+        quote: "AI Studio is available to all members by default"
+        confirmed: true
+  - name: "Per-provider AI toggles"
+    what_it_does: "Lets admins switch individual providers off; requests are rerouted to another enabled provider where possible."
+    plans: "Paid plans; locked for Data Residency and AWS Marketplace customers (routed through AWS Bedrock)."
+    default_state: "on"
+    default_notes: "At least one provider must stay on for Asana AI to work. Some features need specific providers (e.g., smart chat uses Anthropic)."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin console > Asana AI > Advanced settings: toggle providers off."
+    evidence:
+      - url: "https://help.asana.com/s/article/Asana-AI-customization"
+        quote: "It's important to note that Asana AI features require at least one AI provider toggle (e.g., OpenAI, Anthropic, Google, or Fireworks.ai) to be enabled."
+        confirmed: true
+training_on_customer_data:
+  status: "no"
+  summary: >-
+    Asana says neither it nor its AI partners train AI models of any kind on customer data, and its product terms bar
+    partners from training generative models on it. One exception: customers in Asana's AI Add-On Beta Services program
+    let Asana review inputs and outputs to improve its products (still not for training); opting out goes through the
+    account executive or a help-center request.
+  evidence:
+    - url: "https://help.asana.com/hc/en-us/articles/17035682875291-Asana-AI-features-and-admin-controls"
+      quote: "Neither Asana nor Asana’s AI partners use customer data to train AI models of any kind."
+      confirmed: true
+    - url: "https://asana.com/terms/asana-product-specific-terms"
+      quote: "Asana does not use or permit third-party AI partners to use Customer Data to train generative artificial intelligence models used to provide Asana AI."
+      confirmed: true
+    - url: "https://help.asana.com/s/article/ai-add-on-beta-services"
+      quote: "Asana may review and analyze customer data, including input and output data, associated with interactions with the AI Add-On Beta Services"
+      confirmed: true
+model_providers:
+  disclosed: "yes"
+  providers: ["OpenAI", "Anthropic", "Google (Gemini)", "Fireworks.ai (open-weight models)", "AWS Bedrock (hosting)"]
+  evidence:
+    - url: "https://help.asana.com/s/article/Asana-AI-customization"
+      quote: "Unlike AWS Bedrock, models provided by OpenAI, Anthropic, Google, and Fireworks.ai are hosted on third-party servers outside our AWS network."
+      confirmed: true
+ai_data_retention:
+  summary: "Asana says its AI partners delete input and output data promptly after each query or response."
+  evidence:
+    - url: "https://help.asana.com/hc/en-us/articles/17035682875291-Asana-AI-features-and-admin-controls"
+      quote: "Asana’s AI partners configure their services to promptly delete input and output data following completion of the relevant query and/or response."
+      confirmed: true
+subprocessor_list_url: "https://asana.com/terms/subprocessors"
+ai_terms_url: "https://asana.com/terms/asana-product-specific-terms"
+pages_to_monitor:
+  - "https://help.asana.com/s/article/asana-ai-features-and-admin-controls"
+  - "https://help.asana.com/s/article/Asana-AI-customization"
+  - "https://help.asana.com/s/article/asana-ai-faq"
+  - "https://help.asana.com/s/article/ai-studio-admin"
+  - "https://help.asana.com/s/article/ai-add-on-beta-services"
+  - "https://asana.com/terms/asana-product-specific-terms"
+  - "https://asana.com/terms/subprocessors"
+contradictions: []
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Is Asana AI on or off when a paid domain starts? Help pages say customers 'choose to enable'; a 2023 forum thread asked Asana to make AI partners off by default, implying it was on."
+  - "Customers report AI Studio's Dash agent used the web even with Web Access turned off in admin settings (forum, 2026). Is there an Asana statement?"
+  - "Google and Fireworks.ai aren't on the subprocessor page excerpt we saw (OpenAI and Anthropic are); confirm the full list."
+  - "Which customers are enrolled in the AI Add-On Beta Services program, and is enrollment opt-in?"
+changelog:
+  - date: "2026-12-03"
+    change: "Initial draft from Asana help-center, terms and subprocessor pages (Claude). Awaiting Gemini's independent pass."
+    sources: []

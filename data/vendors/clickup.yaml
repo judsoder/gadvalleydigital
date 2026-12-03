@@ -1,0 +1,95 @@
+vendor: "ClickUp"
+slug: "clickup"
+category: "Project management"
+website: "https://clickup.com"
+last_verified: null
+verification:
+  claude: "2026-12-03"
+  gemini: null
+  jud: null
+summary: >-
+  ClickUp's AI (Brain², Super Agents, AI fields, AI Notetaker, Brain MAX apps) now ships with every new plan and runs
+  on a trial basis in existing workspaces, so it's effectively on. Owners and admins can turn the AI ClickApp off for
+  the whole workspace, but individual users can't opt out, and billing continues. ClickUp says it doesn't train on
+  workspace data and bars its main LLM partners (OpenAI, Anthropic, Google) from training or retaining it. Its own
+  privacy FAQ carves out two providers: ByteDance's Seedance video models and ElevenLabs, which may keep data, and
+  ElevenLabs may train on it. That cuts against ClickUp's marketing claim of zero third-party retention.
+ai_features:
+  - name: "ClickUp Brain² and Super Agents"
+    what_it_does: "AI assistant and agents with workspace-wide context: answers, writing, task creation, artifacts, connected search."
+    plans: "Included in all new plans (Core, Business and up); existing plans get trial usage or Brain AI add-ons."
+    default_state: "on"
+    default_notes: "ClickUp says Brain AI is activated on a trial basis in all workspaces, and new plans include AI."
+    controlled_by: "admin"
+    how_to_turn_off: "Workspace avatar > Apps > ClickApps > AI & Search: turn off the AI ClickApp (owners and admins). Admins can also limit AI tools and models by role. Turning it off doesn't stop AI billing."
+    evidence:
+      - url: "https://help.clickup.com/hc/en-us/articles/37837088720151-Super-Credits-pricing-model"
+        quote: "Brain AI is activated on a trial basis in all Workspaces."
+        confirmed: true
+      - url: "https://help.clickup.com/hc/en-us/articles/13826034537623-ClickUp-AI-FAQ"
+        quote: "If you turn off the AI ClickApp, you will still be billed for ClickUp AI."
+        confirmed: true
+  - name: "Model choice (ChatGPT, Claude, Gemini, ClickUp default)"
+    what_it_does: "Users can switch models mid-conversation; admins choose which models each role can use."
+    plans: "Varies by plan; premium models limited."
+    default_state: "on"
+    default_notes: "ClickUp's tuned default model is used unless a user picks another."
+    controlled_by: "both"
+    how_to_turn_off: "Admins: 'Manage AI models in your Workspace' to switch models off by role."
+    evidence:
+      - url: "https://help.clickup.com/hc/en-us/articles/15428419095831"
+        quote: "ClickUp Brain and Super Agents use models from OpenAI (ChatGPT), Anthropic (Claude), and Google (Gemini)."
+        confirmed: true
+training_on_customer_data:
+  status: "varies"
+  summary: >-
+    ClickUp says its AI isn't trained on workspace data and its LLM partner agreements forbid training on it. Its privacy
+    FAQ says these commitments don't apply to ByteDance's Seedance models or ElevenLabs models, and that ElevenLabs may
+    use the data it receives to train its models.
+  evidence:
+    - url: "https://help.clickup.com/hc/en-us/articles/15428419095831"
+      quote: "ClickUp AI is not trained on data from your Workspace."
+      confirmed: true
+    - url: "https://help.clickup.com/hc/en-us/articles/15428419095831"
+      quote: "Both providers may keep the data you send. ElevenLabs may also use that data to train its models."
+      confirmed: true
+model_providers:
+  disclosed: "yes"
+  providers: ["OpenAI", "Anthropic", "Google (Gemini)", "ByteDance (Seedance)", "ElevenLabs"]
+  evidence:
+    - url: "https://help.clickup.com/hc/en-us/articles/15428419095831"
+      quote: "Seedance models from ByteDance and ElevenLabs models don't offer zero data retention."
+      confirmed: true
+ai_data_retention:
+  summary: >-
+    Zero data retention with its main LLM partners, per ClickUp. Seedance (ByteDance) and ElevenLabs don't offer zero
+    retention. ClickUp's AI terms require a BAA and a zero-retention setup before any healthcare use.
+  evidence:
+    - url: "https://clickup.com/ai"
+      quote: "We don't allow third-party AI providers to store any of your data."
+      confirmed: true
+subprocessor_list_url: ""
+ai_terms_url: "https://clickup.com/terms/ai"
+pages_to_monitor:
+  - "https://help.clickup.com/hc/en-us/articles/15428419095831"
+  - "https://help.clickup.com/hc/en-us/articles/13826034537623-ClickUp-AI-FAQ"
+  - "https://help.clickup.com/hc/en-us/articles/37837088720151-Super-Credits-pricing-model"
+  - "https://help.clickup.com/hc/en-us/articles/42972527662359-New-plans-and-pricing-options"
+  - "https://clickup.com/terms/ai"
+  - "https://clickup.com/ai"
+contradictions:
+  - >-
+    ClickUp's AI marketing page says "We don't allow third-party AI providers to store any of your data," but its own
+    privacy FAQ says ByteDance's Seedance and ElevenLabs may keep data and ElevenLabs may train on it.
+    https://clickup.com/ai vs https://help.clickup.com/hc/en-us/articles/15428419095831
+incidents: []
+upcoming_changes: []
+open_questions:
+  - "Which features route to Seedance or ElevenLabs (video generation? voice/Talk to Text?), and can admins switch those models off?"
+  - "Brain Artifacts published to run.clickup.ai are reportedly viewable by anyone with the link (feature request, 2026). Confirm the default and any admin control."
+  - "Find ClickUp's subprocessor list URL."
+  - "Does turning off the AI ClickApp also disable AI Notetaker, Brain MAX desktop/mobile apps and the BrainGPT Chrome extension?"
+changelog:
+  - date: "2026-12-03"
+    change: "Initial draft from ClickUp help-center, AI terms and product pages (Claude). Awaiting Gemini's independent pass."
+    sources: []
