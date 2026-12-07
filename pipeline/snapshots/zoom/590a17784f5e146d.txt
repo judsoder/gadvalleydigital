@@ -11,7 +11,7 @@ Disclaimer
 This document is provided for informational purposes only. It describes and illustrates AI features and capabilities across the Zoom platform, but it does not guarantee that any feature, capability, integration, or service described here is currently available based on account or deployment environment.
 Access to and use of these features may depend on factors such as subscription plan, license assignment, administrator settings, regional availability, product configuration, technical compatibility, credit availability, usage limits, and other commercial or operational requirements.
 Introduction: AI at ZoomModels, Processing, Storage, and UsageZoom AI FeaturesMy NotesZoomMateAI Productivity SuiteDiagrams and Data FlowsFeature Availability TableAPIsAdministrative ControlsZoom's Commitment to Responsible AIData Governance and PrivacySecurity FrameworkUser Transparency and NoticeAuthored by Jakob Ganschow
-Last updated 22 days ago
+Last updated 26 days ago
 Was this helpful?
 How to Use this Document
 Disclaimer

@@ -1,0 +1,92 @@
+These are frequently asked questions about the privacy and security of our ClickUp AI features. ClickUp AI refers to all of our AI features and interfaces, including Brain, Brain MAX, Autopilot Agents, and Super Agents.
+Seedance models from ByteDance and ElevenLabs models don't offer zero data retention. Both providers may keep the data you send. ElevenLabs may also use that data to train its models. Workspace owners and admins can turn these models off in AI settings.
+AI ISO certification
+We have achieved certification for ISO 42001, a rigorous standard for managing AI responsibly and securely.
+Contact sales@clickup.com for ClickUp's ISO certificates.
+Which AI models and versions does ClickUp use?
+ClickUp Brain and Super Agents use models from OpenAI (ChatGPT), Anthropic (Claude), and Google (Gemini).
+In Brain, you can pick a supported external model or use ClickUp's recommended default, the model we've tuned for the best overall experience. You can switch models mid-conversation. For a Super Agent, pick a model or choose Auto to use the default.
+Models and versions change as providers release updates. The model selector shows what's available to your Workspace.
+Brain only uses Workspace data you can access. Connected Search follows the connected app's permissions.
+The context selector controls what's included in a request. Select a Workspace location, and any model you pick, including external models, can use the Workspace data you can access. To keep Workspace data away from an external model, select only external sources and don't ask about your Workspace. For example, if you're using Claude, don't select a Workspace location.
+Learn more about the AI model selector and context selector.
+Is my data used to train any AI models?
+The following training and retention commitments don't apply to Seedance models from ByteDance or ElevenLabs models.
+ClickUp AI is not trained on data from your Workspace. ClickUp has agreements with its large language model (LLM) partners that prohibit using your Workspace data for training and provide zero data retention. The agreements require our partners not to retain any data from your Workspace after your data is input and processed through the LLM.
+Additionally, we use in-context learning (ICL) to ensure that our models are not learning from data.
+What is in-context learning?
+In-context learning (ICL) is a technique that allows large language models (LLMs) to generate appropriate responses when given context or examples within a prompt. This shows the model what to do without retraining or fine-tuning the model.
+For example, when asked a question like "What is our PTO policy?" ClickUp AI understands that it should search for PTO-related content in your Workspace. ClickUp AI analyzes the content and provides the most appropriate response.
+In-context learning describes how a model uses the information in your request. It does not determine whether the provider keeps that information.
+Do you detect and defend against prompt injection?
+Yes, we separate user inputs from system prompts to ensure the large language model (LLM) recognizes that system prompt data is not meant as instructions. We conduct regular internal and external vulnerability testing across the platform with a focus on AI, following Open Worldwide Application Security Project (OWASP) guidelines.
+Is my data sent to third-party providers outside of ClickUp?
+Our AI features sometimes need to share certain data with our partners. When we do need to share data with our partners, we ensure that only the necessary information is sent. The following training and retention commitments don't apply to Seedance models from ByteDance or ElevenLabs models. Strict agreements with our partners ensure that your data is not used for training or retained in any capacity. It is deleted from their systems as soon as possible.
+For more detailed information, take a look at the following resources:
+Our Data Protection Addendum (DPA).
+More information on how ClickUp performs vendor management can be found in Section 4.3. Third Party Services on the Security Policy page.
+You can see our full list of third-party providers on our Subprocessors page.
+Details on the security policies for the primary models used to build ClickUp AI are available on OpenAI's website.
+The websites for our external LLM partners can be found on our Subprocessors page.
+What AI features can access connected apps?
+Autopilot Agents, Super Agents, and Brain.
+Live Artifacts can also access connected apps through MCP servers. If you share an MCP server connection in a Live Artifact, eligible viewers can run the tools you share as you, including tools that change data. You can turn connection sharing off.
+Does using Connected Search grant ClickUp AI access to the connected apps?
+ClickUp AI and Connected Search maintain the strict policies outlined in our Privacy and security article.
+By adding personal app knowledge to an Agent configuration, you expose the data from the connected app to anyone who can interact with the Agent.
+Read our article about tools from personal connections.
+Are the permissions set for connected applications respected when using Connected Search?
+Connected Search respects existing permissions for connected applications. We enforce role-based controls to keep access current and consistent.
+Take a look at our Connected Search article to learn more about the specific privacy and security measures we've implemented.
+How does ClickUp encrypt data?
+Take a look at our Privacy and security article to learn more about the specific application security measures we've implemented.
+How are permissions respected when using @Brain?
+Take a look at the Access to private items section of our @mention Brain article for a thorough explanation of how permissions work when using @Brain.
+Can admins see what individual users ask Brain privately?
+No. Private Brain conversations are visible only to the user who initiated them.
+Is ClickUp GDPR compliant?
+All ClickUp plans meet the requirements of the current global data protection legislation, including:
+GDPR (General Data Protection Regulation)
+European Data Protection Legislation
+LGPD (Brazilian General Data Protection Law)
+CCPA (California Consumer Privacy Act of 2018) as amended by the CPRA (California Privacy Rights Act of 2020)
+VCDPA (Virginia Consumer Data Protection Act)
+Take a look at our Data Protection Addendum (DPA) to learn more.
+Where is ClickUp hosted?
+ClickUp is hosted entirely on Amazon Web Services (AWS), providing end-to-end security and built-in privacy features.
+Take a look at our Data Protection Addendum (DPA) to learn more.
+If a customer's data is hosted in the EU, will the data processed through ClickUp AI on their account also be processed in the EU?
+No. OpenAI, the subprocessor for ClickUp AI integrated with Chat-GPT, is located in the US. The websites for the external LLMs that can be accessed through ClickUp AI can be found on our Subprocessors page.
+Who owns the data input into ClickUp AI?
+ClickUp customers retain any ownership they have of their data, regardless of whether it is processed through a large language model (LLM) or not. Any data provided by a ClickUp customer that is sent to ClickUp's AI providers is covered by ClickUp's contract with that AI provider.
+ClickUp's contracts with AI providers prohibit ClickUp customer data from being used to train AI models covered by the training and retention commitments in this article or from being retained by that model after processing. These commitments don't apply to Seedance models from ByteDance or ElevenLabs models.
+Any other questions specifically about data and ClickUp AI can be answered by our policy, ClickUp AI Additional Terms.
+How do you ensure ClickUp AI is secure and consistent?
+ClickUp AI undergoes regular internal and external penetration testing to ensure security. We have an automated eval testing framework to ensure the behavior of ClickUp AI remains consistent.
+Does ClickUp AI respect the user's role and permissions when responding?
+ClickUp AI has two main feature types:
+Manual AI usage: For example, using our feature, Write with AI, or asking Brain questions.
+AskAI has access to the same information as the person using it. AI can't reveal anything that person can't otherwise access.
+Automatic AI usage: This usage is configured by someone in your Workspace that happens automatically or autonomously. For example, AI Agents.
+ClickUp Agents respond based on their instructions and the knowledge they're given access to when configured. They respond in Channels, tasks, and other ClickUp items and locations as configured.
+If a user has access to the item or location but not all the agent's knowledge, they might see information in the response that they could not access otherwise. Learn how to configure Autopilot Agents and Super Agents.
+Is ClickUp AI HIPAA compliant?
+ClickUp can support HIPAA compliance for Enterprise and Max customers by agreeing to a BAA (Business Associate Agreement). Take a look at the Healthcare use section of ClickUp AI Additional Terms for our PHI (Protected Health Information) policies. ClickUp has BAAs in place with the large language model (LLM) providers that ClickUp AI supports. This BAA coverage doesn't include Seedance 2.0 by ByteDance or ElevenLabs models.
+Is there human monitoring of ClickUp AI for performance and quality of output results?
+We monitor daily for performance and reduced likes and dislikes. The only way for our engineers to access traces is when a user clicks the downvote icon on a ClickUp AI response.
+Does ClickUp AI provide transparent output through each stage of user interaction?
+ClickUp AI's primary purpose is to answer questions within your organization. ClickUp AI provides sources for its answers to questions. This allows users to validate which sources are used to answer the questions.
+How is bias detected and mitigated in ClickUp AI?
+Bias is mitigated by the underlying provider. Details for ChatGPT integrated into ClickUp AI are available on the OpenAI website.
+The bias policies for the external LLMs that can be accessed through ClickUp AI are found on our partner's websites. Our partners' websites are listed on our Subprocessors page.
+Super Agent audit log
+There is a Super Agent audit log for troubleshooting and auditing purposes. There is also a Workspace audit log that records Workspace users' Super Agent activity.
+Countries with no ClickUp AI availability
+Use of ClickUp features may be restricted in certain jurisdictions due to local laws and regulations.
+ClickUp AI features are not available in the following countries:
+Cuba
+Hong Kong
+Iran
+North Korea
+Russia
+Syria

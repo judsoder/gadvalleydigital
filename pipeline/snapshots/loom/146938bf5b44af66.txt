@@ -1,0 +1,29 @@
+Our Business + AI and Enterprise plans automatically include Loom AI functionality. However, workspace admins can easily disable Loom AI for workspace members.
+Our Business + AI and Enterprise plans automatically include Loom AI functionality. However, workspace admins can easily disable Loom AI for workspace members. As of October 2026, Loom AI settings will begin moving to Atlassian Administration.
+If you're on a Business+ AI trial, you'll also have access to this setting for the duration of your trial.
+How to change your Loom AI settings
+Only workspace admins can change Loom AI settings for workspace members.
+When a Loom workspace is integrated with an Atlassian organization
+Go to Atlassian Administration.
+Select AI and Rovo, then Access.
+If Loom is already listed under AI-enabled apps, select Loom. If it isn't listed, go to Select apps, then select Loom.
+Grant or remove AI access.
+If you grant AI access, Loom appears in the list of AI-enabled apps.
+When a Loom workspace isn't yet integrated with an Atlassian organization
+Go to Workspace settings, then select the Loom AI tab.
+Choose whether to keep AI on or turn it off for all workspace members. You can change this setting later.
+If I turn off Loom AI, what features will be disabled?
+Loom AI titles, summaries & chapters
+AI tasks
+Semantic search
+Overlays
+AI workflows (write a message or document, create a Jira work item)
+Variables
+AI comments
+Rovo Search AI features (coming soon)
+Rovo Chat (coming soon)
+If I turn off Loom AI, what features will still be enabled?
+Edit by transcript
+Auto CTA's
+Filler word removal
+Silence removal

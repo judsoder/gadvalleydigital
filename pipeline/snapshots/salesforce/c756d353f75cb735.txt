@@ -1,0 +1,73 @@
+Choose whether to allow Salesforce to access Customer Data in your org. If shared,
+Salesforce has your consent to use Customer Data for specific purposes.
+Required Editions
+Available in: Lightning Experience
+Available in: Enterprise, Performance, Unlimited, and
+Developer Editions.
+User Permissions Needed
+To view or change sharing consent
+Opt Out of Customer Data Access
+Why Share Customer Data with Salesforce?
+Sharing gives Salesforce consent to use Customer Data, as defined in our Main Services
+Agreement (MSA), in your org for the following purposes:
+Train global predictive AI models for use by the services and features to which you have
+access
+Improve the services and features to which you have access
+Conduct research into and development of new services and features
+Opting in allows you to:
+participate in pilot programs
+get early access to Agentforce and Einstein features
+improve the relevance of search results for terms that are specific to your Salesforce org
+or to your industry, and
+contribute to ongoing Salesforce efforts to improve certain products or services enabled in
+your Salesforce org.
+Government Cloud or Organizational Consent
+Customer data access is allowed by default unless your organization:
+uses Government Cloud, or
+has decided to opt out, or has previously opted out, of sharing Customer Data with
+Salesforce.
+If you get a read-only page, then your organization either uses Government Cloud or has
+opted out by some other means. In either case, you can't turn it on.
+Scope of Opting Out
+Opt out applies to data use in the following features and services:
+Einstein Activity Capture
+Einstein Article Recommendations
+Einstein Bots
+Einstein Generative AI for Service
+Einstein Generative AI for Sales
+Einstein Generative AI for Commerce
+Einstein Case Classification / Case Wrap-up
+Einstein Conversation Mining
+Einstein Reply Recommendations
+Einstein Deal Insights
+Einstein Prediction Builder (both as a Service and as a feature of Tableau CRM Plus)
+Einstein Opportunity Scoring
+Einstein Recommendation Builder
+Einstein Search
+Einstein Search for Knowledge
+Einstein Vision & Language
+Sales Engagement
+Marketing Cloud Account Engagement Einstein / Marketing Cloud Account Engagement
+Advanced
+Sales Cloud Einstein
+Salesforce Inbox
+Service Cloud Einstein
+Services and features branded as Agentforce
+Services and features that use Hybrid Search or Search Actions
+Manage Consent for Data Sharing
+From Setup, in the Quick Find box, enter Einstein Setup, and then
+select Einstein Setup. Make sure that Einstein Setup is turned on in your org.
+From Setup, in the Quick Find box, enter Opt Out of Customer Data
+Access, and then select it.
+If allowed, turn consent on or off.
+What Happens If You Opt Out
+If you turn off Salesforce access to Customer Data in your org, no Salesforce employee will
+view your Customer Data outside of a support case, a pilot, or as otherwise described in your
+legal agreements.
+Opting out of data sharing can have these impacts:
+Your org won't be able to participate in pilot programs or get early access to Agentforce
+and Einstein features.
+Search results can be less relevant for terms specific to your Salesforce org or to your
+industry.
+Your org won't contribute to ongoing Salesforce efforts to improve certain products or
+services enabled in this org.
