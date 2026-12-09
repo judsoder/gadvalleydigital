@@ -11,8 +11,11 @@ summary: >-
   Microsoft has two tiers. Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat) comes at no extra cost with eligible Microsoft 365 plans and is
   pinned in Teams, Outlook and other apps by default. Microsoft Copilot (formerly Microsoft 365 Copilot) is a paid per-user license that works across
   Word, Excel, PowerPoint, Outlook and Teams with access to organizational data. Microsoft says prompts, responses and
-  organizational data aren't used to train foundation models. Outside the EU, EFTA and UK, models run by Anthropic and
-  by OpenAI (as Microsoft subprocessors) are switched on by default; admins can turn them off.
+  organizational data aren't used to train foundation models. Models run by Anthropic and by OpenAI (as Microsoft
+  subprocessors) are switched on by default for most commercial customers; admins can turn them off. Since December 9,
+  2026 that includes EU and EFTA tenants that hadn't chosen a setting: Claude is on for all their users, limited to the
+  two Claude models Microsoft now processes inside the EU Data Boundary. Tenants that had already allowed Claude keep
+  models hosted outside the EU too.
 ai_features:
   - name: "Microsoft Copilot Chat"
     what_it_does: "A web-grounded AI chat available inside Microsoft 365 apps and the Copilot app."
@@ -50,13 +53,21 @@ ai_features:
     what_it_does: "Lets Copilot use Claude models run by Anthropic and OpenAI models run by OpenAI itself, in addition to OpenAI models Microsoft runs on Azure."
     plans: "Eligible commercial customers."
     default_state: "varies"
-    default_notes: "Anthropic: on by default for most commercial customers, off by default in the EU, EFTA and UK. OpenAI-operated models: enabled for all users of eligible commercial customers as of July 24, 2026. Azure OpenAI models stay on regardless."
+    default_notes: "Anthropic: on by default for most commercial customers. In the EU and EFTA, on by default since December 9, 2026 for tenants that hadn't made a selection, set to 'Models hosted within the EU' (Claude Opus 5.5 and Sonnet 5.5, processed inside the EU Data Boundary); tenants that had already enabled Claude were set to 'Models hosted within and outside the EU'. UK status not confirmed. OpenAI-operated models: enabled for all users of eligible commercial customers as of July 24, 2026. Azure OpenAI models stay on regardless."
     controlled_by: "admin"
-    how_to_turn_off: "Microsoft 365 admin center > Copilot > Settings > View all > AI providers operating as Microsoft subprocessors > choose Anthropic or OpenAI > No users."
+    how_to_turn_off: "Microsoft 365 admin center > Copilot > Settings > View all > AI providers operating as Microsoft subprocessors > choose Anthropic or OpenAI > No users. EU/EFTA admins can also choose 'Models hosted within the EU' there."
     evidence:
       - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
         quote: "Microsoft enables Anthropic models on by default for most customers in commercial cloud (excluding EU/EFTA and UK)."
         confirmed: true
+      - url: "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor"
+        quote: "eligible EU Data Boundary customers can use Claude Opus 5.5 and Claude Sonnet 5.5 models from Anthropic with processing within the EU Data Boundary"
+        found_by: "claude"
+        confirmed: true
+      - url: "https://mc.merill.net/message/MC1546438"
+        quote: "If you haven't made a selection: Claude models are enabled for all users, with Models hosted within the EU selected."
+        found_by: "claude"
+        confirmed: false
       - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor"
         quote: "As of July 24, 2026, OpenAI operated models are enabled for all users for eligible commercial customers"
         confirmed: true
@@ -128,6 +139,7 @@ pages_to_monitor:
   - "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
   - "https://learn.microsoft.com/copilot/manage"
   - "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
+  - "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor"
   - "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor"
   - "https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection"
   - "https://learn.microsoft.com/en-us/purview/retention-policies-copilot"
@@ -137,17 +149,22 @@ contradictions:
     handled under the separate Microsoft Services Agreement unless an admin turns web search off.
     https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy vs
     https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection
+  - >-
+    Microsoft's Claude page says that as of December 9, 2026, Claude Opus 5.5 and Sonnet 5.5 are processed within the
+    EU Data Boundary, while its Copilot privacy page still says Anthropic models are excluded from the EU Data Boundary.
+    https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor vs
+    https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy
 incidents: []
-upcoming_changes:
-  - date: "2026-12-09"
-    change: "Claude models in Copilot to be enabled by default for eligible EU and EFTA tenants, with processing moved into the EU Data Boundary (Message Center MC1546438; UK tenants reportedly covered by MC1546435)."
-    url: "https://mc.merill.net/message/MC1546438"
-    confirmed: false
+upcoming_changes: []
 open_questions:
-  - "Confirm the Dec 9 EU/EFTA (and UK) Claude default change on a learn.microsoft.com page; the only source found is a third-party Message Center mirror."
+  - "Find the EU/EFTA 'enabled for all users' default on a learn.microsoft.com page (so far only Microsoft's Message Center text, via a mirror, says it)."
+  - "Did UK tenants also flip to on by default on December 9 (Message Center MC1546435)? Press reports conflict."
   - "Confirm 'retained indefinitely by default' on Microsoft's own page (the privacy-compliance page wouldn't load here)."
   - "Confirm Microsoft 365 E7 includes Copilot."
 changelog:
+  - date: "2026-12-09"
+    change: "Dec 9 EU/EFTA Claude default change moved from upcoming to current. Microsoft's last-minute update to MC1546438 added a hosting choice: tenants with no selection got Claude for all users with EU-hosted models only (Opus 5.5 and Sonnet 5.5); tenants that had already enabled Claude keep models hosted outside the EU too. New contradiction with Microsoft's privacy page. UK still unconfirmed."
+    sources: []
   - date: "2026-12-02"
     change: "Jud verified. Product names now note their former names; retention wording replaced with Microsoft Learn's own sentences (Gemini's quote came from a Q&A forum answer, not documentation). Dec 9 EU/EFTA change kept as reported; UK covered by separate notice MC1546435."
     sources: []
