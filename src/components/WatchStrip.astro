@@ -1,0 +1,79 @@
+---
+import { getVendors, isVerified } from '../lib/vendors';
+import Arrow from './Arrow.astro';
+const vendors = (await getVendors()).filter(isVerified);
+const tools = [
+  ['slack','slack','slack'],
+  ['microsoft-365','microsoft','Microsoft'],
+  ['notion','notion','Notion'],
+  ['google-workspace','google','Google'],
+  ['salesforce','salesforce',''],
+  ['dropbox','dropbox','Dropbox'],
+  ['figma','figma','Figma'],
+].flatMap(([slug, icon, word]) => {
+  const tool = vendors.find(v => v.slug === slug);
+  return tool ? [{tool, icon, word}] : [];
+});
+---
+{vendors.length > 0 && (
+  <section class="strip" aria-label="Tools covered by Vendor AI Watch">
+    <div class="frame row">
+      <a class="watch" href="/vendor-ai-watch">
+        <span>Vendor AI Watch <Arrow size={16} /></span>
+        <small>AI defaults in {vendors.length} tools</small>
+      </a>
+      <div class="tools">
+        {tools.map(({tool, icon, word}) => (
+          <a class={icon} href={`/vendor-ai-watch/${tool.slug}`} aria-label={`Check ${tool.vendor} in Vendor AI Watch`}>
+            {icon !== "google" && <img width="26" height="26" src={`/brands/${icon}.svg`} alt="" />}{word}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+<style>
+  .strip { border-bottom: 1px solid var(--line); background: #fff }
+  .row { display: flex; align-items: center; padding-block: 26px; gap: 4% }
+  .strip a { display: flex; text-decoration: none; white-space: nowrap }
+  .watch { flex-direction: column; gap: 4px; padding-right: 4%; border-right: 1px solid #d5dad9; line-height: 1.25 }
+  .watch span { display: flex; align-items: center; gap: 7px; font-size: 1.07rem; font-weight: 620; letter-spacing: -.036em }
+  .watch :global(svg) { color: #e05b20 }
+  .watch small { font-size: .87rem; color: var(--subtle); letter-spacing: -.01em }
+  .watch:hover span { text-decoration: underline }
+  .tools { display: flex; flex: 1; align-items: center; justify-content: space-between; gap: 25px; min-width: 0 }
+  .tools a { font-size: clamp(1.07rem, 1.51vw, 1.5rem); line-height: 1; font-weight: 620; letter-spacing: -.05em; align-items: center; gap: .3em; opacity: .69; transition: opacity .2s, transform .2s }
+  .tools a:hover { opacity: 1; transform: translateY(-2px) }
+  .tools img { width: 1.12em; height: 1.12em; filter: brightness(0) saturate(100%) invert(12%) sepia(15%) saturate(1482%) hue-rotate(153deg) }
+  .tools .slack { font-weight: 760; font-size: clamp(1.26rem, 1.84vw, 1.85rem); gap: .17em }
+  .tools .microsoft { font-weight: 550; letter-spacing: -.045em }
+  .tools .google { font-weight: 550; font-size: clamp(1.23rem,1.78vw,1.73rem); letter-spacing: -.06em }
+
+  .tools .salesforce { position: relative }
+  .tools .salesforce::after { content: "salesforce"; font-size: .61em; color: white; letter-spacing: -.04em; font-weight: 450; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) }
+  .tools .salesforce img { width: 3.35em; height: 3.35em }
+  .tools .figma { display: none }
+  @media (min-width: 1540px) { .tools .figma { display: flex } }
+  @media (max-width: 1050px) { .tools .dropbox { display: none } }
+  @media (max-width: 870px) { .tools .salesforce { display: none } }
+  @media (max-width: 780px) {
+    .row { padding-block: 26px }
+    .tools { gap: 16px }
+    .watch { padding-right: 3% }
+    .watch span { font-size: .95rem }
+    .watch small { font-size: .79rem }
+    .tools .microsoft, .tools .notion { font-size: .99rem }
+  }
+  @media (max-width: 665px) {
+    .row { display: block; padding-block: 22px }
+    .watch { flex-direction: row; gap: 12px; border: none; align-items: center; justify-content: space-between; padding: 0 0 19px }
+    .tools { padding-block: 2px; gap: 10px }
+    .tools .slack, .tools .google { font-size: clamp(1rem,4.5vw,1.28rem) }
+    .tools .microsoft, .tools .notion { font-size: clamp(.85rem,3.88vw,1.08rem) }
+  }
+  @media (max-width: 360px) {
+    .tools .google { display: none }
+    .watch { gap: 5px }
+    .watch span { font-size: .865rem }
+  }
+</style>

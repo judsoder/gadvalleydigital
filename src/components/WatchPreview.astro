@@ -1,0 +1,101 @@
+---
+import { getVendors, isVerified } from '../lib/vendors';
+import Arrow from './Arrow.astro';
+
+const vendors = (await getVendors()).filter(isVerified);
+const first = vendors.find(v => v.slug === 'notion') ?? vendors[0];
+---
+{first && (
+  <section class="block watch-preview">
+    <div class="frame split">
+      <div class="watch-info">
+        <p class="eyebrow">Free public tracker</p>
+        <h2>Vendor AI <em>Watch</em></h2>
+        <p class="context">
+          Which of the tools you already use have AI switched on by default? Find out what vendors say about training on customer data and where to turn AI features off.
+        </p>
+        <a href="/vendor-ai-watch" class="text-link">Explore all {vendors.length} tools <Arrow direction="right" /></a>
+      </div>
+      <div class="lookup">
+        <div class="lookup-top">
+          <label for="select-vendor">Choose a tool</label>
+          <div class="selector">
+            <select id="select-vendor">
+              {vendors.map(v => <option value={v.slug} selected={v === first}>{v.vendor}</option>)}
+            </select>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 7 5 5 5-5"/></svg>
+          </div>
+        </div>
+        <h3>Does it train on your data?</h3>
+        <div aria-live="polite">
+          {vendors.map(v => (
+            <div data-vendor={v.slug} hidden={v !== first}>
+              <p>{v.training_on_customer_data.summary}</p>
+              <div class="source">
+                <small>Verified <time datetime={v.last_verified ?? undefined}>{v.last_verified}</time></small>
+                <a href={`/vendor-ai-watch/${v.slug}`}>Sources &amp; controls <Arrow size={16} /></a>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+)}
+<script>
+  const select = document.querySelector<HTMLSelectElement>('#select-vendor');
+  const showVendor = () => {
+    document.querySelectorAll<HTMLElement>('[data-vendor]').forEach(v => {
+      v.hidden = v.dataset.vendor !== select?.value;
+    });
+  };
+  if (select) {
+    select.addEventListener('change', showVendor);
+    window.addEventListener('pageshow', showVendor);
+    showVendor();
+  }
+</script>
+<style>
+  .watch-preview { background: #edf1ee }
+  .watch-info { max-width: 33rem }
+  .split { align-items: center }
+  .text-link { margin-top: 20px }
+  .text-link :global(svg) { color: #c34e15 }
+  .text-link:hover :global(svg) { transform: translateX(4px) }
+  .lookup {
+    border-radius: 14px;
+    padding: clamp(22px, 3vw, 46px);
+    background: white;
+    border: 1px solid var(--line);
+    box-shadow: 0 16px 35px #133f5210;
+  }
+  .lookup-top, .source { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; align-items: center }
+  label { font-size: .92rem; font-weight: 530 }
+  .selector { display: flex; align-items: center; position: relative; width: min(60%, 290px) }
+  .selector svg { position: absolute; right: 13px; pointer-events: none }
+  select {
+    font: 540 1rem var(--sans);
+    letter-spacing: -.025em;
+    border-radius: 8px;
+    width: 100%;
+    appearance: none;
+    border: 1px solid #b5c3c4;
+    background: #f7faf9;
+    cursor: pointer;
+    text-overflow: ellipsis;
+    color: var(--ink);
+    padding: 10px 40px 10px 14px;
+  }
+  select:hover { border-color: var(--accent) }
+  h3 { font-size: clamp(1.38rem,1.95vw,2rem); margin: 30px 0 16px; letter-spacing: -.04em }
+  [data-vendor] p { color: var(--muted); text-wrap: pretty; animation: appear .3s ease-out }
+  @keyframes appear { from { opacity: .2; transform: translateY(4px) } }
+  .source { border-top: 1px solid var(--line); padding-top: 17px; margin-top: 25px }
+  small { font: .735rem var(--mono); color: var(--subtle) }
+  .source a { font-size: .905rem; font-weight: 560; text-decoration: none; display: flex; align-items: center; gap: 8px }
+  .source a:hover { text-decoration: underline }
+  @media (max-width: 545px) {
+    .selector { width: 100% }
+    h3 { margin-top: 23px }
+  }
+</style>

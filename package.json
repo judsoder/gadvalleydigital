@@ -11,6 +11,8 @@
     "monitor:test": "node pipeline/test/selftest.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
     "@mozilla/readability": "^0.6.0",
     "astro": "^7.4.13",
     "diff": "^9.0.0",

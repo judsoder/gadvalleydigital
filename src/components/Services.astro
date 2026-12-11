@@ -1,0 +1,300 @@
+---
+const items = [
+  {
+    id: 'inventory', name: 'The Real AI Inventory', stage: 'Map',
+    detail: 'A catalog of the AI tools, agents, and embedded SaaS features your team actually uses, including tools employees bought on personal cards.',
+    sample: 'AI inventory', subtitle: 'Sales operations',
+    rows: [
+      ['Workflow', 'Drafting follow-up emails after sales calls'],
+      ['Tool', 'Meeting assistant connected to the CRM'],
+      ['Data in scope', 'Call transcripts, prospect names and email addresses'],
+      ['Owner', 'Head of Sales Operations'],
+    ],
+  },
+  {
+    id: 'packet', name: 'The Deal-Ready Trust Packet', stage: 'Govern',
+    detail: 'Two to three pages your sales team can hand to enterprise prospects, insurers, and auditors. Answer standard AI diligence questions up front, before they stall a deal.',
+    sample: 'AI Trust Packet', subtitle: 'Buyer questionnaire',
+    rows: [
+      ['Where do you use AI?', 'We use a meeting assistant to draft follow-up emails from sales calls.'],
+      ['Can it contact our team directly?', 'No. The assistant can save a draft. Only an account manager can send it.'],
+      ['How do you verify this?', 'Sales Operations reviews permissions quarterly and records the results.'],
+    ],
+  },
+  {
+    id: 'rulebook', name: 'The 1-Page Rulebook', stage: 'Govern',
+    detail: 'A plain-English guide your employees can use in the moment. Green means go, yellow means ask, and red means stop.',
+    sample: 'AI rulebook', subtitle: 'Working with meeting notes',
+    rows: [
+      ['Green  /  Go', 'Draft a follow-up from approved notes using the company meeting assistant.'],
+      ['Yellow  /  Ask', 'Check with Sales Operations before connecting a new data source.'],
+      ['Red  /  Stop', 'Never paste a customer transcript into a personal AI account.'],
+    ],
+  },
+  {
+    id: 'audit', name: 'Permission & Vendor Risk Audit', stage: 'Measure & manage',
+    detail: 'I identify overly broad access, recommend human approvals for workflows involving money, customer data, or hiring, and flag high-risk AI terms for your counsel to review.',
+    sample: 'Risk audit', subtitle: 'Recommended controls',
+    rows: [
+      ['Finding', 'The meeting assistant can send email on behalf of a salesperson.'],
+      ['Permission change', 'Limit the connection to creating drafts. Require a human to review and send.'],
+      ['For counsel', 'Review what the vendor’s terms allow it to do with call transcripts.'],
+    ],
+  },
+  {
+    id: 'handoff', name: 'The Executive Handoff', stage: 'Govern',
+    detail: 'A 60-minute leadership briefing names one clear internal owner for each tool and workflow, so everyone knows who is responsible for what happens next.',
+    sample: 'Executive handoff', subtitle: 'Decisions & owners',
+    rows: [
+      ['Sales Operations', 'Own the meeting assistant and maintain the list of approved users.'],
+      ['IT administrator', 'Restrict the assistant to drafting. Save evidence of the new permissions.'],
+      ['Account manager', 'Review each follow-up for accuracy before sending.'],
+    ],
+  },
+];
+---
+<section id="services" class="block">
+  <div class="frame">
+    <div class="offering">
+      <div>
+        <p class="eyebrow">Services &nbsp;/&nbsp; Step 01</p>
+        <h2>The 2-week AI governance <em>baseline.</em></h2>
+        <p class="context">Five deliverables built around your actual software and grounded in the NIST AI Risk Management Framework.</p>
+      </div>
+      <div class="cost">
+        <span>Fixed scope</span>
+        <p>Starting at <strong>$5,000</strong></p>
+      </div>
+    </div>
+    <div class="work">
+      <div class="sheets" aria-hidden="true"></div>
+      <figure class="sample cover">
+        <figcaption><span><img src="/mark.svg" alt="" width="30" height="22" /> Gad Valley Digital</span></figcaption>
+        <p class="paper-title">AI governance baseline</p>
+        <p class="subtitle">Engagement overview</p>
+        <dl>
+          <div><dt>Timeline</dt><dd>Two weeks, fixed scope</dd></div>
+          <div><dt>Framework</dt><dd>NIST AI RMF — Govern, Map, Measure, Manage</dd></div>
+          <div><dt>Principal</dt><dd>Jud Soderborg, JD, AIGP</dd></div>
+        </dl>
+        <p class="caption">Select a deliverable to see an example</p>
+      </figure>
+      <div class="deliverables">
+        {items.map(({id, name, stage, detail, sample, subtitle, rows}, index) => (
+          <details id={id} name="sprint" class="item" open={id === 'packet'}>
+            <summary>
+              <span>0{index + 1}</span>
+              <h3>{name}</h3>
+              <i aria-hidden="true"></i>
+            </summary>
+            <div class="explanation">
+              <p>{detail}</p>
+              <small>NIST AI RMF &nbsp;/&nbsp; {stage}</small>
+            </div>
+            <figure class="sample">
+              <figcaption>
+                <span><img src="/mark.svg" alt="" width="30" height="22" /> Gad Valley Digital</span>
+                <span>Sample &nbsp; 0{index + 1}</span>
+              </figcaption>
+              <p class="paper-title">{sample}</p>
+              <p class="subtitle">{subtitle}</p>
+              <dl>
+                {rows.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+              </dl>
+              <p class="caption">Illustrative excerpt</p>
+            </figure>
+          </details>
+        ))}
+      </div>
+    </div>
+    <details class="quarter">
+      <summary>
+        <div>
+          <p class="eyebrow">Step 02 &nbsp;/&nbsp; Optional</p>
+          <h3>Quarterly Governance Tune-Up</h3>
+        </div>
+        <p>Starting at <strong>$1,500</strong> / quarter</p>
+        <i aria-hidden="true"></i>
+      </summary>
+      <div class="quarter-content">
+        <p>New tools, subprocessors, and changes in vendor terms can leave your Trust Packet out of date. Every quarter, I run a lightweight review.</p>
+        <ul>
+          <li>Check for newly adopted tools and newly enabled SaaS AI features.</li>
+          <li>Flag high-risk terms in new vendor contracts for your counsel and help update answers for prospect questionnaires.</li>
+          <li>Verify that permissions, spend caps, and human approvals still hold on live workflows.</li>
+          <li>Refresh your Deal-Ready Trust Packet and deliver a one-page sign-off for leadership.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<script>
+  const items = Array.from(document.querySelectorAll<HTMLDetailsElement>('.item'));
+  function openItem(item: HTMLDetailsElement) {
+    // Keep the example beside the active description, including on older browsers.
+    for (const other of items) other.open = item === other;
+  }
+  const work = document.querySelector<HTMLElement>('.work')!;
+  for (const item of items) {
+    item.querySelector('summary')!.addEventListener('click', event => {
+      if (item.open) return;
+      event.preventDefault();
+      openItem(item);
+      const mobile = window.matchMedia('(max-width: 840px)').matches;
+      const box = item.getBoundingClientRect();
+      if (mobile || box.top < document.querySelector('header')!.offsetHeight || box.bottom > innerHeight) {
+        if (mobile) item.scrollIntoView({block: 'start'});
+        else work.scrollIntoView({block: 'center'});
+      }
+    });
+  }
+  function followLink(hash: string) {
+    const item = items.find(item => '#' + item.id === hash);
+    if (!item) return;
+    openItem(item);
+    // On wide screens the example and its accordion share a single row.
+    const offset = item.getBoundingClientRect().top - work.getBoundingClientRect().top;
+    item.style.setProperty('--offset', offset + 'px');
+  }
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('.stop a')) {
+    link.addEventListener('click', () => followLink(link.hash));
+  }
+  followLink(location.hash);
+  window.addEventListener('hashchange', () => followLink(location.hash));
+</script>
+
+<style>
+  #services { background: #0b2531; color: #fff; overflow: clip }
+  .offering, .work, .quarter-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8%;
+    align-items: center;
+  }
+  .offering { grid-template-columns: 2.3fr 1fr; padding-bottom: clamp(40px, 5vw, 84px); gap: 4% }
+  .offering h2 { max-width: 20ch; text-wrap: balance }
+  .context { color: #d0dcdf; max-width: 53ch }
+  .cost { justify-self: end; padding-left: clamp(25px,3.5vw,65px); border-left: 1px solid #ffffff3d }
+  .cost span, .explanation small { font: .73rem var(--mono); letter-spacing: .07em; text-transform: uppercase; color: #ffab76 }
+  .cost p { font-size: 1.15rem; letter-spacing: -.03em; margin-top: 4px }
+  .cost strong { font-size: 1.65em; font-weight: 510; letter-spacing: -.045em }
+  .work {
+    --sheet: min(40%, 480px);
+    position: relative;
+    min-height: clamp(540px, 43vw, 608px);
+    container-type: inline-size;
+  }
+  .sheets, .sample {
+    width: var(--sheet);
+    position: absolute;
+    right: 4%;
+    top: 50%;
+    transform: translateY(-50%) rotate(2deg);
+    aspect-ratio: .835;
+    color: var(--ink);
+    background: #f9f9f5;
+    box-shadow: 0 15px 42px #0003;
+    border-radius: 4px;
+  }
+  .sheets {
+    background: #a5b8bb;
+    transform: translateY(-50%) rotate(-6deg);
+  }
+  .sheets::before {
+    position: absolute;
+    content: '';
+    inset: 0;
+    background: #d2dede;
+    border-radius: inherit;
+    transform: rotate(4deg);
+    box-shadow: 0 8px 22px #071f2e2b;
+  }
+  .sample {
+    font-size: clamp(.795rem, 1.24cqw, .96rem);
+    line-height: 1.42;
+    padding: 2.8em;
+    display: flex;
+    flex-direction: column;
+    animation: turn .35s ease-out;
+  }
+  @keyframes turn {
+    from { opacity: .6; transform: translate(4%, -48%) rotate(6deg) }
+  }
+  .sample figcaption { display: flex; align-items: center; justify-content: space-between; font-weight: 620; letter-spacing: -.035em; font-size: .95em }
+  .sample figcaption span:first-child { display: inline-flex; gap: .55em; align-items: center }
+  .sample img { width: 1.9em; height: auto }
+  .sample figcaption span:nth-child(2), .caption, .subtitle { font: .76em/1.35 var(--mono); letter-spacing: .08em; text-transform: uppercase }
+  .paper-title { font-size: 2.24em; font-weight: 540; letter-spacing: -.055em; margin-top: 1em; line-height: 1.2 }
+  .subtitle { margin: .6em 0 1.65em; color: #a23b11 }
+  .sample dl { border-top: 2px solid }
+  .sample dl div { padding: .9em 0; border-bottom: 1px solid var(--line) }
+  .sample dt { font-weight: 645; margin-bottom: .15em }
+  .sample dd { color: var(--muted) }
+  .caption { margin-top: auto; padding-top: 1em; color: var(--subtle) }
+  .work:has(.item[open]) .cover { display: none }
+  .deliverables { grid-column: 1; border-top: 1px solid #ffffff42 }
+  .item { border-bottom: 1px solid #ffffff42; scroll-margin-top: calc(42px + var(--offset, 0px)) }
+  summary { align-items: center; display: flex; gap: clamp(14px, 1.5vw, 26px); padding: 24px 0 }
+  summary span { font: .8rem var(--mono); letter-spacing: .03em; color: #b2c7ce }
+  summary h3 { font-weight: 455; font-size: clamp(1.21rem, 1.75vw, 1.75rem); line-height: 1.2; letter-spacing: -.033em }
+  summary i {
+    width: 19px; height: 19px; position: relative; flex-shrink: 0;
+    display: grid; place-items: center; margin-left: auto;
+  }
+  summary i::before, summary i::after { content: ''; position: absolute; width: 100%; height: 1.5px; background: currentColor }
+  summary i::after { transform: rotate(90deg); transition: transform .2s }
+  summary:hover, [open] > summary span, [open] > summary i { color: #ff995f }
+  [open] > summary i::after { transform: none }
+  .explanation { padding: 0 17px 27px calc(1rem + clamp(14px, 1.5vw, 26px)); margin-top: -7px; color: #d1dde0; line-height: 1.6; text-wrap: pretty }
+  .explanation small { display: block; margin-top: 16px; font-size: .68rem }
+  .quarter { margin-top: clamp(50px,6vw,96px); padding-top: 32px; border-top: 1px solid #ffffff4d }
+  .quarter summary { padding-block: 4px }
+  .quarter .eyebrow { margin-bottom: 14px; color: #ffb585 }
+  .quarter h3 { font-size: clamp(1.55rem, 2.4vw, 2.6rem); letter-spacing: -.04em }
+  .quarter summary > p { margin-left: auto; font-size: 1.03rem }
+  .quarter i { margin-left: 32px }
+  .quarter-content { align-items: start; padding-top: 30px; color: #d2dfe3 }
+  .quarter-content ul { margin: 0; padding-left: 1.25rem }
+  .quarter-content li { margin-bottom: .6em; padding-left: .5em }
+  .quarter-content li::marker { color: var(--orange) }
+  @media (max-width: 1100px) {
+    .offering { grid-template-columns: 1.8fr 1fr }
+    .work { gap: 5%; --sheet: 43% }
+    .sheets, .sample { right: 1.5% }
+    .sample { padding: 2em; font-size: 1.45cqw }
+    .cost p { display: grid }
+  }
+  @media (max-width: 840px) {
+    .offering, .quarter-content { display: block }
+    .offering h2 { max-width: 19ch }
+    .cost { justify-self: start; padding: 0; margin-top: 23px; display: flex; gap: 17px; align-items: center; border: none }
+    .cost p { display: block; margin: 0; padding-left: 17px; border-left: 1px solid #ffffff42; font-size: 1rem }
+    .cost strong { font-size: 1.1rem }
+    .work { display: block; min-height: auto }
+    .sheets, .cover { display: none }
+    .item { scroll-margin-top: 18px }
+    .sample {
+      width: min(94%,415px);
+      position: static;
+      transform: none;
+      margin: 5px auto 42px;
+      font-size: clamp(.76rem, 3.45cqw, .91rem);
+      box-shadow: -4px 6px #d2dede, -8px 12px #a5b8bb, 0 18px 36px #00121e50;
+      animation: none;
+    }
+    .sample figcaption span:nth-child(2) { letter-spacing: .015em }
+    summary { padding: 20px 0 }
+    .quarter summary { display: grid; grid-template-columns: 1fr 28px; gap: 12px }
+    .quarter summary > p { margin: 0; grid-row: 2; font-size: .97rem }
+    .quarter summary > i { margin: 0; justify-self: end }
+    .quarter-content ul { margin-top: 17px }
+  }
+  @media (max-width: 450px) {
+    .item h3 { font-size: 1.07rem; text-wrap: balance }
+    .item summary { gap: 12px }
+    .explanation { font-size: .96rem; padding-left: 28px; padding-right: 0 }
+    .sample { padding: 1.5em; font-size: .82rem }
+    .paper-title { font-size: 1.9em }
+  }
+</style>

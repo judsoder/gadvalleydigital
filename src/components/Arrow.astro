@@ -1,0 +1,8 @@
+---
+interface Props { direction?: 'up' | 'diagonal' | 'right' | 'down' | 'left'; size?: number }
+const { direction = 'diagonal', size = 18 } = Astro.props;
+const angle = { up: -90, diagonal: -45, right: 0, down: 90, left: 180 }[direction];
+---
+<svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path transform={`rotate(${angle} 12 12)`} d="M3.5 12h17M13 4.5l7.5 7.5-7.5 7.5"/>
+</svg>
