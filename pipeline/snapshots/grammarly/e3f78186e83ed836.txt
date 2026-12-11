@@ -1,0 +1,171 @@
+Does Superhuman Platform use Sub-processors?
+Superhuman Platform (including products offered as "Grammarly", "Coda", "Superhuman Go", "Superhuman Mail", and "GPTZero") engages certain third-party vendors (i.e., Sub-processors) listed below to help us operate, provide, improve, integrate, customize, and support our services when we process Customer Personal Data (as defined in our Data Privacy Addendum) on behalf of our business customers.
+The table below identifies Superhuman Platform's Sub-processors, details the purpose of their services, and server location. The Sub-processors we engage may change from time to time, and we may add or remove Sub-processors in the future. We will post updates to our Sub-processors on this page.
+Third-party Sub-processors
+Anthropic
+Processing activity: Generative AI / Model Hosting Provider
+Country: USA
+More info: See here
+AWS
+Processing activity: Infrastructure Provider
+Country: USA
+More info: See here
+Azure
+Processing activity: Generative AI / Model Hosting Provider
+Country: USA
+More info: See here
+Baseten
+Processing activity: Generative AI / Model Hosting Provider
+Country: USA
+More info: See here
+CoreWeave
+Processing Activity: Infrastructure provider
+Country: USA
+More info: See here
+Databricks
+Processing activity: Data analytics and infrastructure provider
+Country: USA
+More info: See here
+Deepgram
+Processing Activity: Transcription services
+Country: USA
+More info: See here
+Dyspatch (SendWithUs)
+Processing activity: Cloud Communications Platform
+Country: USA
+More info: See here
+Fivetran
+Processing activity: Analytics & Observability Provider
+Country: USA
+More info: See here
+Google
+Processing activity: Infrastructure provider and Generative AI / Model Hosting Provider
+Country: USA
+More info: See here
+Iterable
+Processing activity: Cloud Communications Platform
+Country: USA
+More info: See here
+Iframely
+Processing activity: Media & Content Delivery Provider
+Country: USA
+More info: See here
+Imgix
+Processing activity: Media & Content Delivery Provider
+Country: USA
+More info: See here
+OpenAI
+Processing activity: Generative AI / Model Hosting Provider
+Country: USA
+More info: See here
+Scanii
+Processing activity: Security, Fraud Prevention & Content Verification Provider
+Country: USA
+More info: See here
+Soniox
+Processing activity: Transcription services
+Country: USA
+More info: See here
+Sumo Logic
+Processing activity: Analytics & Observability Provider
+Country: USA
+More info: See here
+Turbopuffer
+Processing activity: Infrastructure provider
+Country: USA
+More info: See here
+Twilio
+Processing activity: Cloud Communications Platform
+Country: USA
+More info: See here
+Zendesk
+Processing activity: Customer Support Platform
+Country: USA
+More info: See here
+Third-party Sub-processors for GPTZero
+Amplitude
+Processing Activity: Analytics & Observability Provider
+Country: USA
+More info: See here
+Bright Data
+Processing Activity: AI-Native Web Data & Search Provider
+Country: USA
+More info: See here
+Cerebras
+Processing Activity: Generative AI / Model Hosting Provider
+Country: USA
+More info: See here
+Cohere
+Processing Activity: Generative AI / Model Hosting Provider
+Country: USA
+More info: See here
+Datadog
+Processing Activity: Analytics & Observability Provider
+Country: USA
+More info: See here
+Exa Labs
+Processing Activity: AI-Native Web Data & Search Provider
+Country: USA
+More info: See here
+Groq
+Processing Activity: Generative AI / Model Hosting Provider
+Country: USA
+More info: See here
+Inngest
+Processing Activity: Data Integration & Workflow Orchestration
+Country: USA
+More info: See here
+Langfuse
+Processing Activity: Analytics & Observability Provider
+Country: USA
+More info: See here
+Modal
+Processing Activity: Generative AI / Model Hosting Provider
+Country: USA
+More info: See here
+MongoDB
+Processing Activity: Infrastructure Provider
+Country: USA
+More info: See here
+OpenRouter
+Processing Activity: Generative AI / Model Hosting Provider
+Country: USA
+More info: See here
+Quetext Software
+Processing Activity: Security, Fraud Prevention & Content Verification Provider
+Country: USA
+More info: See here
+RapidAPI
+Processing Activity: Security, Fraud Prevention & Content Verification Provider
+Country: USA
+More info: See here
+Sentry
+Processing Activity: Analytics & Observability Provider
+Country: USA
+More info: See here
+TavilyAI
+Processing Activity: AI-Native Web Data & Search Provider
+Country: USA
+More info: See here
+Superhuman Platform Subsidiaries (Internal Sub-processors)
+Processing activity for all subsidiaries: Provision of services in accordance with the Data Privacy Addendum
+Superhuman Platform Inc.
+Country: USA
+Grammarly Germany GmbH
+Country: Germany
+Grammarly Poland Sp z.o.o.
+Country: Poland
+Limited Liability Company "Grammarly Ukraine"
+Country: Ukraine
+Grammarly Canada LLC
+Country: Canada
+Coda Project, LLC
+Country: USA
+Grammarly Inc.
+Country: USA
+Superhuman Labs LLC
+Country: USA
+GPTZero, LLC
+Country: USA, Canada
+If you are subject to our Data Privacy Addendum and would like to be notified of any intended changes concerning the addition or replacement of third-party Sub-processors, please subscribe to receive notifications here. You may unsubscribe at any time using the unsubscribe link in the notification email.
+We value the trust our customers put in us to keep their information safe and secure. Visit Superhuman Platform's Trust Center to learn more.

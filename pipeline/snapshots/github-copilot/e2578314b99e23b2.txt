@@ -1,0 +1,29 @@
+/features/copilot/copilot-business logo
+Mercedes-BenzErnst and YoungH&MAT&THPFedExInfoSysHSBCDocusignAstraZeneca
+GitHub Copilot equips you to build the future, whether you're scaling AI adoption across teams or governing how agents work at enterprise scale
+Go beyond one-size-fits-all
+Choose the model or let Ensemble choose for you.
+Scale agentic workflows, your way
+Govern agents from a single control plane.
+Govern without slowing teams down
+Standardize everywhere developers already work.
+Proven at developer scale, trusted at enterprise scale
+Blog
+Quantifying GitHub Copilot's impact
+Since bringing GitHub Copilot to market, we've conducted several lab studies to discover its impact on developer efficiency, developer satisfaction, and overall code quality.
+Learn more
+Resources and insights
+Measuring the impact of GitHub Copilot
+This guide will walk you through a framework for evaluating impact across four stages, to answer the question many enterprises ask, "How do I know Copilot is conferring these benefits for my team?"
+See the guide
+With the time savings Copilot unlocks, our developers are empowered to spend more time on the tasks they enjoy most — creative-problem solving, innovative projects and experimentation."
+Jasmine RamosIT Principal Product Manager, Mercedes-Benz
+Frequently Asked Questions
+Can I use code hosting platforms other than GitHub for my repositories and still use GitHub Copilot?
+Yes. Core GitHub Copilot functionality works in code editors regardless of code hosting platform. Some features are enhanced with the use of GitHub because Copilot can directly draw context and knowledge from repositories, pull requests, issues, and other data structures in the GitHub platform.
+Does GitHub use Copilot Business or Enterprise data to train models?
+No. GitHub does not use either Copilot Business or Enterprise data to train its models.
+Does GitHub Copilot include a filtering mechanism to mitigate risk?
+Yes. GitHub Copilot includes several filters designed to help protect users and mitigate risk:
+Does GitHub Copilot support compliance with the GDPR and other data protection laws?
+Yes. GitHub and customers can enter a Data Protection Agreement that supports compliance with the GDPR and similar legislation.

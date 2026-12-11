@@ -1,0 +1,232 @@
+---
+url: https://fin.ai/trust-reliability
+title: "AI Agent Security, Trust &amp; Reliability | Fin"
+description: "Fin is designed with the highest commitment to security, reliability, and transparency."
+---
+
+ AI Agent Security, Trust & Reliability | Fin
+
+Trust and safety
+
+# Safe AI, built on partnership
+
+Fin is designed with the highest commitment to security, reliability, and transparency. We meet the world's leading compliance standards—and give you the tools to safely deploy AI within your own boundaries.
+
+[View demo](/view-demos)[Start free trial](/signup)
+
+![](/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F4bgok82s%2Fmonorepo-static-assets%2F78388d4ff656f5c12a5a2ca2401848919d78e901-2048x2048.webp&w=3840&q=75)
+
+![SOC 2, ISO 42001, AIUC-1, ISO 27701 and HIPAA certification badges](/img/trust-reliability/hero-badges.svg?dpl=dpl_2MvgkmNAHvLiEwe7tKw4f5RvNQtD)
+
+Trust and safety
+
+Partnership
+
+## Safe AI deployment is a shared partnership
+
+Safe AI deployment is a partnership. Fin is built for transparency and control at every step—we maintain the security and reliability foundation, while you define the policies and boundaries that fit your business.
+
+### You define
+
+-   Fin's goals and intended outcomes
+-   Fin's scope and boundaries
+-   Procedures for complex workflows
+-   Data Connectors and integrations
+-   Testing and validation criteria
+
+### We ensure
+
+-   Fin operates within the scope you set
+-   Enterprise-grade security and reliability
+-   Compliance with data protection standards
+-   System uptime and performance
+-   Platform testing and monitoring capabilities
+
+Trust and safety
+
+AI agent safety
+
+## Secure by design
+
+AI safety isn't a checkbox—it's built into every part of Fin. Fin's self-serve tools give you full visibility and control over how your AI Agent behaves, before it ever reaches a customer. You can define boundaries, add business logic, and continuously test behavior as your workflows evolve.
+
+![](/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F4bgok82s%2Fmonorepo-static-assets%2F0aa7c43bb49ea85c3751b0deb5b3d9b626223c0b-2730x1536.webp&w=3840&q=75)
+
+#### Procedures
+
+Handle complex workflows with confidence. Procedures let Fin perform multi-step actions, apply business rules, trigger approvals, or connect to external systems—all while staying within your defined parameters.
+
+[Learn more](/procedures)
+
+#### Simulations
+
+Test how Fin behaves in any situation. Run realistic, end-to-end conversations that mirror customer scenarios—from simple FAQs to sensitive, high-impact cases.
+
+[Learn more](/testing)
+
+### Procedures
+
+Handle complex workflows with confidence. Procedures let Fin perform multi-step actions, apply business rules, trigger approvals, or connect to external systems—all while staying within your defined parameters.
+
+[Learn more](/procedures)
+
+![](/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F4bgok82s%2Fmonorepo-static-assets%2F0aa7c43bb49ea85c3751b0deb5b3d9b626223c0b-2730x1536.webp&w=3840&q=75)
+
+### Simulations
+
+Test how Fin behaves in any situation. Run realistic, end-to-end conversations that mirror customer scenarios—from simple FAQs to sensitive, high-impact cases.
+
+Trust and safety
+
+Trust
+
+## Trusted by 12,000+ customers
+
+Fin has successfully resolved over 40m conversations across 12,000+ organizations from regulated fintech platforms handling millions in transactions to healthcare companies managing sensitive patient data.
+
+[
+
+### Why Rocket Money chose Fin AI Agent
+
+With millions of users and rising support complexity, Rocket Money didn't just add agents—they transformed their support model with Fin, shifting how their team works, and proving automation can be both efficient and trusted.
+
+Michelle McGowan
+
+Rocket Money
+
+Rocket Money resolution rate
+
+](/customers/rocket-money)
+
+[
+
+> “There’s a lot of transparency baked into how you configure Fin and build the workflows, which gives us control over the end-to-end experience. That was the light bulb moment for us; we were going to be letting this thing loose on our support queue, so we needed to have that level of transparency and control over the experience.”
+
+George Dilthey
+
+Head of Support at Clay
+
+](/customers/clay)
+
+[
+
+> “We saw quick success with Fin – reaching around a 50% resolution rate early on, and scaling that to over 70% over time, all while keeping customer satisfaction high.”
+
+Yair Gal
+
+Support lead at Consensys
+
+](/customers/consensys)
+
+[
+
+Learn how Swyftx reached a 91% answer rate and earned customer trust with Fin’s unrestricted, intelligent AI support.
+
+91%
+
+Fin Answer rate
+
+](/customers/swyftx)
+
+[
+
+G2 satisfaction scores
+
+](https://www.g2.com/categories/ai-customer-support-agents?tab=highest_rated)
+
+Trust and safety
+
+Security and privacy
+
+## Enterprise security and privacystandards you can trust
+
+Fin meets the highest global standards for data security, privacy, and AI governance. Every layer of our platform—from infrastructure to model handling—is designed to protect your business and your customers.
+
+[Learn more](https://trust.intercom.com/)
+
+![](/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F4bgok82s%2Fmonorepo-static-assets%2F4641caf9858596da03b8323feac7b61fb0767017-2048x2048.webp&w=3840&q=75)
+
+![SOC 2, ISO 42001, AIUC-1, ISO 27701 and HIPAA certification badges](/img/trust-reliability/hero-badges.svg?dpl=dpl_2MvgkmNAHvLiEwe7tKw4f5RvNQtD)
+
+### Information Security Management
+
+Independent audits confirm your data is encrypted, monitored, and protected by enterprise-grade controls.
+
+-   SOC2
+-   ISO 27001
+
+### AI Governance
+
+Ethical AI deployment with bias detection, risk management, and transparent decision-making.
+
+-   ISO 42001
+-   AIUC-1
+
+### Privacy Protection
+
+Your customer data stays yours—with GDPR/CCPA compliance and transparent processing practices.
+
+-   ISO 27701
+-   HIPAA
+
+### Access Control
+
+Fin integrates with Okta, Azure AD, and OneLogin for SSO; supports 2FA, SCIM, and IP restrictions to secure workspace access.
+
+### Data Protection
+
+Fin uses anonymized customer data for fine-tuning. Opt out anytime—data is deleted within 30 days.
+
+[Learn more](https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning)
+
+Trust and safety
+
+Reliability and scale
+
+## Proven scale and reliability
+
+Fin's infrastructure powers millions of secure conversations every month—with the reliability global enterprises depend on. Our systems are architected for continuous uptime, built with redundancy across regions, and backed by a 99.8% SLA to ensure every customer interaction happens without interruption.
+
+### Multi-model resilience
+
+Fin uses OpenAI, Anthropic, Google, and Intercom models, switching automatically to maintain performance.
+
+### Global Infrastructure
+
+Data hosted in the US, EU, or Australia based on residency needs.
+
+### Continuous availability
+
+Redundant systems ensure zero single point of failure.
+
+## FAQs
+
+### 
+
+### What compliance certifications does Fin hold?
+
+Fin holds SOC 2 Type II, ISO 27001, ISO 27701, ISO 27018, ISO 42001, HIPAA, and GDPR/CCPA compliance. All documentation is available to self-serve at [trust.intercom.com](https://trust.intercom.com).
+
+### 
+
+### How does Fin prevent hallucinations and unsafe responses?
+
+The Fin AI Engine applies safety checks at multiple stages before any response reaches a customer: it validates the query, retrieves content grounded in your knowledge base, reranks for accuracy, and performs a final validation pass before responding. When confidence thresholds are not met, Fin escalates to a human agent rather than guessing.
+
+### 
+
+### Does Fin use my customer data to train its AI models?
+
+Fin can use anonymized customer data for model fine-tuning, and you can opt out at any time with data deleted within 30 days. Third-party AI providers are contractually restricted from using your data for training, with zero data retention policies in place once an output is generated.
+
+### 
+
+### What is Fin's uptime guarantee?
+
+Fin's infrastructure is backed by a 99.8% SLA with redundant systems across regions and no single point of failure. Multi-model resilience means Fin automatically switches between AI providers to maintain performance, with data hosting available in the US, EU, or Australia.
+
+## Deploy Fin withconfidence today
+
+![](/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F4bgok82s%2Fmonorepo-static-assets%2Fcd86d4dda5d54bdf7b1067c30e55194fdc65a97b-2004x2004.webp&w=3840&q=75)
+
+[View demo](/view-demos)[Start free trial](/signup)

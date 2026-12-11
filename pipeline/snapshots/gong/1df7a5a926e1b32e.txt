@@ -1,0 +1,45 @@
+---
+title: "Data retention policy"
+slug: "data-retention-policy"
+updated: 2026-06-18T18:46:00Z
+published: 2026-06-18T18:46:00Z
+canonical: "https://help.gong.io/docs/data-retention-policy"
+stale: true
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://help.gong.io/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+# Data retention policy
+
+> **Who can use this**: Tech admin
+> 
+> **Available on**: Any Gong plan
+
+> **Where to go:** Admin center > Settings > Data protection & privacy
+
+Gong's standard data retention period for existing customers is the lesser of three years and the period you are a customer. If a non-standard retention period is required due to regulatory or other mandatory business reasons, we recommend consulting with your [Revenue Architect (RA)](/v1/docs/what-is-a-revenue-architect-ra) on what the likely usage impacts to your teams will be. If you cease being a Gong customer, your data will be irreversibly deleted in 30 days.
+
+> [!CAUTION]
+> **Warning**: If a retention period is shortened and calls are purged, Gong will not be able to restore those calls. Significantly shortening the retention period may impact Gong insights, and reduce the overall value you get from Gong.
+
+Data retained includes emails, calls, and transcripts that are stored in Gong.
+
+This policy does not include calls that are in the company library. Calls in the company library are not automatically deleted after three years, and are available until they are deleted from the library manually.
+
+## Calls in the Gong library
+
+**Company library folders:** Calls here are not automatically deleted after three years, and are available until they are deleted from the library manually. This applies to both public and private folders.
+
+**Your library folders:** Calls here are automatically deleted once they have reached the limit of your company retention policy. This applies to your folders and folders that have been shared with you.
+
+**Streams:** Calls collected in streams are automatically deleted once they have reached the limit of your company’s data retention policy.
+
+To apply the retention policy to calls in the company library too, click **Admin center > Settings** tab> **Data capture** > **Data protection & privacy** and toggle on **Apply retention policy to calls stored in library**. This automatically removes calls in the company library once they have reached the limit of the company retention policy.
+
+![Library_retention_policy.jpg](https://cdn.us.document360.io/2837c190-3ec8-4120-9116-6d427e774667/Images/Documentation/24883329269133.png?sv=2026-02-06&spr=https&st=2026-12-07T15%3A32%3A44Z&se=2026-12-07T16%3A32%3A44Z&sr=b&sp=r&sig=vC7aZArUWwQjPraOJnnrbrx%2By59pwDLzBtBD9hao3qg%3D)
+
+A team member who manages and configures the Gong platform and handles CRM integrations, user provisioning, permissions, and system settings. [Find my Tech admin](/v1/docs/find-your-technical-or-business-admin).
+
+Access to this feature depends on your [assigned seat](/v1/docs/plans-and-seats).

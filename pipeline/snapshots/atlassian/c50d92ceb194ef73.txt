@@ -1,0 +1,41 @@
+It is important to understand how Rovo and Atlassian handle permissions and your data.
+As with any generative AI product, experiences and quality can vary and be dependent on a number of things including the knowledge sources provided, the user's access, and the probabilistic nature of LLMs (large language models).
+Connections with third-party apps
+Rovo includes features that are designed to integrate with third-party apps. For example, you may connect third-party apps to Rovo using connectors. Before connecting to a third-party app, we recommend reviewing the types of data stored in that app, and confirming that connecting the data aligns with your internal data use policies and practices. See Manage Rovo connectors for more information.
+Connecting Rovo with third-party apps may give third parties access to information you choose to use in connection with their apps, and your use of third-party apps and information you share may be governed by their terms and policies, including their privacy policies. For example, if you use an agent purchased by your organization from Atlassian Marketplace, your use of that agent is subject to the third-party's terms and policies.
+For more detail, see "Third Party Services" in Atlassian's Privacy Policy.
+Permissions
+Rovo synchronises with access controls and permission settings from connected third-party apps and your Atlassian apps. This helps ensure that users only see content they have access to.
+Because Rovo relies on these permissions you have set, before connecting a third-party app you should check and remind users to check the permissions set up for that app.
+For example, if you connect Google Drive to Rovo, users need to log in and connect their Atlassian account to Google Drive to see any Google Drive results in Rovo. Once authorized, users will be able to see public documents and private documents that they already had access to.
+For supported synced connectors, an admin can also turn on Allow users to see results without connecting their account.
+When this setting is on, users may see that connector's results in Rovo Search, Chat, and Agents without connecting their account. Access permissions are still respected, using permissions synced from the connected app.
+We 'listen' for permission changes, and update the Rovo index with changes. More about permissions
+Deleted data
+For admin managed connectors, we 'listen' for content deletion, and update the Rovo index with changes. For example, once the Rovo index is updated, content that's deleted from a connected third-party app will not appear in Rovo results. For more information on permissions and connectors, see Manage Rovo connectors.
+For Smart Link connectors, deleted Smart Links may still show up in Search Results. However, if a user clicks on a link to deleted content or clicks on a link they no longer have access to, the link will appear broken. See Search with Smart Links for more information.
+If an organization admin disconnects a third-party app from Rovo, we will delete the content we've indexed from the third-party app within 30 days. However, deletion for GitHub content works differently. Because your GitHub data is integrated through the GitHub for Jira app, data is deleted only if you disconnect GitHub from Rovo and uninstall the Github for Jira app. See how to disconnect GitHub from Rovo for more information.
+Data usage
+We index the entire workspace of the third-party app you connect (for example, the entire Google Drive or the SharePoint workspace). You can refine the scope of the data indexed with some specific connectors (such as Google Drive and SharePoint) using a blocklist. For more, see Manage blocklist.
+To provide Rovo, we store the content for each file found in a third-party app and associated usage data. We also store permissions settings about the file to ensure that we only show content that users have access to. We use this data to serve your Atlassian features, such as Rovo Search, Chat, and agents. We may also use it for troubleshooting and debugging, or to solve support queries you or your team raise with us. For Chat and agents, we retain your inputs and outputs for 30 days for safety and security purposes.
+User data obtained via Google Workspace API Sensitive or Restricted scopes is not used to develop, improve, or train generalization AI and/or ML models.
+Browser extension
+If users have access to install the Rovo browser extension on a device, they can use Rovo Chat and agents on any public webpage (e.g. Wikipedia) or on any webpage that is connected to Rovo via a connector (e.g. if you connect Rovo to SharePoint, and view a Word doc in your browser, you can ask a Rovo Chat to summarize that Word doc).
+When the Use current tab as context toggle is enabled, and you ask Rovo to use the content of the active tab (for example, you ask it to "Summarize this page"), the extension can read the contents of that page to answer the user's request. This content is processed temporarily for that interaction and is not stored by Atlassian.
+The extension also reads, but does not store the contents of private Google docs for the purpose of providing access to definitions in your browser. The content of the document is only sent to Atlassian to detect words that can be defined, and is not stored or sent to any third-party models such as OpenAI.
+For more information about the extension, see Rovo browser extension.
+Data residency
+Rovo supports data residency. See Data Residency support for more information.
+SOC2 and ISO27001
+Rovo and AI have completed the external assessment and compliance certifications for SOC 2 and ISO 27001. Moving forward, both Rovo and AI will be included as part of Atlassian's annual compliance audit.
+See our Compliance Resource Centre for more information on ISO27001 and SOC 2.
+HIPAA
+Rovo can be used in a HIPAA-compliant manner. See our HIPAA Implementation Guide for more information.
+Large Language Models (LLMs)
+Rovo may use a diverse range of open-source, Atlassian-hosted LLMs, including models from the LLama series, Phi series, and Mixtral, alongside third-party hosted LLMs from OpenAI's GPT series of models, Anthropic's Claude series of models, and Google's Gemini series of models, to deliver the best outcomes for customers.
+The LLM providers we use do not retain your inputs and outputs, or use them to improve their services.
+For more information on models and data use, see our Transparency Center and Trust Center.
+Usage guidelines
+As always, remember to abide by the Acceptable Use Policy when using Rovo, including when using Rovo Chat and when you create custom agents.
+Read more about how we use your data at the Trust Center, and in our responsible technology principles.
+For more information on how Atlassian accesses, uses, stores or shares data, see Atlassian's Privacy Policy.

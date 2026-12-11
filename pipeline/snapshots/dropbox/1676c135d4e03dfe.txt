@@ -1,0 +1,31 @@
+Business
+Pricing
+Contact sales
+Business
+Pricing
+Contact sales
+Terms of Service
+Privacy Policy
+Business Agreement
+DMCA Policy
+Acceptable Use
+Open Source
+Terms of Service
+Privacy Policy
+Business Agreement
+DMCA Policy
+Acceptable Use
+Open Source
+Last update: April 4, 2025
+Dropbox's AI Principles
+Millions of customers trust Dropbox with their most important information. We take this responsibility seriously, and our AI principles ensure we meet our commitment to maintain customer trust today and in the years to come.
+Our commitment to our customers is to be worthy of their trust when using AI. We will:
+We will use AI when it helps us deliver better experiences for our customers. At no point, will we use it as a means to sell customer data.
+Customer trust and the privacy of their data are our foundation. We will not build generative AI models using customer content without consent.
+We are committed to transparency with our customers. We will provide clear explanations of how our generative AI experiences work so that our customers understand how these technologies can benefit them.
+We are committed to inclusiveness, non-discrimination, and fairness. We will strive to limit bias in our AI technologies, and ensure that they are reliable and robust.
+We will continuously seek feedback from our customers about our AI-powered experiences, and ensure these experiences remain under human direction.
+We will work to ensure that our AI innovations not only serve people, but also respect their rights and their safety.
+Our Privacy Policy describes how we collect, use, and handle personal data when visitors use our websites, software, and services.
+Protecting your content is our greatest responsibility, and we built the Trust Center to build your confidence in what we can do together.
+Explore the large language models (LLMs) behind our AI products and features, organized by product and feature.
