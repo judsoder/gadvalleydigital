@@ -11,6 +11,7 @@ About AI usage limits
 Manage access to Gemini features in Workspace services
 Manage Gemini in Workspace conversation history settings
 Turn access to Beta features on or off
+About the beta: Personal and coworker agent features of Gemini in Workspace
 Let users participate in surveys and user experience studies
 Turn Google Research on or off for users
 Gemini App
@@ -19,15 +20,16 @@ Control Gemini App access to Workspace services
 Turn conversation sharing on or off
 Control temporary chats and chat deletion
 Gemini App firewall settings
-Gemini Enterprise
-Add & set up Gemini Enterprise - Business edition
-Turn Gemini Enterprise on or off for users
-Add & assign Gemini Enterprise - Business edition licenses to users
-Manage your Gemini Enterprise - Business edition subscription
-Control access to Gemini Enterprise agents
-Manage Gemini Enterprise agents for Workspace users
+Gemini for business
+About the Gemini Admin console
+Add & set up a standalone team plan in Gemini for business subscription
+Turn Gemini for business on or off for users
+Add & assign Gemini for business licenses to users
+Manage your team plan in Gemini for business subscription
+Control access to Gemini agents
+Manage Gemini agents for Workspace users
 Set up Agent Gateway for Workspace MCP ingress
-Cancel your Gemini Enterprise - Business edition subscription
+Cancel your Gemini for business subscription
 Get support
 Add-ons & billing
 AI Expanded Access
@@ -45,6 +47,7 @@ Gemini app—Including
 gemini.google.com, Gemini in mobile
 apps, and Gemini in Chrome
 Gemini Notebook (formerly known as NotebookLM)
+Team plan in Gemini for business at enterprise.gemini.google.com
 Throughout this Privacy Hub, we'll refer to Gemini in Workspace and the
 Gemini app as Gemini. Any differences between the two will be clearly
 identified. For clarity this Privacy Hub only applies when you are using Gemini
@@ -52,6 +55,16 @@ and Gemini Notebook with a
 qualifying edition
 of Google Workspace; Gemini for Education—a version of the Gemini app built for
 education institutions—or Gemini Notebook with Google Workspace for Education.
+The Workspace-included
+team plan
+at enterprise.gemini.google.com operates as an Additional Google Service for
+eligible commercial Business Starter,
+Business Standard, and Business Plus editions. It
+isn't included with Google Workspace for Education, organizations with
+Enterprise editions, or public-sector FedRAMP workloads. For details on
+governance and term differences from Google Workspace core services, go to
+Terms of service, security, and
+compliance.
 Your privacy is our priority
 We want to be completely clear that generative AI does not change our foundational privacy protections that give you choice and control over your data:
 Your interactions with Gemini stay within your organization. Gemini does not share your content outside your organization without your permission.
@@ -77,14 +90,20 @@ Flexible retention: Admins have control over conversation history for their orga
 Allow users to delete individual conversations (manual deletion by users is enabled by default)
 Set automated retention periods based on inactive conversations (such as 3 months, 18 months, or 3 years), or retain conversations indefinitely for the organization
 The Gemini app enables admins to manage whether Gemini conversations are saved and for how long before they're automatically deleted. When Gemini conversation history is off, new chats are saved in user accounts for up to 72 hours so Google can provide the service and process any user feedback. This activity doesn't appear in Gemini Apps Activity. When conversation history is on, new chats are saved in user accounts until they are auto-deleted according to the auto delete control. Admins can choose to automatically delete conversations after 3, 18, or 36 months. The default is 18 months.
+Gemini Notebook saves chat history in each notebook so you can continue past conversations across sessions. Even in shared notebooks, your chat history is visible only to you. You can manually delete chat history for a notebook at any time. Retention follows the Cloud Data Processing Addendum, Section 6. Data Deletion.
+For the team plan in Gemini for business included with Google Workspace and custom agents:
+Retention controls: The Gemini Admin console chat history retention control isn't available, so shorter automated deletion periods and temporary chats aren't supported. By contrast, standalone team plan on Google Cloud defaults to 60 days.
+Google Vault and Google Takeout: Vault and self-serve Google Takeout aren't supported for team plan chats or custom agent conversations and tasks. The Admin console Data Export tool also doesn't cover this data. Users can copy transcripts manually or administrators can contact Google Workspace support before deleting users, turning off the service, or transferring a domain. Gemini in Workspace side panels retain existing Google Takeout support.
+Google Chat and Google Workspace Studio agent tasks: When users interact with agents in Google Chat, Google Chat stores the messages while Google Workspace Studio stores a separate copy of the prompt and agent task. Turning History for chats or History for spaces off deletes Google Chat messages after 24 hours. Google Chat Auto-deletion and Google Vault retention rules apply only to Google Chat messages and don't delete underlying agent tasks in Google Workspace Studio, and direct messages with agents follow 1:1 direct messages. Editing or deleting a Google Chat message also doesn't stop an active agent run or remove the original prompt saved in Google Workspace Studio Tasks.
 How is Gemini able to personalize answers while keeping my organization's data private?
 Learn more about how Workspace Intelligence provides contextual AI in a secure, governed, and compliant manner.
 How does Google ensure confidential information is not leaked across different practices in my organization?
-The strict data access control model for Gemini does not allow for inputs or session content to leak across user boundaries. The model is structured to only present data from a session to that individual user. Thus, information is not only kept private within an organization, it is also kept private between users within an organization subject to the built-in Workspace access control for shared files. Client-side encryption (CSE) can restrict Gemini's access to sensitive data, because no Google system or Google employee have the technical means to access CSE content, so it can be leveraged to accomplish the same goal.
+The strict data access control model for Gemini does not allow for inputs or session content to leak across user boundaries. The model is structured to only present data from a session to that individual user. Thus, information is not only kept private within an organization, it is also kept private between users within an organization subject to the built-in Workspace access control for shared files. Client-side encryption (CSE) can restrict Gemini's access to sensitive data, because no Google system or Google employee have the technical means to access CSE content, so it can be leveraged to accomplish the same goal. The team plan in Gemini for business and custom agents also can't read or generate CSE-encrypted content.
 How is confidential information entered in prompts prevented from resurfacing outside my organization and to my competitors?
 The prompts that a user enters when interacting with features available in Gemini are not used beyond the context of the user trust boundary. Prompt content is not used for training generative AI models outside of your domain without your permission.
 How can I prevent sensitive data entered into prompts from being leaked outside my organization? Do Workspace Data Loss Prevention (DLP) capabilities apply to interactions with Gemini?
 The content entered in Gemini prompts stays within your organization. Additionally, for supported Workspace editions, existing DLP control will continue to apply to generated output from Gemini that is inserted into Workspace services covered by DLP (for example emails, shared Drive files, and Docs). Ultimately no content is shared unless a user in your organization explicitly does so.
+For the team plan in Gemini for business and custom agents, Workspace DLP agent rules evaluate Google Workspace data items only. They don't cover team plan chats, memory, or third-party connector data.
 How can I restrict Gemini from accessing sensitive data such as HR or financial documents in Google Drive?
 Gemini only retrieves relevant content in Workspace that the user has access to in order to contextualize the prompt and ground responses. If the user doesn't have access to a document or email, Gemini will not retrieve that content. Content restrictions, such as Information Rights Management (disable download, copy, or print) and Client-side encryption, can also help restrict Gemini's access to sensitive data.
 You can use built-in AI classification or DLP capabilities in Workspace to identify sensitive data, automatically apply classification labels, and enforce Information Rights Management (IRM) controls based on the classification labels to restrict Gemini from accessing sensitive data for the users under the IRM restriction. For example, if a user isn't allowed to download, print, or copy files based on the IRM policy, Gemini will not retrieve those files or their content on the user's behalf. In addition, generated output inserted into emails in Gmail or documents in Drive are automatically evaluated against in-scope DLP policies set by domain administrators.
@@ -138,6 +157,7 @@ Google has a long-standing commitment to global privacy compliance, and generati
 Gemini has attained SOC 1/2/3, ISO 9001, ISO/IEC 27001, 27701, 27017, 27018, and 42001 certifications. Gemini has FedRAMP High authorization. Additionally, Gemini supports compliance with COPPA and FERPA.
 With these certifications, Gemini has one of the most comprehensive set of safety, privacy and security certifications internationally recognized by regulatory and compliance bodies.
 The achievement of ISO/IEC 42001, the world's first international standard for Artificial Intelligence Management Systems (AIMS), certifies that Gemini has been developed, deployed, and maintained responsibly with appropriate ethical considerations, data governance, and transparency. No other generative AI offering for productivity and collaboration has met this level of recognition, showing that Gemini is the first in the industry ready to support businesses and public sector organizations while benefiting all users.
+These certifications, FedRAMP High authorization, and COPPA and FERPA support apply to Gemini in Workspace and the Gemini app. They don't cover the team plan in Gemini for business (enterprise.gemini.google.com) or Assured Controls.
 Does Gemini Notebook support ISO, SOC, HIPAA, or FedRAMP compliance?
 No. At this stage Gemini Notebook does not support ISO, SOC, or FedRAMP compliance and is not covered by the Google Business Associate Agreement (BAA) for HIPAA compliance. We plan to work toward these compliance certifications and will share more updates soon.
 Does Gemini in Chrome support ISO, SOC, HIPAA, or FedRAMP compliance?
@@ -152,6 +172,8 @@ Does using Gemini in Workspace involve "direct internet access"?
 No. When users interact with Gemini in Workspace, their queries remain within the Google internal environment. The service does not establish a direct connection between the user's local network and the public internet. Instead, all processing occurs within Google's secure infrastructure, maintaining the same enterprise-grade protections as other Google Workspace core services.
 How does Gemini retrieve real-time information (e.g., weather, exchange rates) if it doesn't use the public internet access?
 Gemini uses an internal "Search grounding" mechanism to provide up-to-date information. Rather than crawling the live web directly from your organization's environment, Gemini performs lookups against Google's internal web index. This allows the model to access relevant, real-time data while ensuring that your prompts and data remain protected within the Google Workspace security boundary.
+Do Data Regions and Context-Aware Access apply to the team plan in Gemini for business?
+No. The team plan runs in the global region only, and Google Workspace Data Regions settings don't apply to team plan agent data. Context-Aware Access (CAA) also isn't supported for team plan agents.
 Gemini app
 How do Google Workspace apps in the Gemini app work?
 Gemini allows you to connect to the Google Workspace app to improve your productivity and streamline your workflows. When you turn on the Google Workspace app in Gemini, you can ask Gemini to:
@@ -185,6 +207,14 @@ Updates
 The table below lists updates to this page:
 Date
 Update
+December 10, 2026
+Updated Gemini Notebook data retention details and question about how long prompts are saved
+December 7, 2026
+Added team plan in Gemini for business coverage, retention, and compliance details:
+Updated What does this Privacy Hub cover? and the Gemini data retention table
+Updated How long are prompts saved?, How does Google ensure confidential information is not leaked across different practices in my organization?, and How can I prevent sensitive data entered into prompts from being leaked outside my organization?
+Updated What is the scope of agreements that govern the use of generative AI?, Does using Gemini impact any existing compliance certifications?, and Does using Gemini comply with HIPAA?
+Added Data Regions and Context-Aware Access (CAA) questions under Security and compliance
 October 6, 2026
 Added question:
 How does Gemini protect my organization's data boundaries when collaborating on files with external users?
@@ -233,6 +263,5 @@ January 14, 2025
 Added Gemini app questions
 December 17, 2024
 Generative AI in Google Workspace Privacy Hub published
-Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License. For details, see the Google Developers Site Policies. Java is a registered trademark of Oracle and/or its affiliates.
 Need to tell us more?
-[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-02 UTC."],[],[]]
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-10 UTC."],[],[]]

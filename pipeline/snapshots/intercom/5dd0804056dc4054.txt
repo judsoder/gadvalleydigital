@@ -1,0 +1,53 @@
+What is an Intercom AI Product?
+These are various products/features that incorporate Intercom's proprietary technology and/or AI technology provided by third party AI providers. Broadly speaking, our AI Products can be broken down into:
+For a more in-depth look at our AI Products and their respective features, view the relevant documentation in our Help Center.
+What terms apply to my use of an AI Product?
+What Third Party AI Providers are you utilizing?
+We're constantly evaluating the third party AI models and providers that we use (looking at metrics like resolution rates, hallucination rates, latency in responses) to ensure we continue to deliver the very best AI products to our customers. Third party AI providers that we can use to deliver an AI Product are listed on our Subprocessors List. The current list includes:
+Which models we use to deliver the services will depend on the AI Product you're using, as well as whether you have a regionally hosted workspace enabled. We may also use a mixture of models to deliver a single AI Product.
+AI Products and EU Regional Hosting
+Our AI Products are offered to our EU regionally hosted customers in a manner that is compatible with our existing obligations regarding Regional Data Hosting. Our EU subprocessor list contains Third Party AI Providers who provide regional hosting options (currently Microsoft Azure, AWS and OpenAI). This means that any Customer Data used as part of the Input into an AI Product will be regionally hosted in accordance with the terms of your Regional Data Hosting Addendum.
+What data can the Third Party AI Providers access?
+By default, any data, content and information (in any format) submitted to the Intercom workspace by Customer, its Permitted Users and/or People, including, but not limited to, help center content and conversation data can constitute Input for AI Products. The customer can control what sources of data certain AI Products have access to. See Knowledge sources to power AI, agents and self-serve support for more details.
+What can the Third Party AI Providers do with the Input?
+Does this mean a customer is subject to third-party terms when using an AI Product?
+Yes, where needed, we have passed certain terms imposed by the Third Party AI Providers through to our customers. A full list of these third-party terms is set out in section 8.1 of the Additional Product Terms.
+Are there restrictions on Third Party AI Providers?
+All of our third party AI providers are subject to the following:
+What are safety classifiers/abuse detection mechanisms?
+LLM providers typically reserve the right to review prompt meta-data (which does not include review of the prompt itself) to ensure compliance with their respective AUP and legal obligations. No prompts are stored by the third party LLM providers as part of this process.
+What can Intercom do with the Input and Output?
+Input and Output are considered Customer Data (see section 2 of the AI Product, Additional Product Terms). Section 3.2 of our Terms of Service specify the rights that Intercom has in relation to Customer Data, which is a right to access, use and display the Customer Data during the Term in order to provide and improve our Services.
+If your end user sends personal data as part of their message, or your Knowledge Hub content contains personal data, that personal data will be sent to a Third Party AI Provider during processing, unless it is removed by content redaction (see below).
+We use Customer Data to improve our Services by fine-tuning specific AI models for Fin, which are then deployed in the AI Products used by our Customers. These models are trained using anonymized Customer Data. See Fin CX models for more information.
+Customers can request to be opted-out of their Customer Data being used for model training. Refer to this help center article for further information.
+Who is responsible for instructing Fin?
+Customers have the ability to train Fin on knowledge content, guidance (how Fin behaves), and Procedures (what Fin does). In addition, you can train Fin to perform specific roles, such as service or sales.
+The Customer is responsible for providing Fin with the appropriate content, guidance and instructions/triggers for Procedures, including where the Customer is using Intercom template instructions, or AI generated instructions.
+It is the Customer's responsibility to validate and test Fin's training before setting it live.
+Who is responsible for deploying Fin?
+The Customer is uniquely positioned to be able to determine whether their intended use of an AI Product is appropriate, having regard to their own regulatory, industry-specific and legal obligations, taking into account the limitations set out in the AI Product Terms, in particular, section 5 (accuracy) and section 8 (restrictions on use) and the Intercom AUP.
+Can I redact Personal Data from Customer Data before it is sent to the Third Party AI Provider?
+Yes, for conversation messages. Content redaction checks incoming messages against the rules you turn on. There are built-in rules for card numbers and SSNs, and you can add up to 10 custom regex rules. Matching content is redacted as soon as the message is saved. That happens before the message is shown to teammates or indexed for search, and before Fin or any other AI Product is started on it.
+This applies to messages received on the Web Messenger, the iOS and Android SDKs, and inbound email.
+Things to know:
+What other contractual assurances is Intercom providing in relation to these Third Party AI Providers?
+As subprocessors, each of the third party AI providers are subject to Section 7 of the DPA in place between you and Intercom - where we state:
+What security measures are you implementing to protect against known LLM security risks?
+Intercom has implemented state-of-the-art security measures to protect Fin against a wide range of LLM threats, including those identified by the OWASP LLM Top 10. By consistently testing a variety of high-end LLMs and deploying rigorous internal controls, security protocols, and safeguards, Fin is able to achieve a high level of security and reliability while avoiding potential limitations and threats.
+AI Product and HIPAA Compliance
+Intercom has Business Associate Agreements (BAAs) in place with each of the relevant third party AI providers.
+Fin and the AI Act
+Using AI Products to monitor customer service agent performance
+Some of our Pro features (CX Score & Teammate QA using Monitors and Custom Scorecards) allow customers to evaluate their human customer support conversations.
+In conversations involving multiple participants (e.g. Fin starts the conversation and a teammate finishes it or multiple teammates are involved), the Scorecard reflects the individual contribution of the participant the Customer specifies during the scorecard setup.
+Monitors and Custom Scorecards are designed to support conversation quality review, not to assess individual teammate performance for employment purposes. Customers are not permitted to solely rely on AI evaluated Custom Scorecards to materially influence employment-related decisions about human agents, without appropriate human review. Such use would be contrary to Fin's AI Product Terms and Acceptable Use Policy.
+💡Tip
+Need more help? Get support from our Community Forum
+Find answers and get help from Intercom Support and Community Experts
+Related Articles
+How data is hosted and processed in Intercom
+The Fin AI Engine™
+Add MCP connectors for popular apps or custom MCPs
+Redacting sensitive data in conversations with custom rules
+Fin: AI-generated content marking and detection (EU AI Act Art. 50(2))
