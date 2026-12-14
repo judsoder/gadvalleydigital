@@ -1,0 +1,57 @@
+Who can do it: Company admins
+Which plans: Enterprise
+Which platforms: Browser
+Miro AI admin controls enable Enterprise Company Admins to decide which AI capabilities are available in their organization and manage who can use them. Admins can also view the models that power each AI feature. Use these controls to roll out AI safely and meet security requirements while driving adoption of AI capabilities. In the Admin Console, you can control specific AI features, like image generation or text editing capabilities, which helps prioritize features based on organizational needs and security requirements. For more information on the Miro AI features you can toggle, see Miro AI admin controls reference.
+Enable, restrict, or remove Miro AI capabilities#
+Go to the Admin Console.
+From your Miro dashboard, click your avatar in the top-right, then select Admin Console.
+In the left sidebar, select Miro AI > Capabilities.
+For the capability you want to manage, select an option from the drop-down list:
+Everyone – Enables the capability for all users and teams across your organization (including any teams created later). Any team-level restrictions are overridden.
+No one – Removes access to the capability for everyone. In the confirmation dialog, select Remove access.
+Note: When a Miro AI capability category is deactivated, users can no longer access that capability and all its associated features on any Miro board. If you deactivate all Miro AI capabilities, Create with AI appears disabled on the board.
+Specific teams – Select the checkbox next to each team you want to allow, then click Save.
+Miro AI admin controls reference#
+Use this reference to review all of the Miro AI capability categories you can enable or restrict in the Admin Console. You can also view the list of specific features under each category section. It explains what each toggle controls and helps you plan Miro AI capability rollouts by team or across your organization.
+Create content#
+Use AI to create and edit canvas content like sticky notes, Docs, Tables, Timelines, and more. Learn more about AI content creation.
+Create sticky notes: Create sticky notes with AI.
+Cluster sticky notes: Automatically group sticky notes by keywords or sentiment.
+Create and edit docs: Create and edit documents with AI.
+Create and edit tables: Create and edit tables with AI.
+Create and edit diagrams: Create diagrams with AI assistance
+Edit, refine, or translate text: Corrects, rewrites, and translates text to improve clarity, tone, and readability.
+Shorten text: Rephrases selected text into a shorter version without losing clarity and readability.
+Rewrite for clarity: Rewrites selected text for clarity.
+Change tone: Modifies the tone for selected text to convey friendly, professional, business, or fun.
+Translate: Translates selected text between 18 languages.
+✏️ Managing access to these features individually is available with the Enterprise Guard add-on.
+Images#
+Create and edit images with AI on the canvas.
+Create images: Create images with AI.
+Remove background: Remove image backgrounds with AI.
+Add captions to images: Create alt text for images
+✏️ Managing access to these features individually is available with the Enterprise Guard add-on.
+Summarize activity#
+Create a summary of board activity and comment threads. Learn more about AI activity summary.
+Catch up: Get an overview of changes to the board since your last visit
+Conversation summary: Get a summary of long comment threads on your Miro board
+✏️ Managing access to these features individually is available with the Enterprise Guard add-on.
+Beta features#
+Give users access to new features as soon as they're available.
+For more information on Miro AI features, description, and models, see Miro AI reference.
+Flows#
+Connect AI prompts to canvas content to create automated workflows.
+✏️ You can view and manage these settings only if the feature is enabled for your organization.
+Sidekicks#
+AI partners that collaborate on exploring ideas, building solutions, and moving work forward. Learn more about Sidekicks.
+✏️ You can view and manage these settings only if the feature is enabled for your organization.
+Prototyping#
+Create interactive prototypes from prompts or image recognition.
+✏️ You can view and manage these settings only if the feature is enabled for your organization.
+Related articles
+Miro Admin Console
+Self-serve teams to Enterprise plan consolidation
+Managed users on Enterprise Plan
+Interactive Presentation Mode
+SCIM (legacy documentation)

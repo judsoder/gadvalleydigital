@@ -22,9 +22,11 @@ Zoom's access to customer data and content used to provide Zoom AI features is r
 
 ## Data Usage
 
-Zoom does not use any customer audio, video, chat, screen sharing, attachments, or other communications-like customer content (such as poll results, whiteboard, and reactions) to train Zoom’s or its third-party artificial intelligence models.
+Zoom does not use any customer audio, video, chat, screen sharing, attachments, or other communications-like customer content (such as poll results, whiteboard, and reactions) to train Zoom’s or its third-party artificial intelligence models, unless authorized through your account settings.\*
 
 Zoom AI features must use certain content to provide the service.
+
+\*As of December, 2026, only Zoom Contact Center and Zoom Virtual Agent customers are able to contribute their data for AI training.
 
 ## Data Processing and Storage Locations
 
