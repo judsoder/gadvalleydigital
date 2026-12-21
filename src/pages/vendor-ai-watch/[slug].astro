@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { getVendors, label, isVerified, type Vendor } from '../../lib/vendors';
+import { getVendors, label, isVerified, showAccess, accessVerified, hasAccess, accessSignals, type Vendor } from '../../lib/vendors';
 
 export async function getStaticPaths() {
   const vendors = await getVendors();
@@ -9,6 +9,8 @@ export async function getStaticPaths() {
 
 const { v } = Astro.props as { v: Vendor };
 const verified = isVerified(v);
+const access = hasAccess(v) && showAccess(v);
+const accessDraft = access && !accessVerified(v);
 const host = (u: string) => {
   try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; }
 };
@@ -62,8 +64,48 @@ const host = (u: string) => {
           {f.evidence.map((e) => <li><a href={e.url} rel="nofollow noopener">{host(e.url)}</a></li>)}
         </ul>
       )}
+      {access && f.access && (() => {
+        const a = f.access;
+        const sig = accessSignals(a);
+        const all = sig.reads && sig.outside && sig.sends;
+        const rows = [
+          { k: 'Reach', v: label.reach[a.reach.scope], d: a.reach },
+          { k: 'Outside inputs', v: label.outside[a.outside_inputs.status], d: a.outside_inputs },
+          { k: 'Actions', v: label.actions[a.actions.level], d: a.actions },
+          { k: 'Connections', v: a.connections.status === 'yes' ? `Yes · authorised by ${label.authorised[a.connections.authorised_by].toLowerCase()}` : label.connections[a.connections.status], d: a.connections },
+        ];
+        return (
+          <div class="access">
+            <p class="access-head">
+              <strong>What it can reach and do</strong>
+              {accessDraft && <span class="pill varies">Draft</span>}
+              {all && <span class="pill mixed">Reads your data · reads outside content · can act</span>}
+            </p>
+            <dl>
+              {rows.map((r) => (
+                <div>
+                  <dt>{r.k}</dt>
+                  <dd>
+                    <strong>{r.v}.</strong> {r.d.summary}
+                    {r.d.evidence.length > 0 && (
+                      <span class="src">{[...new Map(r.d.evidence.map((e) => [e.url, e])).values()].map((e) => <a href={e.url} rel="nofollow noopener">{host(e.url)}</a>)}</span>
+                    )}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        );
+      })()}
     </div>
   ))}
+  {access && (
+    <p class="small muted">
+      "What it can reach and do" describes the vendor's own documentation. A feature that reads your data, reads outside
+      content and can act is worth a closer look with your security team; that is a prompt to review, not a finding.
+      <a href="/vendor-ai-watch/register">Build your own register →</a>
+    </p>
+  )}
 
   <h2>Training on customer data</h2>
   <p>{v.training_on_customer_data.summary}</p>
@@ -112,6 +154,18 @@ const host = (u: string) => {
 
   <h2>Change log</h2>
   <ul>{v.changelog.map((c) => <li class="small"><strong>{c.date}</strong> — {c.change}</li>)}</ul>
+
+  <style>
+    .access { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line) }
+    .access-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 6px; font-size: .95rem }
+    .access-head .pill { white-space: normal; line-height: 1.4; border-radius: 8px }
+    .access dl { margin: 0; display: grid; gap: 8px }
+    .access dl > div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 4px 14px }
+    .access dt { font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; color: var(--subtle); padding-top: 3px }
+    .access dd { margin: 0; font-size: .92rem }
+    .access .src { display: inline-flex; flex-wrap: wrap; gap: 4px 10px; margin-left: 6px; font-size: .8rem }
+    @media (max-width: 640px) { .access dl > div { grid-template-columns: 1fr } }
+  </style>
 
   <p class="small muted" style="margin-top:32px">
     Spot something wrong or out of date? <a href={`mailto:jud@gadvalleydigital.com?subject=Vendor AI Watch correction: ${encodeURIComponent(v.vendor)}`}>Report a correction</a> with a link to the vendor's page and we'll review it.

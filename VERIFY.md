@@ -150,3 +150,37 @@ Use the batch 5 sign-off page (5 decisions, 24 quotes). What changed after compa
 - **GitHub Copilot**: the April 24, 2026 individual-plan training change is now confirmed on GitHub's blog. New: the
   default-availability policy turned unconfigured features on from Oct 22, 2026; docs contradict each other on the
   cloud agent default; Anthropic keeps Claude Fable prompts by default; two patched Copilot CLI advisories.
+
+## 9. Access facts, first six vendors: Claude's first pass done Dec 21, 2026. Gemini and Jud pending.
+
+> **Not published.** `access_verification.jud` is unset on all six files, so production shows none of this. Preview
+> builds show it marked "Draft."
+
+Vendors: Microsoft 365, Google Workspace, Slack, Salesforce, Zendesk, Notion. 11 features, 44 facts, 69 quotes.
+Claude fetched each cited page and found every quote word for word (`confirmed: true`). The Salesforce help page is
+JavaScript-only, so it was read in a rendered browser instead of the fetcher.
+
+**Next, in order:**
+1. **Gemini blind pass** on the same six vendors, in the `access` schema (SPEC section 12). Same rules as before: exact
+   page URLs, no ellipses, flag anything inferred. Do not show Gemini this draft first.
+2. **Claude** diffs the two and builds the sign-off page.
+3. **Jud** resolves disagreements, makes the decisions below, and sets `access_verification.jud`.
+
+**Decisions for Jud (so far):**
+- [ ] **The label.** "Review with security" fires when a feature reads your data, reads outside content, and can act or
+      connect. Right rule, right wording?
+- [ ] **Microsoft, email as outside content.** Copilot (paid) is marked "reads outside content: yes" for web search and
+      because it grounds on the user's email. Microsoft's page says it grounds on email; it does not call email outside
+      content. Keep, or count web search only?
+- [ ] **Salesforce.** The help page says that without additional configuration, a customer talking to a Service agent
+      "has access to all of the records that the agent user has access to." It's in the reach summary. Prominent enough?
+- [ ] **Slack enterprise search default.** Slack's setup page says it is disabled by default for most organizations but
+      "may be enabled automatically" if you use the Google Drive or OneDrive and SharePoint apps. The signed-off
+      `default_state` is "unknown." Change it to "varies"? (Not changed in this branch.)
+- [ ] **Google connections.** Third-party connections for Gemini are "not stated" on the pages reviewed. Workspace
+      Studio agents and Gemini Enterprise connectors exist as separate products; add them as features later?
+- [ ] **Navigation.** The register is linked from the Vendor AI Watch index and vendor pages. Adding "Your register" to
+      the sub-navigation means a one-line edit to `Base.astro`, which is Antigravity's file. Want it?
+
+**Not assessed in this pass:** Teams meeting Copilot, Gemini Notebook, Slack's predictive features, Einstein predictive
+features, and Notion's model and data-sharing settings. Those features carry no `access` block.

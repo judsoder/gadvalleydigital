@@ -1,0 +1,409 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getVendors, defaultSummary, label, showAccess, accessSignals, latestChange, SHOW_DRAFTS } from '../../lib/vendors';
+
+const vendors = await getVendors();
+const data = vendors.map((v) => {
+  const pub = showAccess(v);
+  const lastLog = [...v.changelog].sort((a, b) => b.date.localeCompare(a.date))[0];
+  return {
+    slug: v.slug,
+    vendor: v.vendor,
+    category: v.category,
+    verified: v.last_verified,
+    changed: latestChange(v),
+    changeNote: lastLog?.change ?? '',
+    upcoming: v.upcoming_changes.map((c) => ({ date: c.date, change: c.change })),
+    def: label.default[defaultSummary(v)],
+    features: v.ai_features.map((f) => {
+      const a = pub ? f.access : undefined;
+      const sig = a ? accessSignals(a) : null;
+      return {
+        name: f.name,
+        def: f.default_state,
+        defLabel: label.state[f.default_state],
+        control: label.control[f.controlled_by],
+        off: f.how_to_turn_off,
+        access: a
+          ? {
+              reach: label.reach[a.reach.scope],
+              outside: label.outside[a.outside_inputs.status],
+              actions: label.actions[a.actions.level],
+              connections:
+                a.connections.status === 'yes'
+                  ? `Yes (${label.authorised[a.connections.authorised_by].toLowerCase()})`
+                  : label.connections[a.connections.status],
+              all: Boolean(sig && sig.reads && sig.outside && sig.sends),
+            }
+          : null,
+      };
+    }),
+  };
+});
+// Safe to embed in a script tag.
+const json = JSON.stringify(data).replace(/</g, '\\u003c');
+---
+<Base
+  title="AI access register — Vendor AI Watch"
+  description="Build a private register of the AI features inside the tools your company already uses: what each can reach, what outside content it reads, what it can do, who approved it and how to switch it off. Saved only in your browser."
+>
+  <p class="eyebrow"><a href="/vendor-ai-watch" style="text-decoration:none">Vendor AI Watch</a> · Your register</p>
+  <h1>Your AI access register</h1>
+  <p class="lede">
+    Vendor AI Watch shows what each vendor says. This page turns it into your own record: which tools you run, which AI
+    features are on, what each can reach and do, who approved it, and where the off switch is. When a vendor changes
+    something after your last review, the row tells you.
+  </p>
+
+  {SHOW_DRAFTS && (
+    <div class="draft-banner">
+      Preview mode: draft access facts are shown. Production shows them only after cross-check and human sign-off.
+    </div>
+  )}
+
+  <div class="panel reg-private">
+    <p style="margin:0">
+      <strong>Private by design.</strong> Everything you enter is saved only in this browser. Nothing you type is sent
+      to Gad Valley Digital or anyone else. Export a copy to keep it or share it.
+    </p>
+  </div>
+
+  <h2>1. Pick the tools you use</h2>
+  <div class="reg-picker">
+    <input id="reg-q" type="search" placeholder="Search tools…" aria-label="Search tools" />
+    <div id="reg-chips" class="reg-chips" role="group" aria-label="Tools"></div>
+  </div>
+
+  <h2>2. Your register</h2>
+  <div id="reg-summary" class="reg-summary" aria-live="polite"></div>
+  <div id="reg-empty" class="panel"><p style="margin:0">Pick a tool above to start. Rows fill in from the public data.</p></div>
+  <div id="reg-list"></div>
+
+  <div class="reg-actions" id="reg-actions" hidden>
+    <button type="button" data-act="csv">Export CSV</button>
+    <button type="button" data-act="json" class="reg-ghost">Save a backup file</button>
+    <label class="reg-ghost reg-file">Load a backup file<input type="file" id="reg-import" accept="application/json,.json" /></label>
+    <button type="button" data-act="print" class="reg-ghost">Print</button>
+    <button type="button" data-act="clear" class="reg-ghost reg-danger">Clear everything</button>
+  </div>
+  <p id="reg-status" class="small muted" role="status"></p>
+
+  <h2>How to read it</h2>
+  <p>
+    <strong>Review with security</strong> marks a feature that, by the vendor's own description, does three things at
+    once: it reads your organization's data, it reads content that people outside your organization can write (web
+    pages, inbound email, shared files, customer tickets), and it can take actions or connect to other systems.
+    Security teams ask about those three together. The label is a prompt to look closer. It is not a finding that
+    the feature is unsafe, and its absence is not a finding that a feature is safe.
+  </p>
+  <p>
+    <strong>Re-review</strong> appears when the vendor's entry has a change dated after your "date reviewed," or when
+    you haven't recorded a review yet. <strong>Not yet assessed</strong> means we haven't published reach, outside-input,
+    action and connection facts for that tool yet.
+  </p>
+  <p class="small muted">
+    The register describes what vendors publicly say, as of the dates shown, alongside what you enter. Your own
+    contract and configuration may differ. It is informational and is not legal advice.
+  </p>
+
+  <h2>Want this done for your whole stack?</h2>
+  <p>
+    Gad Valley Digital's two-week AI governance baseline maps what your team actually uses, including tools nobody
+    approved. <a href="/#contact">Talk to Jud →</a>
+  </p>
+
+  <script type="application/json" id="reg-data" set:html={json}></script>
+
+  <style is:global>
+    .reg-private { margin: 22px 0 6px; border-left: 4px solid var(--accent) }
+    .reg-picker { display: grid; gap: 14px }
+    .reg-chips { display: flex; flex-wrap: wrap; gap: 8px }
+    .research .reg-chip { background: #fff; color: var(--ink); border: 1px solid var(--line-strong); padding: 9px 15px; font-size: .9rem }
+    .research .reg-chip:hover { background: var(--surface-subtle); color: var(--ink); border-color: var(--accent) }
+    .research .reg-chip[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent) }
+    .reg-summary { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px }
+    .reg-stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 10px 14px; min-width: 9.5rem }
+    .reg-stat b { display: block; font-size: 1.5rem; letter-spacing: -.03em }
+    .reg-stat span { font-size: .8rem; color: var(--muted) }
+    .reg-tool { margin-bottom: 16px }
+    .reg-tool.flagged { border-color: var(--warn-border); box-shadow: inset 4px 0 0 var(--orange) }
+    .reg-head { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; justify-content: space-between }
+    .reg-head h3 { margin: 0 }
+    .reg-pills { display: flex; flex-wrap: wrap; gap: 6px }
+    .reg-why { margin: 8px 0 0; font-size: .88rem; color: var(--warn) }
+    .reg-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin: 16px 0 6px }
+    .reg-fields label, .reg-data legend, .reg-notes span { display: block; font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; color: var(--subtle); margin-bottom: 4px }
+    .reg-fields input, .reg-notes textarea, .reg-feature select { width: 100%; font: inherit; font-size: .95rem; color: var(--ink); padding: 9px 11px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: #fff }
+    .reg-data { border: 0; padding: 0; margin: 10px 0 0 }
+    .reg-data div { display: flex; flex-wrap: wrap; gap: 6px 18px }
+    .reg-data label { font-size: .92rem; display: inline-flex; gap: 7px; align-items: center }
+    .reg-notes { display: block; margin-top: 12px }
+    .reg-notes textarea { min-height: 44px; resize: vertical }
+    .reg-feature { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 14px }
+    .reg-frow { display: grid; grid-template-columns: minmax(0, 1fr) 11rem; gap: 10px 16px; align-items: start }
+    .reg-frow > * { min-width: 0 }
+    .reg-tool .pill { white-space: normal; line-height: 1.4; border-radius: 8px; margin: 2px 4px 2px 0 }
+    .reg-fname { font-weight: 620; margin: 0 0 4px }
+    .reg-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); gap: 8px 14px; margin: 10px 0 0 }
+    .reg-facts div { font-size: .9rem }
+    .reg-facts small { display: block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; color: var(--subtle) }
+    .reg-feature details { margin-top: 8px; font-size: .9rem }
+    .reg-feature summary { cursor: pointer; color: var(--accent) }
+    .reg-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px }
+    .research .reg-ghost { background: #fff; color: var(--accent); border: 1px solid var(--line-strong) }
+    .research .reg-ghost:hover { background: var(--surface-subtle); color: var(--accent); border-color: var(--accent) }
+    .research .reg-danger { color: var(--on) }
+    .reg-file { font-family: var(--sans); font-size: .92rem; font-weight: 500; border-radius: 999px; padding: 12px 22px; cursor: pointer; display: inline-flex; align-items: center }
+    .reg-file input { position: absolute; width: 1px; height: 1px; opacity: 0 }
+    .reg-file:focus-within { outline: 2px solid var(--accent); outline-offset: 2px }
+    .research .reg-remove { background: transparent; color: var(--muted); border: 0; padding: 4px 0; font-size: .85rem; text-decoration: underline }
+    .research .reg-remove:hover { background: transparent; color: var(--accent-hover) }
+    @media (max-width: 640px) { .reg-frow { grid-template-columns: minmax(0, 1fr) } .reg-stat { flex: 1 1 42% } }
+    @media print {
+      .site-header, .watch-nav, .site-footer, .reg-picker, .reg-actions, .reg-private, .reg-remove, #reg-status { display: none !important }
+      .reg-tool { break-inside: avoid; box-shadow: none }
+      .reg-feature details > *:not(summary) { display: block }
+    }
+  </style>
+
+  <script>
+    type Feature = {
+      name: string; def: string; defLabel: string; control: string; off: string;
+      access: null | { reach: string; outside: string; actions: string; connections: string; all: boolean };
+    };
+    type Tool = {
+      slug: string; vendor: string; category: string; verified: string | null; changed: string | null;
+      changeNote: string; upcoming: { date: string; change: string }[]; def: string; features: Feature[];
+    };
+    type Entry = { owner: string; approver: string; reviewed: string; data: string[]; notes: string; use: Record<string, string> };
+    type State = { v: 1; order: string[]; tools: Record<string, Entry> };
+
+    const KEY = 'vaw-register-v1';
+    const TOOLS: Tool[] = JSON.parse(document.getElementById('reg-data')!.textContent || '[]');
+    const BY = new Map(TOOLS.map((t) => [t.slug, t]));
+    const DATA_KINDS = [
+      ['personal', 'Customer or personal data'],
+      ['financial', 'Financial or account data'],
+      ['secrets', 'Credentials or secrets'],
+      ['internal', 'Internal business data'],
+    ] as const;
+    const SENSITIVE = new Set(['personal', 'financial', 'secrets']);
+    const USE = [['unsure', 'Not sure'], ['on', 'On'], ['off', 'Off']] as const;
+
+    // Browser storage can be unavailable or blocked; the page still works for the session without it.
+    let state: State = { v: 1, order: [], tools: {} };
+    let canSave = true;
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (raw) state = clean(JSON.parse(raw));
+    } catch { canSave = false; }
+
+    function clean(s: any): State {
+      const out: State = { v: 1, order: [], tools: {} };
+      if (!s || typeof s !== 'object' || typeof s.tools !== 'object') return out;
+      const str = (x: unknown) => (typeof x === 'string' ? x.slice(0, 2000) : '');
+      for (const slug of Array.isArray(s.order) ? s.order : Object.keys(s.tools)) {
+        const t = BY.get(slug), e = s.tools[slug];
+        if (!t || !e || out.tools[slug]) continue;
+        const use: Record<string, string> = {};
+        for (const f of t.features) use[f.name] = ['on', 'off', 'unsure'].includes(e.use?.[f.name]) ? e.use[f.name] : 'unsure';
+        out.tools[slug] = {
+          owner: str(e.owner), approver: str(e.approver), notes: str(e.notes),
+          reviewed: /^\d{4}-\d{2}-\d{2}$/.test(e.reviewed) ? e.reviewed : '',
+          data: Array.isArray(e.data) ? e.data.filter((d: string) => DATA_KINDS.some(([k]) => k === d)) : [],
+          use,
+        };
+        out.order.push(slug);
+      }
+      return out;
+    }
+
+    const $ = (id: string) => document.getElementById(id)!;
+    const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
+    const status = (t: string) => { $('reg-status').textContent = t; };
+
+    function save() {
+      if (!canSave) return status('This browser is not letting the page save. Export a backup before you leave.');
+      try { localStorage.setItem(KEY, JSON.stringify(state)); status('Saved in this browser.'); }
+      catch { canSave = false; status('This browser is not letting the page save. Export a backup before you leave.'); }
+    }
+
+    // Why a tool needs another look, newest reason first.
+    function rereview(t: Tool, e: Entry): string {
+      if (!e.reviewed) return 'No review recorded yet.';
+      if (t.changed && t.changed > e.reviewed) return `Changed ${t.changed}, after your review: ${t.changeNote}`;
+      const up = t.upcoming.find((u) => u.date > e.reviewed);
+      if (up) return `Announced change dated ${up.date}: ${up.change}`;
+      return '';
+    }
+    const inUse = (e: Entry, f: Feature) => e.use[f.name] !== 'off';
+    const flaggedFeatures = (t: Tool, e: Entry) => t.features.filter((f) => f.access?.all && inUse(e, f));
+    const score = (t: Tool, e: Entry) =>
+      flaggedFeatures(t, e).length * 100 + (e.data.some((d) => SENSITIVE.has(d)) ? 10 : 0) + (rereview(t, e) ? 1 : 0);
+
+    function renderChips() {
+      const term = (($('reg-q') as HTMLInputElement).value || '').toLowerCase().trim();
+      $('reg-chips').innerHTML = TOOLS.filter((t) => !term || t.vendor.toLowerCase().includes(term) || t.category.toLowerCase().includes(term))
+        .map((t) => `<button type="button" class="reg-chip" data-pick="${esc(t.slug)}" aria-pressed="${Boolean(state.tools[t.slug])}">${esc(t.vendor)}</button>`)
+        .join('') || '<span class="small muted">No tool matches that search.</span>';
+    }
+
+    function renderList() {
+      const picked = state.order.map((s) => BY.get(s)!).filter(Boolean);
+      const sorted = [...picked].sort((a, b) => score(b, state.tools[b.slug]) - score(a, state.tools[a.slug]) || a.vendor.localeCompare(b.vendor));
+      $('reg-empty').hidden = picked.length > 0;
+      $('reg-actions').hidden = picked.length === 0;
+
+      let feats = 0, flagged = 0, redo = 0;
+      for (const t of picked) {
+        const e = state.tools[t.slug];
+        feats += t.features.filter((f) => inUse(e, f)).length;
+        flagged += flaggedFeatures(t, e).length;
+        if (rereview(t, e)) redo++;
+      }
+      $('reg-summary').innerHTML = picked.length === 0 ? '' : [
+        [picked.length, 'tools in your register'],
+        [feats, 'AI features on or not sure'],
+        [flagged, 'to review with security'],
+        [redo, 'tools to re-review'],
+      ].map(([n, l]) => `<div class="reg-stat"><b>${n}</b><span>${l}</span></div>`).join('');
+
+      $('reg-list').innerHTML = sorted.map((t) => {
+        const e = state.tools[t.slug];
+        const why = rereview(t, e);
+        const flags = flaggedFeatures(t, e);
+        const s = esc(t.slug);
+        return `<section class="panel reg-tool${flags.length ? ' flagged' : ''}" data-tool="${s}" aria-label="${esc(t.vendor)}">
+          <div class="reg-head">
+            <h3><a href="/vendor-ai-watch/${s}">${esc(t.vendor)}</a> <span class="muted small">${esc(t.category)}</span></h3>
+            <div class="reg-pills">
+              ${flags.length ? `<span class="pill mixed">Review with security</span>` : ''}
+              ${why ? `<span class="pill on">Re-review</span>` : `<span class="pill off">Reviewed ${esc(e.reviewed)}</span>`}
+            </div>
+          </div>
+          ${why ? `<p class="reg-why">${esc(why)}</p>` : ''}
+          <p class="small muted" style="margin:6px 0 0">Vendor facts last verified ${esc(t.verified ?? 'pending')} · ${esc(t.def)}</p>
+          <div class="reg-fields">
+            <div><label for="o-${s}">Owner</label><input id="o-${s}" data-f="owner" value="${esc(e.owner)}" autocomplete="off" /></div>
+            <div><label for="a-${s}">Approved by</label><input id="a-${s}" data-f="approver" value="${esc(e.approver)}" autocomplete="off" /></div>
+            <div><label for="r-${s}">Date reviewed</label><input id="r-${s}" type="date" data-f="reviewed" value="${esc(e.reviewed)}" /></div>
+          </div>
+          <fieldset class="reg-data"><legend>Data this tool holds</legend><div>
+            ${DATA_KINDS.map(([k, l]) => `<label><input type="checkbox" data-kind="${k}" ${e.data.includes(k) ? 'checked' : ''} /> ${l}</label>`).join('')}
+          </div></fieldset>
+          ${t.features.map((f, i) => `<div class="reg-feature">
+            <div class="reg-frow">
+              <div>
+                <p class="reg-fname">${esc(f.name)}</p>
+                <span class="pill ${esc(f.def)}">Vendor default: ${esc(f.defLabel)}</span>
+                ${f.access?.all && inUse(e, f) ? `<span class="pill mixed">Reads your data · reads outside content · can act</span>` : ''}
+              </div>
+              <div><label class="small muted" for="u-${s}-${i}">In use here?</label>
+                <select id="u-${s}-${i}" data-use="${i}">${USE.map(([k, l]) => `<option value="${k}" ${e.use[f.name] === k ? 'selected' : ''}>${l}</option>`).join('')}</select></div>
+            </div>
+            <div class="reg-facts">${f.access
+              ? [['Reach', f.access.reach], ['Outside inputs', f.access.outside], ['Actions', f.access.actions], ['Connections', f.access.connections]]
+                  .map(([k, v]) => `<div><small>${k}</small>${esc(v)}</div>`).join('')
+              : `<div><small>Reach and actions</small>Not yet assessed</div>`}
+              <div><small>Controlled by</small>${esc(f.control)}</div>
+            </div>
+            <details><summary>How to turn it off</summary><p style="margin:6px 0 0">${esc(f.off)}</p></details>
+          </div>`).join('')}
+          <label class="reg-notes"><span>Notes</span><textarea data-f="notes">${esc(e.notes)}</textarea></label>
+          <button type="button" class="reg-remove" data-remove="${s}">Remove ${esc(t.vendor)} from my register</button>
+        </section>`;
+      }).join('');
+    }
+
+    function csv(): string {
+      const cell = (v: string) => {
+        let s = String(v ?? '');
+        if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; // keep spreadsheets from treating text as a formula
+        return `"${s.replace(/"/g, '""')}"`;
+      };
+      const head = ['Tool', 'Category', 'AI feature', 'In use here', 'Vendor default', 'Controlled by', 'Reach', 'Outside inputs',
+        'Actions', 'Connections', 'Review with security', 'Data this tool holds', 'Owner', 'Approved by', 'Date reviewed',
+        'Re-review', 'How to turn it off', 'Vendor facts last verified', 'Source'];
+      const rows = [head];
+      for (const slug of state.order) {
+        const t = BY.get(slug); if (!t) continue; const e = state.tools[slug];
+        for (const f of t.features) rows.push([
+          t.vendor, t.category, f.name, USE.find(([k]) => k === e.use[f.name])?.[1] ?? 'Not sure', f.defLabel, f.control,
+          f.access?.reach ?? 'Not yet assessed', f.access?.outside ?? 'Not yet assessed', f.access?.actions ?? 'Not yet assessed',
+          f.access?.connections ?? 'Not yet assessed', f.access?.all && inUse(e, f) ? 'Yes' : '',
+          e.data.map((d) => DATA_KINDS.find(([k]) => k === d)?.[1]).join('; '), e.owner, e.approver, e.reviewed,
+          rereview(t, e), f.off, t.verified ?? '', `${location.origin}/vendor-ai-watch/${t.slug}`,
+        ]);
+      }
+      return rows.map((r) => r.map(cell).join(',')).join('\r\n');
+    }
+
+    function download(name: string, type: string, text: string) {
+      const url = URL.createObjectURL(new Blob([text], { type }));
+      const a = Object.assign(document.createElement('a'), { href: url, download: name });
+      document.body.append(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+    const stamp = () => new Date().toISOString().slice(0, 10);
+
+    document.addEventListener('click', (ev) => {
+      const el = (ev.target as Element).closest<HTMLElement>('[data-pick],[data-remove],[data-act]');
+      if (!el) return;
+      const pick = el.dataset.pick ?? el.dataset.remove;
+      if (pick) {
+        if (state.tools[pick]) {
+          const e = state.tools[pick];
+          const filled = e.owner || e.approver || e.reviewed || e.notes || e.data.length;
+          if (filled && !confirm(`Remove ${BY.get(pick)!.vendor} and what you entered for it?`)) return;
+          delete state.tools[pick]; state.order = state.order.filter((s) => s !== pick);
+        } else {
+          const t = BY.get(pick)!;
+          state.tools[pick] = { owner: '', approver: '', reviewed: '', data: [], notes: '', use: Object.fromEntries(t.features.map((f) => [f.name, 'unsure'])) };
+          state.order.push(pick);
+        }
+        save(); renderChips(); renderList(); return;
+      }
+      const act = el.dataset.act;
+      if (act === 'csv') download(`ai-access-register-${stamp()}.csv`, 'text/csv;charset=utf-8', '\ufeff' + csv());
+      if (act === 'json') download(`ai-access-register-${stamp()}.json`, 'application/json', JSON.stringify(state, null, 2));
+      if (act === 'print') window.print();
+      if (act === 'clear' && confirm('Clear your whole register from this browser? This cannot be undone.')) {
+        state = { v: 1, order: [], tools: {} }; save(); renderChips(); renderList();
+      }
+    });
+
+    // Typing saves without redrawing, so the cursor stays put. Choices that change flags redraw.
+    document.addEventListener('input', (ev) => {
+      const el = ev.target as HTMLInputElement;
+      if (el.id === 'reg-q') return renderChips();
+      const slug = el.closest<HTMLElement>('[data-tool]')?.dataset.tool; if (!slug || !state.tools[slug]) return;
+      const e = state.tools[slug];
+      if (el.dataset.f === 'owner' || el.dataset.f === 'approver' || el.dataset.f === 'notes') { (e as any)[el.dataset.f] = el.value; save(); }
+    });
+    document.addEventListener('change', (ev) => {
+      const el = ev.target as HTMLInputElement;
+      if (el.id === 'reg-import') return void importFile(el);
+      const slug = el.closest<HTMLElement>('[data-tool]')?.dataset.tool; if (!slug || !state.tools[slug]) return;
+      const e = state.tools[slug], t = BY.get(slug)!;
+      if (el.dataset.f === 'reviewed') e.reviewed = el.value;
+      else if (el.dataset.kind) e.data = el.checked ? [...new Set([...e.data, el.dataset.kind])] : e.data.filter((d) => d !== el.dataset.kind);
+      else if (el.dataset.use) e.use[t.features[Number(el.dataset.use)].name] = el.value;
+      else return;
+      save(); renderList();
+    });
+
+    async function importFile(input: HTMLInputElement) {
+      const file = input.files?.[0]; input.value = '';
+      if (!file) return;
+      try {
+        const next = clean(JSON.parse(await file.text()));
+        if (next.order.length === 0) return status('That file has no register entries this page recognizes.');
+        if (state.order.length && !confirm('Replace your current register with this backup?')) return;
+        state = next; save(); renderChips(); renderList(); status(`Loaded ${next.order.length} tools from the backup.`);
+      } catch { status('That file could not be read as a register backup.'); }
+    }
+
+    renderChips(); renderList();
+    if (!canSave) status('This browser is not letting the page save. Export a backup before you leave.');
+  </script>
+</Base>

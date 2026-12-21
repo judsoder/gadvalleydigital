@@ -138,3 +138,28 @@ Model work runs whenever; Jud's verification is the bottleneck, so everything is
 - Final name (working: Vendor AI Watch).
 - Email provider.
 - Whether the repo stays private (needed while snapshots live in it).
+
+## 12. AI access register (added Dec 21, 2026)
+
+The step after v1: turn the public tracker into each company's own record. Two layers and a wire between them.
+
+**Public layer: access facts.** Each AI feature can carry an optional `access` block with four sourced facts:
+
+| Field | Question | Values |
+|---|---|---|
+| `reach` | What data can it read? | `supplied` (only what the user hands it), `user` (what the signed-in user can already open), `assigned` (what an admin grants the feature or its agent), `unknown` |
+| `outside_inputs` | Does it read content people outside the organization can write (web pages, inbound email, shared files, customer tickets)? | `yes`, `no`, `unknown` |
+| `actions` | What can it do? | `answers`, `drafts`, `acts`, `unknown` |
+| `connections` | Can it link to third-party apps, agents or MCP servers, and who can authorise that? | `yes`/`no`/`unknown` + `authorised_by` |
+
+Same evidence rules as section 4. The build fails if a stated value has no source. Access facts have their own sign-off, `access_verification` (claude, gemini, jud), so adding them never unpublishes a vendor page that is already verified. They are public only when `access_verification.jud` is set; drafts show on local and preview builds, same as vendor drafts.
+
+First six vendors: Microsoft 365, Google Workspace, Slack, Salesforce, Zendesk, Notion. The other 19 show "Not yet assessed" in the register until researched.
+
+**Private layer: `/vendor-ai-watch/register`.** A visitor picks their tools; rows pre-fill from the public data for every verified vendor. They add: in use or not (per feature), kinds of data the tool holds, owner, approver, date reviewed, notes. Stored only in the visitor's browser (`localStorage`, key `vaw-register-v1`). No account, no server, nothing sent to us. Export to CSV, backup and restore as JSON, print.
+
+**The wire.** A tool shows "Re-review" when no review date is recorded, when the vendor's newest change-log entry is dated after the review date, or when an announced change is dated after it.
+
+**The label.** A feature that reads the organization's data (`reach` is `user` or `assigned`), reads outside content (`outside_inputs` is `yes`) and can act or connect (`actions` is `acts` or `connections` is `yes`) is labelled "Review with security." This restates the vendor's documentation and is a prompt to look closer. Per section 7 it is never a "safe" or "unsafe" verdict, and the page says so.
+
+**Later:** alert emails keyed to a saved register (needs the email provider decision in section 11), a one-page board summary, an off-switch runbook export, and a tabletop scenario drawn from the highest-priority row.
