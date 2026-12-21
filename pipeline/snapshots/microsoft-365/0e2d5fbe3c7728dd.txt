@@ -1,32 +1,40 @@
+Note
+As of December 9, 2026, eligible EU Data Boundary customers can use Claude Opus 5.5 and Claude Sonnet 5.5 models from Anthropic with processing within the EU Data Boundary.
 Microsoft offers Claude models from Anthropic as part of Microsoft Online Services, delivering enterprise-grade commitments and safeguards to ensure secure and responsible use of Claude models within your organization.
 To enable this, Anthropic has onboarded as a Microsoft subprocessor. This simplifies the experience and strengthens compliance and security under Microsoft's enterprise framework. The Microsoft Customer Copyright Commitment (CCC) applies to Claude models used within products covered by the CCC, including Microsoft Copilot and Copilot Studio.
 As a subprocessor, Anthropic operates with Microsoft oversight through contractual safeguards and appropriate technical and organizational measures. Unless models are labeled "Anthropic models with Data Retention," the Microsoft Product Terms and Microsoft Data Protection Addendum (DPA) apply to the use of Claude models from Anthropic through Microsoft's enterprise Online Services. Such use is also covered under our Enterprise Data Protection. Claude models have built-in safeguards, instantiated and operated by Anthropic, to detect illegal content. Anthropic strictly prohibits Child Sexual Abuse Material (CSAM) on its services. For more information about these safeguards, see Anthropic's CSAM Detection and Reporting.
 For more information about subprocessor data access, see Microsoft Data Access Management. To see a list of Microsoft subprocessors, see Service Trust Portal.
-Microsoft enables Claude models on by default for most customers in commercial cloud (excluding EU/EFTA and UK). This update gives users in your organization the ability to use multiple AI models in their Microsoft offerings, such as in Microsoft Copilot, Researcher, Copilot Studio, Power Platform, and Copilot in Microsoft 365 apps. This affirms Microsoft's commitment to offering choice between leading AI models while maintaining enterprise-grade security and compliance.
-Important
-Claude models deployed in Microsoft offerings such as Microsoft Copilot, Researcher, Copilot Studio, Power Platform, and Copilot in Microsoft 365 apps are currently excluded from the EU Data Boundary, and when applicable, in-country processing commitments. Customers within the EU Data Boundary and customers in the UK have Claude models disabled by default.
-For information about the availability of Claude models in U.S. government clouds (GCC, GCC High, DoD) and other sovereign clouds, see Opt-in regions and exclusions.
+Microsoft enables Claude models on by default for most customers in commercial cloud. This gives users in your organization the ability to use multiple AI models in their Microsoft offerings, such as in Microsoft Copilot, Researcher, Copilot Studio, Power Platform, and Copilot in Microsoft 365 apps. This affirms Microsoft's commitment to offering choice between leading AI models while maintaining enterprise-grade security and compliance.
 Note
 From time to time, some newly available and advanced models from Anthropic may still be made available with separate controls that allow Microsoft tenant admins to opt in to use certain models under Anthropic's separate commercial terms and data processing agreement. For example, different terms apply to Anthropic models with Data Retention, and these models must always be separately enabled even where other Claude models are on by default.
 Manage Claude model settings in the Microsoft 365 admin center
-Microsoft is making Claude models available by default in certain regions. In Microsoft Copilot (web, desktop, and mobile), UI indicators show when Claude models are in use. In Copilot Studio, creators must select the model during agent creation. In capabilities such as Edit with Copilot in Microsoft 365 apps or Researcher, users can select Claude.
-Opt-in regions and exclusions
-In some regions, Claude models aren't available by default. For these regions, the AI providers operating as Microsoft subprocessors setting for Claude models appears but the default is set to No users. These regions include the European Union (EU), the European Free Trade Association (EFTA), and the United Kingdom (UK).
-Note
-On April 3, 2026, Microsoft introduced a setting in the Microsoft 365 admin center in EU/EFTA and UK to enable Anthropic as the default model for Copilot in Microsoft 365 apps.
-On December 9, 2026, there are important changes taking effect to this setting. For more information, see Enable Claude models only for Copilot experiences in Microsoft 365 apps.
+We recommend that all tenant admins check their tenant's Anthropic subprocessor setting to make sure it aligns with their organization's requirements.
+In Microsoft Copilot (web, desktop, and mobile), UI indicators show when Claude models are in use. In Copilot Studio, creators must select the model during agent creation. In capabilities such as Edit with Copilot in Microsoft 365 apps or Researcher, users can select Claude.
+Exclusions
+As of December 9, 2026, eligible EU Data Boundary customers can use Claude Opus 5.5 and Claude Sonnet 5.5 models from Anthropic with processing within the EU Data Boundary. Other Claude models aren't yet covered by the EU Data Boundary processing commitment. For processing within the EU Data Boundary, select Models hosted within the EU as described in the Choose which Claude models are available (for eligible EU Data Boundary customers) section later in this article.
+Claude models deployed in Microsoft offerings are excluded from in-country processing commitments when applicable.
 As of July 22, 2026, a setting is available in the Microsoft 365 admin center that allows non-federal customers in Government Community Cloud (GCC) to use Claude models. For more information, see Anthropic operated models for non-federal customers in GCC.
 Claude models aren't available for federal customers in GCC or for any customers in GCC High and Department of Defense (DoD) environments. They're also not available in other sovereign clouds. The option to use Claude models doesn't appear in the Microsoft 365 admin center for these government and sovereign cloud customers.
-Opt-in to use Claude models
-If your organization is in a region that has Anthropic as a subprocessor set to Off by default, you can choose to opt in so Claude models are available for your organization. You must be a member of the AI Administrator or Global Administrator role to perform this task. For more information, see About administrator roles in the Microsoft 365 admin center.
+Certifications for Anthropic's models in Microsoft Online Services are maintained and managed by Anthropic. You should refer to Anthropic's own certification landing page to understand the availability of their certifications and audit reports.
+Enable the use Claude models
+You can choose to enable Claude models in the Microsoft 365 admin center so that they're available for your organization. You must be a member of the AI Administrator or Global Administrator role to perform this task. For more information, see About administrator roles in the Microsoft 365 admin center.
 Go to the Microsoft 365 admin center and select Copilot > Settings > View all.
 Select AI providers operating as Microsoft subprocessors.
-On the AI providers operating as Microsoft subprocessors page, under Available subprocessors for your organization, select Anthropic, and Save.
-Under Choose who can access Anthropic models for Copilot and generative AI experiences, select your users or groups and Save.
+On the AI providers operating as Microsoft subprocessors page, under Available subprocessors for your organization, select Anthropic.
+Under Choose which users can access Anthropic models, select All users, or specify users and groups, and then select Save.
 Note
 You can restrict user access to AI provider subprocessors by assigning permissions to specific users or Microsoft Entra ID security groups in the Microsoft 365 admin center. These assignments are applied at the provider level and enforced across Microsoft Copilot and Copilot Studio experiences. When access is limited by user or group membership, only the assigned users can use Copilot features or agents that rely on that AI provider. Review existing user or group assignments and update policies or configurations as needed. For more information on user and security group access, see Assign AI provider access to users and groups. For more information on creating security groups, see Create a security group.
-If your organization is in the European Union (EU), the European Free Trade Association (EFTA), or the United Kingdom and you previously opted in to use Claude models under Anthropic's separate commercial terms and data processing agreement, you need to opt in again. The toggle is set to Off by default.
 Some features are only available when Claude models are enabled. If you turn off Anthropic as a subprocessor, certain features may no longer be accessible.
+Choose which Claude models are available (for eligible EU Data Boundary customers)
+Note
+The setting covered in this section is only available to eligible EU Data Boundary customers as of December 9, 2026.
+If you enable the use of Claude models in your organization, you can also choose which Claude models are available to users in the EU.
+If you select Models hosted within the EU, only Claude models that are included in the EU Data Boundary will be available to your users. Currently, that's only Claude Opus 5.5 and Sonnet 5.5 models.
+Note
+If you select Models hosted within the EU, LLM inferencing may occur outside the EU Data Boundary during times of peak demand if flex routing is enabled.
+If you want all processing to occur in the EU Data Boundary, select Models hosted within the EU and disable flex routing.
+If you select Models hosted within and outside the EU, all available Claude models will be available to your users, and processing may occur outside of the EU Data Boundary. Processing locations are disclosed in the Microsoft Online Services Subprocessors List.
+If you enabled access to Claude models prior to December 9, 2026, Models hosted within and outside the EU is selected. You can change your selection at any time in the Microsoft 365 admin center.
 Claude Fable-class models
 Certain Claude models, such as Fable 5.0 and Fable 5.1, may be made available to your organization with different or additional terms ("Fable-class models").
 Depending on your organization's eligibility, some Fable-class models may be available to your organization with Anthropic acting as a subprocessor. For example, for certain organizations, Fable 5.1 is available with Anthropic acting as a subprocessor and Microsoft's Product Terms and Data Protection Addendum (DPA) apply. For these organizations, no additional terms apply, and Anthropic doesn't retain customer content (including prompts and responses). As long as your organization has enabled Claude models under the AI providers operating as Microsoft subprocessors setting in the Microsoft 365 admin center, no other opt-in is required. Contact your account team if you have questions about your organization's eligibility.
@@ -37,11 +45,12 @@ When users within your organization are granted access to Anthropic models with 
 When you enable use of Anthropic models with Data Retention, Anthropic retains data as explained in Anthropic's commercial data retention policy: Data retention for Mythos-class models This means that Anthropic (not Microsoft) stores most inputs and outputs for up to 30 days before deleting them. If Anthropic's trust and safety classifiers identify potential violations of Anthropic's Usage Policy, Anthropic may retain content (inputs and outputs) for up to two years and trust and safety classification scores for up to seven years. Anthropic doesn't use retained data for model training without your express permission. For more information, see API and data retention - Claude API Docs.
 Additional controls for Copilot Studio and Power Platform in the Power Platform Admin Center
 Once enabled in the Microsoft 365 admin center, additional admin controls are available in the Microsoft Power Platform admin center (PPAC) to allow Anthropic to be used in Copilot Studio and Power Platform. For more information, see Allow external large language models (LLMs) for generative responses.
-Disable connection to Claude models
-If your organization is in a region that has Anthropic as a subprocessor set to On by default, you can opt-out to restrict Claude models in the Microsoft 365 admin center. You must be a member of the AI Administrator or Global Administrator role to perform this task. For more information, see About administrator roles in the Microsoft 365 admin center.
-Go to the Microsoft 365 admin center and select Copilot > Settings.
-On the User access page, select AI providers operating as Microsoft subprocessors.
-On the AI providers operating as Microsoft subprocessors page, under Available subprocessors for your organization, select Disable Anthropic as a Microsoft subprocessor.
+Disable the use of Claude models
+You can choose to disable the use of Claude models in the Microsoft 365 admin center. You must be a member of the AI Administrator or Global Administrator role to perform this task. For more information, see About administrator roles in the Microsoft 365 admin center.
+Go to the Microsoft 365 admin center and select Copilot > Settings > View all.
+Select AI providers operating as Microsoft subprocessors.
+On the AI providers operating as Microsoft subprocessors page, under Available subprocessors for your organization, select Anthropic.
+Under Choose which users can access Anthropic models, select No users, and then select Save.
 Once you disable Anthropic as an AI subprocessor, users won't have the option to use Claude models. You can choose to enable Claude models at a later date if desired.
 Allow the use of Preview models
 Preview models are the latest models that may, from time to time, be available for exploration and testing but aren't recommended for production use. Review the limitations of preview models.

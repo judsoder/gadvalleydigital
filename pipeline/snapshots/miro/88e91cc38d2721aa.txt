@@ -1,0 +1,111 @@
+Miro Trust Center
+Welcome to Miro's Trust Center, where our commitment to data privacy and security is central to our operations. [Miro](https://miro.com/index/) provides a AI powered innovation workspace that enables distributed teams of any size to dream, design, and build the future together.
+This Trust Center offers detailed insights into our security practices, including the specific controls and policies implemented by our teams. You can explore our compliance standards, request access to comprehensive security documentation, and gain a clear understanding of how we safeguard your data.
+Additionally, we invite you to subscribe for updates to stay informed about the latest advancements in our security and compliance initiatives.
+Powered by Wolfia. Review compliance certifications, security policies, subprocessors, and request access to detailed documentation.
+Get access
+Subscribe to updatesGet access
+Miro Trust Center
+Welcome to Miro's Trust Center, where our commitment to data privacy and security is central to our operations. Miro provides a AI powered innovation workspace that enables distributed teams of any size to dream, design, and build the future together.
+This Trust Center offers detailed insights into our security practices, including the specific controls and policies implemented by our teams. You can explore our compliance standards, request access to comprehensive security documentation, and gain a clear understanding of how we safeguard your data.
+Additionally, we invite you to subscribe for updates to stay informed about the latest advancements in our security and compliance initiatives.
+security@miro.com
+⌘K
+OverviewDocumentationControlsSubprocessorsUpdates
+Certifications
+Microsoft SSPA
+DPF EU-US
+Cyber Essentials
+TISAX AL2
+Trusted by
+Accenture
+Deloitte
+Ulta Beauty
+CVS Health
+PepsiCo
+Danaher Corporation
+Ubisoft
+Slalom
+Comcast
+Chase
+DocuSign
+Microsoft
+PwC
+EY
+ServiceNow
+Zendesk
+Contact supportReport a vulnerability
+Trust center by Wolfia: AI trust center & security questionnaire automation
+Want a trust center like this one? Get one for your company with Wolfia
+Documentation
+See all documentsDownload availableDownload available documents, 2
+Featured
+ISO/IEC 42001:2023 Certificate
+Request access
+ISO/IEC 27001 Certificate
+View Download
+IRAP Attestation Letter
+Request access
+SOC 2 Type II Report 2025-2026
+Request access
+SOC 3 System and Organization Controls Report 2025-2026
+View Download
+Subprocessors
+See all 12 subprocessors
+Amazon Web Services, Inc. · United States* (data residency available for AUS, EU, US, Japan)
+Infrastructure
+United States* (data residency available for AUS, EU, US, Japan)
+Anthropic · United States
+AI Functionality
+United States
+Braze, Inc. · United States
+Service Related Emails
+United States
+ElevenLabs · United States
+Live Captions, Transcripts
+United States
+Gainsight, Inc. · United States
+Customer Success/Support
+United States
+Controls
+See all 14 controls
+AI governance
+AI and machine learning features are safeguarded by governance, privacy, and security controls to align with enterprise policies and compliance frameworks.
+ISO 42001 management system
+Administrator control over AI features
+AI activity audit logging
+Global AI scope coverage
+Ongoing surveillance audits
+AI data handling and training restrictions
+Built-in prompt redaction and moderation
+ISO/IEC 42001 certification for AI
+Internal security procedures
+Internal security practices and governance ensure consistency, accountability, and continuous improvement in protecting information and systems.
+Annual risk assessment
+Annual risk assessment and review
+Formal security policies
+Semi-annual risk reviews
+Incident response plan
+Incident response procedures
+Internal security audits and monitoring
+Post-incident root cause analysis
+Cybersecurity insurance
+Role-based responsibilities and accountability
+Access control
+Strict access management policies and technical controls ensure only authorized, validated individuals can access systems and sensitive data.
+Multi-factor authentication
+Multi-factor authentication for all systems
+Role-based access control
+Single sign-on integration
+Just-in-time privileged access
+Automated access reviews
+Biannual access reviews
+Account lockout and session timeout
+Updates
+See all 6 updates
+Oct 27, 2026Security Advisory: PHP Remote Code Execution Vulnerabilities (CVE-2026-109618 and CVE-2026-109619)
+Mar 16, 2026Miro 2026 SOC 2 Type II Report Now Available
+Aug 19, 2025Miro among the first to attain AI management systems standard ISO 42001
+Contact supportReport a vulnerability
+Trust center by Wolfia: AI trust center & security questionnaire automation
+Want a trust center like this one? Get one for your company with Wolfia
