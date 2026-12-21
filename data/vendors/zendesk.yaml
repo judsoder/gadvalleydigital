@@ -7,6 +7,10 @@ verification:
   claude: "2026-11-30"
   gemini: "2026-12-03"
   jud: "2026-12-03"
+access_verification:
+  claude: "2026-12-21"
+  gemini: null
+  jud: null
 summary: >-
   Zendesk Suite includes a basic set of AI tools; more advanced ones (Copilot) are a paid add-on, and AI agents are
   configured separately. Zendesk says some AI features are on by default and others must be turned on, and it tracks
@@ -31,6 +35,42 @@ ai_features:
       - url: "https://support.zendesk.com/hc/en-us/articles/10519557362202"
         quote: "The Zendesk Suite includes a basic set of AI tools at no additional cost"
         confirmed: true
+    access:
+      reach:
+        scope: "assigned"
+        summary: "For auto assist: the customer's messages in the ticket, your procedures, help center articles and similar solved tickets. Admins configure which knowledge sources it uses."
+        evidence:
+          - url: "https://support.zendesk.com/hc/en-us/articles/9945148867866-About-auto-assist"
+            quote: "Auto assist uses AI to suggest ticket replies, actions, and instructions based on customer messages, procedures, help center articles, and similar solved tickets."
+            confirmed: true
+      outside_inputs:
+        status: "yes"
+        summary: "It reads the content of tickets that customers submit."
+        evidence:
+          - url: "https://support.zendesk.com/hc/en-us/articles/9945148867866-About-auto-assist"
+            quote: "auto assist understands the contents of submitted tickets and makes suggestions to your agents on how to solve them"
+            confirmed: true
+      actions:
+        level: "acts"
+        summary: "Suggested replies and actions need a human agent's approval before they are sent or performed. Admins can mark custom actions and action flows as pre-approved, and Zendesk says those run automatically."
+        evidence:
+          - url: "https://support.zendesk.com/hc/en-us/articles/9945148867866-About-auto-assist"
+            quote: "Agents review and approve suggested replies or actions before they're sent or performed, keeping them in control of customer responses."
+            confirmed: true
+          - url: "https://support.zendesk.com/hc/en-us/articles/9174548349978-About-actions-for-auto-assist-and-action-flows"
+            quote: "Pre-approved actions run automatically in procedures, ideal for information-gathering or high-confidence tasks."
+            confirmed: true
+      connections:
+        status: "yes"
+        authorised_by: "admin"
+        summary: "Custom actions connect external systems through APIs, and action builder can connect external systems and MCP servers for use in action flows."
+        evidence:
+          - url: "https://support.zendesk.com/hc/en-us/articles/9174548349978-About-actions-for-auto-assist-and-action-flows"
+            quote: "You can use standard actions without setup or create custom actions via APIs to connect external systems."
+            confirmed: true
+          - url: "https://support.zendesk.com/hc/en-us/articles/11315355653274-Connecting-external-systems-to-action-builder-for-use-in-action-flows"
+            quote: "This guide covers authentication requirements and setup for supported connectors, including MCP servers, and explains how to review permissions and protect credentials."
+            confirmed: true
   - name: "AI agents (customer-facing bots)"
     what_it_does: "Answer customers automatically across messaging, email and other channels."
     plans: "Varies (Essential and Advanced tiers)."
@@ -42,6 +82,39 @@ ai_features:
       - url: "https://support.zendesk.com/hc/en-us/articles/10519557362202"
         quote: "AI agents are managed separately by unpublishing them or removing their channel connections."
         confirmed: true
+    access:
+      reach:
+        scope: "assigned"
+        summary: "The knowledge sources an admin connects: Zendesk help centers and external sources brought in by a web crawler or knowledge connector. Restricted help center articles follow customer permissions."
+        evidence:
+          - url: "https://support.zendesk.com/hc/en-us/articles/8357749301658-Connecting-knowledge-sources-to-power-generative-replies-in-advanced-AI-agents"
+            quote: "External knowledge sources: Content from external sources, which is brought into your Zendesk account through a web crawler or a knowledge connector."
+            confirmed: true
+          - url: "https://support.zendesk.com/hc/en-us/articles/8357749301658-Connecting-knowledge-sources-to-power-generative-replies-in-advanced-AI-agents"
+            quote: "use restricted help center articles according to customer permissions"
+            confirmed: true
+      outside_inputs:
+        status: "yes"
+        summary: "They converse directly with customers on messaging, email, web forms and voice."
+        evidence:
+          - url: "https://support.zendesk.com/hc/en-us/articles/6970583409690-About-AI-agents"
+            quote: "Zendesk AI agents are AI-powered chatbots that interact with your customers on messaging, email (including API and web form), and voice channels."
+            confirmed: true
+      actions:
+        level: "acts"
+        summary: "Zendesk says they can perform actions in authorized systems autonomously."
+        evidence:
+          - url: "https://support.zendesk.com/hc/en-us/articles/6970583409690-About-AI-agents"
+            quote: "They can have conversations with customers and perform actions in authorized systems autonomously"
+            confirmed: true
+      connections:
+        status: "yes"
+        authorised_by: "admin"
+        summary: "Custom actions can update data outside Zendesk through an API you specify, and action flows can span external systems."
+        evidence:
+          - url: "https://support.zendesk.com/hc/en-us/articles/10783053154202-About-actions-in-AI-agents"
+            quote: "Custom actions: Actions that allow you to update data outside of Zendesk using an API you specify."
+            confirmed: true
 training_on_customer_data:
   status: "opt_out"
   summary: >-
@@ -96,6 +169,12 @@ pages_to_monitor:
   - "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy"
   - "https://www.zendesk.com/company/agreements-and-terms/ai-services-addendum/"
   - "https://www.zendesk.com/company/agreements-and-terms/main-services-agreement/"
+  - "https://support.zendesk.com/hc/en-us/articles/9945148867866-About-auto-assist"
+  - "https://support.zendesk.com/hc/en-us/articles/9174548349978-About-actions-for-auto-assist-and-action-flows"
+  - "https://support.zendesk.com/hc/en-us/articles/11315355653274-Connecting-external-systems-to-action-builder-for-use-in-action-flows"
+  - "https://support.zendesk.com/hc/en-us/articles/8357749301658-Connecting-knowledge-sources-to-power-generative-replies-in-advanced-AI-agents"
+  - "https://support.zendesk.com/hc/en-us/articles/6970583409690-About-AI-agents"
+  - "https://support.zendesk.com/hc/en-us/articles/10783053154202-About-actions-in-AI-agents"
 contradictions:
   - >-
     Zendesk's trust center stresses that its AI features use third-party models "not trained on Zendesk data," while its

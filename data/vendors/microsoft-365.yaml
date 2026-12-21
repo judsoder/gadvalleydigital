@@ -7,6 +7,10 @@ verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
   jud: "2026-12-02"
+access_verification:
+  claude: "2026-12-21"
+  gemini: null
+  jud: null
 summary: >-
   Microsoft has two tiers. Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat) comes at no extra cost with eligible Microsoft 365 plans and is
   pinned in Teams, Outlook and other apps by default. Microsoft Copilot (formerly Microsoft 365 Copilot) is a paid per-user license that works across
@@ -31,6 +35,42 @@ ai_features:
       - url: "https://learn.microsoft.com/copilot/manage"
         quote: "Microsoft Copilot Chat is available at no extra cost for eligible users who sign in with a Microsoft Entra work or school account"
         confirmed: true
+    access:
+      reach:
+        scope: "supplied"
+        summary: "Without a paid Copilot license, Copilot Chat answers from the web. It uses organizational content only when the user supplies it: pasting text, uploading a file, working with content open in Outlook or Teams, or using a pay-as-you-go agent that has access to organizational content."
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
+            quote: "Copilot Chat is not grounded in organizational content like files, emails, or chats as part of the chat experience"
+            confirmed: true
+          - url: "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
+            quote: "Unlike Microsoft Copilot, Copilot Chat can only access organizational content in select circumstances."
+            confirmed: true
+      outside_inputs:
+        status: "yes"
+        summary: "Web content through Bing is its main grounding. Microsoft says terms from uploaded files or pages open in Edge may also be sent to Bing when needed to understand the prompt."
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
+            quote: "Copilot Chat is a generative AI service grounded in data from the public web from the Bing search service."
+            confirmed: true
+      actions:
+        level: "drafts"
+        summary: "Answers questions and generates content, including Word, Excel and PowerPoint files. Agents reached from Copilot Chat can do more; see Connections."
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
+            quote: "Copilot Chat allows users to generate files from prompts within the Word, Excel, and PowerPoint agents."
+            confirmed: true
+      connections:
+        status: "yes"
+        authorised_by: "admin"
+        summary: "Users can reach agents from Copilot Chat, including pay-as-you-go agents that have access to organizational content. Admins choose which agents are allowed in the Microsoft 365 admin center."
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
+            quote: "By using a pay-as-you-go agent that has access to organizational content."
+            confirmed: true
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+            quote: "Admins have full control to select which agents are allowed in their organization."
+            confirmed: true
   - name: "Microsoft Copilot (paid license)"
     what_it_does: "AI inside Word, Excel, PowerPoint, Outlook and Teams that can draw on emails, files and chats via Microsoft Graph."
     plans: "Paid per-user add-on for qualifying Business, Enterprise and Frontline plans; Gemini reports it is included in Microsoft 365 E7."
@@ -46,6 +86,51 @@ ai_features:
         quote: "Microsoft 365 E7, which includes Microsoft Copilot"
         found_by: "gemini"
         confirmed: true
+    access:
+      reach:
+        scope: "user"
+        summary: "Email, chats and documents in Microsoft Graph that the signed-in user already has at least view permission for, plus data from Copilot connectors that user can access."
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+            quote: "Microsoft Copilot only surfaces organizational data to which individual users have at least view permissions."
+            confirmed: true
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+            quote: "Data from Graph connectors can be returned in Microsoft Copilot responses if the user has permission to access that information."
+            confirmed: true
+      outside_inputs:
+        status: "yes"
+        summary: "Web content through Bing when web search is on, and the user's email, which Copilot grounds on. Microsoft says it uses classifiers against cross-prompt injection attacks."
+        evidence:
+          - url: "https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection"
+            quote: "Allowing Copilot to reference web content via these queries improves the quality of Copilot responses"
+            confirmed: true
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+            quote: "Content in Microsoft Graph, such as emails, chats, and documents that you have permission to access."
+            confirmed: true
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+            quote: "Microsoft Copilot helps mitigate these attacks by using proprietary techniques, such as jailbreak and cross-prompt injection attack (XPIA) classifiers."
+            confirmed: true
+      actions:
+        level: "acts"
+        summary: "Copilot itself drafts and summarizes inside the Microsoft 365 apps. Agents added to Copilot can go further and take actions such as sending email or updating records."
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agents-overview"
+            quote: "Agents can retrieve information, summarize data, or even take actions like sending emails or updating records."
+            confirmed: true
+      connections:
+        status: "yes"
+        authorised_by: "both"
+        summary: "Copilot connectors bring in data from outside tools, and agents can reach third-party services. Admins choose which agents are allowed; Copilot then uses only the agents each user has turned on."
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+            quote: "Microsoft Copilot experiences can reference third-party tools and services when responding to a user's request by using Microsoft Graph connectors or agents."
+            confirmed: true
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+            quote: "Admins have full control to select which agents are allowed in their organization."
+            confirmed: true
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+            quote: "Microsoft Copilot only uses agents that are turned on by the user."
+            confirmed: true
   - name: "Third-party AI subprocessors: Anthropic and OpenAI-operated models"
     what_it_does: "Lets Copilot use Claude models run by Anthropic and OpenAI models run by OpenAI itself, in addition to OpenAI models Microsoft runs on Azure."
     plans: "Eligible commercial customers."
@@ -131,6 +216,8 @@ pages_to_monitor:
   - "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor"
   - "https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection"
   - "https://learn.microsoft.com/en-us/purview/retention-policies-copilot"
+  - "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
+  - "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agents-overview"
 contradictions:
   - >-
     Copilot is covered by Microsoft's enterprise data protection terms, but web queries Copilot sends to Bing are

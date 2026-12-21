@@ -7,6 +7,10 @@ verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
   jud: "2026-12-02"
+access_verification:
+  claude: "2026-12-21"
+  gemini: null
+  jud: null
 summary: >-
   Gemini is now built into Google Workspace Business and Enterprise editions (the separate add-ons are no longer
   sold). Gemini features in Gmail, Docs, Drive, Meet and other apps are on by default in most regions; in the EEA, UK,
@@ -38,6 +42,42 @@ ai_features:
       - url: "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/manage-access-to-gemini-features-in-workspace-services"
         quote: "Even if Gemini is off for a specific app, users can still access its data when using Gemini in other apps."
         confirmed: true
+    access:
+      reach:
+        scope: "user"
+        summary: "Workspace content the signed-in user already has permission to view. Gmail, Drive and Docs, Calendar, Chat and Tasks are each on by default as sources, and admins can switch each one off."
+        evidence:
+          - url: "https://knowledge.workspace.google.com/admin/generative-ai/workspace-intelligence/control-workspace-intelligence"
+            quote: "AI features respect user-level content access, ensuring that responses are grounded only in content that a user already has permission to view."
+            confirmed: true
+          - url: "https://knowledge.workspace.google.com/admin/generative-ai/workspace-intelligence/control-workspace-intelligence"
+            quote: "The default setting for each source is on."
+            confirmed: true
+      outside_inputs:
+        status: "yes"
+        summary: "Email and documents, which can come from outside the organization, and web search when the user turns it on (Google's help page says web search starts off for a new conversation). Google says Gemini excludes messages that contain malicious prompts."
+        evidence:
+          - url: "https://knowledge.workspace.google.com/admin/security/how-google-helps-protect-gemini-users-from-malicious-content-and-prompt-injections"
+            quote: "If you ask Gemini to summarize email messages, and one of those messages contains malicious prompts, that message is excluded from Gemini's summary."
+            confirmed: true
+          - url: "https://support.google.com/a/users/answer/16813283?hl=en"
+            quote: "Web search remains off by default."
+            confirmed: true
+      actions:
+        level: "acts"
+        summary: "Beyond drafting, Gemini in Gmail can create and manage calendar events, organize email, and move, rename, share and copy Drive files. Google describes a confirmation step for potentially risky operations."
+        evidence:
+          - url: "https://support.google.com/mail/answer/14355636?hl=en"
+            quote: "You can ask Gemini in Gmail to move, rename, share, and copy files in Drive."
+            confirmed: true
+          - url: "https://knowledge.workspace.google.com/admin/security/indirect-prompt-injections-and-googles-layered-defense-strategy-for-gemini"
+            quote: "A contextual system that requires explicit user confirmation for potentially risky operations, such as deleting calendar events."
+            confirmed: true
+      connections:
+        status: "unknown"
+        authorised_by: "unknown"
+        summary: "Third-party connections for the in-app side panel aren't described on the pages reviewed."
+        evidence: []
   - name: "Gemini app (gemini.google.com and mobile)"
     what_it_does: "A standalone AI chat with Workspace data protections."
     plans: "Core service in most Business, Enterprise, Essentials, Frontline and Nonprofit editions."
@@ -49,6 +89,42 @@ ai_features:
       - url: "https://support.google.com/a/answer/14571493?hl=en"
         quote: "By default, the Gemini app is available to all users over age 18 with a license that provides access under your Google Workspace agreement."
         confirmed: true
+    access:
+      reach:
+        scope: "user"
+        summary: "Users can connect Workspace apps so the Gemini app can find information in Gmail, Drive and Calendar. That setting is on by default; admins can turn it off."
+        evidence:
+          - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-google-apps-in-gemini-on-or-off"
+            quote: "This setting is on by default, meaning users can connect Workspace apps to the Gemini app."
+            confirmed: true
+          - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-google-apps-in-gemini-on-or-off"
+            quote: "This lets the Gemini app find information from content in apps like Gmail, Google Drive, and Calendar."
+            confirmed: true
+      outside_inputs:
+        status: "yes"
+        summary: "Google Search grounding, plus the user's email when Workspace apps are connected. Google says lookups run against its own web index, not a live crawl from your environment."
+        evidence:
+          - url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+            quote: "Gemini uses an internal \"Search grounding\" mechanism to provide up-to-date information."
+            confirmed: true
+      actions:
+        level: "acts"
+        summary: "With Workspace apps connected it can do things such as create a Calendar event. Google describes a confirmation step for potentially risky operations."
+        evidence:
+          - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-google-apps-in-gemini-on-or-off"
+            quote: "if you prompt Gemini to create an event in Calendar and add a reminder for it"
+            confirmed: true
+          - url: "https://knowledge.workspace.google.com/admin/security/indirect-prompt-injections-and-googles-layered-defense-strategy-for-gemini"
+            quote: "A contextual system that requires explicit user confirmation for potentially risky operations, such as deleting calendar events."
+            confirmed: true
+      connections:
+        status: "unknown"
+        authorised_by: "admin"
+        summary: "Third-party connections aren't described on the pages reviewed. Admins can also allow other Google services in Gemini, such as Maps and YouTube."
+        evidence:
+          - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-google-apps-in-gemini-on-or-off"
+            quote: "You can also turn on other Google apps (additional services) in Gemini, such as Google Maps and YouTube."
+            confirmed: true
   - name: "Gemini Notebook (formerly NotebookLM)"
     what_it_does: "AI research notebooks built on uploaded sources."
     plans: "Qualifying Workspace editions."
@@ -122,6 +198,13 @@ pages_to_monitor:
   - "https://support.google.com/a/answer/14620100"
   - "https://workspace.google.com/terms/service-terms/"
   - "https://workspace.google.com/intl/en/terms/subprocessors.html"
+  - "https://knowledge.workspace.google.com/admin/generative-ai/workspace-intelligence/control-workspace-intelligence"
+  - "https://knowledge.workspace.google.com/admin/security/how-google-helps-protect-gemini-users-from-malicious-content-and-prompt-injections"
+  - "https://support.google.com/a/users/answer/16813283?hl=en"
+  - "https://support.google.com/mail/answer/14355636?hl=en"
+  - "https://knowledge.workspace.google.com/admin/security/indirect-prompt-injections-and-googles-layered-defense-strategy-for-gemini"
+  - "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-google-apps-in-gemini-on-or-off"
+  - "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
 contradictions:
   - >-
     The privacy hub says admins can enable or disable Gemini features in Gmail, Drive, Docs, Meet and Chat, while the

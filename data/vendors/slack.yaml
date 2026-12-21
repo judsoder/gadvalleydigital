@@ -7,6 +7,10 @@ verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
   jud: "2026-12-02"
+access_verification:
+  claude: "2026-12-21"
+  gemini: null
+  jud: null
 summary: >-
   Slack's generative AI features (summaries, huddle notes, search answers, recaps, Slackbot) are included in paid
   plans, and owners and admins can restrict or turn off each one, including new AI features before they launch.
@@ -28,6 +32,30 @@ ai_features:
       - url: "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
         quote: "To prevent generative AI from being used in your workspace or org entirely, make sure to turn all existing AI features off and block future AI features."
         confirmed: true
+    access:
+      reach:
+        scope: "user"
+        summary: "Slack data the member can already access. Slack says its AI features won't display or use data from private channels or direct messages the member isn't part of."
+        evidence:
+          - url: "https://slack.com/help/articles/28310650165907-Security-for-Slack-AI"
+            quote: "Slack's AI features only use Slack data that members have access to at the time of request"
+            confirmed: true
+      outside_inputs:
+        status: "unknown"
+        summary: "Not stated. These features work on messages and files already in Slack."
+        evidence: []
+      actions:
+        level: "answers"
+        summary: "Summaries and answers only; Slack describes these responses as ephemeral."
+        evidence:
+          - url: "https://slack.com/help/articles/28310650165907-Security-for-Slack-AI"
+            quote: "Summaries and search answers produce ephemeral AI responses"
+            confirmed: true
+      connections:
+        status: "unknown"
+        authorised_by: "unknown"
+        summary: "Not stated for these features."
+        evidence: []
   - name: "Advanced AI (recaps, file summaries, translations, AI workflows, canvas generation, Slackbot)"
     what_it_does: "Daily channel recaps, file summaries, translations, AI workflow steps, canvas drafts and the Slackbot assistant."
     plans: "Business+ and Enterprise+; limited Slackbot preview may appear on Free and Pro."
@@ -39,6 +67,48 @@ ai_features:
       - url: "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
         quote: "Slackbot may be available to preview in a limited capacity for workspaces on the free and Pro plans."
         confirmed: true
+    access:
+      reach:
+        scope: "user"
+        summary: "Slackbot has the same access as the member using it: public information across the workspace or organization, plus private information that member can see."
+        evidence:
+          - url: "https://slack.com/help/articles/202026038-How-to-work-with-Slackbot"
+            quote: "Slackbot has the same context and access to information you do, so answers are always relevant and personalized."
+            confirmed: true
+          - url: "https://slack.com/help/articles/202026038-How-to-work-with-Slackbot"
+            quote: "no one using Slackbot can see anything they don't have permission to view"
+            confirmed: true
+      outside_inputs:
+        status: "yes"
+        summary: "Slackbot can search the Internet when admins have enabled it, and its deep research draws on the Internet and connected MCP servers as well as channels and files. Internet search has its own admin setting."
+        evidence:
+          - url: "https://slack.com/help/articles/202026038-How-to-work-with-Slackbot"
+            quote: "Slackbot will search the Internet automatically when prompted, as long as your admins have enabled the feature."
+            confirmed: true
+          - url: "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
+            quote: "some may have their own separate admin setting, like Internet search"
+            confirmed: true
+      actions:
+        level: "acts"
+        summary: "Slackbot can take actions in Salesforce and in other apps connected through MCP. Each member chooses which tools it may use and whether it asks for approval before certain actions."
+        evidence:
+          - url: "https://slack.com/help/articles/52414744085139-Connect-Slackbot-to-other-apps-with-MCP"
+            quote: "Slackbot gains access to a set of tools configured by the developer to take actions in that app from Slack."
+            confirmed: true
+          - url: "https://slack.com/help/articles/52462803708819-Use-Slackbot-to-work-with-other-apps-from-Slack"
+            quote: "You can choose which tools it can use, and whether it'll ask for your approval before taking certain actions."
+            confirmed: true
+      connections:
+        status: "yes"
+        authorised_by: "both"
+        summary: "Apps that include an MCP server connect Slackbot to other services. Where app approval is required, only admins and permitted members can install them; each member then connects their own account. On Enterprise plans, org owners and admins can manage access to MCP servers and individual tools."
+        evidence:
+          - url: "https://slack.com/help/articles/52414744085139-Connect-Slackbot-to-other-apps-with-MCP"
+            quote: "If app approval is required in your workspace or Enterprise organization, only admins and members with permission can install apps that include MCP servers."
+            confirmed: true
+          - url: "https://slack.com/help/articles/52414744085139-Connect-Slackbot-to-other-apps-with-MCP"
+            quote: "Org Owners and Org Admins in Enterprise organizations can manage access to MCP servers and individual tools."
+            confirmed: true
   - name: "Enterprise search"
     what_it_does: "AI search across Slack and connected third-party apps."
     plans: "Enterprise+ only."
@@ -51,6 +121,39 @@ ai_features:
         quote: "Advanced AI and Salesforce features are included in the new version of our Business+ plan and the new Enterprise+ plan."
         found_by: "gemini"
         confirmed: true
+    access:
+      reach:
+        scope: "user"
+        summary: "Content in connected outside apps that the person searching already has permission to access."
+        evidence:
+          - url: "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
+            quote: "Search results, AI answers, and Slackbot responses will only include source content that the person searching has permission to access."
+            confirmed: true
+      outside_inputs:
+        status: "yes"
+        summary: "Supported data sources include Google Mail and Microsoft Outlook, so answers can draw on email as well as files and tickets in connected apps."
+        evidence:
+          - url: "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
+            quote: "Additional configuration for the Google Mail and Microsoft Outlook connectors is optional."
+            confirmed: true
+      actions:
+        level: "answers"
+        summary: "Search results and AI answers; the page reviewed doesn't describe it changing anything in the connected apps."
+        evidence:
+          - url: "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
+            quote: "members can connect their individual accounts to start seeing content from other places in their search results"
+            confirmed: true
+      connections:
+        status: "yes"
+        authorised_by: "both"
+        summary: "Org owners and admins enable it and choose the data sources; members then connect their own accounts. Slack says it is disabled by default for most organizations but may be enabled automatically if you use the Google Drive or OneDrive and SharePoint apps in Slack."
+        evidence:
+          - url: "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
+            quote: "Org Owners and Org Admins can enable or disable enterprise search."
+            confirmed: true
+          - url: "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
+            quote: "if you use the Google Drive or Microsoft One Drive and Sharepoint apps in Slack it may be enabled automatically"
+            confirmed: true
   - name: "Predictive machine-learning features (channel and emoji suggestions, search ranking)"
     what_it_does: "Non-generative models that recommend channels and emoji and rank search results."
     plans: "All plans."
@@ -113,6 +216,10 @@ pages_to_monitor:
   - "https://slack.com/help/articles/33498045392659"
   - "https://slack.com/slack-subprocessors"
   - "https://slack.com/slack-supplemental-terms"
+  - "https://slack.com/help/articles/202026038-How-to-work-with-Slackbot"
+  - "https://slack.com/help/articles/52414744085139-Connect-Slackbot-to-other-apps-with-MCP"
+  - "https://slack.com/help/articles/52462803708819-Use-Slackbot-to-work-with-other-apps-from-Slack"
+  - "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
 contradictions:
   - >-
     "Never" vs. "unless you opt in": the AI principles page says customer data is never used to train LLMs; the privacy
