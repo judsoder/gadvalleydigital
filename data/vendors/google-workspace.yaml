@@ -9,7 +9,7 @@ verification:
   jud: "2026-12-02"
 access_verification:
   claude: "2026-12-21"
-  gemini: null
+  gemini: "2026-12-21"
   jud: null
 summary: >-
   Gemini is now built into Google Workspace Business and Enterprise editions (the separate add-ons are no longer
@@ -74,10 +74,20 @@ ai_features:
             quote: "A contextual system that requires explicit user confirmation for potentially risky operations, such as deleting calendar events."
             confirmed: true
       connections:
-        status: "unknown"
-        authorised_by: "unknown"
-        summary: "Third-party connections for the in-app side panel aren't described on the pages reviewed."
-        evidence: []
+        status: "yes"
+        authorised_by: "both"
+        summary: "Connectors link Gemini in Workspace to third-party services such as Asana, HubSpot and Salesforce. Google's announcement says the feature is on by default for users with Gemini access and that admins control which connectors are enabled; each user then connects a connector. Google's help page says connectors currently support read actions only."
+        evidence:
+          - url: "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in-Google-Workspace.html"
+            quote: "Admins can control which third-party connectors are enabled for their organization and manage access policies."
+            found_by: "gemini"
+            confirmed: true
+          - url: "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in-Google-Workspace.html"
+            quote: "This feature will be ON by default for users with Gemini for Google Workspace access"
+            confirmed: true
+          - url: "https://support.google.com/docs/answer/16796422?hl=en"
+            quote: "Connectors currently only support read actions, such as searching for or finding information."
+            confirmed: true
   - name: "Gemini app (gemini.google.com and mobile)"
     what_it_does: "A standalone AI chat with Workspace data protections."
     plans: "Core service in most Business, Enterprise, Essentials, Frontline and Nonprofit editions."
@@ -118,10 +128,17 @@ ai_features:
             quote: "A contextual system that requires explicit user confirmation for potentially risky operations, such as deleting calendar events."
             confirmed: true
       connections:
-        status: "unknown"
-        authorised_by: "admin"
-        summary: "Third-party connections aren't described on the pages reviewed. Admins can also allow other Google services in Gemini, such as Maps and YouTube."
+        status: "yes"
+        authorised_by: "both"
+        summary: "Workspace integrations connect the Gemini app to third-party services such as Asana, Mailchimp and Salesforce, and let users take action on that content. For work accounts, a Workspace administrator must enable access to apps. Admins can also allow other Google services such as Maps and YouTube."
         evidence:
+          - url: "https://knowledge.workspace.google.com/admin/generative-ai/support-access-to-workspace-integrations"
+            quote: "Integrations are connectors to third-party services, such as Asana, Mailchimp, and Salesforce, that let users access and take action on their third-party content"
+            confirmed: true
+          - url: "https://support.google.com/gemini/answer/14959807"
+            quote: "For users with a work or school Google Account, access to apps must be enabled by your Workspace administrator."
+            found_by: "gemini"
+            confirmed: true
           - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-google-apps-in-gemini-on-or-off"
             quote: "You can also turn on other Google apps (additional services) in Gemini, such as Google Maps and YouTube."
             confirmed: true
@@ -205,6 +222,10 @@ pages_to_monitor:
   - "https://knowledge.workspace.google.com/admin/security/indirect-prompt-injections-and-googles-layered-defense-strategy-for-gemini"
   - "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-google-apps-in-gemini-on-or-off"
   - "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+  - "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in-Google-Workspace.html"
+  - "https://support.google.com/docs/answer/16796422?hl=en"
+  - "https://knowledge.workspace.google.com/admin/generative-ai/support-access-to-workspace-integrations"
+  - "https://support.google.com/gemini/answer/14959807"
 contradictions:
   - >-
     The privacy hub says admins can enable or disable Gemini features in Gmail, Drive, Docs, Meet and Chat, while the

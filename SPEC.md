@@ -160,6 +160,6 @@ First six vendors: Microsoft 365, Google Workspace, Slack, Salesforce, Zendesk, 
 
 **The wire.** A tool shows "Re-review" when no review date is recorded, when the vendor's newest change-log entry is dated after the review date, or when an announced change is dated after it.
 
-**The label.** A feature that reads the organization's data (`reach` is `user` or `assigned`), reads outside content (`outside_inputs` is `yes`) and can act or connect (`actions` is `acts` or `connections` is `yes`) is labelled "Review with security." This restates the vendor's documentation and is a prompt to look closer. Per section 7 it is never a "safe" or "unsafe" verdict, and the page says so.
+**The label.** (Narrowed Dec 21 after Gemini's pass: a read-only connection no longer counts as acting.) A feature that reads the organization's data (`reach` is `user` or `assigned`), reads outside content (`outside_inputs` is `yes`) and can act (`actions` is `acts`) is labelled "Review with security." This restates the vendor's documentation and is a prompt to look closer. Per section 7 it is never a "safe" or "unsafe" verdict, and the page says so.
 
 **Later:** alert emails keyed to a saved register (needs the email provider decision in section 11), a one-page board summary, an off-switch runbook export, and a tabletop scenario drawn from the highest-priority row.

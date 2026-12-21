@@ -23,7 +23,8 @@ export type Access = NonNullable<Vendor['ai_features'][number]['access']>;
 export const accessSignals = (a: Access) => ({
   reads: a.reach.scope === 'user' || a.reach.scope === 'assigned',
   outside: a.outside_inputs.status === 'yes',
-  sends: a.actions.level === 'acts' || a.connections.status === 'yes',
+  // Acting is what counts. A read-only connection widens reach; it is shown but does not trip the label.
+  acts: a.actions.level === 'acts',
 });
 
 export const latestChange = (v: Vendor) =>

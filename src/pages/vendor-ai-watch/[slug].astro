@@ -67,7 +67,7 @@ const host = (u: string) => {
       {access && f.access && (() => {
         const a = f.access;
         const sig = accessSignals(a);
-        const all = sig.reads && sig.outside && sig.sends;
+        const all = sig.reads && sig.outside && sig.acts;
         const rows = [
           { k: 'Reach', v: label.reach[a.reach.scope], d: a.reach },
           { k: 'Outside inputs', v: label.outside[a.outside_inputs.status], d: a.outside_inputs },

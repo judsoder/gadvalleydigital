@@ -9,7 +9,7 @@ verification:
   jud: "2026-12-02"
 access_verification:
   claude: "2026-12-21"
-  gemini: null
+  gemini: "2026-12-21"
   jud: null
 summary: >-
   Slack's generative AI features (summaries, huddle notes, search answers, recaps, Slackbot) are included in paid
@@ -42,20 +42,34 @@ ai_features:
             confirmed: true
       outside_inputs:
         status: "unknown"
-        summary: "Not stated. These features work on messages and files already in Slack."
-        evidence: []
+        summary: "Not stated on the pages reviewed. Slack does say AI huddle notes can't be used in huddles with external people or guests."
+        evidence:
+          - url: "https://slack.com/help/articles/31377193680019-Use-AI-to-take-huddle-notes-in-Slack"
+            quote: "It's not possible to use AI notes in huddles with external people or guests."
+            found_by: "gemini"
+            confirmed: true
       actions:
-        level: "answers"
-        summary: "Summaries and answers only; Slack describes these responses as ephemeral."
+        level: "drafts"
+        summary: "Summaries, search answers and explanations are read-only. AI huddle notes go a step further: after the huddle, the notes are shared in a canvas in the huddle thread."
         evidence:
           - url: "https://slack.com/help/articles/28310650165907-Security-for-Slack-AI"
             quote: "Summaries and search answers produce ephemeral AI responses"
             confirmed: true
+          - url: "https://slack.com/help/articles/31377193680019-Use-AI-to-take-huddle-notes-in-Slack"
+            quote: "will be shared in a canvas in the huddle thread"
+            found_by: "gemini"
+            confirmed: true
       connections:
-        status: "unknown"
-        authorised_by: "unknown"
-        summary: "Not stated for these features."
-        evidence: []
+        status: "yes"
+        authorised_by: "both"
+        summary: "On their own these features use Slack data only. Where enterprise search is enabled, AI search answers can also use connected outside sources, which org owners and admins enable and members connect. See Enterprise search."
+        evidence:
+          - url: "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
+            quote: "Search results, AI answers, and Slackbot responses will only include source content that the person searching has permission to access."
+            confirmed: true
+          - url: "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
+            quote: "Org Owners and Org Admins can enable or disable enterprise search."
+            confirmed: true
   - name: "Advanced AI (recaps, file summaries, translations, AI workflows, canvas generation, Slackbot)"
     what_it_does: "Daily channel recaps, file summaries, translations, AI workflow steps, canvas drafts and the Slackbot assistant."
     plans: "Business+ and Enterprise+; limited Slackbot preview may appear on Free and Pro."
@@ -220,6 +234,7 @@ pages_to_monitor:
   - "https://slack.com/help/articles/52414744085139-Connect-Slackbot-to-other-apps-with-MCP"
   - "https://slack.com/help/articles/52462803708819-Use-Slackbot-to-work-with-other-apps-from-Slack"
   - "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
+  - "https://slack.com/help/articles/31377193680019-Use-AI-to-take-huddle-notes-in-Slack"
 contradictions:
   - >-
     "Never" vs. "unless you opt in": the AI principles page says customer data is never used to train LLMs; the privacy

@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Access facts sign-off</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm, exact worksheet for one person signing off research.
+   IDEA: an inspector's sign-off sheet: each item gets a stamp.
+   PICTURE: the live checklist itself, with a progress strip across the top band.
+   COLOUR and TYPE: oxford blue band, white panels, magenta only for "still to do"; Red Hat Display + Text.
+   LAYOUT: one centred column, four steps, sticky progress on wide screens. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6fb,#070f26);--panel:light-dark(#ffffff,#0e1a3a);--ink:light-dark(#0b1f4b,#e8ecf7);
+--soft:light-dark(#4a5a80,#a8b3d1);--line:light-dark(#d9dfec,#22305a);--band:#0b1f4b;--hot:#e0115f;
+--ok:light-dark(#0b7a4b,#4fd39a);--okbg:light-dark(#e6f6ee,#0f2e22);--warnbg:light-dark(#fde8ef,#3a0f20);--chip:light-dark(#eef1f8,#16244a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+a{color:inherit}
+.top{background:var(--band);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px) 22px}
+.top h1{font-size:clamp(30px,5vw,44px)}
+.top p{max-width:62ch;margin:10px 0 0;color:#cdd6ef}
+.prog{position:sticky;top:0;z-index:5;background:var(--band);color:#fff;padding:10px max(5vw,16px);display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-top:1px solid #1d3570}
+.bar{flex:1 1 220px;height:10px;background:#1d3570;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#fff;transition:width .3s}
+.prog b{font-family:"Red Hat Display";font-size:18px}
+.save{font-size:13px;color:#cdd6ef}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+section{margin-top:36px}
+.step{display:flex;gap:14px;align-items:baseline;margin-bottom:6px}
+.step span{font-family:"Red Hat Display";font-weight:700;color:var(--hot)}
+h2{font-size:26px}
+.lead{color:var(--soft);margin:4px 0 16px;max-width:66ch}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:12px 0}
+.card.done{border-color:var(--ok)}
+.card h3{font-size:18px;margin-bottom:6px}
+.meta{font-size:14px;color:var(--soft)}
+.ctx{margin:8px 0 12px;font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.links a,.btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--chip);text-decoration:none;font:600 14px "Red Hat Text";color:var(--ink);cursor:pointer}
+.links a:hover,.btn:hover{border-color:var(--ink)}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.opt input{margin-top:4px;width:18px;height:18px;flex:none}
+.opt:has(input:checked){border-color:var(--ink);background:var(--chip)}
+.rec{font-size:12px;font-weight:600;color:var(--ok);margin-left:6px}
+blockquote{margin:10px 0;padding:12px 14px;border-left:4px solid var(--band);background:var(--chip);border-radius:0 8px 8px 0;font-size:15px}
+:root[data-theme=dark] blockquote{border-left-color:#8ea2e0}
+.stamps{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.stamp{min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:transparent;font:600 14px "Red Hat Text";color:var(--ink);cursor:pointer}
+.stamp[aria-pressed=true].found{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.stamp[aria-pressed=true].miss,.stamp[aria-pressed=true].noload{background:var(--warnbg);border-color:var(--hot);color:var(--hot)}
+textarea{width:100%;margin-top:10px;min-height:44px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:16px "Red Hat Text";resize:vertical}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.sign{display:flex;gap:12px;align-items:flex-start}
+.sign input{width:22px;height:22px;margin-top:2px;flex:none}
+.todo{font-size:13px;color:var(--hot);font-weight:600}
+.okt{font-size:13px;color:var(--ok);font-weight:600}
+.finish{background:var(--band);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.finish p{color:#cdd6ef;margin:6px 0 12px}
+.finish .btn{background:#fff;color:#0b1f4b;border-color:#fff}
+pre{white-space:pre-wrap;background:#0a1838;color:#e8ecf7;padding:12px;border-radius:8px;font-size:13px;max-height:220px;overflow:auto}
+.tip{font-size:14px;color:var(--soft)}
+@media(max-width:600px){.prog{position:static}h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Access facts sign-off: 6 vendors</h1>
+  <p>Seven decisions, 12 quotes to eyeball, then a sign-off per vendor. Your answers save as you go, and Claude can read them directly when you're done. About 25 minutes.</p>
+</header>
+<div class="prog" role="status"><b id="pct">0 of 0</b><div class="bar"><i id="barfill"></i></div><span class="save" id="save">Loading saved answers…</span></div>
+<main>
+  <section>
+    <div class="step"><span>Step 1</span><h2>Make seven calls</h2></div>
+    <p class="lead">Claude and Gemini agreed on 37 of the 44 facts. Claude re-checked the other seven against the vendors' pages: five went Gemini's way and are already in the files. These are the calls that are left, plus a few only you can make. Claude's suggestion is marked, but it's your call.</p>
+    <div id="decisions"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 2</span><h2>Spot-check 12 quotes</h2></div>
+    <p class="lead">Claude found all 84 quotes word for word on the live vendor pages, so nothing here rests on Gemini alone. These 12 are the ones worth your own eyes: seven that Gemini's pass led to (Claude moved each to a working link) and five that carry the most weight. Click <b>Jump to quote</b>: in Chrome the page opens with the quote highlighted. If nothing highlights, press Ctrl+F (Cmd+F on a Mac) and paste a few distinctive words. Then stamp it.</p>
+    <p class="tip">"Close enough" counts as <b>not found</b>. Quotes on the site must be word for word, so Claude will fix the wording or drop the quote.</p>
+    <div id="quotes"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 3</span><h2>Sign off each vendor</h2></div>
+    <p class="lead">Your sign-off is what publishes the access facts for a vendor: the "What it can reach and do" block on its page and the same facts in the register. The rest of each vendor page is already live. You're vouching that you looked at the draft and the sourcing process held up, not that you personally re-checked every line.</p>
+    <div id="vendors"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 4</span><h2>Hand it back</h2></div>
+    <div class="finish">
+      <h3>When you're done, tell Claude "access answers are in."</h3>
+      <p>Claude reads your answers from this page, edits the vendor files, sets your access sign-off dates and updates the pull request for you to merge. If saving isn't working, copy your answers and paste them into the chat instead.</p>
+      <button class="btn" id="copy" type="button">Copy my answers</button>
+      <span class="save" id="copied"></span>
+      <pre id="summary"></pre>
+    </div>
+  </section>
+</main>
+<script>
+{
+const GH = "https://github.com/judsoder/gadvalleydigital/blob/vaw/access-register/data/vendors/";
+const DECISIONS = [
+ {
+  "id": "label",
+  "vendor": "all",
+  "title": "The \"Review with security\" label: which rule?",
+  "ctx": "The label marks a feature that reads your data, reads outside content, and can take actions. After Gemini's pass Claude narrowed it: a read-only connection (Slack enterprise search) no longer counts as acting. It now fires on 8 of the 11 features assessed, which is most of the agent-style ones.",
+  "links": [
+   [
+    "Preview: the register",
+    "https://b9e0423a-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/register/"
+   ]
+  ],
+  "opts": [
+   [
+    "acts",
+    "Keep the narrowed rule: reads your data + reads outside content + can take actions",
+    true
+   ],
+   [
+    "connect",
+    "Widen it again: \"can take actions or connect to other systems\""
+   ],
+   [
+    "drop",
+    "Drop the label; show the four facts and let readers judge"
+   ]
+  ]
+ },
+ {
+  "id": "huddle",
+  "vendor": "slack",
+  "title": "Slack core AI: is posting huddle notes \"drafts\" or \"can take actions\"?",
+  "ctx": "Claude first said \"answers only.\" Gemini said \"can take actions\" because AI huddle notes are shared in a canvas in the huddle thread when the huddle ends, with no approval step. Claude confirmed that on Slack's page. The notes stay inside the channel or DM where the huddle happened.",
+  "links": [
+   [
+    "Use AI to take huddle notes",
+    "https://slack.com/help/articles/31377193680019-Use-AI-to-take-huddle-notes-in-Slack"
+   ]
+  ],
+  "opts": [
+   [
+    "drafts",
+    "\"Drafts\": it creates content, inside the same conversation",
+    true
+   ],
+   [
+    "acts",
+    "\"Can take actions\": it posts without anyone approving"
+   ]
+  ]
+ },
+ {
+  "id": "connect",
+  "vendor": "slack",
+  "title": "Slack core AI: does it read outside content?",
+  "ctx": "Gemini said yes, because summaries work in Slack Connect channels shared with other organizations. Both pages it cited return \"not found,\" and Claude found no live Slack page that says so. Slack does say AI huddle notes can't be used with external people or guests. You may know from using it.",
+  "links": [
+   [
+    "Security for Slack AI",
+    "https://slack.com/help/articles/28310650165907-Security-for-Slack-AI"
+   ]
+  ],
+  "opts": [
+   [
+    "unknown",
+    "Keep \"Not stated\" until a Slack page says it",
+    true
+   ],
+   [
+    "yes",
+    "I know it works in Slack Connect channels: mark \"Yes\" and I'll find the source"
+   ]
+  ]
+ },
+ {
+  "id": "msemail",
+  "vendor": "microsoft-365",
+  "title": "Microsoft Copilot (paid): does email count as outside content?",
+  "ctx": "Both passes marked \"reads outside content: yes.\" One reason is web search. The other is that Copilot grounds on the user's email. Microsoft's page says it grounds on email; it doesn't call email outside content. Microsoft does describe classifiers against cross-prompt injection.",
+  "links": [
+   [
+    "Copilot data, privacy and security",
+    "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+   ]
+  ],
+  "opts": [
+   [
+    "both",
+    "Keep both reasons: web search and email",
+    true
+   ],
+   [
+    "web",
+    "Web search only; leave email out"
+   ]
+  ]
+ },
+ {
+  "id": "mschange",
+  "vendor": "microsoft-365",
+  "title": "Microsoft: add a change-log entry for December 1?",
+  "ctx": "Gemini's pass led to this. Microsoft's release notes say that from Dec 1, 2026, federated Copilot connectors can create, update and delete content in third-party services from Copilot Chat, each with the user's confirmation. Before that they were read-only. A change-log entry would publish with the Microsoft page and feed your \"changed since you approved it\" story.",
+  "links": [
+   [
+    "Microsoft 365 Copilot release notes",
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+   ],
+   [
+    "Federated connectors overview",
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  ],
+  "opts": [
+   [
+    "add",
+    "Add a dated change-log entry now",
+    true
+   ],
+   [
+    "hold",
+    "Hold it until the access facts are signed off"
+   ]
+  ]
+ },
+ {
+  "id": "esdefault",
+  "vendor": "slack",
+  "title": "Slack enterprise search: change the default from \"Not stated\"?",
+  "ctx": "You signed off \"Not stated\" on Dec 2. Slack's setup page says enterprise search is disabled by default for most organizations, but may be enabled automatically if you use the Google Drive or OneDrive and SharePoint apps in Slack. Both passes found that sentence.",
+  "links": [
+   [
+    "Set up and manage Slack enterprise search",
+    "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
+   ]
+  ],
+  "opts": [
+   [
+    "varies",
+    "Change to \"Varies\" and cite Slack's page",
+    true
+   ],
+   [
+    "keep",
+    "Keep \"Not stated\""
+   ]
+  ]
+ },
+ {
+  "id": "nav",
+  "vendor": "all",
+  "title": "Add \"Your register\" to the Vendor AI Watch sub-navigation?",
+  "ctx": "The register is linked from the index and from vendor pages. A link in the sub-navigation (next to All tools, Latest changes, Methodology) is a one-line edit to Base.astro, which is Antigravity's file.",
+  "links": [
+   [
+    "Preview: the register",
+    "https://b9e0423a-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/register/"
+   ]
+  ],
+  "opts": [
+   [
+    "add",
+    "Yes, add it (Claude makes the one-line edit)",
+    true
+   ],
+   [
+    "gem",
+    "Yes, but have Antigravity do it"
+   ],
+   [
+    "no",
+    "No, keep it off the navigation"
+   ]
+  ]
+ }
+];
+const QUOTES = [
+ {
+  "id": "a1",
+  "vendor": "microsoft-365",
+  "url": "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections",
+  "q": "Copilot Chat in Outlook can access user data to provide relevant responses.",
+  "what": "Copilot Chat's Outlook exception (led by Gemini)"
+ },
+ {
+  "id": "a2",
+  "vendor": "microsoft-365",
+  "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+  "q": "Where a connector provides the tools, Copilot can also create, update, or delete data in the connected system on the user's behalf.",
+  "what": "Connectors can write, update and delete (led by Gemini)"
+ },
+ {
+  "id": "a3",
+  "vendor": "microsoft-365",
+  "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+  "q": "Tools that create, update, or delete data initially require the user's explicit approval.",
+  "what": "Write actions need approval at first (led by Gemini)"
+ },
+ {
+  "id": "a4",
+  "vendor": "microsoft-365",
+  "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+  "q": "Microsoft Copilot only surfaces organizational data to which individual users have at least view permissions.",
+  "what": "Copilot reach follows the user's permissions"
+ },
+ {
+  "id": "a5",
+  "vendor": "google-workspace",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in-Google-Workspace.html",
+  "q": "Admins can control which third-party connectors are enabled for their organization and manage access policies.",
+  "what": "Admins control Gemini connectors (led by Gemini)"
+ },
+ {
+  "id": "a6",
+  "vendor": "google-workspace",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in-Google-Workspace.html",
+  "q": "This feature will be ON by default for users with Gemini for Google Workspace access",
+  "what": "Gemini connectors on by default"
+ },
+ {
+  "id": "a7",
+  "vendor": "google-workspace",
+  "url": "https://support.google.com/gemini/answer/14959807",
+  "q": "For users with a work or school Google Account, access to apps must be enabled by your Workspace administrator.",
+  "what": "Gemini app: admin must enable apps (led by Gemini)"
+ },
+ {
+  "id": "a8",
+  "vendor": "slack",
+  "url": "https://slack.com/help/articles/31377193680019-Use-AI-to-take-huddle-notes-in-Slack",
+  "q": "It's not possible to use AI notes in huddles with external people or guests.",
+  "what": "Huddle notes not for external people (led by Gemini)"
+ },
+ {
+  "id": "a9",
+  "vendor": "slack",
+  "url": "https://slack.com/help/articles/31377193680019-Use-AI-to-take-huddle-notes-in-Slack",
+  "q": "will be shared in a canvas in the huddle thread",
+  "what": "Huddle notes shared to the thread (led by Gemini)"
+ },
+ {
+  "id": "a10",
+  "vendor": "salesforce",
+  "url": "https://help.salesforce.com/s/articleView?id=ai.agent_execution_data.htm&type=5",
+  "q": "Without additional configuration, the customer has access to all of the records that the agent user has access to.",
+  "what": "Service agent: customer reaches what the agent user can"
+ },
+ {
+  "id": "a11",
+  "vendor": "zendesk",
+  "url": "https://support.zendesk.com/hc/en-us/articles/9174548349978-About-actions-for-auto-assist-and-action-flows",
+  "q": "Pre-approved actions run automatically in procedures, ideal for information-gathering or high-confidence tasks.",
+  "what": "Pre-approved actions skip the human approval"
+ },
+ {
+  "id": "a12",
+  "vendor": "notion",
+  "url": "https://www.notion.com/help/how-notion-protects-against-prompt-injection-risks",
+  "q": "Read third party content (website forms/pages).",
+  "what": "Notion agents read third-party content"
+ }
+];
+const VENDORS = [
+ {
+  "id": "microsoft-365",
+  "name": "Microsoft 365",
+  "gist": "Copilot Chat: only what the user supplies (plus an Outlook exception), web grounding, agents can act. Paid Copilot: the user's Graph data, web and email, agents and connectors can act; connectors gained write actions Dec 1."
+ },
+ {
+  "id": "google-workspace",
+  "name": "Google Workspace",
+  "gist": "Both features read what the user can open, read email and web, and can act (calendar, Drive, email). Third-party connectors launched Sept 2026, on by default, admin-controlled, read-only for now."
+ },
+ {
+  "id": "slack",
+  "name": "Slack",
+  "gist": "Core AI: member's Slack data, read-only apart from huddle notes. Slackbot: same access as the member, Internet search, acts through MCP apps with optional approval. Enterprise search: connected apps including mail, answers only."
+ },
+ {
+  "id": "salesforce",
+  "name": "Salesforce (Agentforce / Einstein)",
+  "gist": "Reach depends on agent type. Service agents run as an agent user on channels open to unauthenticated users; without extra configuration the customer reaches what that user can. Agents act and call external systems."
+ },
+ {
+  "id": "zendesk",
+  "name": "Zendesk",
+  "gist": "Auto assist reads customer tickets and suggests replies and actions for agent approval; pre-approved actions run automatically. AI agents talk to customers directly and act in authorized systems autonomously."
+ },
+ {
+  "id": "notion",
+  "name": "Notion",
+  "gist": "Notion Agent has the user's permissions, reads third-party pages and web search, edits pages and acts in connected apps, with user-chosen approval. Owners can turn off web search and limit MCP connections."
+ }
+];
+const vname = id => (VENDORS.find(v=>v.id===id)||{name:"All six vendors"}).name;
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const enc = s => encodeURIComponent(s).replace(/-/g,"%2D");
+const frag = q => { const w=q.replace(/[.]$/,"").split(/\s+/); return w.length<=8 ? enc(w.join(" ")) : enc(w.slice(0,4).join(" "))+","+enc(w.slice(-3).join(" ")); };
+
+let state = {decisions:{},quotes:{},signoff:{},notes:{}};
+let ref = null, timer = null, ready = false;
+
+function render(){
+  document.getElementById("decisions").innerHTML = DECISIONS.map(d=>`
+    <div class="card${state.decisions[d.id]?" done":""}" id="d-${d.id}">
+      <div class="meta">${esc(vname(d.vendor))}</div><h3>${esc(d.title)}</h3>
+      <p class="ctx">${esc(d.ctx)}</p>
+      <div class="links">${d.links.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join("")}</div>
+      <div class="opts" role="radiogroup">${d.opts.map(([v,t,rec])=>`<label class="opt"><input type="radio" name="${d.id}" value="${v}" ${state.decisions[d.id]===v?"checked":""} data-dec="${d.id}"><span>${esc(t)}${rec?'<span class="rec">Claude suggests</span>':""}</span></label>`).join("")}</div>
+      <textarea placeholder="Note for Claude (optional)" data-note="${d.id}">${esc(state.notes[d.id]||"")}</textarea>
+    </div>`).join("");
+  document.getElementById("quotes").innerHTML = QUOTES.map((q,i)=>`
+    <div class="card${state.quotes[q.id]?" done":""}">
+      <div class="meta">${i+1} of ${QUOTES.length} · ${esc(vname(q.vendor))}</div><h3>${esc(q.what)}</h3>
+      <blockquote>${esc(q.q)}</blockquote>
+      <div class="links"><a href="${esc(q.url)}#:~:text=${frag(q.q)}" target="_blank" rel="noopener">Jump to quote ↗</a><button class="btn" type="button" data-cq="${q.id}">Copy quote</button></div>
+      <div class="stamps">${[["found","Found, word for word"],["miss","Not found / different wording"],["noload","Page won't load"]].map(([v,t])=>`<button class="stamp ${v}" type="button" aria-pressed="${state.quotes[q.id]===v}" data-q="${q.id}" data-v="${v}">${t}</button>`).join("")}</div>
+      ${state.quotes[q.id]&&state.quotes[q.id]!=="found"?`<textarea placeholder="What did the page say instead? (optional)" data-note="${q.id}">${esc(state.notes[q.id]||"")}</textarea>`:""}
+    </div>`).join("");
+  document.getElementById("vendors").innerHTML = VENDORS.map(v=>{
+    const open = openItems(v.id);
+    return `<div class="card${state.signoff[v.id]?" done":""}">
+      <h3>${esc(v.name)}</h3><p class="ctx">${esc(v.gist)}</p>
+      <div class="links"><a href="${GH}${v.id}.yaml" target="_blank" rel="noopener">Open the draft file ↗</a></div>
+      <label class="sign"><input type="checkbox" data-sign="${v.id}" ${state.signoff[v.id]?"checked":""}><span>I've skimmed it and I'm comfortable publishing the access facts for ${esc(v.name)}.<br>${open?`<span class="todo">${open} item${open>1?"s":""} above still open for this vendor</span>`:`<span class="okt">Steps 1 and 2 done for this vendor</span>`}</span></label>
+    </div>`}).join("");
+  progress();
+}
+function openItems(vid){
+  return DECISIONS.filter(d=>d.vendor===vid&&!state.decisions[d.id]).length + QUOTES.filter(q=>q.vendor===vid&&!state.quotes[q.id]).length;
+}
+function progress(){
+  const total = DECISIONS.length+QUOTES.length+VENDORS.length;
+  const done = Object.keys(state.decisions).length+Object.keys(state.quotes).length+Object.values(state.signoff).filter(Boolean).length;
+  document.getElementById("pct").textContent = `${done} of ${total} done`;
+  document.getElementById("barfill").style.width = (100*done/total)+"%";
+  document.getElementById("summary").textContent = summary();
+}
+function summary(){
+  const L=["VERIFY ANSWERS (access facts)"];
+  DECISIONS.forEach(d=>{const o=d.opts.find(x=>x[0]===state.decisions[d.id]); L.push(`- ${d.title} ${o?o[1]:"(not answered)"}${state.notes[d.id]?" | note: "+state.notes[d.id]:""}`)});
+  QUOTES.forEach((q,i)=>{const v={found:"found",miss:"NOT found",noload:"page won't load"}[state.quotes[q.id]]||"(not checked)"; L.push(`- Quote ${i+1} (${vname(q.vendor)}, ${q.what}): ${v}${state.notes[q.id]?" | "+state.notes[q.id]:""}`)});
+  VENDORS.forEach(v=>L.push(`- Sign off ${v.name}: ${state.signoff[v.id]?"YES":"no"}`));
+  return L.join("\n");
+}
+function setSave(t){document.getElementById("save").textContent=t}
+function persist(){
+  try{localStorage.setItem("vaw-verify-access",JSON.stringify(state))}catch(e){}
+  if(!ready) return;
+  clearTimeout(timer);
+  timer=setTimeout(async()=>{
+    if(!ref){setSave("Saved in this browser only. Use Copy my answers at the end.");return}
+    try{ state.updated=new Date().toString(); await ref.set(state); setSave("Saved. Claude can read these answers."); }
+    catch(e){ setSave("Couldn't save online. Use Copy my answers at the end."); }
+  },500);
+}
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.dataset.dec){state.decisions[t.dataset.dec]=t.value;render();persist()}
+  if(t.dataset.sign){state.signoff[t.dataset.sign]=t.checked;render();persist()}
+});
+document.addEventListener("input",e=>{
+  const t=e.target; if(t.dataset.note){state.notes[t.dataset.note]=t.value;progress();persist()}
+});
+document.addEventListener("click",async e=>{
+  const t=e.target.closest("button"); if(!t) return;
+  if(t.dataset.q){const cur=state.quotes[t.dataset.q]; if(cur===t.dataset.v) delete state.quotes[t.dataset.q]; else state.quotes[t.dataset.q]=t.dataset.v; render();persist()}
+  if(t.dataset.cq){const q=QUOTES.find(x=>x.id===t.dataset.cq); try{await navigator.clipboard.writeText(q.q);t.textContent="Copied"}catch(err){t.textContent="Select the quote and copy it"}}
+  if(t.id==="copy"){try{await navigator.clipboard.writeText(summary());document.getElementById("copied").textContent=" Copied. Paste it into the chat."}catch(err){document.getElementById("copied").textContent=" Copy blocked: select the text below instead."}}
+});
+try{const s=JSON.parse(localStorage.getItem("vaw-verify-access")||"null"); if(s) state=Object.assign(state,s)}catch(e){}
+render();
+(async()=>{
+  const fail=setTimeout(()=>{ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.")},10000);
+  try{
+    const c=window.claude; const db=c&&c.use?await c.use("db"):null;
+    if(!db){clearTimeout(fail);ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.");return}
+    ref=db.doc("verify/access");
+    const snap=await ref.get();
+    const data=snap&&(typeof snap.data==="function"?snap.data():(snap.data!==undefined?snap.data:snap));
+    if(data&&typeof data==="object"&&data.decisions){state=Object.assign({decisions:{},quotes:{},signoff:{},notes:{}},data);render()}
+    clearTimeout(fail);ready=true;setSave("Answers save automatically. Claude can read them.");
+  }catch(e){clearTimeout(fail);ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.")}
+})();
+}
+</script>
+</body>
+</html>

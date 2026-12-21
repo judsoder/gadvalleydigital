@@ -33,7 +33,7 @@ const data = vendors.map((v) => {
                 a.connections.status === 'yes'
                   ? `Yes (${label.authorised[a.connections.authorised_by].toLowerCase()})`
                   : label.connections[a.connections.status],
-              all: Boolean(sig && sig.reads && sig.outside && sig.sends),
+              all: Boolean(sig && sig.reads && sig.outside && sig.acts),
             }
           : null,
       };
@@ -92,7 +92,8 @@ const json = JSON.stringify(data).replace(/</g, '\\u003c');
   <p>
     <strong>Review with security</strong> marks a feature that, by the vendor's own description, does three things at
     once: it reads your organization's data, it reads content that people outside your organization can write (web
-    pages, inbound email, shared files, customer tickets), and it can take actions or connect to other systems.
+    pages, inbound email, shared files, customer tickets), and it can take actions such as changing records or
+    sending messages, with or without an approval step.
     Security teams ask about those three together. The label is a prompt to look closer. It is not a finding that
     the feature is unsafe, and its absence is not a finding that a feature is safe.
   </p>

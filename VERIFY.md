@@ -151,36 +151,65 @@ Use the batch 5 sign-off page (5 decisions, 24 quotes). What changed after compa
   default-availability policy turned unconfigured features on from Oct 22, 2026; docs contradict each other on the
   cloud agent default; Anthropic keeps Claude Fable prompts by default; two patched Copilot CLI advisories.
 
-## 9. Access facts, first six vendors: Claude's first pass done Dec 21, 2026. Gemini and Jud pending.
+## 9. Access facts, first six vendors: both passes merged Dec 21, 2026. Waiting on Jud.
 
 > **Not published.** `access_verification.jud` is unset on all six files, so production shows none of this. Preview
 > builds show it marked "Draft."
 
-Vendors: Microsoft 365, Google Workspace, Slack, Salesforce, Zendesk, Notion. 11 features, 44 facts, 69 quotes.
-Claude fetched each cited page and found every quote word for word (`confirmed: true`). The Salesforce help page is
-JavaScript-only, so it was read in a rendered browser instead of the fetcher.
+Vendors: Microsoft 365, Google Workspace, Slack, Salesforce, Zendesk, Notion. 11 features, 44 facts, 84 quotes, every
+one found word for word on a live vendor page by Claude (`confirmed: true`).
 
-**Next, in order:**
-1. **Gemini blind pass** on the same six vendors, in the `access` schema (SPEC section 12). Same rules as before: exact
-   page URLs, no ellipses, flag anything inferred. Do not show Gemini this draft first.
-2. **Claude** diffs the two and builds the sign-off page.
-3. **Jud** resolves disagreements, makes the decisions below, and sets `access_verification.jud`.
+Use the access sign-off page, `tools/verify-access.html` (7 decisions, 12 quotes). What changed after comparing with
+Gemini's blind pass (`gemini/access-pass`, `research/gemini-access/`):
 
-**Decisions for Jud (so far):**
-- [ ] **The label.** "Review with security" fires when a feature reads your data, reads outside content, and can act or
-      connect. Right rule, right wording?
-- [ ] **Microsoft, email as outside content.** Copilot (paid) is marked "reads outside content: yes" for web search and
-      because it grounds on the user's email. Microsoft's page says it grounds on email; it does not call email outside
-      content. Keep, or count web search only?
-- [ ] **Salesforce.** The help page says that without additional configuration, a customer talking to a Service agent
-      "has access to all of the records that the agent user has access to." It's in the reach summary. Prominent enough?
-- [ ] **Slack enterprise search default.** Slack's setup page says it is disabled by default for most organizations but
-      "may be enabled automatically" if you use the Google Drive or OneDrive and SharePoint apps. The signed-off
-      `default_state` is "unknown." Change it to "varies"? (Not changed in this branch.)
-- [ ] **Google connections.** Third-party connections for Gemini are "not stated" on the pages reviewed. Workspace
-      Studio agents and Gemini Enterprise connectors exist as separate products; add them as features later?
-- [ ] **Navigation.** The register is linked from the Vendor AI Watch index and vendor pages. Adding "Your register" to
-      the sub-navigation means a one-line edit to `Base.astro`, which is Antigravity's file. Want it?
+- **Agreement:** 37 of 44 values matched before any re-checking. Salesforce, Zendesk and Notion matched on every fact.
+- **Gemini's sourcing did not hold up; its conclusions mostly did.** Of the 119 quotes in its files: 23 are word for
+  word at the URL cited; 29 are real wording but sit on a different live page than the one cited; 41 cite a URL that
+  returns "not found" and the wording wasn't found elsewhere; 15 cite Salesforce help article IDs that don't exist; 11
+  cite a page that loads but doesn't contain the quote. Its own "validated" check covered format (length, no ellipses,
+  non-root URL), not whether the page exists. None of its quotes were merged as written. Seven quotes its pass led to
+  are in the files under the correct live URL, marked `found_by: "gemini"`.
+- **Microsoft:** Gemini was right on two Copilot Chat facts. Actions are now "can take actions" (agents reached from
+  Copilot Chat can act; pay-as-you-go agents are off by default for unlicensed users), and connections are authorised
+  by admins and users. Added the Outlook exception to Copilot Chat's reach. Added to paid Copilot: federated
+  connectors can create, update and delete data in connected systems, with the user's approval at first. Microsoft's
+  release notes date that change **Dec 1, 2026**.
+- **Google:** Gemini was right and Claude had missed it. Third-party connectors for Gemini in Workspace launched
+  Sept 15, 2026, are on by default, are admin-controlled, and are read-only for now. Workspace integrations also
+  connect the Gemini app to third-party services. Both connection facts are now "yes."
+- **Slack core AI:** connections now "yes" (search answers can use enterprise search sources where enabled). Actions
+  moved from "answers only" to "drafts" because huddle notes are shared in a canvas in the huddle thread; Gemini said
+  "can take actions" (decision). Outside content stays "not stated": the pages Gemini cited for Slack Connect return
+  "not found" and no live Slack page says it (decision).
+- **The label rule was narrowed.** A read-only connection no longer counts as acting, so Slack enterprise search is no
+  longer labelled. The label now fires on 8 of 11 features.
+
+**Decisions for Jud (on the sign-off page):**
+- [ ] The "Review with security" rule: keep the narrowed version?
+- [ ] Slack core AI: huddle notes as "drafts" or "can take actions"?
+- [ ] Slack core AI: outside content stays "not stated"?
+- [ ] Microsoft Copilot (paid): email as outside content, or web search only?
+- [ ] Microsoft: add a Dec 1, 2026 change-log entry for connector write actions?
+- [ ] Slack enterprise search: change the signed-off default from "unknown" to "varies"?
+- [ ] Add "Your register" to the sub-navigation (`Base.astro`)?
+
+**Leads from Gemini's pass, not verified and not on the site:**
+- Zendesk: the Copilot product page says actions run "with agent oversight," while the help center says pre-approved
+  actions run automatically. Both sentences are real; possible contradiction entry.
+- Salesforce: a claimed contradiction on whether prompt-injection detection is on by default. Both URLs Gemini cited
+  point to articles that don't exist.
+- Notion: who can authorise AI connectors (workspace owner vs. "no admin access needed" for personal Gmail). The
+  second URL returns "not found."
+- Features Gemini says deserve their own entries: Copilot Studio autonomous agents, Researcher and Analyst agents,
+  Google Workspace Studio, Agentforce in Slack, Slack's MCP server, Zendesk voice AI agents and QA, Notion Custom
+  Agents and Notion Mail AI.
+
+**Seen while re-checking (existing published sources):** two URLs already in the files returned "not found" on
+Dec 21: `https://slack.com/help/articles/33498045392659` (cited as evidence in `slack.yaml`) and Notion's AI
+supplementary terms page (in `notion.yaml` `pages_to_monitor`). Worth a look at the next monitor run.
 
 **Not assessed in this pass:** Teams meeting Copilot, Gemini Notebook, Slack's predictive features, Einstein predictive
 features, and Notion's model and data-sharing settings. Those features carry no `access` block.
+
+**Lesson for the next Gemini pass:** have it fetch each cited URL and confirm the quote is on the page before it
+reports. Its quotes are often right and its links often are not.

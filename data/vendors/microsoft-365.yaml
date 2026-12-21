@@ -9,7 +9,7 @@ verification:
   jud: "2026-12-02"
 access_verification:
   claude: "2026-12-21"
-  gemini: null
+  gemini: "2026-12-21"
   jud: null
 summary: >-
   Microsoft has two tiers. Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat) comes at no extra cost with eligible Microsoft 365 plans and is
@@ -38,13 +38,17 @@ ai_features:
     access:
       reach:
         scope: "supplied"
-        summary: "Without a paid Copilot license, Copilot Chat answers from the web. It uses organizational content only when the user supplies it: pasting text, uploading a file, working with content open in Outlook or Teams, or using a pay-as-you-go agent that has access to organizational content."
+        summary: "Without a paid Copilot license, Copilot Chat answers from the web. It uses organizational content only when the user supplies it: pasting text, uploading a file, working with open content, or using a pay-as-you-go agent that has access to organizational content. One exception on the same page: Copilot Chat in Outlook can access the user's own data, such as email, calendar, meetings and chats."
         evidence:
           - url: "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
             quote: "Copilot Chat is not grounded in organizational content like files, emails, or chats as part of the chat experience"
             confirmed: true
           - url: "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
             quote: "Unlike Microsoft Copilot, Copilot Chat can only access organizational content in select circumstances."
+            confirmed: true
+          - url: "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
+            quote: "Copilot Chat in Outlook can access user data to provide relevant responses."
+            found_by: "gemini"
             confirmed: true
       outside_inputs:
         status: "yes"
@@ -54,22 +58,31 @@ ai_features:
             quote: "Copilot Chat is a generative AI service grounded in data from the public web from the Bing search service."
             confirmed: true
       actions:
-        level: "drafts"
-        summary: "Answers questions and generates content, including Word, Excel and PowerPoint files. Agents reached from Copilot Chat can do more; see Connections."
+        level: "acts"
+        summary: "On its own it answers questions and generates content, including Word, Excel and PowerPoint files. Agents that users reach from Copilot Chat can take actions. Agents that use shared tenant data are pay-as-you-go and off by default for users without a paid Copilot license."
         evidence:
           - url: "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
             quote: "Copilot Chat allows users to generate files from prompts within the Word, Excel, and PowerPoint agents."
             confirmed: true
+          - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agents-overview"
+            quote: "Agents can retrieve information, summarize data, or even take actions like sending emails or updating records."
+            confirmed: true
+          - url: "https://learn.microsoft.com/en-us/copilot/agents"
+            quote: "Pay-as-you-go agents are turned off by default for Copilot Chat (Basic) and Microsoft 365 Copilot (Basic) users"
+            confirmed: true
       connections:
         status: "yes"
-        authorised_by: "admin"
-        summary: "Users can reach agents from Copilot Chat, including pay-as-you-go agents that have access to organizational content. Admins choose which agents are allowed in the Microsoft 365 admin center."
+        authorised_by: "both"
+        summary: "Users can discover and use agents from Copilot Chat, including pay-as-you-go agents that have access to organizational content. Admins control and configure access to agents in the Microsoft 365 admin center."
         evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/agents"
+            quote: "Copilot Chat users can discover and use agents from the chat UX."
+            confirmed: true
+          - url: "https://learn.microsoft.com/en-us/copilot/agents"
+            quote: "Control and configure access to agents within the Microsoft 365 admin center."
+            confirmed: true
           - url: "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
             quote: "By using a pay-as-you-go agent that has access to organizational content."
-            confirmed: true
-          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
-            quote: "Admins have full control to select which agents are allowed in their organization."
             confirmed: true
   - name: "Microsoft Copilot (paid license)"
     what_it_does: "AI inside Word, Excel, PowerPoint, Outlook and Teams that can draw on emails, files and chats via Microsoft Graph."
@@ -112,10 +125,18 @@ ai_features:
             confirmed: true
       actions:
         level: "acts"
-        summary: "Copilot itself drafts and summarizes inside the Microsoft 365 apps. Agents added to Copilot can go further and take actions such as sending email or updating records."
+        summary: "Copilot itself drafts and summarizes inside the Microsoft 365 apps. Agents added to Copilot can take actions such as sending email or updating records. Federated connectors can also create, update or delete data in connected systems on the user's behalf; Microsoft says those tools initially require the user's explicit approval."
         evidence:
           - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agents-overview"
             quote: "Agents can retrieve information, summarize data, or even take actions like sending emails or updating records."
+            confirmed: true
+          - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+            quote: "Where a connector provides the tools, Copilot can also create, update, or delete data in the connected system on the user's behalf."
+            found_by: "gemini"
+            confirmed: true
+          - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+            quote: "Tools that create, update, or delete data initially require the user's explicit approval."
+            found_by: "gemini"
             confirmed: true
       connections:
         status: "yes"
@@ -218,6 +239,8 @@ pages_to_monitor:
   - "https://learn.microsoft.com/en-us/purview/retention-policies-copilot"
   - "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
   - "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agents-overview"
+  - "https://learn.microsoft.com/en-us/copilot/agents"
+  - "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
 contradictions:
   - >-
     Copilot is covered by Microsoft's enterprise data protection terms, but web queries Copilot sends to Bing are

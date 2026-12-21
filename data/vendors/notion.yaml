@@ -9,7 +9,7 @@ verification:
   jud: "2026-12-02"
 access_verification:
   claude: "2026-12-21"
-  gemini: null
+  gemini: "2026-12-21"
   jud: null
 summary: >-
   Notion AI (Notion Agent, workspace Q&A, research mode, meeting notes, connectors) is bundled into the Business and
@@ -75,7 +75,7 @@ ai_features:
         summary: "AI connectors such as Slack, and MCP servers that each user connects and authenticates. Workspace owners can control who is allowed to connect custom MCP servers and other third-party tools."
         evidence:
           - url: "https://www.notion.com/help/notion-agent"
-            quote: "Once you connect an app and authenticate, your Agent can look up info in that app and may be able to take actions there for you."
+            quote: "Once you connect an app and authenticate, your Agent can look up info in that app and may be able to take actions there"
             confirmed: true
           - url: "https://www.notion.com/help/how-notion-protects-against-prompt-injection-risks"
             quote: "can control who is allowed to connect custom MCP servers and other third-party tools"

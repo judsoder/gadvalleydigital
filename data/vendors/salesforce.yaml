@@ -9,7 +9,7 @@ verification:
   jud: "2026-12-03"
 access_verification:
   claude: "2026-12-21"
-  gemini: null
+  gemini: "2026-12-21"
   jud: null
 summary: >-
   Salesforce's AI comes in two kinds: older predictive Einstein features (lead and opportunity scoring and similar)
