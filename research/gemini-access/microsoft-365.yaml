@@ -1,0 +1,103 @@
+vendor: "microsoft-365"
+researched: "2026-12-21"
+features:
+  - name: "Microsoft Copilot Chat"
+    access:
+      reach:
+        scope: "supplied"
+        summary: "Grounded primarily in public web data and content the user supplies (prompts, uploaded files, or the open file in Word, Excel, PowerPoint, or Edge). Exceptions: Copilot Chat in Outlook can access the user's emails, calendar, meetings, chats, and OneDrive/SharePoint files, and metered pay-as-you-go agents can access shared tenant data when enabled."
+        inferred: false
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-chat-privacy-protections"
+            quote: "Unlike Microsoft Copilot, Copilot Chat can only access organizational content in select circumstances."
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-chat-privacy-protections"
+            quote: "Copilot Chat is only aware of the specific content that the user has open and cannot access other work data unless the user provides it."
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-chat-privacy-protections"
+            quote: "Copilot Chat in Outlook can access user data to provide relevant responses."
+      outside_inputs:
+        status: "yes"
+        summary: "Reads public web pages via Bing web search, externally authored uploaded/open files, and inbound emails in Outlook. Controlled by the 'Allow web search in Copilot' Cloud Policy (enabled by default in commercial tenants, off by default in US Government GCC/DoD); when admin-enabled, the user-facing Web content toggle defaults to on."
+        inferred: false
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-chat-privacy-protections"
+            quote: "Copilot Chat is a generative AI service grounded in data from the public web from the Bing search service."
+          - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access"
+            quote: "If the IT admin enables web search, the Web content toggle is turned on by default."
+      actions:
+        level: "acts"
+        summary: "Base Copilot Chat answers questions and drafts content, while enabled Copilot Studio agents (pay-as-you-go metered billing for tenant data) and MCP-based federated connectors can create, update, or delete records in connected systems. Write, update, and delete tools initially require explicit user approval, though users can choose whether Copilot asks again for a tool."
+        inferred: false
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/purchase-manage-agents"
+            quote: "agents that access shared tenant data, such as SharePoint or Graph Connector content, are billed based on metered consumption."
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/connectors/federated-connectors-overview"
+            quote: "Tools that create, update, or delete data initially require the user's explicit approval."
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/connectors/federated-connectors-overview"
+            quote: "Users can choose whether Copilot asks again for that tool, as described in Confirm an action."
+      connections:
+        status: "yes"
+        authorised_by: "both"
+        summary: "Links to Microsoft, third-party, and custom Copilot Studio agents as well as synced Copilot connectors and MCP-based federated connectors. Admins approve, enable, scope, or block agents and connectors in the Microsoft 365 admin center; once available, end users add agents and authenticate individually to federated services under their own permissions."
+        inferred: false
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/manage-agents"
+            quote: "You can manage agents for Copilot by using the Microsoft 365 admin center."
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/manage-agents"
+            quote: "Before you make these agents available to members of your organization, these agents go through an admin approval to ensure compliance and readiness."
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/connectors/federated-connectors-overview"
+            quote: "Actions run in the third-party service on behalf of the user and are limited by that user's permissions."
+
+  - name: "Microsoft Copilot (paid license)"
+    access:
+      reach:
+        scope: "user"
+        summary: "Reads organizational content across Microsoft Graph (emails, Teams chats, meetings, SharePoint, OneDrive, calendar, and synced Copilot connectors) bounded strictly by the signed-in user's existing Microsoft 365 permissions."
+        inferred: false
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+            quote: "Content in Microsoft Graph, such as emails, chats, and documents that you have permission to access."
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-copilot-data-protection"
+            quote: "Permissions come first. Copilot only summarizes or references content that the user is already authorized to access."
+      outside_inputs:
+        status: "yes"
+        summary: "Reads public web pages via Bing web search and externally authored content inside the user's Microsoft Graph (inbound emails, external Teams chats, externally shared files). Web search is enabled by default in commercial tenants and governed by the 'Allow web search in Copilot' Cloud Policy."
+        inferred: false
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access"
+            quote: "If the IT admin enables web search, the Web content toggle is turned on by default."
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+            quote: "Content in Microsoft Graph, such as emails, chats, and documents that you have permission to access."
+      actions:
+        level: "acts"
+        summary: "Answers questions, drafts content across Microsoft 365 apps, and executes create, update, and delete actions in connected third-party and Microsoft systems via MCP-based federated connectors and agents. Write and delete tools initially prompt for explicit user approval, with an option for the user to stop repeat prompts for a specific tool."
+        inferred: false
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/connectors/federated-connectors-overview"
+            quote: "Tools that create, update, or delete data initially require the user's explicit approval."
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/connectors/federated-connectors-overview"
+            quote: "Users can choose whether Copilot asks again for that tool, as described in Confirm an action."
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/connectors/federated-connectors-overview"
+            quote: "Actions run in the third-party service on behalf of the user and are limited by that user's permissions."
+      connections:
+        status: "yes"
+        authorised_by: "both"
+        summary: "Links to third-party apps, agents, synced Copilot connectors, and MCP servers via federated Copilot connectors. Admins configure connectors and approve or block agents in the Microsoft 365 admin center; end users add admin-enabled agents and authenticate with their own credentials to connected third-party services."
+        inferred: false
+        evidence:
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/connectors/federated-connectors-overview"
+            quote: "Microsoft 365 Copilot supports federated Copilot connectors to enable organizations to connect their data to Copilot by using Model Context Protocol (MCP)."
+          - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/manage-agents"
+            quote: "Before you make these agents available to members of your organization, these agents go through an admin approval to ensure compliance and readiness."
+
+contradictions:
+  - "Copilot Chat supplied-only framing vs. Outlook Graph access: https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-chat-privacy-protections states 'Copilot Chat is only aware of the specific content that the user has open and cannot access other work data unless the user provides it,' yet on the same page states 'Copilot Chat in Outlook can access user data to provide relevant responses.'"
+missing_features:
+  - name: "Microsoft Copilot Studio (autonomous agents)"
+    url: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agent-event-triggers-overview"
+    quote: "Unlike topic triggers, which require input from a user, event triggers allow an agent to act autonomously in response to the specified event."
+  - name: "Microsoft Security Copilot"
+    url: "https://learn.microsoft.com/en-us/copilot/security/microsoft-security-copilot"
+    quote: "Security Copilot provides a natural language, assistive copilot experience."
+  - name: "Researcher and Analyst agents"
+    url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/agent-installation"
+    quote: "Currently, only Researcher and Analyst are deployed this way"

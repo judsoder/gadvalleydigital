@@ -1,0 +1,96 @@
+vendor: "google-workspace"
+researched: "2026-12-21"
+features:
+  - name: "Gemini in Workspace apps (Gmail, Docs, Sheets, Slides, Drive, Meet, Chat)"
+    access:
+      reach:
+        scope: "user"
+        summary: "Inherits the signed-in user's existing Google Workspace permissions and only accesses data the user can already view. Turning off Gemini for one specific Workspace app in the Admin console does not prevent Gemini in another enabled app from accessing that app's data."
+        inferred: false
+        evidence:
+          - url: "https://workspace.google.com/blog/product-updates/workspace-intelligence"
+            quote: "Existing permissions apply: Gemini only accesses data you already have permission to view."
+          - url: "https://support.google.com/a/answer/15698295"
+            quote: "Even if Gemini is off for a specific app, users can still access its data when using Gemini in other apps."
+      outside_inputs:
+        status: "yes"
+        summary: "Inferred yes because Gemini in Workspace apps reads and summarizes Gmail threads (including inbound external emails), Drive files accessible to the user (including externally shared files), and Meet sessions with external guests. Accessing Gemini in Workspace requires Smart features and personalization, which Google sets off by default in the EEA, Japan, Switzerland, and the UK."
+        inferred: true
+        evidence:
+          - url: "https://support.google.com/mail/answer/14785001"
+            quote: "Summarize: Synthesize long email threads into concise bullet points."
+          - url: "https://support.google.com/meet/answer/3058864"
+            quote: "The meeting organizer, internal invitees, and external guests can see that the calendar event contains an attachment with the meeting notes document."
+          - url: "https://support.google.com/mail/answer/10079371"
+            quote: "By default, smart feature settings are off"
+      actions:
+        level: "acts"
+        summary: "Drafts and edits content in Docs, Sheets, Slides, and Gmail, and can execute Workspace actions in Gmail such as deleting multiple emails, adding labels, and adding events to Google Calendar. Actions are user-initiated and include UI confirmation steps."
+        inferred: false
+        evidence:
+          - url: "https://support.google.com/mail/answer/14785001"
+            quote: "Organize: Ask Gemini to do things like delete multiple emails or add labels."
+          - url: "https://workspaceupdates.googleblog.com/2025/03/quickly-add-events-to-google-calendar-based-on-your-emails-with-gemini-in-gmail.html"
+            quote: "Upon clicking this option, the side panel in Gmail will open to confirm the event has been added to your calendar."
+          - url: "https://support.google.com/docs/answer/13843491"
+            quote: "You can use Gemini in Docs to draft new content quickly, improve your writing, summarize content, and more."
+      connections:
+        status: "yes"
+        authorised_by: "admin"
+        summary: "Supports third-party Model Context Protocol (MCP) integrations (including Asana, Atlassian Rovo, HubSpot, Intuit Mailchimp, Intuit QuickBooks, Monday, and Salesforce) in Docs, Sheets, Slides, and Chat. Admins control which third-party connectors are enabled and manage access policies at the domain, OU, or group level in the Admin console."
+        inferred: false
+        evidence:
+          - url: "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in.html"
+            quote: "directly interact with Asana, Atlassian Rovo, HubSpot, Intuit Mailchimp, Intuit QuickBooks, Monday, and Salesforce through Model Context Protocol (MCP) integrations."
+          - url: "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in.html"
+            quote: "Admins can control which third-party connectors are enabled for their organization and manage access policies."
+
+  - name: "Gemini app (gemini.google.com and mobile)"
+    access:
+      reach:
+        scope: "user"
+        summary: "Reads user-supplied prompts and file uploads, and can also read the signed-in user's Google Calendar, Docs, Classroom, Drive, Gmail, Keep, and Tasks content when Workspace apps are connected (requires Gemini History on). The Admin console setting allowing users to connect Workspace apps is on by default."
+        inferred: false
+        evidence:
+          - url: "https://support.google.com/a/answer/14571493"
+            quote: "This setting is on by default, meaning users can connect Workspace apps to the Gemini app."
+          - url: "https://support.google.com/a/answer/14571493"
+            quote: "Users can let the Gemini app use their Workspace content in Google Calendar, Google Docs, Google Classroom, Google Drive, Gmail, Google Keep, and Google Tasks."
+      outside_inputs:
+        status: "yes"
+        summary: "Always uses public web information from Google Search, even when History is off or signed out, and reads inbound emails and externally shared files when Workspace apps are connected."
+        inferred: false
+        evidence:
+          - url: "https://support.google.com/gemini/answer/13594961"
+            quote: "Gemini can always use public information from Google Search, even if History is off or you're signed out."
+      actions:
+        level: "acts"
+        summary: "Through connected Workspace apps, the Gemini app can create and modify Google Calendar events, add and update Google Tasks and reminders, and create or edit Keep notes, in addition to exporting drafts to Docs and Gmail."
+        inferred: false
+        evidence:
+          - url: "https://workspaceupdates.googleblog.com/2025/05/google-workspace-apps-for-gmail-google.html"
+            quote: "Calendar: create an event based on specific details or based on the conversation with the Gemini app"
+          - url: "https://workspaceupdates.googleblog.com/2025/05/google-workspace-apps-for-gmail-google.html"
+            quote: "Tasks: add reminders and tasks, including those based on your conversations with Gemini, or view and update a list of your tasks."
+      connections:
+        status: "yes"
+        authorised_by: "admin"
+        summary: "For work or school Google Workspace accounts, connected apps in the Gemini app can only be enabled or disabled by the Google Workspace administrator via the Admin console (though Workspace apps are enabled by default for users to connect)."
+        inferred: false
+        evidence:
+          - url: "https://support.google.com/gemini/answer/13594961"
+            quote: "Important: If you're using Gemini with a work or school account, apps can only be enabled or disabled by the account's Google Workspace administrator."
+
+contradictions:
+  - "Admin-only vs. user connection of apps in the Gemini app: https://support.google.com/gemini/answer/13594961 states 'If you're using Gemini with a work or school account, apps can only be enabled or disabled by the account's Google Workspace administrator,' whereas https://support.google.com/a/answer/14571493 states 'This setting is on by default, meaning users can connect Workspace apps to the Gemini app.'"
+  - "Gemini in Workspace default ON vs. Smart features default OFF in EEA/UK/Switzerland/Japan: https://support.google.com/a/answer/15698295 states 'The default setting for Gemini features in Workspace services is On,' while https://support.google.com/mail/answer/10079371 states 'By default, smart feature settings are off' in those regions."
+missing_features:
+  - name: "Google Workspace Studio"
+    url: "https://workspaceupdates.googleblog.com/2025/12/create-ai-agents-to-automate-work-with-google-workspace-studio.html"
+    quote: "Today we're introducing Google Workspace Studio: the place to create, manage, and share AI agents to automate work in Workspace—no coding required."
+  - name: "Gemini Notebook (formerly NotebookLM)"
+    url: "https://workspaceupdates.googleblog.com/2026/07/notebooklm-is-now-gemini-notebook.html"
+    quote: "We're renaming NotebookLM to Gemini Notebook."
+  - name: "Google Vids (with Gemini Omni)"
+    url: "https://workspaceupdates.googleblog.com/2026/07/cast-yourself-in-ai-video-clips-using-your-personal-avatar-with-gemini-omni-in-vids.html"
+    quote: "Users now have access to Gemini Omni directly within Google Vids."

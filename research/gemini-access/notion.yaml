@@ -1,0 +1,59 @@
+vendor: "notion"
+researched: "2026-12-21"
+features:
+  - name: "Notion AI / Notion Agent (writing, workspace Q&A, research mode, meeting notes)"
+    access:
+      reach:
+        scope: "user"
+        summary: "Notion AI and the personal Notion Agent inherit the signed-in user's exact Notion workspace permissions and enforce source-system permissions at query time for connected apps in Enterprise Search. (Separate Custom Agents operate with independent, creator-assigned permissions.)"
+        inferred: false
+        evidence:
+          - url: "https://www.notion.com/help/notion-ai-security-practices"
+            quote: "Notion AI can only ever use content you give it access to."
+          - url: "https://www.notion.com/help/get-started-with-notion-agent"
+            quote: "Notion Agent has the same permissions you do. If you can't view or edit specific content, your agent can't either."
+          - url: "https://www.notion.so/help/enterprise-search"
+            quote: "Source-system permissions are enforced at query time, so people only see connected content they already have access to"
+      outside_inputs:
+        status: "yes"
+        summary: "Ingests external content via AI Web Search and Research Mode (workspace owners can disable via Settings > Notion AI > AI Web Search), transcribes meeting audio including external participants in AI Meeting Notes (with consent prompt), and reads external content from connected apps like Gmail, Slack, and MCP servers."
+        inferred: false
+        evidence:
+          - url: "https://www.notion.com/help/notion-ai"
+            quote: "To do this, go to Settings → Notion AI and under AI Web Search, toggle off Enable web search for workspace."
+          - url: "https://www.notion.com/help/take-meeting-notes-in-notion"
+            quote: "By doing this, you're confirming that everyone in the meeting has given their consent for the meeting to be recorded and transcribed."
+      actions:
+        level: "acts"
+        summary: "Notion Agent directly creates and edits pages and databases across the workspace in multi-step workflows using workspace and connected-app context, rather than only answering questions or generating unapplied drafts. Changes are applied directly and can be reverted via Version History."
+        inferred: false
+        evidence:
+          - url: "https://www.notion.com/help/get-started-with-notion-agent"
+            quote: "It can help you create and edit pages and databases using context from your workspace and connected apps."
+      connections:
+        status: "yes"
+        authorised_by: "both"
+        summary: "Workspace-wide Notion AI Connectors (Slack, Google Drive, Jira, Microsoft Teams, Business/Enterprise Gmail) require a Notion workspace owner. Individual users can also authorize personal connections without admin access (such as Personal Gmail and Notion MCP OAuth), and Business/Enterprise workspace owners can control who may add custom MCP connections for Notion Agent."
+        inferred: false
+        evidence:
+          - url: "https://www.notion.so/help/notion-ai-connectors"
+            quote: "To set up a Notion AI connector, you need to be the owner of your Notion workspace."
+          - url: "https://www.notion.so/help/personal-gmail-ai-connector"
+            quote: "This article covers the personal Gmail connector for individual Notion users connecting their own inbox. No admin access needed"
+          - url: "https://www.notion.com/help/add-and-manage-connections"
+            quote: "Workspace owners can control who can add custom MCP connections for Notion Agent and Custom Agents."
+          - url: "https://developers.notion.com/docs/mcp"
+            quote: "After you authorize the connection, your AI assistant can read and update content that you can access in the selected workspace."
+
+contradictions:
+  - "Who can authorize Notion AI Connectors: https://www.notion.so/help/notion-ai-connectors states 'To set up a Notion AI connector, you need to be the owner of your Notion workspace,' whereas https://www.notion.so/help/personal-gmail-ai-connector states individual users can connect their own Gmail inbox with 'No admin access needed.'"
+missing_features:
+  - name: "Custom Agents"
+    url: "https://www.notion.com/help/custom-agents-sharing-and-permissions"
+    quote: "Custom Agents operate with their own independent permissions separate from individual user permissions."
+  - name: "Enterprise Search & Notion AI Connectors"
+    url: "https://www.notion.so/help/enterprise-search"
+    quote: "Source-system permissions are enforced at query time, so people only see connected content they already have access to"
+  - name: "Notion Mail AI"
+    url: "https://www.notion.com/blog/introducing-notion-mail"
+    quote: "Ask Notion AI for help, and it will auto-label incoming emails based on what's important to you."

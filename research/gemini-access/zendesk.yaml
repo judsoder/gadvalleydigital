@@ -1,0 +1,94 @@
+vendor: "zendesk"
+researched: "2026-12-21"
+features:
+  - name: "Zendesk AI features in the Suite and Copilot add-on (e.g., intelligent triage, summaries, auto assist)"
+    access:
+      reach:
+        scope: "assigned"
+        summary: "Intelligent triage reads ticket subjects and first public comments; auto assist reads tickets alongside admin-activated knowledge sources, procedures, and external systems connected in Admin Center via custom API actions or MCP servers."
+        inferred: false
+        evidence:
+          - url: "https://support.zendesk.com/hc/en-us/articles/4550640560538"
+            quote: "Classifications are made based on a ticket's subject and the text of the first public comment."
+          - url: "https://support.zendesk.com/hc/en-us/articles/9174548349978"
+            quote: "You can use standard actions without setup or create custom actions via APIs to connect external systems."
+      outside_inputs:
+        status: "yes"
+        summary: "Intelligent triage, summaries, and auto assist directly process inbound customer-written ticket subjects and public comments from end users. Admins can scope auto assist to specific channels, agent groups, and suggestion modes."
+        inferred: false
+        evidence:
+          - url: "https://support.zendesk.com/hc/en-us/articles/4550640560538"
+            quote: "Intelligent triage classifications are supported for tickets started with a public comment by either an agent or end user."
+      actions:
+        level: "acts"
+        summary: "Intelligent triage populates ticket classification fields for routing; auto assist drafts replies and executes Zendesk and third-party actions (such as updating fields or processing returns) with agent approval, or automatically when admins configure pre-approved actions."
+        inferred: false
+        evidence:
+          - url: "https://www.zendesk.com/service/ai/copilot/"
+            quote: "With agent oversight, it can automatically trigger actions like updating fields and processing returns without the need for manual steps."
+          - url: "https://support.zendesk.com/hc/en-us/articles/9174548349978"
+            quote: "Pre-approved actions run automatically in procedures, ideal for information-gathering or high-confidence tasks."
+          - url: "https://www.zendesk.com/service/ai/copilot/"
+            quote: "Yes, copilot can take actions in third-party systems such as Shopify, Jira, Slack, and more."
+      connections:
+        status: "yes"
+        authorised_by: "admin"
+        summary: "Connects to third-party systems (such as Shopify, Jira, Slack, and custom APIs) via Action Builder, custom actions, and OAuth-authenticated external MCP servers. Connections are created and managed by admins in Admin Center."
+        inferred: false
+        evidence:
+          - url: "https://www.zendesk.com/service/ai/copilot/"
+            quote: "These actions can be performed within Zendesk or across third-party systems."
+          - url: "https://support.zendesk.com/hc/en-us/articles/10497779528730"
+            quote: "MCP connections are created and managed in Admin Center."
+          - url: "https://support.zendesk.com/hc/en-us/articles/10497779528730"
+            quote: "OAuth is the only supported authentication method for MCP server connections."
+
+  - name: "AI agents (customer-facing bots)"
+    access:
+      reach:
+        scope: "assigned"
+        summary: "Reads admin-connected knowledge sources (Help Center articles, external repositories, uploaded files, and crawled web pages), configured procedures, and customer/order data retrieved via authorized API or MCP actions."
+        inferred: false
+        evidence:
+          - url: "https://www.zendesk.com/service/ai/ai-agents/"
+            quote: "Knowledge sources are the information your AI agent uses to create AI-generated answers to questions from your customers."
+          - url: "https://www.zendesk.com/service/ai/ai-agents/"
+            quote: "The agent uses approved product information, customer data, policies, and order details to provide a relevant answer."
+      outside_inputs:
+        status: "yes"
+        summary: "Directly receives and processes inbound customer messages across messaging, email, web forms, and voice, and can import external public website content via admin-configured web crawlers."
+        inferred: false
+        evidence:
+          - url: "https://www.zendesk.com/service/ai/ai-agents/"
+            quote: "Start with an AI agent that answers customer questions using content from trusted knowledge sources."
+          - url: "https://developer.zendesk.com/documentation/zendesk-ai/ai-agents/building-an-ai-powered-automation-bot/"
+            quote: "With these APIs, you can automate text-based conversations by sending and receiving messages to your bot and subscribing to bot events using webhooks."
+      actions:
+        level: "acts"
+        summary: "Replies directly to end users, updates tickets, and autonomously executes configured multi-step workflows and approved actions across connected systems such as updating orders, generating return labels, or processing refunds."
+        inferred: false
+        evidence:
+          - url: "https://www.zendesk.com/service/ai/ai-agents/"
+            quote: "The agent completes approved actions across connected systems, such as updating an order, generating a return label, or processing a refund."
+          - url: "https://www.zendesk.com/service/ai/"
+            quote: "Resolve complex, multi-step workflows across channels with AI agents that take action across your systems."
+      connections:
+        status: "yes"
+        authorised_by: "admin"
+        summary: "Links to external platforms, APIs, external knowledge sources, and external MCP servers via Action Builder, Integration Builder, AI Agents APIs, and the Zendesk MCP client, configured and authorized by admins in Admin Center."
+        inferred: false
+        evidence:
+          - url: "https://support.zendesk.com/hc/en-us/articles/10497779528730"
+            quote: "MCP connections are created and managed in Admin Center."
+          - url: "https://developer.zendesk.com/documentation/zendesk-ai/ai-agents/introduction/"
+            quote: "With these endpoints, you can automate support processes, integrate with external platforms, and customize how AI agents interact within Zendesk."
+
+contradictions:
+  - "Agent oversight vs. automatic pre-approved actions in auto assist: https://www.zendesk.com/service/ai/copilot/ describes actions as running 'With agent oversight,' whereas https://support.zendesk.com/hc/en-us/articles/9174548349978 states 'Pre-approved actions run automatically in procedures, ideal for information-gathering or high-confidence tasks.'"
+missing_features:
+  - name: "Zendesk QA (AutoQA and QA for AI agents / Voice QA)"
+    url: "https://www.zendesk.com/service/quality-assurance/"
+    quote: "Zendesk AutoQA scores the quality of all interactions, including those with AI agents and AI-assisted voice software, to continuously improve customer satisfaction."
+  - name: "Voice AI Agents (Zendesk Contact Center)"
+    url: "https://www.zendesk.com/service/contact-center/"
+    quote: "Automate up to 80% of interactions with AI that deliver outcomes, not just basic responses."

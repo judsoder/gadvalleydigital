@@ -1,0 +1,135 @@
+vendor: "slack"
+researched: "2026-12-21"
+features:
+  - name: "Core AI features (conversation summaries, huddle notes, search answers, message explanations)"
+    access:
+      reach:
+        scope: "user"
+        summary: "Reads only Slack data the signed-in member already has permission to access at the time of request. On Enterprise+, admins and canvas/list creators can restrict AI read access to specific channels, canvases, and lists."
+        inferred: false
+        evidence:
+          - url: "https://slack.com/help/articles/24736774640915-Security-for-AI-features-in-Slack"
+            quote: "Slack's AI features only use Slack data that members have access to at the time of request"
+          - url: "https://slack.com/help/articles/25049386377747-Restrict-AI-access-to-certain-channels-canvases-and-lists"
+            quote: "This setting only restricts AI read access to channels and content."
+      outside_inputs:
+        status: "yes"
+        summary: "Summaries, search answers, and message explanations work in Slack Connect channels and DMs shared with external organizations (no default blocks Slack Connect, though Enterprise+ admins can restrict specific channels). Exception: AI huddle notes cannot be used in huddles with external people or guests."
+        inferred: false
+        evidence:
+          - url: "https://slack.com/help/articles/31206161102995-Set-up-regional-AI-inference-for-Slack"
+            quote: "If you're working with people from another organization in a Slack Connect channel or direct message (DM)"
+          - url: "https://slack.com/help/articles/32816824300051-Use-AI-to-take-huddle-notes-in-Slack"
+            quote: "It's not possible to use AI notes in huddles with external people or guests."
+      actions:
+        level: "acts"
+        summary: "Conversation summaries, search answers, and message explanations are read-only, but AI huddle notes automatically creates a canvas and shares it to the huddle thread when the huddle ends without a separate pre-share approval step."
+        inferred: false
+        evidence:
+          - url: "https://slack.com/help/articles/32816824300051-Use-AI-to-take-huddle-notes-in-Slack"
+            quote: "When your huddle ends, notes will be organized into a canvas and shared to the huddle thread."
+      connections:
+        status: "yes"
+        authorised_by: "both"
+        summary: "Standalone Core AI on Pro/Business+ uses only Slack data, but on Enterprise+ with Enterprise search enabled, AI search answers can pull from connected external sources (enabled by Org Owners/Admins and connected by individual members)."
+        inferred: false
+        evidence:
+          - url: "https://slack.com/help/articles/39048332110611-Set-up-and-manage-Slack-enterprise-search"
+            quote: "Uncheck the boxes next to Include in traditional search results and Use as source in AI search answers and click Save."
+          - url: "https://slack.com/help/articles/39048332110611-Set-up-and-manage-Slack-enterprise-search"
+            quote: "Org Owners and Org Admins can enable or disable enterprise search."
+
+  - name: "Advanced AI (recaps, file summaries, translations, AI workflows, canvas generation, Slackbot)"
+    access:
+      reach:
+        scope: "user"
+        summary: "Reads only Slack data the signed-in member can already see plus connected third-party app data authorized to their account. On Enterprise+, channel/canvas AI restrictions limit AI read access only and do not block Slackbot from writing to restricted channels."
+        inferred: false
+        evidence:
+          - url: "https://slack.com/help/articles/24736774640915-Security-for-AI-features-in-Slack"
+            quote: "Similarly, summaries and Slackbot responses will never contain content that you could not otherwise see while reading channels or DMs."
+          - url: "https://slack.com/help/articles/25049386377747-Restrict-AI-access-to-certain-channels-canvases-and-lists"
+            quote: "This setting only restricts AI read access to channels and content."
+      outside_inputs:
+        status: "yes"
+        summary: "Reads messages and files in Slack Connect channels/DMs with external organizations and accesses external app data connected via Slackbot MCP servers or Enterprise search."
+        inferred: false
+        evidence:
+          - url: "https://slack.com/help/articles/31206161102995-Set-up-regional-AI-inference-for-Slack"
+            quote: "AI requests made by members of other organizations will be routed based on their workspace or Enterprise organization's configuration."
+          - url: "https://slack.com/help/articles/48169475921683-Use-Slackbot-to-work-with-other-apps-from-Slack"
+            quote: "Connect Slackbot to other apps your company uses so it can access information and take action on your behalf."
+      actions:
+        level: "acts"
+        summary: "Slackbot can send messages (including to read-restricted channels), edit canvases/lists, and take actions in third-party apps via MCP servers with user-configurable approval rules. AI workflow steps automatically generate and send outputs in Slack or third-party apps, with an admin setting to require review and approval before sending to a third-party app."
+        inferred: false
+        evidence:
+          - url: "https://slack.com/help/articles/25049386377747-Restrict-AI-access-to-certain-channels-canvases-and-lists"
+            quote: "Members can still use Slackbot to send messages to restricted channels or add content to canvases and lists."
+          - url: "https://slack.com/help/articles/48169475921683-Use-Slackbot-to-work-with-other-apps-from-Slack"
+            quote: "You can choose which tools it can use, and whether it'll ask for your approval before taking certain actions."
+          - url: "https://slack.com/help/articles/32817450732691-Use-AI-to-build-Slack-workflows"
+            quote: "add an AI step to workflows to generate AI answers or channel summaries automatically."
+          - url: "https://slack.com/help/articles/25313171822355-Manage-access-to-AI-features-in-Slack"
+            quote: "Whether AI-generated content requires review and approval before it's sent to a third-party app"
+      connections:
+        status: "yes"
+        authorised_by: "both"
+        summary: "Slackbot connects to third-party apps through MCP servers and AI workflow steps can use third-party connectors. App approval is always required from admins in Enterprise orgs (or workspaces with app approval on) before users connect their accounts; otherwise members can install and connect apps directly."
+        inferred: false
+        evidence:
+          - url: "https://slack.com/help/articles/48169475921683-Use-Slackbot-to-work-with-other-apps-from-Slack"
+            quote: "Slackbot can connect to third-party apps through MCP servers."
+          - url: "https://slack.com/help/articles/48169475921683-Use-Slackbot-to-work-with-other-apps-from-Slack"
+            quote: "App approval is always required in Enterprise organizations. Ask your admin to install an app, or submit a request."
+          - url: "https://slack.com/help/articles/48169475921683-Use-Slackbot-to-work-with-other-apps-from-Slack"
+            quote: "Once an app has been installed, connect your account to give Slackbot access to its MCP server and tools."
+
+  - name: "Enterprise search"
+    access:
+      reach:
+        scope: "user"
+        summary: "Permission-aware federated search across Slack and connected external data sources that only returns content the searching user already has permission to access. Org Owners and Admins can scope sources by user or IdP group."
+        inferred: false
+        evidence:
+          - url: "https://slack.com/help/articles/39048332110611-Set-up-and-manage-Slack-enterprise-search"
+            quote: "Search results, AI answers, and Slackbot responses will only include source content that the person searching has permission to access."
+      outside_inputs:
+        status: "yes"
+        summary: "Inferred yes because Enterprise search queries connected sources including Google Mail, Microsoft Outlook, Google Drive, GitHub, Salesforce, OneDrive/SharePoint, and Microsoft Teams, which routinely contain externally authored emails, files, and records, with no documented default filter excluding external authors."
+        inferred: true
+        evidence:
+          - url: "https://slack.com/help/articles/39048332110611-Set-up-and-manage-Slack-enterprise-search"
+            quote: "Supported data sources. Asana; Box; Confluence Cloud; Dropbox; GitHub; Google Drive; Google Mail; Jira Cloud; Microsoft Outlook; Microsoft Teams; OneDrive/SharePoint; Salesforce; Seismic."
+      actions:
+        level: "answers"
+        summary: "Read-only federated search and AI answer synthesis across Slack and connected external sources; Enterprise search does not perform write actions itself."
+        inferred: false
+        evidence:
+          - url: "https://slack.com/help/articles/39048332110611-Set-up-and-manage-Slack-enterprise-search"
+            quote: "Search results, AI answers, and Slackbot responses will only include source content that the person searching has permission to access."
+      connections:
+        status: "yes"
+        authorised_by: "both"
+        summary: "Connects to built-in third-party data sources and custom connectors. Disabled by default for most organizations (though may auto-enable if Google Drive or OneDrive/SharePoint apps are already in use); Org Owners/Admins enable sources and individual members then connect their own accounts."
+        inferred: false
+        evidence:
+          - url: "https://slack.com/help/articles/39048332110611-Set-up-and-manage-Slack-enterprise-search"
+            quote: "Org Owners and Org Admins can enable or disable enterprise search."
+          - url: "https://slack.com/help/articles/39048332110611-Set-up-and-manage-Slack-enterprise-search"
+            quote: "Once you make a data source available for your organization, members can connect their accounts to view content from that source in Slack search results."
+          - url: "https://slack.com/help/articles/39048332110611-Set-up-and-manage-Slack-enterprise-search"
+            quote: "For most organizations, enterprise search is disabled by default, but if you use the Google Drive or Microsoft One Drive and Sharepoint apps"
+
+contradictions:
+  - "Slack-controlled infrastructure vs. direct third-party LLM APIs: https://slack.com/help/articles/24736774640915-Security-for-AI-features-in-Slack states 'Customer data never leaves Slack-controlled infrastructure,' whereas https://slack.com/trust/data-management/privacy-principles states AI in Slack uses hosted LLMs 'or uses them directly through their APIs.'"
+missing_features:
+  - name: "Slack MCP server"
+    url: "https://docs.slack.dev/tools/mcp/slack-mcp-server-overview"
+    quote: "Admins can control which MCP servers are available in their workspace, and who within that workspace can access them."
+  - name: "Real-time Search API"
+    url: "https://docs.slack.dev/reference/apis/real-time-search"
+    quote: "This scope allows apps using AI features to query messages and files in private channels to help them answer user queries."
+  - name: "Agentforce in Slack"
+    url: "https://docs.slack.dev/ai-in-slack/ai-integrations/customizing-agentforce-agents-with-slack-actions"
+    quote: "Implementing custom Slack actions in your agent allows it to carry out certain tasks in Slack via the Slack Web API"

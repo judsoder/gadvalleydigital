@@ -1,0 +1,69 @@
+vendor: "salesforce"
+researched: "2026-12-21"
+features:
+  - name: "Agentforce platform and Einstein generative AI"
+    access:
+      reach:
+        scope: "assigned"
+        summary: "Splits by agent type: autonomous customer-facing Service and Engagement agents run under a dedicated, admin-assigned Agent User record created with minimal default access that admins expand via permission sets, whereas Employee Agents operate under the logged-in user's execution context (profile, permission sets, and sharing rules). Recorded as 'assigned' because autonomous agents operate via admin-assigned permissions independent of a signed-in human."
+        inferred: false
+        evidence:
+          - url: "https://help.salesforce.com/s/articleView?id=sf.agentforce_service_agent_user_config.htm"
+            quote: "The agent user is created with minimal access so that your agent is secure by default."
+          - url: "https://help.salesforce.com/s/articleView?id=sf.agentforce_service_agent_user_config.htm"
+            quote: "To support your use cases, expand your agent user's access, based on the principle of least privilege."
+          - url: "https://help.salesforce.com/s/articleView?id=sf.agent_execution_context_by_type.htm"
+            quote: "Employee agents operate under the logged-in user's execution context."
+          - url: "https://help.salesforce.com/s/articleView?id=sf.agent_execution_context_by_type.htm"
+            quote: "The user's profile, permission sets, and sharing rules/role determine the agent's actions and responses."
+      outside_inputs:
+        status: "yes"
+        summary: "Agentforce Service Agents directly read and respond to inbound external customer emails and web/Experience Cloud messaging conversations. The Einstein Trust Layer applies prompt injection defense and offers org-level Prompt Injection Detection (PID) configured by admins in Setup."
+        inferred: false
+        evidence:
+          - url: "https://help.salesforce.com/s/articleView?id=ai.asa_email_connect.htm"
+            quote: "Agentforce Service agents can autonomously respond to customer email inquiries."
+          - url: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_content_safety.htm"
+            quote: "Prompt injection detection is used to help detect malicious attacks that attempt to manipulate the LLMs into doing something it wasn't designed to do."
+          - url: "https://help.salesforce.com/s/articleView?id=sf.einstein_trust_layer_turn_on_prompt_injection_detection.htm"
+            quote: "These settings are applied at the Salesforce org level."
+      actions:
+        level: "acts"
+        summary: "Agents invoke Flows, Apex, and Prompt Templates to update CRM records, send customer email replies, and run scheduled prospect outreach. Admins can require user confirmation on custom actions that modify records and configure an Escalation subagent to hand off unresolved conversations to humans."
+        inferred: false
+        evidence:
+          - url: "https://help.salesforce.com/s/articleView?id=ai.gen_ai_prompt_builder_agent_actions.htm"
+            quote: "As part of the Salesforce Platform, Agents can invoke all your Flows, Apex, and now prompt templates during the execution phase."
+          - url: "https://help.salesforce.com/s/articleView?id=sf.agentforce_platform_update_record.htm"
+            quote: "Updates one or more fields on a record."
+          - url: "https://help.salesforce.com/s/articleView?id=sf.sales_engagement_agent_overview.htm"
+            quote: "Your Engagement agent can work around the clock, initiating contact with prospects on a schedule you set."
+          - url: "https://help.salesforce.com/s/articleView?id=sf.copilot_actions_create_custom.htm"
+            quote: "you can require an agent to ask the user to confirm the change before the agent can execute it."
+      connections:
+        status: "yes"
+        authorised_by: "admin"
+        summary: "Connects to third-party apps, tools, agents, and external models via MCP servers, AgentExchange, External Services/MuleSoft APIs, Agent-to-Agent (A2A), and BYOLLM in AI Models. Admins register and configure servers, named/external credentials, and permission sets in Setup (end users authenticate with their own OAuth credentials only when an admin configures per-user auth for an Employee agent)."
+        inferred: false
+        evidence:
+          - url: "https://help.salesforce.com/s/articleView?id=sf.extend_click_register_external_mcp_servers.htm"
+            quote: "From Setup, in the Quick Find box, enter API Catalog, and then select MCP Servers."
+          - url: "https://help.salesforce.com/s/articleView?id=sf.extend_click_register_external_mcp_servers.htm"
+            quote: "Salesforce also creates a named credential, external credential, and permission set to authenticate with your server."
+          - url: "https://help.salesforce.com/s/articleView?id=sf.mcp_auth_methods.htm"
+            quote: "End users access the server with their own credentials instead of a system-to-system OAuth 2.0 client credentials connection."
+          - url: "https://help.salesforce.com/s/articleView?id=mkt_data_einstein_studio_byollm.htm"
+            quote: "enables you to add a foundation model hosted on an external platform and connect it with AI Models (formerly Einstein Studio)."
+
+contradictions:
+  - "Prompt injection defense default-on vs. admin opt-in: https://help.salesforce.com/s/articleView?id=ai.generative_ai_content_safety.htm states 'Prompt injection defense is consistently applied to all user prompts,' whereas https://help.salesforce.com/s/articleView?id=sf.einstein_trust_layer_turn_on_prompt_injection_detection.htm instructs admins to 'Turn on prompt injection detection (PID) in Einstein Trust Layer Setup to monitor content.'"
+missing_features:
+  - name: "Einstein Activity Capture"
+    url: "https://help.salesforce.com/s/articleView?id=sf.einstein_sales_aac.htm&type=5"
+    quote: "Einstein Activity Capture gives your team and AI agents the critical context needed to make their next move."
+  - name: "Einstein Prediction Builder (Einstein Predictive AI)"
+    url: "https://help.salesforce.com/s/articleView?id=sf.einstein_builder_intro.htm&type=5"
+    quote: "Build AI predictions with confidence and save time."
+  - name: "AI in Data Cloud (Data 360 AI)"
+    url: "https://help.salesforce.com/s/articleView?id=sf.c360_a_ai.htm&type=5"
+    quote: "Let Einstein do the hard work and autoselect the capabilities that can best influence a predictive outcome."
