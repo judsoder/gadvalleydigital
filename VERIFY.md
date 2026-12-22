@@ -151,10 +151,21 @@ Use the batch 5 sign-off page (5 decisions, 24 quotes). What changed after compa
   default-availability policy turned unconfigured features on from Oct 22, 2026; docs contradict each other on the
   cloud agent default; Anthropic keeps Claude Fable prompts by default; two patched Copilot CLI advisories.
 
-## 9. Access facts, first six vendors: both passes merged Dec 21, 2026. Waiting on Jud.
+## 9. Access facts, first six vendors: Jud signed off Dec 22, 2026
 
-> **Not published.** `access_verification.jud` is unset on all six files, so production shows none of this. Preview
-> builds show it marked "Draft."
+> **Done.** Jud signed off all six vendors on Dec 22, 2026 (via the access sign-off page, all 12 quotes found).
+> `access_verification.jud` is set on all six files, so the access facts publish when the branch is merged.
+>
+> Decisions: keep the narrowed "Review with security" rule (reads your data + reads outside content + can take
+> actions). Slack huddle notes count as "drafts." Slack core AI outside content stays "not stated" until a Slack page
+> says it. Microsoft Copilot (paid) keeps both outside-content reasons, web search and email. Added a Dec 1, 2026
+> change-log entry for Microsoft's connector write actions. Slack enterprise search default changed from "unknown" to
+> "varies," citing Slack's page. "Your register" added to the sub-navigation in `Base.astro` (Jud approved the
+> one-line edit to Antigravity's file).
+>
+> Also fixed on Dec 22: the Slack plan quote was cited to `slack.com/help/articles/33498045392659`, which returns
+> "not found." The same sentence is on `slack.com/help/articles/39264531104275` (re-read Dec 22), so the evidence link
+> and the monitored page now point there.
 
 Vendors: Microsoft 365, Google Workspace, Slack, Salesforce, Zendesk, Notion. 11 features, 44 facts, 84 quotes, every
 one found word for word on a live vendor page by Claude (`confirmed: true`).
@@ -184,14 +195,14 @@ Gemini's blind pass (`gemini/access-pass`, `research/gemini-access/`):
 - **The label rule was narrowed.** A read-only connection no longer counts as acting, so Slack enterprise search is no
   longer labelled. The label now fires on 8 of 11 features.
 
-**Decisions for Jud (on the sign-off page):**
-- [ ] The "Review with security" rule: keep the narrowed version?
-- [ ] Slack core AI: huddle notes as "drafts" or "can take actions"?
-- [ ] Slack core AI: outside content stays "not stated"?
-- [ ] Microsoft Copilot (paid): email as outside content, or web search only?
-- [ ] Microsoft: add a Dec 1, 2026 change-log entry for connector write actions?
-- [ ] Slack enterprise search: change the signed-off default from "unknown" to "varies"?
-- [ ] Add "Your register" to the sub-navigation (`Base.astro`)?
+**Decisions (answered by Jud, Dec 22):**
+- [x] The "Review with security" rule: keep the narrowed version. **Yes.**
+- [x] Slack core AI: huddle notes are **"drafts."**
+- [x] Slack core AI: outside content **stays "not stated."**
+- [x] Microsoft Copilot (paid): **both** web search and email count as outside content.
+- [x] Microsoft: Dec 1, 2026 change-log entry for connector write actions. **Added.**
+- [x] Slack enterprise search default: **"varies,"** with Slack's sentence as the source.
+- [x] "Your register" in the sub-navigation (`Base.astro`). **Added.**
 
 **Leads from Gemini's pass, not verified and not on the site:**
 - Zendesk: the Copilot product page says actions run "with agent oversight," while the help center says pre-approved
@@ -205,8 +216,8 @@ Gemini's blind pass (`gemini/access-pass`, `research/gemini-access/`):
   Agents and Notion Mail AI.
 
 **Seen while re-checking (existing published sources):** two URLs already in the files returned "not found" on
-Dec 21: `https://slack.com/help/articles/33498045392659` (cited as evidence in `slack.yaml`) and Notion's AI
-supplementary terms page (in `notion.yaml` `pages_to_monitor`). Worth a look at the next monitor run.
+Dec 21. The Slack one is fixed (see the note at the top of this section). Still open: Notion's AI supplementary terms
+page (in `notion.yaml` `pages_to_monitor`). Worth a look at the next monitor run.
 
 **Not assessed in this pass:** Teams meeting Copilot, Gemini Notebook, Slack's predictive features, Einstein predictive
 features, and Notion's model and data-sharing settings. Those features carry no `access` block.

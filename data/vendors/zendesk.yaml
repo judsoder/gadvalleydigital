@@ -10,7 +10,7 @@ verification:
 access_verification:
   claude: "2026-12-21"
   gemini: "2026-12-21"
-  jud: null
+  jud: "2026-12-22"
 summary: >-
   Zendesk Suite includes a basic set of AI tools; more advanced ones (Copilot) are a paid add-on, and AI agents are
   configured separately. Zendesk says some AI features are on by default and others must be turned on, and it tracks
@@ -192,6 +192,9 @@ open_questions:
   - "Zendesk community threads (Feb and April 2026) report Copilot features such as ticket summaries being switched on without admins asking, with an external opt-out form; find Zendesk's own announcement."
   - "Find a Zendesk page that describes the support-ticket opt-out process, and confirm whether HIPAA/BAA accounts are excluded from training automatically."
 changelog:
+  - date: "2026-12-22"
+    change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
+    sources: []
   - date: "2026-12-03"
     change: "Jud verified. Training changed to opt-out: Zendesk says customers control model training, and the opt-out is a request to Zendesk support (Jud's correction; both models had missed it)."
     sources: []

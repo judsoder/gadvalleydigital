@@ -10,7 +10,7 @@ verification:
 access_verification:
   claude: "2026-12-21"
   gemini: "2026-12-21"
-  jud: null
+  jud: "2026-12-22"
 summary: >-
   Salesforce's AI comes in two kinds: older predictive Einstein features (lead and opportunity scoring and similar)
   and generative AI and agents (Agentforce), which run through the Einstein Trust Layer. Einstein generative AI is
@@ -154,6 +154,9 @@ open_questions:
   - "How long is the generative AI audit trail kept in Data 360?"
   - "Is data masking still disabled for agents, and does Salesforce say when that will change?"
 changelog:
+  - date: "2026-12-22"
+    change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
+    sources: []
   - date: "2026-12-03"
     change: "Jud verified; AI shown as on by default. Replaced a paraphrased Gemini quote with Salesforce's exact wording on customer data access."
     sources: []

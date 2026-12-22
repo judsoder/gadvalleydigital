@@ -10,7 +10,7 @@ verification:
 access_verification:
   claude: "2026-12-21"
   gemini: "2026-12-21"
-  jud: null
+  jud: "2026-12-22"
 summary: >-
   Gemini is now built into Google Workspace Business and Enterprise editions (the separate add-ons are no longer
   sold). Gemini features in Gmail, Docs, Drive, Meet and other apps are on by default in most regions; in the EEA, UK,
@@ -239,6 +239,9 @@ open_questions:
   - "How can Business Starter/Standard/Plus admins fully turn off Gemini in Workspace apps, given users can override the smart-features default?"
   - "Is Gemini Notebook on by default?"
 changelog:
+  - date: "2026-12-22"
+    change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
+    sources: []
   - date: "2026-12-02"
     change: "Jud verified, including three Gemini-found quotes."
     sources: []

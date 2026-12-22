@@ -10,7 +10,7 @@ verification:
 access_verification:
   claude: "2026-12-21"
   gemini: "2026-12-21"
-  jud: null
+  jud: "2026-12-22"
 summary: >-
   Slack's generative AI features (summaries, huddle notes, search answers, recaps, Slackbot) are included in paid
   plans, and owners and admins can restrict or turn off each one, including new AI features before they launch.
@@ -126,12 +126,18 @@ ai_features:
   - name: "Enterprise search"
     what_it_does: "AI search across Slack and connected third-party apps."
     plans: "Enterprise+ only."
-    default_state: "unknown"
-    default_notes: ""
+    default_state: "varies"
+    default_notes: "Off by default for most organizations, Slack says, but it may be turned on automatically if you use the Google Drive or Microsoft OneDrive and SharePoint apps in Slack."
     controlled_by: "admin"
     how_to_turn_off: "Feature access > AI settings page."
     evidence:
-      - url: "https://slack.com/help/articles/33498045392659"
+      - url: "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
+        quote: "For most organizations, enterprise search is disabled by default"
+        confirmed: true
+      - url: "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
+        quote: "if you use the Google Drive or Microsoft One Drive and Sharepoint apps in Slack it may be enabled automatically."
+        confirmed: true
+      - url: "https://slack.com/help/articles/39264531104275-Updates-to-feature-availability-and-pricing-for-Slack-plans"
         quote: "Advanced AI and Salesforce features are included in the new version of our Business+ plan and the new Enterprise+ plan."
         found_by: "gemini"
         confirmed: true
@@ -227,7 +233,7 @@ pages_to_monitor:
   - "https://slack.com/trust/data-management/privacy-principles"
   - "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
   - "https://slack.com/help/articles/28310650165907-Security-for-Slack-AI"
-  - "https://slack.com/help/articles/33498045392659"
+  - "https://slack.com/help/articles/39264531104275-Updates-to-feature-availability-and-pricing-for-Slack-plans"
   - "https://slack.com/slack-subprocessors"
   - "https://slack.com/slack-supplemental-terms"
   - "https://slack.com/help/articles/202026038-How-to-work-with-Slackbot"
@@ -251,6 +257,9 @@ open_questions:
   - "Gemini flagged a Supplemental Terms clause letting Salesforce 'train models for use by the services and features that Customer has access to.' Confirm wording and context."
   - "Confirm the subprocessor list URL and whether it names model providers."
 changelog:
+  - date: "2026-12-22"
+    change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
+    sources: []
   - date: "2026-12-02"
     change: "Jud verified. Dropped a Gemini quote Slack's page doesn't contain; plan details now follow Slack's feature-by-plan table."
     sources: []
