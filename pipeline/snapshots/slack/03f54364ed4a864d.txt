@@ -12,6 +12,7 @@ Suggested sidebar sections
 Conversation summaries
 Huddle notes
 Automatic search filters
+Image alt text generation
 Search answers
 Recaps
 File summaries
@@ -58,7 +59,9 @@ Whether people can share responses
 Slackbot
 Whether Slackbot can create and edit canvases
 Whether files can be used to generate responses
-Whether Slackbot can search the web
+Whether Slackbot can search the Internet
+Whether Slackbot can manage calendar events
+Whether Slackbot can draft and send email
 Note: The additional file setting you choose for search answers will also apply to Slackbot responses (or vice versa).
 Manage future AI feature access
 Workspace Primary Owners and Org Primary Owners can decide whether newly-released AI features are automatically turned on in their workspace or Enterprise organization. To prevent generative AI from being used in your workspace or org entirely, make sure to turn all existing AI features off and block future AI features.
@@ -77,7 +80,7 @@ Click AI.
 Next to Future AI feature releases, click Edit.
 Check or uncheck the box next to Always allow access to new AI features.
 Click Save.
-Note: This setting does not apply to future Slackbot releases. If Slackbot is enabled for your workspace or org, new functionality will be released automatically (though some may have their own separate admin setting, like web search).
+Note: This setting does not apply to future Slackbot releases. If Slackbot is enabled for your workspace or org, new functionality will be released automatically (though some may have their own separate admin setting, like Internet search).
 Who can use this feature?
 Workspace Owners/Admins and Org Owners/Admins
 Available on paid plans

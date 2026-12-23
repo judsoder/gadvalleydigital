@@ -1,0 +1,71 @@
+Trust at Gong
+Secure by design. Trusted by enterprises
+With over 5,000 customers, Gong helps revenue organizations drive growth with confidence, backed by Gong Revenue AI built for scale, trust, and measurable impact.
+Our commitment to compliance
+Gong has attained an extensive list of certifications and attestations to comply with global compliance standards.
+SOC 2 (Type 2)
+Service Controls
+ISO/IEC 42001:2023
+Artificial Intelligence Management System
+ISO/IEC 27001:2022
+Information Security Management System (ISMS)
+ISO/IEC 27017
+Information security controls for cloud services
+ISO/IEC 27018
+Protection of PII in public clouds acting as PII processors
+ISO/IEC 27701
+Privacy Information Management System (PIMS)
+PCI DSS - SAQD
+The Payment Card Industry Data Security Standard
+Security requirements
+Health Information Privacy
+Security Trust Assurance and Risk (STAR) Registry
+Cloud Security Alliance
+Data Privacy Framework (DPF) Program
+Enterprise-grade protection for revenue teams
+From security to privacy to compliance, the Gong Revenue AI platform is engineered to meet enterprise demands — so you can scale with confidence, accelerate execution, and meet global standards, without compromise.
+Security and availability
+Protect revenue-critical data with security that scales
+Keep your systems resilient, teams productive, and data under control. Gong's security program provides multi-layered protection including encryption, multi-factor authentication, and least privilege access controls, combined with real-time monitoring, threat detection, and built-in redundancy. With over 99.5 percent uptime and backed by a global security team, it's designed to deliver safety, continuity, and peace of mind at scale.
+Privacy and compliance
+Address global data privacy needs without slowing down
+Gong is built to help you meet evolving privacy regulations with flexibility and control. Configure how data is collected, accessed, and retained — while aligning to standards like GDPR and CCPA. Our third-party certifications, backed by independent audits, ensure the platform meets global privacy obligations, while giving you controls to support your own compliance needs.
+AI governance
+Empower revenue teams with AI you can trust
+Drive smarter decisions and better outcomes knowing Gong Revenue AI was built responsibly. Gong is ISO 42001-certified, purpose-built for revenue teams, and guided by a dedicated governance team focused on ethical use, human validation, and clear model oversight. Understand how insights are generated — and trust that your data is never used to train generative models.
+Configurability
+Customize privacy and control settings to fit your needs
+You're in control. Tune the Gong Revenue AI platform to your workflows and securely connect external AI systems via Model Context Protocol (MCP). Manage risk tolerance and compliance needs with granular access permissions, custom retention and redaction settings, and bring-your-own-key encryption. Configure privacy rules by region, role, or use case while maintaining audibility and compliance across the platform. Manage how data is collected, stored, and protected so you can drive your revenue strategy with confidence.
+Trusted by global enterprises
+See how leading organizations use Gong to drive growth, stay compliant, and scale securely.
+Working with Gong is awesome. They're super-responsive to Rapid7 requests and always ensure that we get the most out of our Gong instance.
+Alex Page
+Sr. Director of Sales, Detection & Response and Automation
+Security leaders choose Gong
+Rapid7 secured its data and increased sales performance with the Gong Revenue AI platform.
+Key resources
+Navigating AI, security, and privacy
+Explore practical guides, expert insights, and best practices to navigate the evolving world of AI, security, and privacy.
+Frequently asked questions
+FAQ
+You're just scratching the surface. Explore how Gong keeps your data protected while enabling your team to focus on growing revenue.
+How does Gong protect my data?
+We take your data protection seriously. Gong implements enterprise-grade security measures, including data encryption in transit and at rest, multi-factor authentication, role-based access controls, and segregated customer data environments hosted on AWS. All access to customer data is logged and auditable. You can find more information about our security features on our help center.
+How does Gong ensure AI transparency and governance?
+Gong AI is developed in-house. It's designed to be transparent, auditable, and is guided by a dedicated governance and oversight team. We show how AI outcomes are created, give you visibility into model training, and include human validation where it matters. We're also ISO 42001 certified — the new gold standard for responsible AI.
+Is customer data used to train generative AI?
+No. Your data is never used to train generative AI models, and it's never shared with or exposed to the public domain. Gong uses a secure, in-house AI framework that keeps your data fully isolated. We don't co-mingle customer data, and any AI outputs are generated strictly within your own data environment, so you always stay in control of your data.
+Can I control what data Gong collects and processes?
+Yes. Gong offers granular configurability for data collection (via redaction, deny lists, and filtering rules), consent management (with support for 70+ languages), and data retention and deletion policies. Administrators can define business logic for recordings and email ingestion and redact sensitive data automatically.
+What about regulations like GDPR and CCPA?
+Gong is built to help you meet privacy requirements like GDPR and CCPA by implementing measures to support compliance — including tools for recording consent, data export and deletion, and a published list of our subprocessors and data handling practices. Gong is also certified under the EU-U.S., Swiss-U.S., and UK-U.S. Data Privacy Frameworks as well as ISO 27701 (Privacy Information Management System) and ISO 27018 (PII protection for cloud providers).
+What parties process my data in addition to Gong?
+What is Gong's data retention policy?
+By default, Gong retains customer data for up to three years or the duration of your contract — whichever is shorter. You can request a custom retention period, and all data is permanently deleted 30 days after contract termination.
+How does Gong support HIPAA compliance?
+While Gong is not a covered entity, we map HIPAA controls in our SOC 2 Type II audit.
+Does Gong provide real-time system status updates?
+Yes — Gong delivers 99.5% uptime to customers around the world and offers full transparency through our Status Page. You can monitor system health, subscribe to updates, and get real-time visibility into any scheduled maintenance or service incidents.
+Where can I find detailed information about Gong's security practices?
+Gong provides full transparency through its publicly available Trust Center. It's your go-to for security documentation, certifications, policies, and more FAQ. If you're running a review or security assessment, you'll find everything you need there.
+Discovered a security or privacy issue that you believe we should know about? We would love to hear from you.
