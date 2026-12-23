@@ -10,7 +10,7 @@ in this folder is built into the site.
 - `gemini-pass.yaml`: Gemini's blind pass (41 quotes; Claude found 40 word for word on the cited page).
 
 Status: both passes are in. The merged record is `data/vendors/zoom.yaml` on branch `vaw/zoom-2026-12-23`, and the
-comparison is in VERIFY section 13. Waiting on Jud's sign-off (SPEC section 5).
+comparison is in VERIFY section 13. Jud signed off on Dec 23, 2026.
 
 Points to know before reading Claude's pass:
 

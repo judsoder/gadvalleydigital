@@ -2,11 +2,11 @@ vendor: "Zoom"
 slug: "zoom"
 category: "Meetings & communication"
 website: "https://zoom.com"
-last_verified: "2026-12-22"
+last_verified: "2026-12-23"
 verification:
   claude: "2026-12-23"
   gemini: "2026-12-23"
-  jud: "2026-12-02"
+  jud: "2026-12-23"
 summary: >-
   Zoom now calls its built-in AI 'Zoom AI' (the 'AI Companion' name is retired) and sells a separate assistant called
   ZoomMate. Paid Zoom Workplace plans include meeting summaries, in-meeting questions, Smart Recording, chat and email
@@ -641,7 +641,7 @@ upcoming_changes:
     confirmed: true
 changelog:
   - date: "2026-12-23"
-    change: "Full re-research from Zoom's current pages. The single AI entry is now split into six (meeting AI, AI chat panel and writing help, My Notes, ZoomMate, AI agents and workflows, deployment option), each with the current admin path (Admin Center > Settings > Zoom AI), including the account-wide 'Allow Zoom AI on this account' switch. Two independent research passes (Claude and Gemini) were merged. ZoomMate's default changed from 'off' to 'unknown' because a limited free tier now exists, and its price now shows $16.67 per user per month billed annually next to Zoom's 'starting at $20'. Training still reads 'no, unless you opt in', now sourced to the Terms of Service, Privacy Statement and support articles as well as the whitepaper, and it names the opt-in route (the Zoom AI Enhancement Program for Contact Center and Virtual Agent). Added Microsoft Azure Speech and Amazon Bedrock as named providers, Zoom's stated deployment defaults by hosting region, its retention settings, two contradictions, one announced change, and a new set of open questions. Zoom's release notes date the AI Companion name retirement to June 22, 2026."
+    change: "Full re-research from Zoom's current pages. The single AI entry is now split into six (meeting AI, AI chat panel and writing help, My Notes, ZoomMate, AI agents and workflows, deployment option), each with the current admin path (Admin Center > Settings > Zoom AI), including the account-wide 'Allow Zoom AI on this account' switch. Two independent research passes (Claude and Gemini) were merged; Jud verified. ZoomMate's default changed from 'off' to 'unknown' because a limited free tier now exists, and its price now shows $16.67 per user per month billed annually next to Zoom's 'starting at $20'. Training still reads 'no, unless you opt in', now sourced to the Terms of Service, Privacy Statement and support articles as well as the whitepaper, and it names the opt-in route (the Zoom AI Enhancement Program for Contact Center and Virtual Agent). Added Microsoft Azure Speech and Amazon Bedrock as named providers, Zoom's stated deployment defaults by hosting region, its retention settings, two contradictions, one announced change, and a new set of open questions. Zoom's release notes date the AI Companion name retirement to June 22, 2026."
     sources:
       - "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
       - "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy"

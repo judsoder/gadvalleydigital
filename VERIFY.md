@@ -485,12 +485,12 @@ block inviting AI agents to query a GitBook "ask" endpoint and MCP server; docs.
 6. Slack: plans for the MCP server and for identity-provider-managed access; Slackbot's MCP client default.
 7. The 59 pages the monitor could not read on Dec 21 (re-run after the workflow fix).
 
-## 13. Zoom: fresh full pass, Dec 23, 2026 (Claude and Gemini). Waiting on Jud.
+## 13. Zoom: fresh full pass, Dec 23, 2026 (Claude and Gemini). Jud signed off Dec 23.
 
-> **Not signed off.** Branch `vaw/zoom-2026-12-23`, stacked on `vaw/weekly-2026-12-23` (PR #18): merge #18 first.
-> Sign-off page: `tools/verify-zoom-2026-12-23.html`. `data/vendors/zoom.yaml` on this branch is the merged record.
-> `verification.claude` and `verification.gemini` are 2026-12-23; `verification.jud` and `last_verified` are
-> untouched. Working files: `research/zoom-2026-12-23/` (Claude's pass, Gemini's pass, the prompt).
+> **Signed off, not yet merged.** Jud signed off the new Zoom record on Dec 23, 2026 (14 of 14 quotes found; all seven
+> decisions as the branch showed them). `verification.jud` and `last_verified` are now 2026-12-23 on the Zoom file.
+> Branch `vaw/zoom-2026-12-23` (PR #19), stacked on `vaw/weekly-2026-12-23` (PR #18): merge #18 first. Sign-off page:
+> `tools/verify-zoom-2026-12-23.html`. Working files: `research/zoom-2026-12-23/`.
 
 **What came in.** Jud asked on Dec 22 for the Zoom record to be re-researched from scratch. Claude's pass: six
 entries, 139 quotes. Gemini's blind pass (branch `gemini/zoom-pass`, commit 850cc92): six entries, 41 quotes.
@@ -523,15 +523,15 @@ platforms can't stop an attendee using My Notes, and the admin setting that limi
 two contradictions (ZoomMate for healthcare and education; free-plan meeting summaries); the transcript-access change
 due by February 2027.
 
-**Where they differ** (the decisions on the sign-off page; the branch shows the first option in each):
-- [ ] Grouping: **Claude's six entries with Gemini's findings folded in**, or Gemini's grouping.
-- [ ] Off switch: **lead with the account-wide switch, with its limits**, or mention it after the per-feature ones.
-- [ ] ZoomMate default: **"unknown"** (both passes) or keep "off."
-- [ ] Custom AI Companion: **a note, a contradiction and an open question**, or its own entry (Gemini).
-- [ ] Suki AI and Sumit-AI: **listed as providers, marked "per the subprocessor list"** (Gemini), or an open question
+**Where they differ** (answered by Jud, Dec 23; he took the first option in each):
+- [x] Grouping: **Claude's six entries with Gemini's findings folded in**, or Gemini's grouping.
+- [x] Off switch: **lead with the account-wide switch, with its limits**, or mention it after the per-feature ones.
+- [x] ZoomMate default: **"unknown"** (both passes) or keep "off."
+- [x] Custom AI Companion: **a note, a contradiction and an open question**, or its own entry (Gemini).
+- [x] Suki AI and Sumit-AI: **listed as providers, marked "per the subprocessor list"** (Gemini), or an open question
       only (Claude).
-- [ ] `zoom.us/pricing`: **not cited** (it served two versions of its plan cards minutes apart), or cited (Gemini).
-- [ ] Size: **publish all 148 quotes** or trim to about 60 first.
+- [x] `zoom.us/pricing`: **not cited** (it served two versions of its plan cards minutes apart), or cited (Gemini).
+- [x] Size: **publish all 148 quotes** or trim to about 60 first.
 
 **Set aside from Gemini's pass.** Its two "upcoming changes" are dated in the past (June 22 and Dec 7, 2026), so they
 are in the change log text instead. Its third contradiction (zero-retention controls not compatible with My Notes)
@@ -549,5 +549,6 @@ date. The new Dec 23 entry gives Zoom's own date, June 22, 2026. The Dec 22 entr
 banner pointing AI agents to `llms.txt` and a GitBook MCP server, and an "Agent Instructions" block that tells agents
 to query the documentation with `?ask=` and `&goal=` parameters.
 
-**After Zoom's sign-off, still queued:** items 2 to 7 of section 12's list.
+**Queued for the next sign-off:** items 2 to 7 of section 12's list, plus one from here: trim the Zoom record's
+148 quotes if they prove heavy to keep current.
 
