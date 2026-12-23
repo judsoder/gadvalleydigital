@@ -33,7 +33,9 @@ jobs:
 
       # Headless browser fallback for JavaScript-only pages (e.g. Notion's subprocessor list).
       - name: Install Playwright Chromium
-        run: npx --yes playwright@1 install --with-deps chromium && npm install --no-save playwright@1
+        # Install the package first, then let that same copy fetch its browsers, so the two can't drift apart
+        # (on Dec 21, 2026 every browser fallback failed with "Executable doesn't exist").
+        run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium chromium-headless-shell
 
       - name: Run monitor
         id: run
