@@ -251,9 +251,10 @@ reports. Its quotes are often right and its links often are not.
   covered less ground and found fewer new capabilities.
 - For comparison, Gemini's access pass had 23 of 119 quotes at the cited URL.
 
-**The bigger finding.** Claude then tested all 136 published quotes for these five vendors in a real browser: **32 no
+**The bigger finding.** Claude then tested all 136 published quotes for these five vendors in a real browser: **31 no
 longer matched their cited page**, three weeks after the first sign-off (Microsoft 10, Zoom 9, Zendesk 5, Google 4,
-Slack 4). Causes: vendors reworded or moved pages, renamed products (Gemini Alpha to Beta, AI Companion retired),
+Slack 3). *Corrected Dec 22: this first said 32 and "Slack 4." The 32nd was a Slack quote that still matched its page
+and was only over the 25-word limit; it was shortened, not stale.* Causes: vendors reworded or moved pages, renamed products (Gemini Alpha to Beta, AI Companion retired),
 replaced an agreement (Zendesk), and some records cited locale or mirror URLs. After the repairs, 155 of 156 quotes
 are on the live pages; the one left is Microsoft's Teams meeting-policy page, which returns "not found" and is marked
 `confirmed: false`.
@@ -316,3 +317,31 @@ Salesforce writes, Zendesk attachment reading, Zoom agents) and should be folded
 
 **Not covered this week:** 20 vendors neither agent reached, and the 16 "possibly material" changes in the monitor's
 open pull request #11.
+
+## 11. Quote-check tally (published on the "Latest changes" page)
+
+Each full quote check gets one file in `data/checks/` (schema in `src/content.config.ts`; the three buckets must add
+up to `stale`). The changes page shows the newest check and a running total. Counts are quotes, not facts.
+
+**Buckets.** *Fact changed*: the vendor now says something different. *Source gone*: no current vendor page says it.
+*Reworded or moved*: same statement, new words or a new page (renames and replaced agreements count here).
+
+**Dec 22, 2026: 31 of 136** (22 reworded or moved, 6 fact changed, 3 source gone). How each stale quote was counted:
+- **Microsoft 365 (10 of 39).** Fact changed 2: the "(excluding EU/EFTA and UK)" default sentence; "Anthropic excluded
+  from the EU Data Boundary." Source gone 1: the Teams meeting-policy page. Reworded or moved 7: Copilot Chat pinned by
+  default, other entry points, no extra cost, "depends on licensing," the E7 licensing page, the web-search default,
+  the retention sentence.
+- **Google Workspace (4 of 32).** Source gone 1: "add-ons are no longer available for purchase." Reworded or moved 3:
+  Gemini Alpha renamed Beta, the Notebook admin page, the Gemini app retention page.
+- **Slack (3 of 34).** Fact changed 1: model hosting no longer names AWS (the old page also now needs a sign-in).
+  Reworded or moved 2: the Slackbot preview sentence, "non-generative AI/ML models" now "predictive models."
+- **Zendesk (5 of 21).** Reworded or moved 5: turning off AI agents, third-party models not trained, MSA 6.4 now
+  customer agreement 3.1, OpenAI as provider, "No hosting of Service Data."
+- **Zoom (9 of 10).** Fact changed 3: training (an opt-in exception was added), retention ("up to 30 days" replaced
+  by service-linked retention), the paid add-on (Custom AI Companion at $12 replaced by ZoomMate at $20). Source gone
+  1: the 2023 "off by default" launch post. Reworded or moved 5: admin controls, Zoom-hosted-only option, the provider
+  list, third-party models, third-party zero retention.
+
+Judgment calls worth knowing: Zoom's training quote still exists word for word at its new address; it is counted as
+"fact changed" because the page around it gained an exception that changed the record. Google's add-ons sentence is
+counted as "source gone" rather than "fact changed" because Google's page doesn't say add-ons are back on sale.

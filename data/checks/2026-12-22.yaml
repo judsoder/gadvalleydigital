@@ -1,0 +1,38 @@
+# One file per quote check. Counts are quotes (source + exact wording), not facts.
+# stale = the exact wording was no longer on the cited page when opened in a browser.
+# Each stale quote goes in exactly one of the three buckets below.
+date: "2026-12-22"
+verified_from: "2026-12-02"
+verified_to: "2026-12-03"
+note: "First full check. Every sourced quote for five vendors was opened in a browser, about three weeks after the records were verified."
+vendors:
+  - slug: "microsoft-365"
+    tested: 39
+    stale: 10
+    fact_changed: 2
+    source_gone: 1
+    reworded_or_moved: 7
+  - slug: "google-workspace"
+    tested: 32
+    stale: 4
+    fact_changed: 0
+    source_gone: 1
+    reworded_or_moved: 3
+  - slug: "slack"
+    tested: 34
+    stale: 3
+    fact_changed: 1
+    source_gone: 0
+    reworded_or_moved: 2
+  - slug: "zendesk"
+    tested: 21
+    stale: 5
+    fact_changed: 0
+    source_gone: 0
+    reworded_or_moved: 5
+  - slug: "zoom"
+    tested: 10
+    stale: 9
+    fact_changed: 3
+    source_gone: 1
+    reworded_or_moved: 5
