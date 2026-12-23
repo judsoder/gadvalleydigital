@@ -29,7 +29,7 @@ ai_features:
       - url: "https://www.notion.com/help/notion-ai-faqs"
         quote: "Notion AI is available on Business and Enterprise Plans."
         confirmed: true
-      - url: "https://www.notion.com/th/help/notion-ai-faqs"
+      - url: "https://www.notion.com/help/notion-ai-faqs"
         quote: "Users on the Free and Plus Plans get a limited number of complimentary AI responses so they can try Notion AI features out."
         confirmed: true
     access:
@@ -84,12 +84,21 @@ ai_features:
     what_it_does: "Lets members pick more expensive models for Notion Agent, which spend Notion credits."
     plans: "Business and Enterprise."
     default_state: "off"
-    default_notes: "Off by default in every workspace starting September 10, 2026; an owner or admin must turn each model on."
+    default_notes: "Off in every workspace until a workspace owner turns each model on. Owners can also require the Auto model for Notion Agent and allow only specific groups to choose a model."
     controlled_by: "admin"
-    how_to_turn_off: "Settings > Notion AI > Usage tab > model controls."
+    how_to_turn_off: "Settings > Notion AI > Controls tab > model controls: uncheck the model."
     evidence:
-      - url: "https://www.notion.com/de/help/manage-ai-models-and-member-credit-spend"
-        quote: "Premium models stay switched off in every workspace until a workspace owner or admin turns them on"
+      - url: "https://www.notion.com/help/manage-ai-models-and-member-credit-spend"
+        quote: "High credit consumption models are switched off for Notion Agent in every workspace."
+        confirmed: true
+      - url: "https://www.notion.com/help/manage-ai-models-and-member-credit-spend"
+        quote: "Nothing spends credits until a workspace owner turns a model on."
+        confirmed: true
+      - url: "https://www.notion.com/help/manage-ai-models-and-member-credit-spend"
+        quote: "Uncheck the model to turn it off."
+        confirmed: true
+      - url: "https://www.notion.com/help/manage-ai-models-and-member-credit-spend"
+        quote: "When you require Auto, you can allow specific groups to choose a model."
         confirmed: true
   - name: "AI web search"
     what_it_does: "Lets Notion AI search the web when answering."
@@ -99,8 +108,8 @@ ai_features:
     controlled_by: "admin"
     how_to_turn_off: "Settings > Notion AI > AI Web Search (workspace owners)."
     evidence:
-      - url: "https://www.notion.com/fi/help/notion-ai-security-practices"
-        quote: "Workspace owners on any Notion plan can go to SettingsNotion AI and adjust settings for Notion AI's web search functionality."
+      - url: "https://www.notion.com/help/notion-ai-faqs"
+        quote: "Yes — workspace owners can disable web search for Notion AI across their entire workspace."
         confirmed: true
   - name: "Share data to improve Notion AI (AI LEAP program)"
     what_it_does: "Optional program where a workspace shares data with Notion to improve its AI, in exchange for early access."
@@ -124,15 +133,22 @@ training_on_customer_data:
       confirmed: true
 model_providers:
   disclosed: "yes"
-  providers: ["Notion-hosted models", "Anthropic", "OpenAI", "Others on subprocessor list"]
+  providers: ["Anthropic", "OpenAI", "Google", "Others on subprocessor list, including inference providers"]
   evidence:
-    - url: "https://www.notion.com/da/help/notion-ai-security-practices"
-      quote: "Notion currently utilizes various large language models (LLMs) hosted by Notion as well as by organizations such as Anthropic and OpenAI."
+    - url: "https://www.notion.com/help/ai-safety"
+      quote: "Notion leverages models developed by its subprocessors, organizations such as OpenAI and Anthropic, to serve Notion AI to our customers."
+      confirmed: true
+    - url: "https://www.notion.com/help/notion-ai-security-practices"
+      quote: "The current AI provider list with access to Customer Data is always up to date on our Subprocessor page."
+      confirmed: true
+    - url: "https://notion.notion.site/Notion-s-List-of-Subprocessors-268fa5bcfa0f46b6bc29436b21676734"
+      quote: "Service provider for hosting large language models and embeddings and for abuse prevention"
       confirmed: true
 ai_data_retention:
   summary: >-
-    Enterprise workspaces: Notion says its LLM providers use zero data retention. Free, Plus and Business: AI providers
-    keep data for 30 days or fewer, then delete it. Data residency (e.g., EU) covers stored data; AI requests may be
+    Enterprise workspaces: Notion says its LLM providers use zero data retention; its security page says most models do,
+    and that the few that don't are off by default until the workspace owner opts in. Free, Plus and Business: AI
+    providers keep data for 30 days or fewer, then delete it. Data residency (e.g., EU) covers stored data; AI requests may be
     processed by providers outside the chosen region.
   evidence:
     - url: "https://www.notion.com/help/data-residency"
@@ -142,7 +158,10 @@ ai_data_retention:
       quote: "AI provider retains your data for 30 days or fewer, then deletes it."
       confirmed: true
     - url: "https://www.notion.com/help/data-residency"
-      quote: "Customer Data processed by Notion subprocessors, including LLM providers."
+      quote: "Customer Data processed by Notion subprocessors, including LLM providers"
+      confirmed: true
+    - url: "https://www.notion.com/help/notion-ai-security-practices"
+      quote: "These models are off by default and the workspace owner must opt in to use these models."
       confirmed: true
 subprocessor_list_url: "https://notion.notion.site/Notion-s-List-of-Subprocessors-268fa5bcfa0f46b6bc29436b21676734"
 ai_terms_url: "https://www.notion.com/legal/notion-ai-and-notion-credit-supplementary-terms"
@@ -177,6 +196,11 @@ open_questions:
   - "Gemini reports Notion's trust page says user data is 'never' used to train Notion AI, which conflicts with the opt-in data-sharing setting. Confirm."
   - "The subprocessor list is a JavaScript-rendered Notion page our fetcher can't read; monitor it with a headless browser or monthly manual check."
 changelog:
+  - date: "2026-12-23"
+    change: "Notion's AI security page no longer names its model providers and points to its subprocessor list instead; the provider list here now follows that list (Anthropic, OpenAI, Google and others) and no longer says some models are hosted by Notion. Notion now calls premium models 'high credit consumption models'; owners can require the Auto model and let specific groups choose. Four sources were updated to Notion's current English pages."
+    sources:
+      - "https://www.notion.com/help/notion-ai-security-practices"
+      - "https://www.notion.com/help/manage-ai-models-and-member-credit-spend"
   - date: "2026-12-22"
     change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
     sources: []

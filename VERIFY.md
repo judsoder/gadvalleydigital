@@ -345,3 +345,140 @@ up to `stale`). The changes page shows the newest check and a running total. Cou
 Judgment calls worth knowing: Zoom's training quote still exists word for word at its new address; it is counted as
 "fact changed" because the page around it gained an exception that changed the record. Google's add-ons sentence is
 counted as "source gone" rather than "fact changed" because Google's page doesn't say add-ons are back on sale.
+
+**Dec 23, 2026: 12 of 31** (11 reworded or moved, 1 fact changed, 0 source gone). Two vendors whose records were
+last verified on Dec 2 and 3. How each stale quote was counted:
+- **Grammarly (8 of 11).** Reworded or moved 8: four training quotes that named "Product Improvement and Training,"
+  now "Data Training"; the Azure OpenAI no-retention sentence (cited twice) and the Authorship 10-year sentence, whose
+  help articles moved to new addresses with the same wording; "all agents are available by default," moved and
+  reworded.
+- **Notion (4 of 20).** Fact changed 1: the model-provider sentence ("hosted by Notion as well as by organizations
+  such as Anthropic and OpenAI") is gone from the security page, which now points to the subprocessor list.
+  Reworded or moved 3: the Free and Plus trial sentence (cited on a Thai-language address; the English page still has
+  it), "Premium models stay switched off" (now "High credit consumption models"), the web search setting sentence
+  (now in the FAQ).
+
+Judgment calls for Dec 23: Grammarly's renamed control also narrowed in scope (the old wording covered product
+improvement); it is counted as "reworded or moved" because the defaults the record states did not change. Notion's
+provider sentence is counted as "fact changed" because the record's provider list changed with it. A sixth Notion
+quote differed only by a full stop the page doesn't have; it was fixed and not counted. The five vendors re-verified
+on Dec 22 were re-opened the next day (155 of 156 matched; the one miss is the Teams page already counted on Dec 22)
+and are left out of this file, so the public sentence "about 3 weeks after their records were verified" stays true.
+
+## 12. Weekly review, Dec 23, 2026 (monitor and queue). Waiting on Jud.
+
+> **Not signed off.** Branch `vaw/weekly-2026-12-23`, based on `main` (no open pull request touches `data/vendors`).
+> Sign-off page: `tools/verify-weekly-2026-12-23.html`. `last_verified` and the `jud` fields are untouched on every
+> file. This was a scheduled run with nobody watching, so Claude made the calls below and lists each one for Jud.
+
+**What came in.**
+- **Monitor:** the Dec 21 report in open pull request #11 (branch `vaw/monitor-run`): 16 "possibly material" changes
+  on 169 pages. It compares against the Dec 3 baseline, so it overlaps with what the Dec 22 review already fixed.
+- **Muse and Dot:** nothing. Gmail had no message from the last 8 days with "VAW weekly review" in the subject, and
+  this file had no section for this week's reports. Last week's track-record comparison is not updated.
+- **Queue:** the six items from section 10. All six were reached.
+
+**Monitor findings: 16 in, 9 confirmed and recorded, 7 set aside.** Claude opened each page in headless Chrome.
+- Confirmed and recorded (9): Google privacy hub (Gemini for business team plan, Dec 7; Gemini Notebook now saves chat
+  history, Dec 10); Google's two Admin console pages (settings moved from "Generative AI" to "AI and agents >
+  Settings"; two entries); Google's old retention link (now redirects to the Admin Help home page; dropped from the
+  monitor list); Grammarly ("Product Improvement and Training" renamed "Data Training"); Notion (owners can require
+  Auto and let named groups choose a model); Slack's AI feature table (image alt text generation); Slack's
+  subprocessor PDF (new version dated Dec 15); Zendesk's AI features page (quality score, agentic analytics, AI agents
+  "included in Suite").
+- Already in the records since Dec 22 (3): both Microsoft pages (Dec 9 Claude change), Zoom's training wording.
+- Noise (3): a Google page fetched in Portuguese last time, newsletter-form text on Google's service terms, a "last
+  updated" stamp on a Zoom page.
+- Held (1): Zoom's new "Self-Hosted Models" paragraph, which is covered in the parked Zoom draft.
+- Not material to the records: Google's Gemini app page changed model names and limits and no longer lists
+  Enterprise Starter; the record names neither.
+
+**The monitor could not read 59 of 169 pages.** Its browser fallback failed on every JavaScript-only page ("Executable
+doesn't exist ... chromium_headless_shell-1260"): the workflow installs the browser with one copy of Playwright and
+runs another. The Dec 3 run did not have this error. A one-line workflow fix is on the branch as its own commit.
+
+**Queue, in order.**
+1. **Microsoft 365 Copilot (Basic):** entry drafted. Microsoft doesn't publish who gets it, a default, or a dedicated
+   off switch; default is "unknown." The 2,000-seat cut-off seen in forum posts is not on any Microsoft page we could
+   read and is not in the record.
+2. **Google:** entries for Gemini for business (default "varies": on for new direct customers, off for existing ones
+   until an admin opts in; rollout through January 2027) and Google Antigravity (on by default for eligible
+   organizations). Most of the quotes come from the two pages Dot found last week.
+3. **Zendesk:** entries for custom agents and advanced action flows (both default "off": nothing runs until an admin
+   activates an agent or publishes a flow), plus two from the monitor: quality score (on by default) and agentic
+   analytics (turned on automatically for Explore customers).
+4. **Slack:** entry for the Slack MCP server (default "unknown"; automatic authorization on Enterprise plans);
+   regional AI inference added to the retention summary; recurring Slackbot tasks added to the Advanced AI entry.
+5. **Zoom:** Claude's fresh pass is done and parked in `research/zoom-2026-12-23/claude-pass.yaml` (six entries, 139
+   quotes, all found in a browser). `data/vendors/zoom.yaml` is unchanged, so merging this pull request does not
+   publish a record Gemini has not cross-checked. The Gemini prompt is in `research/zoom-2026-12-23/gemini-prompt.md`.
+6. **Microsoft Teams policy page:** found. The same sentence is on
+   `learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription`, so the quote is confirmed again. That page
+   also says the policy default is "On with saved transcript required" and that "Off" only sets the organizer's
+   default.
+
+**Other fact changes on the branch.**
+- **Slack model providers:** Salesforce's subprocessor list for Slack (published Dec 15, 2026, pages 91 to 95 of the
+  PDF) names OpenAI, Microsoft Azure and Google as providers of generative AI services and You.com for Slackbot web
+  search. Anthropic isn't named. Last week's open question from Muse is replaced. We can't tell whether the OpenAI
+  and Microsoft rows are new: the monitor stored the old PDF as raw bytes.
+- **Notion:** the AI security page no longer names its model providers and points to the subprocessor list; the
+  provider list now follows that list and no longer says some models are hosted by Notion. Premium models are now
+  "high credit consumption models."
+- **Grammarly:** the control is "Data Training," described as covering AI model training by Grammarly and the
+  Superhuman family of companies, for Grammarly and Go. Defaults by account type are unchanged.
+- **Zendesk AI agents:** plans changed from "Essential and Advanced tiers" to "included in Suite and Support plans."
+- **Google:** the retention summary said Notebook chats weren't kept after the session; Google now says they are
+  saved in each notebook.
+
+**Quotes.** After the edits, every quote in the six changed files is on its cited page in a browser (302 quotes; one
+existing Microsoft quote still cites a Message Center mirror and stays marked `confirmed: false`). Quotes
+inside collapsed sections are named on the sign-off page.
+
+**Decisions for Jud** (Claude's call is first in each; all are on the sign-off page):
+- [ ] Copilot in Teams meetings default: **"on"** (Microsoft states the policy default) or keep "varies."
+- [ ] Microsoft 365 Copilot (Basic) off switch: **name the connected-experiences policy with its caveats** or say
+      only "not documented."
+- [ ] Gemini for business default: **"varies"** or "off."
+- [ ] Zendesk custom agents and advanced action flows default: **"off"** or "varies" (the capability arrives
+      automatically).
+- [ ] Zendesk quality score and agentic analytics: **their own entries** or one line each in the Suite entry.
+- [ ] Slack MCP server: **its own entry, default "unknown"** or fold into Advanced AI.
+- [ ] Slack: the subprocessor list versus "customer data never leaves Slack-controlled infrastructure": **open
+      question** or contradiction.
+- [ ] Tally: **count Grammarly's four renamed training quotes as "reworded or moved"** or as "fact changed"; and
+      **leave the five vendors re-verified on Dec 22 out of this week's public number** or include them.
+- [ ] Zoom: **wait for Gemini's pass** or publish Claude's pass now.
+- [ ] Access facts for the eight new entries: **next access review** or now.
+- [ ] Month-only dates in "upcoming changes" (Google "through January 2027," Zendesk "end of February 2027"):
+      **keep, with the last day of the month and a note** or drop.
+- [ ] Monitor workflow fix: **keep in this pull request** or drop the commit.
+
+**Unverified leads** (not in the records):
+- Microsoft: the 2,000-seat rule for Copilot (Basic); a note on the overview that Anthropic subprocessors "aren't
+  available to all users by default" (now an open question in the record); pages titled for SpaceXSI and Mistral in
+  the Copilot docs menu (titles only).
+- Google: three pages name three different governing terms for the Gemini for business team plan; Google's Cloud docs
+  name Anthropic and OpenAI partner models for team plans (off by default).
+- Slack: three different plan lists for managing MCP access through an identity provider; a June 2026 Slack blog post
+  says Slackbot's MCP client is off until an admin enables it; the Core AI entry is named for "search answers," which
+  Slack's plan table lists for Business+ and Enterprise+ only (now said in its plans text).
+- Zendesk: any price for custom agents, action flows or agentic analytics; whether an account-wide off switch exists.
+- Zoom: Zoom's release notes date the "AI Companion" retirement to June 22, 2026, so the live Dec 22 change-log entry
+  reads later than Zoom's own date. Left as is until the Zoom sign-off.
+
+**Instructions found in vendor pages** (not followed): Zoom's library.zoom.com pages end with an "Agent Instructions"
+block inviting AI agents to query a GitBook "ask" endpoint and MCP server; docs.slack.dev pages carry a footer link
+"LLM? Read llms.txt."
+
+**Queued for the next sign-off:**
+1. Zoom: Gemini's blind pass, Claude's field-by-field comparison, then sign-off of the new record.
+2. Access facts for the eight new entries (Copilot Basic, Gemini for business, Antigravity, custom agents, advanced
+   action flows, quality score, agentic analytics, Slack MCP server), plus last week's access leads (Slackbot
+   email and Salesforce writes, Zendesk attachment reading).
+3. A browser quote check of the 18 vendors not re-tested since Dec 2 and 3. The two tested this week were 39% stale.
+4. Microsoft: which experiences the "aren't available to all users by default" note covers; the SpaceXSI and Mistral
+   pages.
+5. Google: the governing terms for the Gemini for business team plan; third-party models in Gemini for business.
+6. Slack: plans for the MCP server and for identity-provider-managed access; Slackbot's MCP client default.
+7. The 59 pages the monitor could not read on Dec 21 (re-run after the workflow fix).

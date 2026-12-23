@@ -19,7 +19,10 @@ summary: >-
   Gemini in another app from reaching that app's data, and per-app controls are documented only for Enterprise
   editions. Early-access 'Gemini Beta' features (formerly Gemini Alpha) stay off unless an admin turns the program on,
   which enables all of them at once; in December 2026 they included a Gemini agent that runs multi-step tasks across
-  Workspace apps.
+  Workspace apps. Since December 2026 eligible Business editions also include Gemini for business, a separate agent
+  service at enterprise.gemini.google.com: Google says it is on by default for new direct customers and opt-in for
+  existing ones. Google Antigravity (AI coding tools) is on by default for eligible Business and Enterprise
+  organizations.
 ai_features:
   - name: "Gemini in Workspace apps (Gmail, Docs, Sheets, Slides, Drive, Meet, Chat)"
     what_it_does: "Side-panel assistant and in-line tools such as 'Help me write' that draft, summarize and answer questions from your files and email."
@@ -27,8 +30,14 @@ ai_features:
     default_state: "varies"
     default_notes: "On by default, but it relies on Workspace smart features. Those are on by default in most regions and off by default in the EEA, Japan, Switzerland and the UK, and users can override the admin's smart-features default. Turning Gemini off in one app doesn't stop users from asking Gemini about that app's content from another app."
     controlled_by: "both"
-    how_to_turn_off: "Enterprise Standard/Plus: Admin console > Generative AI > Gemini for Workspace > Feature access (per app). All editions: Admin console > Account > Account settings > Smart features (sets a default users can override). Business-edition options for a full off switch are unclear."
+    how_to_turn_off: "Enterprise Standard/Plus: Admin console > AI and agents > Settings > Gemini in Workspace > Feature access (per app; Google says this needs a super administrator). All editions: Admin console > Account > Account settings > Smart features (sets a default users can override). Business-edition options for a full off switch are unclear."
     evidence:
+      - url: "https://support.google.com/a/answer/15698295"
+        quote: "In the Google Admin console, go to Menu AI and agents Settings Gemini in Workspace."
+        confirmed: true
+      - url: "https://support.google.com/a/answer/15698295"
+        quote: "You must be signed in as a super administrator for this task."
+        confirmed: true
       - url: "https://support.google.com/a/answer/15698295"
         quote: "The default setting for Gemini features in Workspace services is on."
         confirmed: true
@@ -93,8 +102,11 @@ ai_features:
     default_state: "on"
     default_notes: "Available by default to all licensed users over 18."
     controlled_by: "admin"
-    how_to_turn_off: "Google Admin console > Generative AI > Gemini app > Service status > Off for everyone (or by organizational unit/group). This doesn't affect Gemini inside Workspace apps."
+    how_to_turn_off: "Google Admin console > AI and agents > Settings > Gemini app > Service status > Off for everyone (or by organizational unit/group). This doesn't affect Gemini inside Workspace apps."
     evidence:
+      - url: "https://support.google.com/a/answer/14571493?hl=en"
+        quote: "In the Google Admin console, go to Menu AI and agents Settings Gemini app."
+        confirmed: true
       - url: "https://support.google.com/a/answer/14571493?hl=en"
         quote: "By default, the Gemini app is available to all users over age 18 with a license that provides access under your Google Workspace agreement."
         confirmed: true
@@ -177,6 +189,124 @@ ai_features:
         quote: "By default, third-party connector steps are turned off."
         found_by: "muse"
         confirmed: true
+  - name: "Gemini for business (team plan at enterprise.gemini.google.com)"
+    what_it_does: "A separate Gemini assistant and agent for multi-step work, on the web at enterprise.gemini.google.com and on mobile. On Business Standard and Plus, Google says the same agent also works inside Gmail, Docs, Drive, Calendar, Chat direct messages and Workspace Studio."
+    plans: "Included at no extra cost with eligible Business Starter, Business Standard and Business Plus editions (for Starter, Google lists web and mobile only). Not included with Enterprise or Education editions. Google's pages give no price for the standalone team plans."
+    default_state: "varies"
+    default_notes: "Google says access turns on by default for new Business customers who buy directly, and stays off for existing ones until an administrator opts in once, which turns it on for everyone. The rollout began December 16, 2026 and runs through January 2027. Third-party models and pay-as-you-go credits stay off by default. Google treats it as an Additional Google Service, separate from core Workspace: Vault, Data Regions and Takeout don't apply at launch, and Google says Gemini's ISO and SOC certifications don't cover it."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin console > AI and agents > Settings > Gemini for business > Service status > Off for everyone (or by organizational unit or group). Google says turning a service off starts a 30-day deletion period for its data."
+    evidence:
+      - url: "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+        quote: "including Gemini for business, Google’s AI assistant and agent for multi-step work with business privacy and admin controls, in eligible Google Workspace Business plans."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+        quote: "The same Gemini agent works inside Gmail, Docs, Drive, Calendar, Chat 1:1 direct messages, and Workspace Studio."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+        quote: "Business Starter: Gemini for business on web and mobile."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-gemini-for-business"
+        quote: "Eligible Google Workspace customers with Business editions include Gemini for business at no extra cost."
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+        quote: "It isn't included with Google Workspace for Education, organizations with Enterprise editions, or public-sector FedRAMP workloads."
+        confirmed: true
+      - url: "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+        quote: "New direct self-serve Business customers: Access turns ON by default as the rollout reaches your domain."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+        quote: "Existing direct self-serve Business customers: Access stays OFF by default until you complete the one-time admin opt-in."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-gemini-for-business"
+        quote: "Turned on for everyone: Allowing access turns on Gemini for business for everyone."
+        confirmed: true
+      - url: "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+        quote: "Rollout via admin opt-in begins December 16, 2026, and expands through January 2027."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+        quote: "Third-party models and prepaid pay-as-you-go credits stay OFF by default for all organizations, and eligible billing accounts require explicit admin enablement."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/turn-gemini-for-business-on-or-off-for-users"
+        quote: "As an administrator, you can control who has access to Gemini for business."
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/turn-gemini-for-business-on-or-off-for-users"
+        quote: "In the Google Admin console, go to Menu AI and agents Settings Gemini for business."
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-the-gemini-admin-console"
+        quote: "Turning off a service starts a 30-day deletion period for its data."
+        confirmed: true
+      - url: "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+        quote: "Google Vault, Data Regions, and self-serve Google Takeout do not apply at launch, though Google Workspace Support handles manual exports."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+        quote: "They don't cover the team plan in Gemini for business (enterprise.gemini.google.com) or Assured Controls."
+        confirmed: true
+  - name: "Google Antigravity (AI coding tools for Workspace accounts)"
+    what_it_does: "Google's AI coding tools, which developers use through a desktop app, a command-line interface and code editor extensions, signed in with their work account."
+    plans: "Business Starter, Business Standard, Business Plus, Enterprise Standard and Enterprise Plus, per Google's help page. Not Education, Frontline, Essentials or Nonprofits. Eligible organizations get a free 'Antigravity Starter Quota'; Google's pages give no price for more."
+    default_state: "on"
+    default_notes: "Google says Antigravity is on by default for eligible organizations: users get the starter quota unless an administrator turns it off. Paid billing is off by default. Google says it doesn't use the organization's code, prompts or data to train its generative AI models and that usage and diagnostic data collection is off by default for work accounts. Each user accepts Antigravity's own terms, and Google says it isn't supported for organizations that require Data Regions, ISO or SOC certifications, HIPAA amendments or FedRAMP."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin console > Apps > Additional Google services > Google Cloud Platform > AI developer tools settings. Google says this setting controls both starter-quota and paid access."
+    evidence:
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity"
+        quote: "set up Google Antigravity so developers in your organization can use AI coding tools across the desktop app, command-line interface, and code editor extensions."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity"
+        quote: "Supported editions for this feature: Business Starter, Business Standard, Business Plus, Enterprise Standard, and Enterprise Plus."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity"
+        quote: "Unsupported editions: Education, Frontline, Essentials, and Nonprofits editions aren't eligible."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity"
+        quote: "Google Antigravity is on by default for eligible organizations."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity"
+        quote: "Eligible organizations without paid Antigravity quota or pay-as-you-go credits get Antigravity Starter Quota unless an administrator turns Antigravity off in the Google Admin console."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
+        quote: "Paid billing is OFF by default—no charges occur unless an admin purchases a Team plan or adds prepaid credits."
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/users/access/turn-google-cloud-on-or-off-for-users"
+        quote: "From the Admin console Home page, go to Apps Additional Google services Google Cloud Platform."
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/users/access/turn-google-cloud-on-or-off-for-users"
+        quote: "To control access to AI developer tools, click AI developer tools settings."
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity"
+        quote: "The AI developer tools settings option controls both starter-quota and paid team plan in Gemini for business or pay-as-you-go access to Antigravity."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity"
+        quote: "Google doesn't use your organization's code, prompts, or data to train Google generative AI models."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity"
+        quote: "Antigravity usage and diagnostic data collection is turned off by default for work accounts."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity"
+        quote: "It's governed by the Google Antigravity Additional Terms of Service and the Google Privacy Policy, which individual users accept when using Google Antigravity."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity"
+        quote: "Organizations requiring HIPAA Business Associate Amendments, Data Regions, Assured Controls, ISO or SOC certifications, or FedRAMP aren't supported for Google Antigravity or pay-as-you-go billing."
+        found_by: "dot"
+        confirmed: true
 training_on_customer_data:
   status: "no"
   summary: >-
@@ -205,7 +335,9 @@ ai_data_retention:
   summary: >-
     Gemini app: conversations saved for 18 months by default; admins can choose 3, 18 or 36 months, or turn history off
     (Google still keeps chats up to 72 hours). Gemini in Workspace apps: Google's privacy hub lists 90 days to
-    indefinite, set by admins. Gemini Notebook prompts and responses aren't kept after the session.
+    indefinite, set by admins. Gemini Notebook: Google now says chat history is saved in each notebook across sessions
+    and users can delete it manually. Gemini for business team plan included with Workspace: kept indefinitely
+    (auto-deletion is off), with no admin retention control.
   evidence:
     - url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en"
       quote: "Admins can choose to automatically delete conversations after 3, 18, or 36 months. The default is 18 months."
@@ -216,6 +348,18 @@ ai_data_retention:
     - url: "https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub?hl=en-GB"
       quote: "Up to 36 months, as determined by admins"
       confirmed: true
+    - url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+      quote: "Gemini Notebook saves chat history in each notebook so you can continue past conversations across sessions."
+      confirmed: true
+    - url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+      quote: "You can manually delete chat history for a notebook at any time."
+      confirmed: true
+    - url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+      quote: "Indefinite (auto-deletion is off)"
+      confirmed: true
+    - url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+      quote: "The Gemini Admin console chat history retention control isn't available, so shorter automated deletion periods and temporary chats aren't supported."
+      confirmed: true
 subprocessor_list_url: "https://workspace.google.com/intl/en/terms/subprocessors.html"
 ai_terms_url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en"
 pages_to_monitor:
@@ -223,7 +367,6 @@ pages_to_monitor:
   - "https://support.google.com/a/answer/15698295"
   - "https://support.google.com/a/answer/14571493"
   - "https://support.google.com/a/answer/10095404"
-  - "https://support.google.com/a/answer/14620100"
   - "https://workspace.google.com/terms/service-terms/"
   - "https://workspace.google.com/intl/en/terms/subprocessors.html"
   - "https://knowledge.workspace.google.com/admin/generative-ai/workspace-intelligence/control-workspace-intelligence"
@@ -239,6 +382,13 @@ pages_to_monitor:
   - "https://support.google.com/gemini/answer/14959807"
   - "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off"
   - "https://knowledge.workspace.google.com/admin/generative-ai/gemini-notebook/turn-gemini-notebook-on-or-off-for-users"
+  - "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-gemini-for-business"
+  - "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/turn-gemini-for-business-on-or-off-for-users"
+  - "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-the-gemini-admin-console"
+  - "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity"
+  - "https://knowledge.workspace.google.com/admin/users/access/turn-google-cloud-on-or-off-for-users"
+  - "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+  - "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
 contradictions:
   - >-
     The privacy hub says admins can enable or disable Gemini features in Gmail, Drive, Docs, Meet and Chat, while the
@@ -246,14 +396,45 @@ contradictions:
     appear to lack per-app controls.
     https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en vs
     https://support.google.com/a/answer/15698295
+  - >-
+    Google's Antigravity help page lists Business Starter, Standard, Plus and Enterprise Standard, Plus as supported
+    editions, while its December 15, 2026 announcement lists "Enterprise: Enterprise Starter, Standard, and Plus."
+    https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity vs
+    https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html
 incidents: []
-upcoming_changes: []
+upcoming_changes:
+  - date: "2027-01-31"
+    change: "Google says the rollout of Gemini for business to Business Starter, Standard and Plus customers expands through January 2027 (it gives the month, not a day): on by default for new direct customers, admin opt-in for existing ones."
+    url: "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+    confirmed: true
 open_questions:
   - "How can Business Starter/Standard/Plus admins fully turn off Gemini in Workspace apps, given users can override the smart-features default?"
   - "Is Gemini Notebook on by default?"
   - "Google's Gemini app page refers to a 'Google Workspace with Gemini add-on license' for premium features, and the earlier statement that add-ons are no longer sold is gone from that page. Are add-ons being sold again, and what do they add?"
-  - "Google's Notebook admin page now gives the path as 'AI and agents > Settings.' Have the other Gemini settings moved from 'Generative AI' too?"
+  - "Can existing Business customers on reseller-managed subscriptions opt in to Gemini for business? Google's help page says reseller-managed subscriptions aren't eligible; its announcement speaks only of 'direct self-serve' customers."
+  - "The record lists the Gemini agent as a Gemini Beta feature; Google's December 16 announcement puts 'the same Gemini agent' in Business Standard and Plus through Gemini for business. Is the agent still Beta-only for Enterprise editions?"
+  - "Which third-party models can an admin turn on in Gemini for business, and what does Google say about their data handling?"
 changelog:
+  - date: "2026-12-23"
+    change: "Weekly review. Google's help pages now put Gemini settings under 'AI and agents > Settings' in the Admin console instead of 'Generative AI'; the off-switch paths for Gemini in Workspace apps and the Gemini app were updated."
+    sources:
+      - "https://support.google.com/a/answer/15698295"
+      - "https://support.google.com/a/answer/14571493"
+  - date: "2026-12-16"
+    change: "Google began including Gemini for business, a separate Gemini agent service at enterprise.gemini.google.com, in Business Starter, Standard and Plus. Google says it is on by default for new direct customers and off for existing customers until an admin opts in. Its privacy hub (updated December 7) says team-plan chats are kept indefinitely with no admin retention control."
+    sources:
+      - "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+      - "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-gemini-for-business"
+      - "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+  - date: "2026-12-15"
+    change: "Google made Antigravity, its AI coding tools, available to Workspace accounts. Google says access is on by default for eligible Business and Enterprise organizations and paid billing is off by default."
+    sources:
+      - "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
+      - "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity"
+  - date: "2026-12-10"
+    change: "Google's privacy hub now says Gemini Notebook saves chat history in each notebook across sessions; users can delete it manually. The record previously said Notebook chats weren't kept after the session."
+    sources:
+      - "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
   - date: "2026-12-22"
     change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
     sources: []

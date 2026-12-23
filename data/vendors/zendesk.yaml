@@ -13,7 +13,9 @@ access_verification:
   jud: "2026-12-22"
 summary: >-
   Zendesk Suite includes a basic set of AI tools; more advanced ones (Copilot) are a paid add-on, and AI agents are
-  configured separately. Zendesk says some AI features are on by default and others must be turned on, and it tracks
+  configured separately. Newer additions include quality score (AI scoring of ticket conversations, on by default),
+  agentic analytics (turned on automatically for Explore customers), custom agents and advanced action flows; Zendesk
+  says it will start charging for usage of some of these on February 1, 2027. Zendesk says some AI features are on by default and others must be turned on, and it tracks
   the status feature by feature rather than offering one master switch. Its generative features run on third-party
   models (OpenAI and, since December 10, 2026, Anthropic) that Zendesk says are contractually barred from training on
   customer data and don't host it. Zendesk's own machine learning models may be trained on customer data "to the
@@ -81,12 +83,18 @@ ai_features:
             confirmed: true
   - name: "AI agents (customer-facing bots)"
     what_it_does: "Answer customers automatically across messaging, email and other channels. Zendesk says AI agents can also read image and PDF attachments in messaging and email."
-    plans: "Varies (Essential and Advanced tiers)."
+    plans: "Included in Zendesk Suite and Support plans, with usage measured through automated resolutions. Zendesk announced in 2026 that it was removing the Essential and Advanced tiers."
     default_state: "off"
-    default_notes: "AI agents must be built and published; they're managed separately from other AI features."
+    default_notes: "AI agents must be built and published."
     controlled_by: "admin"
     how_to_turn_off: "Unpublish each AI agent or remove its channel connections."
     evidence:
+      - url: "https://support.zendesk.com/hc/en-us/articles/10519557362202"
+        quote: "The Zendesk Suite includes a basic set of AI tools at no additional cost, and AI agent functionality with usage measured through automated resolutions."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10487730059034-Announcing-expanded-access-to-AI-agent-capabilities-for-all-Zendesk-customers"
+        quote: "The distinction between \"Essential\" and \"Advanced\" AI agent plans is being removed."
+        confirmed: true
       - url: "https://support.zendesk.com/hc/en-us/articles/10519557362202"
         quote: "To turn off AI agents, you must unpublish each AI agent you're using:"
         found_by: "dot"
@@ -128,6 +136,177 @@ ai_features:
           - url: "https://support.zendesk.com/hc/en-us/articles/10783053154202-About-actions-in-AI-agents"
             quote: "Custom actions: Actions that allow you to update data outside of Zendesk using an API you specify."
             confirmed: true
+  - name: "Custom agents (agent builder)"
+    what_it_does: "AI agents an admin builds to work in the background on tickets and connected systems. The admin writes the procedure in plain language and picks the articles, tools and actions each agent may use. They run only when an action flow hands work to them."
+    plans: "All Suite plans (Team, Growth, Professional, Enterprise, Enterprise Plus). Zendesk announced general availability on November 11, 2026. Free to use until January 31, 2027; usage is charged from February 1, 2027. Zendesk hasn't published a rate and refers customers to sales."
+    default_state: "off"
+    default_notes: "Zendesk says custom agents are being rolled out to all eligible accounts automatically, so the builder arrives without a sign-up. Each custom agent is inactive until an admin activates it, runs only when an action flow invokes it, and by default has no access to articles, tools or actions."
+    controlled_by: "admin"
+    how_to_turn_off: "Per agent: Admin Center > AI > Agent builder > Custom agents, then deactivate it (temporary) or delete it (permanent). No account-wide switch for the builder is documented."
+    evidence:
+      - url: "https://support.zendesk.com/hc/en-us/articles/10724212443802-Understanding-custom-AI-agents-in-Zendesk"
+        quote: "Custom agents are AI agents that work behind the scenes to automate complex, multi-system tasks and help resolve customer issues."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10724212443802-Understanding-custom-AI-agents-in-Zendesk"
+        quote: "Team, Growth, Professional, Enterprise, or Enterprise Plus"
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11492973053466-Announcing-the-general-availability-of-custom-agents-in-Zendesk"
+        quote: "Custom agents are being rolled out to all eligible accounts automatically."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10724212443802-Understanding-custom-AI-agents-in-Zendesk"
+        quote: "Custom agents are free to use until January 31, 2027."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11374506224410-Announcement-Try-new-AI-features-free-for-a-limited-time"
+        quote: "Usage will be charged from Feb 1, 2027."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11212247844762-About-outcome-definitions-for-outcome-based-pricing-EAP"
+        quote: "For the price charged for each of these outcomes, contact your Zendesk Sales representative."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11198435677210-Editing-and-managing-custom-AI-agents"
+        quote: "Custom agents are inactive by default."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10724438136858-Creating-and-using-custom-AI-agents"
+        quote: "Custom agents must be invoked by action flows."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10724212443802-Understanding-custom-AI-agents-in-Zendesk"
+        quote: "By default, custom agents have no access to articles, tools, or actions."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10724438136858-Creating-and-using-custom-AI-agents"
+        quote: "Admins use the agent builder to create custom agents with user-defined procedures and access to specific articles, tools, and custom actions."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11198435677210-Editing-and-managing-custom-AI-agents"
+        quote: "In Admin Center, click AI in the sidebar, then select Agent builder > Custom agents."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11198435677210-Editing-and-managing-custom-AI-agents"
+        quote: "If you need to modify a custom agent or temporarily don't need it, you can deactivate custom agents."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11198435677210-Editing-and-managing-custom-AI-agents"
+        quote: "If you want to permanently remove a custom agent, you can delete it."
+        confirmed: true
+  - name: "Advanced action flows"
+    what_it_does: "Code-based automations that AI writes from an admin's plain-language description; the admin reviews, tests and publishes them. Zendesk says AI is used to generate the code, not while a flow runs, unless the flow includes an AI step."
+    plans: "Suite Growth, Professional, Enterprise and Enterprise Plus, per Zendesk's help page. Generally available since November 2026. Free to use until January 31, 2027; usage is charged from February 1, 2027. Zendesk hasn't published a rate and refers customers to sales."
+    default_state: "off"
+    default_notes: "Nothing runs until an admin creates and publishes a flow; a published flow is active straight away. Zendesk documents no setting that turns the feature itself on or off."
+    controlled_by: "admin"
+    how_to_turn_off: "Per flow: Admin Center > Apps and integrations > Actions > Advanced action flows, then deactivate or delete the flow. Deactivating stops new runs but not runs already in progress. No account-wide switch is documented."
+    evidence:
+      - url: "https://support.zendesk.com/hc/en-us/articles/11149761264666-Creating-advanced-action-flows"
+        quote: "Advanced action flows are AI-generated, code-based workflows that are designed to help Zendesk admins automate complex business processes across multiple systems."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11149728300186-Understanding-advanced-action-flows"
+        quote: "advanced action flows use AI during the workflow creation process to generate the code and a flowchart, but not when the workflow itself is running."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11149761264666-Creating-advanced-action-flows"
+        quote: "A workflow without an agents.run() call can't send any data to any AI models under any circumstances."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11149728300186-Understanding-advanced-action-flows"
+        quote: "Growth, Professional, Enterprise, or Enterprise Plus"
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11508994027418-Announcing-the-general-availability-of-advanced-action-flows"
+        quote: "Zendesk is excited to announce that advanced action flows are generally available to all eligible customers."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11149728300186-Understanding-advanced-action-flows"
+        quote: "Advanced action flows are free to use until January 31, 2027."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11374506224410-Announcement-Try-new-AI-features-free-for-a-limited-time"
+        quote: "Usage will be charged from Feb 1, 2027."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11149771554074-Editing-and-managing-advanced-action-flows"
+        quote: "Advanced action flows must be published before they can run automatically when their trigger condition is met."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11149771554074-Editing-and-managing-advanced-action-flows"
+        quote: "When an advanced action flow is published, it is automatically active."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11149761264666-Creating-advanced-action-flows"
+        quote: "In Admin Center, click Apps and integrations in the sidebar, then select Actions > Advanced action flows."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11149771554074-Editing-and-managing-advanced-action-flows"
+        quote: "An advanced action flow can be deactivated if you need to stop using it temporarily."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11149771554074-Editing-and-managing-advanced-action-flows"
+        quote: "Deactivation takes effect immediately for all new executions, but doesn't cancel or interrupt executions that have already begun."
+        confirmed: true
+  - name: "Quality score"
+    what_it_does: "Uses AI to score customer service conversations on tickets. Zendesk says it processes only public ticket comments."
+    plans: "Suite Professional, Enterprise and Enterprise Plus."
+    default_state: "on"
+    default_notes: "Zendesk says quality score is turned on by default, and that by keeping it on you agree that Zendesk will process conversation and agent data using AI to evaluate tickets. Rollout began November 10, 2026 and is phased: Zendesk says accounts that don't have it yet get 30 days' notice, and all customers should have it by the end of February 2027. By default only admins and billing admins can see the scores."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin Center > Quality Assurance > Quality score, then clear the Quality score checkbox."
+    evidence:
+      - url: "https://support.zendesk.com/hc/en-us/articles/10916658009498-Evaluating-your-customer-service-with-quality-scores"
+        quote: "Quality score is an AI-powered feature that automatically evaluates the quality of your customer service interactions."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10916658009498-Evaluating-your-customer-service-with-quality-scores"
+        quote: "Quality score processes only public ticket comments."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11317771219994-Announcing-quality-score-for-human-agent-conversations"
+        quote: "Quality score will be available for Zendesk Suite Professional, Enterprise, and Enterprise Plus accounts."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10916658009498-Evaluating-your-customer-service-with-quality-scores"
+        quote: "Quality score is turned on by default."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10916658009498-Evaluating-your-customer-service-with-quality-scores"
+        quote: "By keeping quality score turned on, you agree that Zendesk will process conversation and agent data using AI to evaluate tickets."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11317771219994-Announcing-quality-score-for-human-agent-conversations"
+        quote: "Quality score begins rolling out on Nov 10, 2026."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11317771219994-Announcing-quality-score-for-human-agent-conversations"
+        quote: "All customers should have quality scores by the end of February 2027."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10916658009498-Evaluating-your-customer-service-with-quality-scores"
+        quote: "By default, only admins and billing admins can view quality scores."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11317771219994-Announcing-quality-score-for-human-agent-conversations"
+        quote: "If you don't want to receive quality scores, you can opt out from Admin Center > Quality Assurance > Quality score."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10916658009498-Evaluating-your-customer-service-with-quality-scores"
+        quote: "On the Quality score page, select or deselect the Quality score checkbox."
+        confirmed: true
+  - name: "Agentic analytics (analyst copilot, real-time insights)"
+    what_it_does: "Zendesk's AI-driven reporting, which it is moving Explore customers to. People ask questions in plain language and get reports and dashboards."
+    plans: "Suite Professional, Enterprise and Enterprise Plus, and Support with Explore Professional or Enterprise. Free to use until January 31, 2027; after that Zendesk says usage of some features, including analyst copilot, real-time insights and dataset builder, will be charged."
+    default_state: "on"
+    default_notes: "Zendesk says that if you have access to Explore, agentic analytics is automatically turned on. On trial, sandbox and developer accounts the features are off by default."
+    controlled_by: "admin"
+    how_to_turn_off: "Admin Center > Workspaces > Analytics, then clear the checkbox for each feature in the Agentic section. Zendesk says it can't be turned on or off for an individual user."
+    evidence:
+      - url: "https://support.zendesk.com/hc/en-us/articles/10468673224474-About-agentic-analytics"
+        quote: "Agentic analytics is a complete service analytics experience that replaces manual reporting with autonomous, AI-driven analysis."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10468668848922-Configuring-access-to-agentic-analytics"
+        quote: "Professional, Enterprise, or Enterprise Plus"
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10468668848922-Configuring-access-to-agentic-analytics"
+        quote: "Explore Professional or Enterprise"
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10468673224474-About-agentic-analytics"
+        quote: "Agentic analytics is free to use until January 31, 2027."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10468673224474-About-agentic-analytics"
+        quote: "After that date, usage for some features, including analyst copilot, real-time insights, and dataset builder will be charged."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11468447439898-Announcing-the-general-availability-of-agentic-analytics"
+        quote: "If you have access to Explore, agentic analytics is automatically turned on and you'll see it when you navigate to Analytics."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10468668848922-Configuring-access-to-agentic-analytics"
+        quote: "For trial, sandbox, and developer accounts, features are off by default."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10468668848922-Configuring-access-to-agentic-analytics"
+        quote: "Admins can turn analytics features on or off for the account in Admin Center."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10468668848922-Configuring-access-to-agentic-analytics"
+        quote: "In Admin Center, click Workspaces in the sidebar, then select Analytics."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10468668848922-Configuring-access-to-agentic-analytics"
+        quote: "In the Agentic section, select or clear the checkbox for the feature you want to configure."
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/10468668848922-Configuring-access-to-agentic-analytics"
+        quote: "You can’t turn agentic analytics on or off for an individual user."
+        confirmed: true
 training_on_customer_data:
   status: "opt_out"
   summary: >-
@@ -200,6 +379,18 @@ pages_to_monitor:
   - "https://support.zendesk.com/hc/en-us/articles/10724212443802-Understanding-custom-AI-agents-in-Zendesk"
   - "https://support.zendesk.com/hc/en-us/articles/11374506224410-Announcement-Try-new-AI-features-free-for-a-limited-time"
   - "https://support.zendesk.com/hc/en-us/articles/8037565521946-Turning-on-and-configuring-AI-generated-ticket-summaries"
+  - "https://support.zendesk.com/hc/en-us/articles/11198435677210-Editing-and-managing-custom-AI-agents"
+  - "https://support.zendesk.com/hc/en-us/articles/10724438136858-Creating-and-using-custom-AI-agents"
+  - "https://support.zendesk.com/hc/en-us/articles/11492973053466-Announcing-the-general-availability-of-custom-agents-in-Zendesk"
+  - "https://support.zendesk.com/hc/en-us/articles/11149728300186-Understanding-advanced-action-flows"
+  - "https://support.zendesk.com/hc/en-us/articles/11149761264666-Creating-advanced-action-flows"
+  - "https://support.zendesk.com/hc/en-us/articles/11149771554074-Editing-and-managing-advanced-action-flows"
+  - "https://support.zendesk.com/hc/en-us/articles/11212247844762-About-outcome-definitions-for-outcome-based-pricing-EAP"
+  - "https://support.zendesk.com/hc/en-us/articles/10916658009498-Evaluating-your-customer-service-with-quality-scores"
+  - "https://support.zendesk.com/hc/en-us/articles/11317771219994-Announcing-quality-score-for-human-agent-conversations"
+  - "https://support.zendesk.com/hc/en-us/articles/10468668848922-Configuring-access-to-agentic-analytics"
+  - "https://support.zendesk.com/hc/en-us/articles/10468673224474-About-agentic-analytics"
+  - "https://support.zendesk.com/hc/en-us/articles/10487730059034-Announcing-expanded-access-to-AI-agent-capabilities-for-all-Zendesk-customers"
 contradictions:
   - >-
     Zendesk's trust center stresses that its AI features use third-party models "not trained on Zendesk data," while its
@@ -207,21 +398,38 @@ contradictions:
     Zendesk's own machine learning models, with opting out left to a request to Zendesk support.
     https://www.zendesk.com/trust-center/ vs https://www.zendesk.com/company/agreements-and-terms/main-services-agreement/
   - >-
-    Custom agents: Zendesk's December 2026 release notes say "Custom agents are now generally available," while its
-    custom agents help page still says they are "available through an early access program (EAP)."
+    Custom agents: Zendesk announced their general availability on November 11, 2026, and its December 2026 release
+    notes say "Custom agents are now generally available," while the summary box on its custom agents help page still
+    says they are "available through an early access program (EAP)."
     https://support.zendesk.com/hc/en-us/articles/11560419101466-What-s-new-in-Zendesk-December-2026 vs
     https://support.zendesk.com/hc/en-us/articles/10724212443802-Understanding-custom-AI-agents-in-Zendesk
 incidents: []
 upcoming_changes:
   - date: "2027-02-01"
-    change: "Zendesk's free period for some newer AI features ends: advanced action flows are free until January 31, 2027, and Zendesk says usage will be charged from February 1, 2027."
+    change: "Zendesk's free period for three newer AI features ends on January 31, 2027: custom agents, advanced action flows and parts of agentic analytics (including analyst copilot, real-time insights and dataset builder). Zendesk says usage will be charged from February 1, 2027."
     url: "https://support.zendesk.com/hc/en-us/articles/11374506224410-Announcement-Try-new-AI-features-free-for-a-limited-time"
     confirmed: true
+  - date: "2027-02-28"
+    change: "Zendesk says all eligible customers should have quality score, which is on by default, by the end of February 2027 (it gives the month, not a day). Accounts that don't have it yet are to get 30 days' notice."
+    url: "https://support.zendesk.com/hc/en-us/articles/11317771219994-Announcing-quality-score-for-human-agent-conversations"
+    confirmed: true
 open_questions:
-  - "Which specific features are on by default? Ticket summaries are, per Zendesk's help page; pull the rest of the per-feature list from article 10519557362202."
+  - "Which specific features are on by default? Ticket summaries and quality score are, per Zendesk's help pages; pull the rest of the per-feature list from article 10519557362202."
+  - "What will custom agent runs and advanced action flow runs cost from February 1, 2027? Zendesk points to sales; no rate is published."
+  - "Is there an account-wide off switch for custom agents and advanced action flows? Zendesk documents only per-agent and per-flow deactivation."
+  - "Which model providers run custom agents and the AI steps in advanced action flows? Not stated on the pages read."
   - "Zendesk community threads (Feb and April 2026) report Copilot features such as ticket summaries being switched on without admins asking, with an external opt-out form; find Zendesk's own announcement."
   - "Are HIPAA/BAA accounts excluded from model training automatically? (The opt-out process itself is now sourced to Zendesk's supplemental terms.)"
 changelog:
+  - date: "2026-12-23"
+    change: "Added entries for quality score (on by default; rollout began November 10, 2026), agentic analytics (turned on automatically for Explore customers), custom agents and advanced action flows (both generally available since November 2026 and free until January 31, 2027). AI agents are now listed as included in Suite and Support plans. The February 1, 2027 charging change now names all three affected features."
+    sources:
+      - "https://support.zendesk.com/hc/en-us/articles/10519557362202"
+      - "https://support.zendesk.com/hc/en-us/articles/10916658009498-Evaluating-your-customer-service-with-quality-scores"
+      - "https://support.zendesk.com/hc/en-us/articles/10468668848922-Configuring-access-to-agentic-analytics"
+      - "https://support.zendesk.com/hc/en-us/articles/11492973053466-Announcing-the-general-availability-of-custom-agents-in-Zendesk"
+      - "https://support.zendesk.com/hc/en-us/articles/11508994027418-Announcing-the-general-availability-of-advanced-action-flows"
+      - "https://support.zendesk.com/hc/en-us/articles/11374506224410-Announcement-Try-new-AI-features-free-for-a-limited-time"
   - date: "2026-12-22"
     change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
     sources: []

@@ -1,0 +1,20 @@
+# One file per quote check. Counts are quotes (source + exact wording), not facts.
+# stale = the exact wording was no longer on the cited page when opened in a browser.
+# Each stale quote goes in exactly one of the three buckets below.
+date: "2026-12-23"
+verified_from: "2026-12-02"
+verified_to: "2026-12-03"
+note: "Second check. Every sourced quote for two more vendors was opened in a browser, three weeks after their records were verified. The five vendors re-verified on Dec 22 were re-opened too (155 of 156 quotes matched a day later) and are not counted here."
+vendors:
+  - slug: "grammarly"
+    tested: 11
+    stale: 8
+    fact_changed: 0
+    source_gone: 0
+    reworded_or_moved: 8
+  - slug: "notion"
+    tested: 20
+    stale: 4
+    fact_changed: 1
+    source_gone: 0
+    reworded_or_moved: 3

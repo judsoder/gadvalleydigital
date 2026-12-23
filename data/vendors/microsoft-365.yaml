@@ -12,10 +12,11 @@ access_verification:
   gemini: "2026-12-21"
   jud: "2026-12-22"
 summary: >-
-  Microsoft has two tiers. Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat) comes at no extra cost with
+  Microsoft has two main tiers. Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat) comes at no extra cost with
   eligible Microsoft 365 plans and is pinned in Teams, Outlook and other apps by default. Microsoft Copilot (formerly
   Microsoft 365 Copilot) is a paid per-user license that works across Word, Excel, PowerPoint, Outlook and Teams with
-  access to organizational data. Microsoft says prompts, responses and organizational data aren't used to train
+  access to organizational data. Some people without the paid license also get Copilot inside Word, Excel,
+  PowerPoint and OneNote, which Microsoft calls Microsoft 365 Copilot (Basic). Microsoft says prompts, responses and organizational data aren't used to train
   foundation models. Models run by Anthropic and by OpenAI (as Microsoft subprocessors) are switched on by default for
   most commercial customers; admins can turn them off. On December 9, 2026 Microsoft set the Anthropic option to 'All
   users' for tenants that hadn't chosen a setting, and began processing two Claude models (Opus 5.5 and Sonnet 5.5)
@@ -89,11 +90,50 @@ ai_features:
           - url: "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections"
             quote: "By using a pay-as-you-go agent that has access to organizational content."
             confirmed: true
+  - name: "Microsoft 365 Copilot (Basic)"
+    what_it_does: "Copilot inside Word, Excel, PowerPoint and OneNote for work or school users who don't have the paid Copilot add-on: drafting, rewriting and summarizing documents, analyzing spreadsheet data and building presentations. Microsoft says these users don't have access to Microsoft Graph, the organization-wide data the paid version draws on."
+    plans: "No add-on license needed, but not every unlicensed user gets it. Microsoft says it depends on the type of Microsoft 365 subscription and on what the organization allows, and shows each user a label: 'M365 Copilot (Basic)' or 'Copilot Chat (Basic)'. Its public pages don't say which subscriptions or tenants get which. Usage limits apply and Microsoft doesn't publish the numbers. Not available in the web apps for Basic users in US government clouds (GCC, GCC High, DoD)."
+    default_state: "unknown"
+    default_notes: "Microsoft doesn't say whether the in-app experience is on by default for the users who qualify, and describes no admin step to switch it on."
+    controlled_by: "admin"
+    how_to_turn_off: "No switch specific to the Basic in-app experience is documented. The nearest documented route is the Microsoft 365 Apps privacy policy 'Allow the use of connected experiences in Office': Microsoft says that if an admin disables it, Copilot features aren't available in certain apps. That page doesn't name Basic, and the policy also turns off other connected features. People on work or school accounts can't use the in-app Copilot off setting. Microsoft describes its 'do not pin' option as affecting Teams and Outlook."
+    evidence:
+      - url: "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+        quote: "You don't have the Microsoft 365 Copilot add-on license but can use Copilot in Word, Excel, PowerPoint, and OneNote."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+        quote: "However, Copilot Chat (Basic) and Microsoft 365 Copilot (Basic) users don't have access to Microsoft Graph."
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot"
+        quote: "Copilot Chat in Word, Excel, PowerPoint, and OneNote: Available for M365 Copilot (Basic) and M365 Copilot (Premium) users."
+        confirmed: true
+      - url: "https://support.microsoft.com/en-us/microsoft-365-copilot/what-copilot-license-do-i-have"
+        quote: "depends on the type of Microsoft 365 subscription you have and what your license or organization allows."
+        confirmed: true
+      - url: "https://support.microsoft.com/en-us/microsoft-365-copilot/limits-for-features-copilot-chat"
+        quote: "Because service limits can vary, Microsoft does not publish or share specific numeric limits."
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot"
+        quote: "Copilot Chat is currently not available in Web apps for M365 Copilot (Basic) users in GCC, GCC-High and DoD."
+        confirmed: true
+      - url: "https://support.microsoft.com/en-us/office/foundations-experiences/how-to-find-and-enable-missing-copilot-button-in-microsoft-365-apps"
+        quote: "If your Microsoft 365 is managed by your organization, you'll need to check with your IT admin as your privacy settings are controlled by them."
+        confirmed: true
+      - url: "https://support.microsoft.com/en-us/privacy/turn-off-copilot-in-microsoft-365-apps"
+        quote: "The settings described in this article aren't available if you're signed in with a work or school account."
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/microsoft-365-apps/privacy/manage-privacy-controls"
+        quote: "disable the Allow the use of connected experiences in Office policy setting, Microsoft Copilot features won’t be available to your users in certain apps."
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/copilot/implement/pin-copilot-chat-navbar"
+        quote: "If you choose this option, Copilot Chat won't be available by default for users in Teams and Outlook."
+        confirmed: true
   - name: "Microsoft Copilot (paid license)"
     what_it_does: "AI inside Word, Excel, PowerPoint, Outlook and Teams that can draw on emails, files and chats via Microsoft Graph."
-    plans: "Paid per-user add-on for qualifying Business, Enterprise and Frontline plans, and included in Microsoft 365 E7. Microsoft now calls the paid experience Microsoft 365 Copilot (Premium). Its overview also describes a 'Microsoft 365 Copilot (Basic)' experience for users without the add-on, who can use Copilot in Word, Excel, PowerPoint and OneNote."
+    plans: "Paid per-user add-on for qualifying Business, Enterprise and Frontline plans, and included in Microsoft 365 E7. Microsoft now calls the paid experience Microsoft 365 Copilot (Premium)."
     default_state: "off"
-    default_notes: "The full (Premium) experience is available only to users an admin assigns a license to. Who gets the Basic in-app experience, and whether it is on by default, isn't stated on the pages reviewed."
+    default_notes: "The full (Premium) experience is available only to users an admin assigns a license to."
     controlled_by: "admin"
     how_to_turn_off: "Don't assign (or remove) Copilot licenses in the Microsoft 365 admin center."
     evidence:
@@ -102,10 +142,6 @@ ai_features:
         confirmed: true
       - url: "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options"
         quote: "Microsoft Copilot is available with Microsoft 365 E7 or as an add-on for eligible commercial, US Government, and education Microsoft 365 subscription plans."
-        found_by: "dot"
-        confirmed: true
-      - url: "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
-        quote: "You don't have the Microsoft 365 Copilot add-on license but can use Copilot in Word, Excel, PowerPoint, and OneNote."
         found_by: "dot"
         confirmed: true
     access:
@@ -216,15 +252,30 @@ ai_features:
   - name: "Copilot in Teams meetings (summaries, Facilitator)"
     what_it_does: "Summarizes Teams meetings, answers in-meeting questions and takes live notes."
     plans: "Requires a Microsoft Copilot license."
-    default_state: "varies"
-    default_notes: "Governed by Teams meeting policies."
-    controlled_by: "admin"
-    how_to_turn_off: "Teams admin center > Meetings > Meeting policies > Copilot > Off."
+    default_state: "on"
+    default_notes: "For licensed users. Microsoft says the Teams meeting policy's Copilot setting defaults to 'On with saved transcript required,' and that organizers can't change that value. The other three values (On, On with transcript saved by default, Off) set the organizer's starting option."
+    controlled_by: "both"
+    how_to_turn_off: "Teams admin center > Meetings > Meeting policies > select a policy > Recording & transcription > Copilot > Off. Microsoft says 'Off' sets the organizer's default only: organizers can still switch Copilot on for their own meetings."
     evidence:
-      - url: "https://learn.microsoft.com/en-us/microsoftteams/manage-copilot-meetings"
+      - url: "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription"
         quote: "In the dropdown list, choose On, On with saved transcript required, On with transcript saved by default, or Off."
         found_by: "gemini"
-        confirmed: false
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription"
+        quote: "Go to the Recording & transcription section and find the Copilot setting."
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription"
+        quote: "This is the default value."
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription"
+        quote: "This option is enforced; organizers can't change this value."
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription"
+        quote: "You have a policy to set the default to Off, but your organizers can manage this setting on a per-meeting basis."
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription"
+        quote: "An add-on Microsoft Copilot license for intended users."
+        confirmed: true
 training_on_customer_data:
   status: "no"
   summary: >-
@@ -284,21 +335,41 @@ pages_to_monitor:
   - "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options"
   - "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access"
   - "https://learn.microsoft.com/en-gb/copilot/implement/copilot-anthropic-apps"
+  - "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription"
+  - "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot"
+  - "https://support.microsoft.com/en-us/microsoft-365-copilot/what-copilot-license-do-i-have"
+  - "https://learn.microsoft.com/en-us/microsoft-365-apps/privacy/manage-privacy-controls"
+  - "https://learn.microsoft.com/en-us/copilot/implement/pin-copilot-chat-navbar"
 contradictions:
   - >-
     Copilot is covered by Microsoft's enterprise data protection terms, but web queries Copilot sends to Bing are
     handled under the separate Microsoft Services Agreement unless an admin turns web search off.
     https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy vs
     https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection
+  - >-
+    Whether people without the paid license get Copilot in Teams meetings. Microsoft's overview lists "Teams:
+    Summarize (up to 30 days) and transcribe meetings, and capture action items" among the features of Microsoft 365
+    Copilot (Basic), while its Teams admin page lists "An add-on Microsoft Copilot license for intended users" as a
+    prerequisite.
+    https://learn.microsoft.com/en-us/copilot/plan/copilot-overview vs
+    https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription
 incidents: []
 upcoming_changes: []
 open_questions:
   - "Microsoft's Learn page says tenants with no Anthropic selection were set to 'All users' on December 9, 2026, but doesn't single out the EU or EFTA. The EU-specific default ('Models hosted within the EU') still rests on Message Center text read via a mirror."
   - "Did UK tenants also flip to on by default on December 9 (Message Center MC1546435)? Press reports conflict."
   - "Confirm 'retained indefinitely by default' on Microsoft's own page (the privacy-compliance page wouldn't load here)."
-  - "The Teams meeting-policy page cited for Copilot in meetings (microsoftteams/manage-copilot-meetings) now returns 'not found.' Find Microsoft's current page for those policy options."
-  - "Microsoft's overview describes a 'Microsoft 365 Copilot (Basic)' experience: Copilot in Word, Excel, PowerPoint and OneNote for users without the add-on license. Who gets it, and is it on by default?"
+  - "Which Microsoft 365 subscriptions or tenants give people without the paid license 'M365 Copilot (Basic)' (Copilot in Word, Excel, PowerPoint and OneNote) rather than 'Copilot Chat (Basic)'? Microsoft's public pages say only that it depends on the subscription and what the organization allows. Outside reports of a 2,000-seat cut-off trace back to Message Center posts we could not read on Microsoft's own site."
+  - "Is Copilot in Word, Excel, PowerPoint and OneNote on by default for Basic users, and is there an admin setting that turns it off without disabling connected experiences?"
+  - "Can an admin block Copilot in Teams meetings outright? Microsoft's page says the 'Off' policy value only sets the organizer's default."
+  - "Microsoft's overview now says Anthropic subprocessors 'aren't available to all users by default,' while its subprocessor page says Claude models are on by default for most commercial customers. Which experiences does each sentence cover?"
 changelog:
+  - date: "2026-12-23"
+    change: "Added Microsoft 365 Copilot (Basic): Copilot in Word, Excel, PowerPoint and OneNote for some people without the paid license. Microsoft doesn't publish which subscriptions get it, a default, or a dedicated off switch. Copilot in Teams meetings: the source was replaced with Microsoft's current page; the four policy options are unchanged. Added Microsoft's statements that the policy default is 'On with saved transcript required' and that 'Off' only sets the organizer's default."
+    sources:
+      - "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+      - "https://support.microsoft.com/en-us/microsoft-365-copilot/what-copilot-license-do-i-have"
+      - "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription"
   - date: "2026-12-22"
     change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
     sources: []
