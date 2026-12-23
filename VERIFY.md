@@ -365,11 +365,13 @@ quote differed only by a full stop the page doesn't have; it was fixed and not c
 on Dec 22 were re-opened the next day (155 of 156 matched; the one miss is the Teams page already counted on Dec 22)
 and are left out of this file, so the public sentence "about 3 weeks after their records were verified" stays true.
 
-## 12. Weekly review, Dec 23, 2026 (monitor and queue). Waiting on Jud.
+## 12. Weekly review, Dec 23, 2026 (monitor and queue). Jud signed off Dec 23.
 
-> **Not signed off.** Branch `vaw/weekly-2026-12-23`, based on `main` (no open pull request touches `data/vendors`).
-> Sign-off page: `tools/verify-weekly-2026-12-23.html`. `last_verified` and the `jud` fields are untouched on every
-> file. This was a scheduled run with nobody watching, so Claude made the calls below and lists each one for Jud.
+> **Signed off, not yet merged.** Jud signed off all six vendors on Dec 23, 2026 (24 of 24 quotes found, all twelve
+> decisions as Claude had drafted them). `last_verified` is now 2026-12-23 on the six files. Branch
+> `vaw/weekly-2026-12-23` (PR #18), based on `main`. Sign-off page: `tools/verify-weekly-2026-12-23.html`. Zoom is not
+> part of this sign-off: Gemini's blind pass arrived the same day (branch `gemini/zoom-pass`) and the comparison and
+> Zoom sign-off follow separately.
 
 **What came in.**
 - **Monitor:** the Dec 21 report in open pull request #11 (branch `vaw/monitor-run`): 16 "possibly material" changes
@@ -435,24 +437,24 @@ runs another. The Dec 3 run did not have this error. A one-line workflow fix is 
 existing Microsoft quote still cites a Message Center mirror and stays marked `confirmed: false`). Quotes
 inside collapsed sections are named on the sign-off page.
 
-**Decisions for Jud** (Claude's call is first in each; all are on the sign-off page):
-- [ ] Copilot in Teams meetings default: **"on"** (Microsoft states the policy default) or keep "varies."
-- [ ] Microsoft 365 Copilot (Basic) off switch: **name the connected-experiences policy with its caveats** or say
+**Decisions (answered by Jud, Dec 23; he took the first option in each):**
+- [x] Copilot in Teams meetings default: **"on"** (Microsoft states the policy default) or keep "varies."
+- [x] Microsoft 365 Copilot (Basic) off switch: **name the connected-experiences policy with its caveats** or say
       only "not documented."
-- [ ] Gemini for business default: **"varies"** or "off."
-- [ ] Zendesk custom agents and advanced action flows default: **"off"** or "varies" (the capability arrives
+- [x] Gemini for business default: **"varies"** or "off."
+- [x] Zendesk custom agents and advanced action flows default: **"off"** or "varies" (the capability arrives
       automatically).
-- [ ] Zendesk quality score and agentic analytics: **their own entries** or one line each in the Suite entry.
-- [ ] Slack MCP server: **its own entry, default "unknown"** or fold into Advanced AI.
-- [ ] Slack: the subprocessor list versus "customer data never leaves Slack-controlled infrastructure": **open
+- [x] Zendesk quality score and agentic analytics: **their own entries** or one line each in the Suite entry.
+- [x] Slack MCP server: **its own entry, default "unknown"** or fold into Advanced AI.
+- [x] Slack: the subprocessor list versus "customer data never leaves Slack-controlled infrastructure": **open
       question** or contradiction.
-- [ ] Tally: **count Grammarly's four renamed training quotes as "reworded or moved"** or as "fact changed"; and
+- [x] Tally: **count Grammarly's four renamed training quotes as "reworded or moved"** or as "fact changed"; and
       **leave the five vendors re-verified on Dec 22 out of this week's public number** or include them.
-- [ ] Zoom: **wait for Gemini's pass** or publish Claude's pass now.
-- [ ] Access facts for the eight new entries: **next access review** or now.
-- [ ] Month-only dates in "upcoming changes" (Google "through January 2027," Zendesk "end of February 2027"):
+- [x] Zoom: **wait for Gemini's pass** or publish Claude's pass now.
+- [x] Access facts for the eight new entries: **next access review** or now.
+- [x] Month-only dates in "upcoming changes" (Google "through January 2027," Zendesk "end of February 2027"):
       **keep, with the last day of the month and a note** or drop.
-- [ ] Monitor workflow fix: **keep in this pull request** or drop the commit.
+- [x] Monitor workflow fix: **keep in this pull request** or drop the commit.
 
 **Unverified leads** (not in the records):
 - Microsoft: the 2,000-seat rule for Copilot (Basic); a note on the overview that Anthropic subprocessors "aren't
