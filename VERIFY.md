@@ -224,3 +224,80 @@ features, and Notion's model and data-sharing settings. Those features carry no 
 
 **Lesson for the next Gemini pass:** have it fetch each cited URL and confirm the quote is on the page before it
 reports. Its quotes are often right and its links often are not.
+
+## 10. Weekly review, Dec 22, 2026 (Muse and Dot). Waiting on Jud.
+
+> **Not merged.** Branch `vaw/weekly-2026-12-22`, stacked on `vaw/access-register` (PR #15). It also carries the
+> Microsoft Dec 9 change from PR #12, updated, so #12 can be closed. Sign-off page: `tools/verify-weekly-2026-12-22.html`
+> (7 decisions, 14 quotes, 5 vendors).
+
+**What came in.** Two independent agent reports, both first runs:
+- **Muse** (Meta): 3 vendors (Microsoft 365, Google Workspace, Slack), 26 findings.
+- **Dot** (OpenAI): 5 vendors (the same three plus Zendesk and Zoom), 64 findings, 19 of them "could not check."
+
+**How their sourcing held up** (Claude re-opened every cited page):
+- Dot: 40 of 42 quotes word for word at the URL given. The other two point at the right pages; the exact sentence
+  wasn't found.
+- Muse: every quote on the page it cited. Four stop mid-sentence with a full stop added. Its three dead links are real
+  (HTTP 404). One finding (Slack's subprocessor PDF) couldn't be confirmed because the PDF text wouldn't extract.
+- Dot's page reader failed on 19 pages that load for Claude, and it couldn't tell a dead link from a blocked one. Muse
+  covered less ground and found fewer new capabilities.
+- For comparison, Gemini's access pass had 23 of 119 quotes at the cited URL.
+
+**The bigger finding.** Claude then tested all 136 published quotes for these five vendors in a real browser: **32 no
+longer matched their cited page**, three weeks after the first sign-off (Microsoft 10, Zoom 9, Zendesk 5, Google 4,
+Slack 4). Causes: vendors reworded or moved pages, renamed products (Gemini Alpha to Beta, AI Companion retired),
+replaced an agreement (Zendesk), and some records cited locale or mirror URLs. After the repairs, 155 of 156 quotes
+are on the live pages; the one left is Microsoft's Teams meeting-policy page, which returns "not found" and is marked
+`confirmed: false`.
+
+**Caution for next time.** The pipeline's plain fetch strips some tables and notes, so a quote can look "gone" when it
+isn't (four false alarms this run: two Google retention rows, Google's service terms, Zendesk's policy notice). Check
+in a rendered browser before treating a quote as gone.
+
+**Fact changes made on the branch:**
+- **Microsoft 365:** Dec 9 Claude change (tenants with no selection set to "All users"; Opus 5.5 and Sonnet 5.5 inside
+  the EU Data Boundary; the "(excluding EU/EFTA and UK)" wording is gone). "Anthropic models with Data Retention": off
+  by default, Anthropic stores most inputs and outputs for up to 30 days. Basic/Premium naming noted. E7 confirmed. US
+  government web-search default added. The contradiction PR #12 added is removed: the privacy page no longer says
+  Anthropic is excluded from the EU Data Boundary.
+- **Google Workspace:** Gemini Alpha is now Gemini Beta; December additions recorded (Gemini agent Dec 7, notes for
+  calls outside Meet Dec 9, third-party connector steps Dec 17). "Add-ons no longer sold" removed (decision).
+- **Slack:** Slackbot settings for internet search, calendar and email; Salesforce record writes on by default; AWS no
+  longer named as model host; Supplemental Terms training clause cited; "future AI features" switch doesn't cover
+  future Slackbot releases.
+- **Zendesk:** Anthropic in effect Dec 10; customer agreement section 3.1 replaces MSA 6.4; ticket summaries on by
+  default; auto assist reads internal notes; AI agents read image and PDF attachments; Feb 1, 2027 charges upcoming;
+  new contradiction (custom agents GA vs. early access).
+- **Zoom:** AI Companion name retired; training to "opt_in" (decision); default to "unknown" (decision); ZoomMate
+  from $20; Perplexity, ElevenLabs and AWS Rekognition named; both old contradictions removed (the landing page they
+  compared now redirects).
+- **Schema:** `found_by` now also accepts `muse` and `dot`.
+
+**Decisions for Jud (on the sign-off page):**
+- [ ] Zoom training: "No, unless you opt in"?
+- [ ] Zoom default: "Not stated"?
+- [ ] Zoom: fresh full research pass?
+- [ ] Google: drop "add-ons are no longer sold"?
+- [ ] Microsoft 365 Copilot (Basic): its own entry, or a note?
+- [ ] Microsoft Teams policy source: keep text marked unconfirmed, or remove?
+- [ ] Which new products get entries next (Gemini for business, Antigravity, Zendesk custom agents and action flows,
+      Slack MCP auto-authorization and regional inference)?
+
+**Confirmed but not yet in the record fields** (quotes verified at the URLs Dot gave):
+- Google: Gemini for business turns on by default for new self-serve Business customers (Workspace Updates blog);
+  Antigravity is on by default for eligible organizations; Workspace Intelligence data sources default to on; team-plan
+  chats are kept until users delete them.
+- Slack: MCP server auto-authorization; recurring Slackbot tasks approved "for future runs"; regional AI inference.
+- Zendesk: custom agents (no access to articles, tools or actions by default); advanced action flows.
+- Zoom: "Always allow" mode for AI agents (changes without approval), an admin setting.
+- Microsoft: declarative agents can query Fabric data.
+
+**Not verified:** Slack's subprocessor PDF contents (Muse only); Google's admin-console path change beyond Notebook;
+the dates Dot gave for Slack's and Zoom's December changes.
+
+**Access facts** (signed off Dec 22) were not changed in this pass. Several findings bear on them (Slackbot email and
+Salesforce writes, Zendesk attachment reading, Zoom agents) and should be folded in at the next access review.
+
+**Not covered this week:** 20 vendors neither agent reached, and the 16 "possibly material" changes in the monitor's
+open pull request #11.

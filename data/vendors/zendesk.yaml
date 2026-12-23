@@ -15,17 +15,17 @@ summary: >-
   Zendesk Suite includes a basic set of AI tools; more advanced ones (Copilot) are a paid add-on, and AI agents are
   configured separately. Zendesk says some AI features are on by default and others must be turned on, and it tracks
   the status feature by feature rather than offering one master switch. Its generative features run on third-party
-  models (OpenAI, with Anthropic added as a sub-processor from December 10, 2026) that aren't trained on customer data
-  and don't host it. Zendesk's own machine learning models may be trained on customer data "to the extent instructed by
-  the customer," and Zendesk's standard Main Services Agreement contains that instruction: customers instruct Zendesk to
-  use service data to improve its services, including its ML models. Customers can opt out by contacting Zendesk
-  support.
+  models (OpenAI and, since December 10, 2026, Anthropic) that Zendesk says are contractually barred from training on
+  customer data and don't host it. Zendesk's own machine learning models may be trained on customer data "to the
+  extent instructed by the customer," and Zendesk's customer agreement contains that instruction: customers instruct
+  Zendesk to use service data to provide, secure and improve its products and services. Customers can opt out by
+  contacting Zendesk support.
 ai_features:
   - name: "Zendesk AI features in the Suite and Copilot add-on (e.g., intelligent triage, summaries, auto assist)"
-    what_it_does: "Classifies tickets, summarizes conversations, suggests replies and actions to agents and powers other agent-assist tools."
+    what_it_does: "Classifies tickets, summarizes conversations, suggests replies and actions to agents and powers other agent-assist tools. Zendesk's December 2026 release notes say auto assist can now read internal notes when generating suggestions."
     plans: "Basic AI tools included in Zendesk Suite; more advanced tools need the Copilot add-on."
     default_state: "varies"
-    default_notes: "Zendesk says some individual features are on by default and others must be turned on; its help center lists the status per feature."
+    default_notes: "Zendesk says some individual features are on by default and others must be turned on; its help center lists the status per feature. Ticket summaries, for one, are turned on by default."
     controlled_by: "admin"
     how_to_turn_off: "Feature by feature in Admin Center (e.g., Admin Center > AI > Agent Copilot > Auto assist), following Zendesk's 'Turning Zendesk AI features on or off' article."
     evidence:
@@ -34,6 +34,14 @@ ai_features:
         confirmed: true
       - url: "https://support.zendesk.com/hc/en-us/articles/10519557362202"
         quote: "The Zendesk Suite includes a basic set of AI tools at no additional cost"
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/8037565521946-Turning-on-and-configuring-AI-generated-ticket-summaries"
+        quote: "The ticket summarization feature is turned on by default."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11560419101466-What-s-new-in-Zendesk-December-2026"
+        quote: "Auto assist can now access internal notes when generating suggestions"
+        found_by: "dot"
         confirmed: true
     access:
       reach:
@@ -72,7 +80,7 @@ ai_features:
             quote: "This guide covers authentication requirements and setup for supported connectors, including MCP servers, and explains how to review permissions and protect credentials."
             confirmed: true
   - name: "AI agents (customer-facing bots)"
-    what_it_does: "Answer customers automatically across messaging, email and other channels."
+    what_it_does: "Answer customers automatically across messaging, email and other channels. Zendesk says AI agents can also read image and PDF attachments in messaging and email."
     plans: "Varies (Essential and Advanced tiers)."
     default_state: "off"
     default_notes: "AI agents must be built and published; they're managed separately from other AI features."
@@ -80,7 +88,12 @@ ai_features:
     how_to_turn_off: "Unpublish each AI agent or remove its channel connections."
     evidence:
       - url: "https://support.zendesk.com/hc/en-us/articles/10519557362202"
-        quote: "AI agents are managed separately by unpublishing them or removing their channel connections."
+        quote: "To turn off AI agents, you must unpublish each AI agent you're using:"
+        found_by: "dot"
+        confirmed: true
+      - url: "https://support.zendesk.com/hc/en-us/articles/11617097098394-Announcing-natural-language-procedures-and-AI-agent-workspace-updates"
+        quote: "AI agents can also read image and PDF attachments in messaging as well as email"
+        found_by: "dot"
         confirmed: true
     access:
       reach:
@@ -118,12 +131,13 @@ ai_features:
 training_on_customer_data:
   status: "opt_out"
   summary: >-
-    Generative features use third-party models that are not trained on Zendesk customer data, and LLM providers may use
-    service data only to provide and secure the AI services. Zendesk's own machine learning models may be trained on
-    customer data to the extent the customer instructs, and Zendesk's Main Services Agreement (section 6.4) gives that
-    instruction by default: customers instruct Zendesk to use service data to improve its services, with safeguards so
-    data isn't reproduced to other customers. Zendesk says customers control whether their data is used for model
-    training; there's no self-serve setting, so the opt-out is a request to Zendesk support naming your subdomains.
+    Generative features use third-party models, and Zendesk says those providers are contractually prohibited from
+    using service data to train or improve their models. Zendesk's own machine learning models may be trained on
+    customer data to the extent the customer instructs, and Zendesk's customer agreement (section 3.1) gives that
+    instruction by default: customers instruct Zendesk to use service data to provide, secure and improve its
+    products and services. Zendesk says customers control whether their data is used for model training; there's no
+    self-serve setting, so the opt-out is a request to Zendesk support naming your subdomains, as its supplemental
+    terms describe.
   evidence:
     - url: "https://support.zendesk.com/hc/en-us/articles/9196781863578"
       quote: "These models may be trained on customer data to the extent instructed by the customer."
@@ -132,18 +146,23 @@ training_on_customer_data:
       quote: "Customers control whether their data is used for model training"
       confirmed: true
     - url: "https://support.zendesk.com/hc/en-us/articles/5729714731290-Zendesk-AI-Data-Use-Information"
-      quote: "Zendesk offers features supported by third-party large language models (LLMs) that are generative in nature, but these features are not trained on Zendesk customer data."
+      quote: "Third-party LLM providers are contractually prohibited from using Service Data to train or improve their AI models or services."
+      found_by: "dot"
       confirmed: true
     - url: "https://www.zendesk.com/company/agreements-and-terms/main-services-agreement/"
-      quote: "6.4 Service Data. Zendesk will, and Subscriber hereby instructs Zendesk to, access Service Data to provide, secure and improve the Services."
-      found_by: "gemini"
+      quote: "Customer instructs Zendesk to use Service Data to provide, secure, and improve Zendesk's products and services."
+      found_by: "dot"
+      confirmed: true
+    - url: "https://support.zendesk.com/hc/en-us/articles/4408831944730-Supplemental-terms-Zendesk-s-service-specific-terms"
+      quote: "Customer may opt out of research and model training by contacting Zendesk customer support"
+      found_by: "dot"
       confirmed: true
 model_providers:
   disclosed: "yes"
-  providers: ["OpenAI", "Anthropic (from Dec 10, 2026)", "Microsoft (LLM hosting)", "Google", "Amazon Web Services", "Deepgram (voice)", "ElevenLabs (voice)", "Zendesk proprietary models"]
+  providers: ["OpenAI", "Anthropic", "Microsoft (LLM hosting)", "Google", "Amazon Web Services", "Deepgram (voice)", "ElevenLabs (voice)", "Zendesk proprietary models"]
   evidence:
-    - url: "https://support.zendesk.com/hc/en-us/articles/5729714731290"
-      quote: "Generative AI features provided through OpenAI"
+    - url: "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy"
+      quote: "OpenAI, L.L.C. Provides generative artificial intelligence and natural language processing services."
       confirmed: true
     - url: "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy"
       quote: "This Sub-processor Policy has been updated to add Anthropic, PBC as a new Sub-processor, reflect the applicability of existing Sub-processors to AI Agents"
@@ -151,13 +170,14 @@ model_providers:
       confirmed: true
 ai_data_retention:
   summary: >-
-    Zendesk says nothing is stored by the LLM provider after the output is delivered, and its sub-processor policy lists
-    "no hosting of Service Data" for generative AI providers. Service data is hosted in AWS regions in the US and EEA;
-    whether AI inference stays in-region isn't stated.
+    Zendesk says its current LLM providers apply zero data retention to the service data they receive, and its sub-
+    processor policy lists "No hosting of Service Data" for generative AI providers. Service data is hosted in AWS
+    regions in the US and EEA. Where a provider supports it, Zendesk says it endeavors to match the location of AI
+    inference to your data locality region.
   evidence:
-    - url: "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy"
-      quote: "GenAI Functionality, No hosting of Service Data."
-      found_by: "gemini"
+    - url: "https://support.zendesk.com/hc/en-us/articles/5729714731290-Zendesk-AI-Data-Use-Information"
+      quote: "Zendesk's current LLM providers also apply zero data retention to Service Data they receive."
+      found_by: "dot"
       confirmed: true
 subprocessor_list_url: "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy"
 ai_terms_url: "https://www.zendesk.com/company/agreements-and-terms/ai-services-addendum/"
@@ -175,26 +195,46 @@ pages_to_monitor:
   - "https://support.zendesk.com/hc/en-us/articles/8357749301658-Connecting-knowledge-sources-to-power-generative-replies-in-advanced-AI-agents"
   - "https://support.zendesk.com/hc/en-us/articles/6970583409690-About-AI-agents"
   - "https://support.zendesk.com/hc/en-us/articles/10783053154202-About-actions-in-AI-agents"
+  - "https://support.zendesk.com/hc/en-us/articles/4408831944730-Supplemental-terms-Zendesk-s-service-specific-terms"
+  - "https://support.zendesk.com/hc/en-us/articles/11560419101466-What-s-new-in-Zendesk-December-2026"
+  - "https://support.zendesk.com/hc/en-us/articles/10724212443802-Understanding-custom-AI-agents-in-Zendesk"
+  - "https://support.zendesk.com/hc/en-us/articles/11374506224410-Announcement-Try-new-AI-features-free-for-a-limited-time"
+  - "https://support.zendesk.com/hc/en-us/articles/8037565521946-Turning-on-and-configuring-AI-generated-ticket-summaries"
 contradictions:
   - >-
     Zendesk's trust center stresses that its AI features use third-party models "not trained on Zendesk data," while its
-    Main Services Agreement has customers instruct Zendesk to use service data to improve its services, including
+    customer agreement has customers instruct Zendesk to use service data to improve its services, including
     Zendesk's own machine learning models, with opting out left to a request to Zendesk support.
     https://www.zendesk.com/trust-center/ vs https://www.zendesk.com/company/agreements-and-terms/main-services-agreement/
+  - >-
+    Custom agents: Zendesk's December 2026 release notes say "Custom agents are now generally available," while its
+    custom agents help page still says they are "available through an early access program (EAP)."
+    https://support.zendesk.com/hc/en-us/articles/11560419101466-What-s-new-in-Zendesk-December-2026 vs
+    https://support.zendesk.com/hc/en-us/articles/10724212443802-Understanding-custom-AI-agents-in-Zendesk
 incidents: []
 upcoming_changes:
-  - date: "2026-12-10"
-    change: "Anthropic becomes a Zendesk generative AI sub-processor for existing customers (published Nov 10, 2026)."
-    url: "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy"
+  - date: "2027-02-01"
+    change: "Zendesk's free period for some newer AI features ends: advanced action flows are free until January 31, 2027, and Zendesk says usage will be charged from February 1, 2027."
+    url: "https://support.zendesk.com/hc/en-us/articles/11374506224410-Announcement-Try-new-AI-features-free-for-a-limited-time"
     confirmed: true
 open_questions:
-  - "Which specific features are on by default? Pull the per-feature table from article 10519557362202 so customers can see the list."
+  - "Which specific features are on by default? Ticket summaries are, per Zendesk's help page; pull the rest of the per-feature list from article 10519557362202."
   - "Zendesk community threads (Feb and April 2026) report Copilot features such as ticket summaries being switched on without admins asking, with an external opt-out form; find Zendesk's own announcement."
-  - "Find a Zendesk page that describes the support-ticket opt-out process, and confirm whether HIPAA/BAA accounts are excluded from training automatically."
+  - "Are HIPAA/BAA accounts excluded from model training automatically? (The opt-out process itself is now sourced to Zendesk's supplemental terms.)"
 changelog:
   - date: "2026-12-22"
     change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
     sources: []
+  - date: "2026-12-22"
+    change: "Weekly review (report from Dot, re-checked by Claude). Zendesk's Main Services Agreement has been replaced by a customer agreement; the instruction to use service data to improve services is now in section 3.1. Five source quotes were updated to Zendesk's current wording. Added: ticket summaries are on by default, auto assist can read internal notes, AI agents can read image and PDF attachments, the support opt-out is sourced to Zendesk's supplemental terms, and usage charges for some newer AI features start February 1, 2027. Zendesk's pages also describe custom agents and advanced action flows, which don't have entries here yet."
+    sources:
+      - "https://support.zendesk.com/hc/en-us/articles/11560419101466-What-s-new-in-Zendesk-December-2026"
+      - "https://support.zendesk.com/hc/en-us/articles/10724212443802-Understanding-custom-AI-agents-in-Zendesk"
+      - "https://support.zendesk.com/hc/en-us/articles/11149728300186-Understanding-advanced-action-flows"
+  - date: "2026-12-10"
+    change: "Anthropic became a Zendesk generative AI sub-processor for existing customers (announced November 10, 2026). Zendesk's sub-processor policy lists it with no hosting of service data."
+    sources:
+      - "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy"
   - date: "2026-12-03"
     change: "Jud verified. Training changed to opt-out: Zendesk says customers control model training, and the opt-out is a request to Zendesk support (Jud's correction; both models had missed it)."
     sources: []

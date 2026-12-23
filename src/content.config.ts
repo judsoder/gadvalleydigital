@@ -11,7 +11,7 @@ const evidence = z.object({
     .refine((q) => q.trim().split(/\s+/).length <= 30, 'Evidence quotes must be short (≈25 words max)')
     .refine((q) => !q.includes('...') && !q.includes('…'), 'Quotes must be verbatim (no ellipses)'),
   // Who found it, and whether Claude re-fetched the page and confirmed the wording.
-  found_by: z.enum(['claude', 'gemini', 'jud']).default('claude'),
+  found_by: z.enum(['claude', 'gemini', 'jud', 'muse', 'dot']).default('claude'),
   confirmed: z.boolean().default(false),
 });
 

@@ -12,14 +12,15 @@ access_verification:
   gemini: "2026-12-21"
   jud: "2026-12-22"
 summary: >-
-  Microsoft has two tiers. Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat) comes at no extra cost with eligible Microsoft 365 plans and is
-  pinned in Teams, Outlook and other apps by default. Microsoft Copilot (formerly Microsoft 365 Copilot) is a paid per-user license that works across
-  Word, Excel, PowerPoint, Outlook and Teams with access to organizational data. Microsoft says prompts, responses and
-  organizational data aren't used to train foundation models. Models run by Anthropic and by OpenAI (as Microsoft
-  subprocessors) are switched on by default for most commercial customers; admins can turn them off. Since December 9,
-  2026 that includes EU and EFTA tenants that hadn't chosen a setting: Claude is on for all their users, limited to the
-  two Claude models Microsoft now processes inside the EU Data Boundary. Tenants that had already allowed Claude keep
-  models hosted outside the EU too.
+  Microsoft has two tiers. Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat) comes at no extra cost with
+  eligible Microsoft 365 plans and is pinned in Teams, Outlook and other apps by default. Microsoft Copilot (formerly
+  Microsoft 365 Copilot) is a paid per-user license that works across Word, Excel, PowerPoint, Outlook and Teams with
+  access to organizational data. Microsoft says prompts, responses and organizational data aren't used to train
+  foundation models. Models run by Anthropic and by OpenAI (as Microsoft subprocessors) are switched on by default for
+  most commercial customers; admins can turn them off. On December 9, 2026 Microsoft set the Anthropic option to 'All
+  users' for tenants that hadn't chosen a setting, and began processing two Claude models (Opus 5.5 and Sonnet 5.5)
+  inside the EU Data Boundary for eligible customers. A separate group, 'Anthropic models with Data Retention,' is off
+  by default; if an admin opts in, Anthropic stores most inputs and outputs for up to 30 days.
 ai_features:
   - name: "Microsoft Copilot Chat"
     what_it_does: "A web-grounded AI chat available inside Microsoft 365 apps and the Copilot app."
@@ -29,14 +30,15 @@ ai_features:
     controlled_by: "admin"
     how_to_turn_off: "Microsoft 365 admin center > Copilot > Settings > Pin Microsoft Copilot Chat > 'Do not pin Copilot Chat in Microsoft 365 apps.' To fully remove access, follow Microsoft's 'removing access to Copilot Chat' guidance."
     evidence:
-      - url: "https://learn.microsoft.com/copilot/manage"
-        quote: "Microsoft Copilot Chat is pinned by default for most users who are eligible for Copilot Chat."
+      - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/pin-copilot"
+        quote: "Copilot Chat is pinned by default to the navigation bar of the Microsoft 365 apps."
         confirmed: true
       - url: "https://learn.microsoft.com/copilot/manage"
-        quote: "users can still access Microsoft Copilot Chat through other available entry points unless administrators separately restrict access."
+        quote: "Users can still access Copilot Chat from m365.cloud.microsoft/chat even if Do not pin Copilot Chat in Microsoft 365 apps is selected."
+        found_by: "muse"
         confirmed: true
-      - url: "https://learn.microsoft.com/copilot/manage"
-        quote: "Microsoft Copilot Chat is available at no extra cost for eligible users who sign in with a Microsoft Entra work or school account"
+      - url: "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+        quote: "Copilot Chat (Basic) is the standalone baseline experience included with eligible Microsoft 365 licenses."
         confirmed: true
     access:
       reach:
@@ -89,18 +91,22 @@ ai_features:
             confirmed: true
   - name: "Microsoft Copilot (paid license)"
     what_it_does: "AI inside Word, Excel, PowerPoint, Outlook and Teams that can draw on emails, files and chats via Microsoft Graph."
-    plans: "Paid per-user add-on for qualifying Business, Enterprise and Frontline plans; Gemini reports it is included in Microsoft 365 E7."
+    plans: "Paid per-user add-on for qualifying Business, Enterprise and Frontline plans, and included in Microsoft 365 E7. Microsoft now calls the paid experience Microsoft 365 Copilot (Premium). Its overview also describes a 'Microsoft 365 Copilot (Basic)' experience for users without the add-on, who can use Copilot in Word, Excel, PowerPoint and OneNote."
     default_state: "off"
-    default_notes: "Available only to users an admin assigns a license to."
+    default_notes: "The full (Premium) experience is available only to users an admin assigns a license to. Who gets the Basic in-app experience, and whether it is on by default, isn't stated on the pages reviewed."
     controlled_by: "admin"
     how_to_turn_off: "Don't assign (or remove) Copilot licenses in the Microsoft 365 admin center."
     evidence:
-      - url: "https://learn.microsoft.com/copilot/manage"
-        quote: "Access to Copilot capabilities in Microsoft 365 apps, organizational data, advanced agents, and priority service depends on licensing and tenant configuration."
+      - url: "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+        quote: "You have the Microsoft 365 Copilot add-on license with access to the full experience of Copilot in Word, Excel, PowerPoint, and OneNote."
         confirmed: true
-      - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/licensing"
-        quote: "Microsoft 365 E7, which includes Microsoft Copilot"
-        found_by: "gemini"
+      - url: "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options"
+        quote: "Microsoft Copilot is available with Microsoft 365 E7 or as an add-on for eligible commercial, US Government, and education Microsoft 365 subscription plans."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+        quote: "You don't have the Microsoft 365 Copilot add-on license but can use Copilot in Word, Excel, PowerPoint, and OneNote."
+        found_by: "dot"
         confirmed: true
     access:
       reach:
@@ -159,12 +165,13 @@ ai_features:
     what_it_does: "Lets Copilot use Claude models run by Anthropic and OpenAI models run by OpenAI itself, in addition to OpenAI models Microsoft runs on Azure."
     plans: "Eligible commercial customers."
     default_state: "varies"
-    default_notes: "Anthropic: on by default for most commercial customers. In the EU and EFTA, on by default since December 9, 2026 for tenants that hadn't made a selection, set to 'Models hosted within the EU' (Claude Opus 5.5 and Sonnet 5.5, processed inside the EU Data Boundary); tenants that had already enabled Claude were set to 'Models hosted within and outside the EU'. UK status not confirmed. OpenAI-operated models: enabled for all users of eligible commercial customers as of July 24, 2026. Azure OpenAI models stay on regardless."
+    default_notes: "Anthropic: on by default for most commercial customers. In the EU and EFTA, on by default since December 9, 2026 for tenants that hadn't made a selection, set to 'Models hosted within the EU' (Claude Opus 5.5 and Sonnet 5.5, processed inside the EU Data Boundary); tenants that had already enabled Claude were set to 'Models hosted within and outside the EU'. UK status not confirmed. OpenAI-operated models: enabled for all users of eligible commercial customers as of July 24, 2026. Azure OpenAI models stay on regardless. 'Anthropic models with Data Retention' (such as Claude Fable 5) are a separate group: off by default, and an admin must opt in and accept Anthropic's terms."
     controlled_by: "admin"
     how_to_turn_off: "Microsoft 365 admin center > Copilot > Settings > View all > AI providers operating as Microsoft subprocessors > choose Anthropic or OpenAI > No users. EU/EFTA admins can also choose 'Models hosted within the EU' there."
     evidence:
       - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
-        quote: "Microsoft enables Anthropic models on by default for most customers in commercial cloud (excluding EU/EFTA and UK)."
+        quote: "Microsoft enables Claude models on by default for most customers in commercial cloud."
+        found_by: "muse"
         confirmed: true
       - url: "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor"
         quote: "eligible EU Data Boundary customers can use Claude Opus 5.5 and Claude Sonnet 5.5 models from Anthropic with processing within the EU Data Boundary"
@@ -180,19 +187,31 @@ ai_features:
       - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor"
         quote: "OpenAI models operated by Microsoft (Azure OpenAI) aren't affected and remain available in Copilot regardless of this setting."
         confirmed: true
+      - url: "https://learn.microsoft.com/en-gb/copilot/implement/copilot-anthropic-apps"
+        quote: "If you hadn't previously made any selection, the option is now set to All users."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
+        quote: "Anthropic models with Data Retention, and these models must always be separately enabled even where other Claude models are on by default."
+        found_by: "muse"
+        confirmed: true
   - name: "Web search grounding (Bing)"
     what_it_does: "Copilot sends generated search queries to Bing to ground answers in current web information."
     plans: "Copilot Chat and Microsoft Copilot."
     default_state: "on"
-    default_notes: "On by default unless the 'Allow web search in Copilot' policy is configured. Bing handles those queries under separate terms (the Microsoft Services Agreement) and outside the EU Data Boundary."
+    default_notes: "On by default unless an admin configures the 'Allow web search in Copilot' policy or disables optional connected experiences in Office. Off by default for US government (GCC and DoD) tenants. Bing handles those queries under separate terms (the Microsoft Services Agreement) and outside the EU Data Boundary."
     controlled_by: "admin"
     how_to_turn_off: "Cloud Policy service for Microsoft 365 > 'Allow web search in Copilot' policy."
     evidence:
-      - url: "https://learn.microsoft.com/nb-no/copilot/manage"
-        quote: "If you don't configure the Allow web search in Copilot policy, web search is available to users by default"
+      - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access"
+        quote: "unless the IT admin has set the Allow the use of additional optional connected experiences in Office policy to Disabled."
+        found_by: "dot"
         confirmed: true
       - url: "https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection"
         quote: "The Bing search service operates separately from Microsoft 365 and has different data-handling practices covered by the Microsoft Services Agreement"
+        confirmed: true
+      - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access"
+        quote: "Web search is available, but is turned off by default."
         confirmed: true
   - name: "Copilot in Teams meetings (summaries, Facilitator)"
     what_it_does: "Summarizes Teams meetings, answers in-meeting questions and takes live notes."
@@ -205,7 +224,7 @@ ai_features:
       - url: "https://learn.microsoft.com/en-us/microsoftteams/manage-copilot-meetings"
         quote: "In the dropdown list, choose On, On with saved transcript required, On with transcript saved by default, or Off."
         found_by: "gemini"
-        confirmed: true
+        confirmed: false
 training_on_customer_data:
   status: "no"
   summary: >-
@@ -222,22 +241,29 @@ model_providers:
     - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor"
       quote: "It controls only whether OpenAI models operated by OpenAI (provided by OpenAI as a subprocessor) can be used."
       confirmed: true
-    - url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
-      quote: "Models provided by Anthropic as a subprocessor are currently excluded from the EU Data Boundary."
+    - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
+      quote: "Other Claude models aren't yet covered by the EU Data Boundary processing commitment."
+      found_by: "dot"
       confirmed: true
 ai_data_retention:
   summary: >-
     Copilot prompts and responses are stored as compliance copies in a hidden folder of each user's Exchange Online
-    mailbox. Admins control how long they're kept with Microsoft Purview retention policies. Microsoft says that in most
-    scenarios these messages aren't removed (for example, closing a chat only hides them), so without a retention policy
-    they generally stay.
+    mailbox. Admins control how long they're kept with Microsoft Purview retention policies. Microsoft says that in
+    most scenarios these messages aren't removed (for example, closing a chat only hides them), so without a
+    retention policy they generally stay. Separately, if an admin opts in to 'Anthropic models with Data Retention,'
+    Microsoft says Anthropic (not Microsoft) stores most inputs and outputs for up to 30 days.
   evidence:
-    - url: "https://learn.microsoft.com/sl-SI/purview/retention-policies-copilot"
-      quote: "Data from Copilot messages is stored in a hidden folder in the mailbox of the user who runs Copilot."
+    - url: "https://learn.microsoft.com/en-us/purview/retention-policies-copilot"
+      quote: "Data from generative AI messages is stored in a hidden folder in the mailbox of the user who runs the AI app."
+      found_by: "muse"
       confirmed: true
     - url: "https://learn.microsoft.com/en-us/purview/retention-policies-copilot"
       quote: "In most scenarios, these messages aren't removed."
       found_by: "jud"
+      confirmed: true
+    - url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
+      quote: "This means that Anthropic (not Microsoft) stores most inputs and outputs for up to 30 days before deleting them."
+      found_by: "muse"
       confirmed: true
 subprocessor_list_url: "https://aka.ms/subprocessor"
 ai_terms_url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
@@ -253,31 +279,37 @@ pages_to_monitor:
   - "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agents-overview"
   - "https://learn.microsoft.com/en-us/copilot/agents"
   - "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  - "https://learn.microsoft.com/en-us/copilot/microsoft-365/pin-copilot"
+  - "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+  - "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options"
+  - "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access"
+  - "https://learn.microsoft.com/en-gb/copilot/implement/copilot-anthropic-apps"
 contradictions:
   - >-
     Copilot is covered by Microsoft's enterprise data protection terms, but web queries Copilot sends to Bing are
     handled under the separate Microsoft Services Agreement unless an admin turns web search off.
     https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy vs
     https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection
-  - >-
-    Microsoft's Claude page says that as of December 9, 2026, Claude Opus 5.5 and Sonnet 5.5 are processed within the
-    EU Data Boundary, while its Copilot privacy page still says Anthropic models are excluded from the EU Data Boundary.
-    https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor vs
-    https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy
 incidents: []
 upcoming_changes: []
 open_questions:
-  - "Find the EU/EFTA 'enabled for all users' default on a learn.microsoft.com page (so far only Microsoft's Message Center text, via a mirror, says it)."
+  - "Microsoft's Learn page says tenants with no Anthropic selection were set to 'All users' on December 9, 2026, but doesn't single out the EU or EFTA. The EU-specific default ('Models hosted within the EU') still rests on Message Center text read via a mirror."
   - "Did UK tenants also flip to on by default on December 9 (Message Center MC1546435)? Press reports conflict."
   - "Confirm 'retained indefinitely by default' on Microsoft's own page (the privacy-compliance page wouldn't load here)."
-  - "Confirm Microsoft 365 E7 includes Copilot."
+  - "The Teams meeting-policy page cited for Copilot in meetings (microsoftteams/manage-copilot-meetings) now returns 'not found.' Find Microsoft's current page for those policy options."
+  - "Microsoft's overview describes a 'Microsoft 365 Copilot (Basic)' experience: Copilot in Word, Excel, PowerPoint and OneNote for users without the add-on license. Who gets it, and is it on by default?"
 changelog:
   - date: "2026-12-22"
     change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
     sources: []
-  - date: "2026-12-09"
-    change: "Dec 9 EU/EFTA Claude default change moved from upcoming to current. Microsoft's last-minute update to MC1546438 added a hosting choice: tenants with no selection got Claude for all users with EU-hosted models only (Opus 5.5 and Sonnet 5.5); tenants that had already enabled Claude keep models hosted outside the EU too. New contradiction with Microsoft's privacy page. UK still unconfirmed."
+  - date: "2026-12-22"
+    change: "Weekly review (reports from Muse and Dot, re-checked by Claude). Nine source quotes had changed or moved on Microsoft's pages and were replaced with current wording. The Teams meeting-policy source now returns 'not found' and is marked unconfirmed. Added: 'Anthropic models with Data Retention' (off by default; Anthropic stores most inputs and outputs for up to 30 days), Microsoft's Basic and Premium naming, the US government web-search default, and E7 confirmed on Microsoft's licensing page."
     sources: []
+  - date: "2026-12-09"
+    change: "Microsoft set the Anthropic (Claude) option to 'All users' for tenants that hadn't made a selection and retired the 'Microsoft 365 apps only' option. Claude Opus 5.5 and Sonnet 5.5 can now be processed inside the EU Data Boundary for eligible customers; other Claude models aren't covered. Per Microsoft's Message Center text (read via a mirror), EU and EFTA tenants with no selection got EU-hosted models only. UK treatment is still unconfirmed."
+    sources:
+      - "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
+      - "https://learn.microsoft.com/en-gb/copilot/implement/copilot-anthropic-apps"
   - date: "2026-12-02"
     change: "Jud verified. Product names now note their former names; retention wording replaced with Microsoft Learn's own sentences (Gemini's quote came from a Q&A forum answer, not documentation). Dec 9 EU/EFTA change kept as reported; UK covered by separate notice MC1546435."
     sources: []
