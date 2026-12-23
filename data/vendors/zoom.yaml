@@ -4,93 +4,460 @@ category: "Meetings & communication"
 website: "https://zoom.com"
 last_verified: "2026-12-22"
 verification:
-  claude: "2026-11-30"
-  gemini: "2026-11-30"
+  claude: "2026-12-23"
+  gemini: "2026-12-23"
   jud: "2026-12-02"
 summary: >-
-  Zoom has retired the 'AI Companion' name. The same AI features (meeting summaries, smart recordings, in-meeting
-  questions, chat and email drafting) remain in Zoom Workplace, and Zoom says Workplace plans include core AI features
-  at no additional cost; its paid assistant is called ZoomMate. Admins control AI features at the account and group
-  level. Zoom says it does not use communications-like customer content to train its own or third-party models unless
-  authorized through account settings, and that as of December 2026 only Zoom Contact Center and Zoom Virtual Agent
-  customers can contribute data for training. It routes requests across its own models and third-party models unless a
-  customer chooses a Zoom-hosted-only deployment.
+  Zoom now calls its built-in AI 'Zoom AI' (the 'AI Companion' name is retired) and sells a separate assistant called
+  ZoomMate. Paid Zoom Workplace plans include meeting summaries, in-meeting questions, Smart Recording, chat and email
+  drafting and the My Notes note-taker at no additional cost, with a limited set on the free Basic plan; AI agents,
+  third-party app connections and other metered features need a ZoomMate licence and AI credits. Admins manage each
+  feature at the account and group level under Settings > Zoom AI and can lock it, and many accounts have one
+  account-wide switch ('Allow Zoom AI on this account'); Zoom's current pages don't say whether the features start on
+  or off. Zoom says it does not use communications-like customer content to train its
+  own or third-party models unless authorized through account settings, and that only Zoom Contact Center and Zoom
+  Virtual Agent customers can opt in. Requests go to Zoom-hosted models and to third-party models (Anthropic, OpenAI,
+  Google and others) unless the account is on one of Zoom's two Zoom-hosted deployment options. Not listed as
+  separate entries here: Zoom Phone AI (call summaries, voicemail tasks), Events, Clips, the AI Productivity Suite
+  (Slides, Sheets, Paper), and Contact Center and Virtual Agent AI.
 ai_features:
-  - name: "Zoom AI features, formerly AI Companion (meeting summaries, smart recordings, in-meeting questions, compose)"
-    what_it_does: "Summarizes meetings, answers questions during meetings, and drafts chat messages, emails and docs. My Notes in the Zoom Web App can also take notes during meetings hosted on other platforms."
-    plans: "Core AI features are included at no additional cost with Zoom Workplace plans; a limited set comes with the free Basic plan. Availability can vary by region and industry."
+  - name: "Meeting AI (Meeting summary, in-meeting questions, Smart Recording)"
+    what_it_does: "Writes a summary and next steps for a meeting, answers participants' questions about the meeting while it is running, and breaks cloud recordings into chapters, highlights and next steps."
+    plans: "Included at no additional cost with paid Zoom Workplace plans (Pro, Business, Enterprise and their Plus and Bundle variants); Zoom's comparison page puts the starting price at $14.16 per user per month. The comparison page lists meeting summaries and transcription among the features included with Workplace; the free Basic tier is limited to summaries and in-meeting questions for 3 hosted meetings a month. Smart Recording also needs cloud recording. Zoom says AI features may not be available for all regions or industry verticals."
     default_state: "unknown"
-    default_notes: "Not stated on a current Zoom page. Zoom's 2023 launch post said all capabilities would be off by default, but that page now returns 'not found.' Zoom's support pages describe account, group and user controls."
+    default_notes: "Zoom's current pages don't say whether these settings start on or off for a new account. What they do say: the host starts Meeting summary in the meeting unless the 'Auto-start when meetings start' sub-setting is enabled; meeting transcripts are not enabled by default; and a February 9, 2026 release note (written under the old AI Companion name) says summaries are by default shared with hosts and invitees in the same organization on Business and Pro accounts that haven't changed their sharing preferences."
     controlled_by: "both"
-    how_to_turn_off: "Zoom web portal > Account Management > Account Settings > AI Companion tab (newer portals: Admin Center > Settings > Zoom AI). Turn features off at the account level and lock them so users can't turn them on. Zoom has renamed the AI Companion settings page to 'AI.'"
+    how_to_turn_off: "Account-wide: Zoom web portal > Admin Center > Settings > Zoom AI > turn off 'Allow Zoom AI on this account' (Zoom calls this the universal toggle; it says it covers several AI features, is set at the account level only, and isn't available on every account type). Per feature, on the same Zoom AI page: under Meeting, turn off 'Meeting summary with AI' and 'Allow users to ask questions in-meeting with AI'; under Recording, turn off 'Smart Recording with AI'. Click the lock icon so groups and users can't turn them back on (group settings are under Admin Center > Users > Groups). In a meeting, only the host and co-host can start or stop the summary. Zoom's June 22, 2026 release note says the AI Companion settings page was renamed 'AI'; its admin articles call the tab 'Zoom AI'."
     evidence:
-      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
-        quote: "This setting allows account owners or admins to enable or disable Show conversational AI for all users in the account."
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0076668"
+        quote: "Click the Allow Zoom AI on this account toggle to enable or disable it."
+        found_by: "gemini"
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0076668"
+        quote: "The universal toggle is available at the Account level settings."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "Generate a summary and next steps of what was discussed in your meetings and share through email and Zoom Chat."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "Quickly catch up and get clarity on what you missed during a meeting without interrupting it."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "Review cloud recordings faster through highlights, smart chapters, summaries, and next steps, and get analytics on key meeting and conversation factors."
+        confirmed: true
+      - url: "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
+        quote: "Zoom Workplace plans include core AI-powered features at no additional cost."
+        confirmed: true
+      - url: "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
+        quote: "Core AI features included with paid Zoom Workplace plans starting at $14.16/user/month."
+        confirmed: true
+      - url: "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
+        quote: "May not be available for all regions or industry verticals."
         confirmed: true
       - url: "https://news.zoom.com/zoom-agentic-ai/"
         quote: "Zoom AI Companion will continue to be available at no additional cost for paid Zoom Workplace accounts."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057960"
+        quote: "Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, or Enterprise Bundle account"
+        confirmed: true
+      - url: "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
+        quote: "Meeting summaries, chat compose, email drafting, scheduling assistance, transcription, My Notes, whiteboard generation — all included with Workplace."
+        confirmed: true
+      - url: "https://www.zoom.com/en/products/ai-assistant/?usecase=you"
+        quote: "Meeting summaries (for 3 hosted meetings per month)"
+        confirmed: true
+      - url: "https://www.zoom.com/en/products/ai-assistant/?usecase=you"
+        quote: "In meeting questions (for 3 hosted meetings per month)"
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058511"
+        quote: "Cloud recording enabled"
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058013"
+        quote: "When the meeting starts, the host can manually start Meeting summary so that it is available to in-meeting participants."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057960"
+        quote: "Auto-start when meetings start: If enabled, meeting summary generation automatically starts for meetings for users on the account."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085675"
+        quote: "Transcripts are not enabled by default–a host or admin must explicitly turn them on."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060437"
+        quote: "By default, summaries are automatically shared with meeting hosts and invitees within the same organization."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060437"
+        quote: "apply to Business and Pro accounts where sharing preferences have not been modified and do not affect Enterprise accounts or users with modified configurations."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "Account owners and admins can choose to enable or disable AI features for all users on the account or specific groups of users."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "users can also enable or disable some AI features for their own use, if not locked by an admin at the account or group level."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057960"
+        quote: "Under Meeting, click the Meeting summary with AI toggle to enable or disable it."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057749"
+        quote: "Under Meeting, click the Allow users to ask questions in-meeting with AI toggle to enable or disable it."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058511"
+        quote: "Under Recording, click the Smart Recording with AI toggle to enable or disable it."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "If a feature is grayed out, it has been locked at the account or group level and must be changed by an admin."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "Under Users, click Groups and choose a group name from the list."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058013"
+        quote: "Only the meeting host and co-host can start or stop the Meeting summary through the in-meeting controls"
         confirmed: true
       - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062333"
         quote: "The AI Companion name has been retired and will no longer be in use."
         found_by: "dot"
         confirmed: true
-      - url: "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
-        quote: "Zoom Workplace plans include core AI-powered features at no additional cost."
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062333"
+        quote: "As a part of this change, the AI Companion settings page has been renamed to AI."
         confirmed: true
-      - url: "https://www.zoom.com/en/products/ai-assistant/?usecase=you"
-        quote: "Limited ZoomMate features included with Workplace Basic."
-        found_by: "dot"
+  - name: "AI chat panel and writing help (Chat compose and summaries, Email compose, Canvas and Whiteboard generation)"
+    what_it_does: "A side panel in Zoom Workplace that answers prompts using Zoom content and, where set up, connected sources such as Google Drive and Microsoft 365. Separate features draft and summarize chat messages, emails, documents and whiteboards."
+    plans: "Paid Zoom Workplace plans; Zoom says Basic users on free accounts can use the AI chat panel with limited functionality. Zoom's AI credits article says chat compose and whiteboard content generation are not currently metered."
+    default_state: "unknown"
+    default_notes: "Zoom doesn't say whether the account settings start on or off. It does say that once an admin enables 'Summarize with AI' for Team Chat, it is enabled by default for users until they turn it off."
+    controlled_by: "both"
+    how_to_turn_off: "Zoom web portal > Admin Center > Settings > Zoom AI. Under Conversations, turn off 'Show conversational AI' and click the lock icon. Turn off the writing features (such as Chat compose and Email compose) with their own toggles on the same Zoom AI page; Zoom says some AI features can only be set at the account and group levels. Users can turn the chat panel off for themselves under Settings > Zoom AI unless an admin has locked it."
+    evidence:
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057620"
+        quote: "By default, the Summarize with AI feature is enabled for you when the admin enables it for your account."
+        found_by: "gemini"
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "Send prompts and receive tailored responses sourced from different data sources and contexts available to you."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077463"
+        quote: "These sources can include Zoom content (such as meetings, chat messages, and docs), as well as Google Drive, Microsoft 365, and more."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "Draft messages based on conversational context and what you want to say, as well as customize its tone and length."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "Zoom customers can see AI features throughout Zoom Workplace, with features available for products including Meetings, Chat, Mail, Phone, and more."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077463"
+        quote: "Basic users on free accounts can use the AI chat panel in Zoom Workplace with limited functionality."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085614"
+        quote: "such as meeting summaries, note-taking, chat compose, phone summaries, whiteboard content generation, and more, are not currently metered and do not consume credits."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+        quote: "This setting allows account owners or admins to enable or disable Show conversational AI for all users in the account."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+        quote: "This setting allows individual users to enable or disable Show conversational AI for their personal account."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+        quote: "Under Conversations, click the Show conversational AI toggle to enable or disable it."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "Click the toggle next to a feature to enable or disable it."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "Some AI features are only available at the account and group levels."
+        confirmed: true
+  - name: "My Notes (AI note-taker for Zoom, third-party and in-person meetings, and Zoom Phone calls)"
+    what_it_does: "A personal note-taker in the Zoom Workplace app that transcribes and summarizes Zoom meetings, meetings on other platforms such as Microsoft Teams and Google Meet, in-person conversations and Zoom Phone calls. Outside Zoom meetings it captures the user's microphone and system audio, and Zoom says hosts on other platforms have no Zoom control to stop an attendee using it. Separately, licensed users can invite 'Zoom AI' to join Google Meet and Microsoft Teams meetings as a participant."
+    plans: "Included with paid Zoom Workplace plans (Zoom's comparison page lists My Notes among the features included with Workplace); 3 uses a month on the free Basic tier. Zoom's admin article lists Pro, Business and Enterprise accounts or a My Notes standalone plan."
+    default_state: "unknown"
+    default_notes: "Zoom doesn't say whether 'Enable My Notes' starts on or off. It says using My Notes in third-party meetings requires the user to start transcription, and that admins can set My Notes to start automatically when users join Zoom meetings and Zoom Phone calls."
+    controlled_by: "both"
+    how_to_turn_off: "Zoom web portal > Admin Center > Settings > Notes. Under My Notes, turn off 'Enable My Notes' and click the lock icon. To keep My Notes but stop it capturing meetings on other platforms, change the 'Other meetings' option under 'Allow users in your account to transcribe meetings with My Notes' (Zoom's whitepaper describes this as disabling system audio capture). 'Allow participants to transcribe meetings with My Notes' controls whether participants can use it in meetings you host. The 'Allow Zoom AI to join third-party meetings' setting governs the separate join-as-participant feature."
+    evidence:
+      - url: "https://library.zoom.com/ai/ai-whitepaper/my-notes"
+        quote: "supports users across multiple conversation settings: Zoom Meetings, third-party meeting platforms, in-person discussions, and Zoom Phone calls."
         confirmed: true
       - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066432"
         quote: "Zoom Web App supports My Notes for third-party meetings, allowing you to take notes during meetings hosted on other platforms."
         found_by: "dot"
         confirmed: true
-  - name: "ZoomMate (paid add-on; previously listed as Custom AI Companion)"
-    what_it_does: "Zoom's paid AI assistant, described on its comparison page as offering agentic search, advanced workflows and document completion."
-    plans: "Paid add-on. Zoom's comparison page says ZoomMate starts at $20 per user per month with included AI credits and consumption-based pricing. The page previously listed a Custom AI Companion add-on at $12 per user per month."
-    default_state: "off"
-    default_notes: "Requires purchase."
-    controlled_by: "admin"
-    how_to_turn_off: "Not purchased = not available."
+      - url: "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
+        quote: "Meeting summaries supported across Zoom, Microsoft Teams, and Google Meet via My Notes."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083850"
+        quote: "Microphone and system audio are captured when available."
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/my-notes"
+        quote: "Third-party meeting hosts do not have a Zoom-native mechanism to prevent an attendee from using My Notes."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080354"
+        quote: "Once invited, Zoom AI will join the meeting as a participant, transcribe the meeting to provide a summary, and answer questions post-meeting."
+        confirmed: true
+      - url: "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
+        quote: "Meeting summaries, chat compose, email drafting, scheduling assistance, transcription, My Notes, whiteboard generation — all included with Workplace."
+        confirmed: true
+      - url: "https://www.zoom.com/en/products/ai-assistant/?usecase=you"
+        quote: "AI note-taking (My Notes) for Zoom and third-party meeting platforms (3 uses per month)"
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083850"
+        quote: "Pro, Business, Enterprise account, or My Notes standalone plan"
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/my-notes"
+        quote: "Use of My Notes in third-party meetings requires user action to start transcription."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083850"
+        quote: "Auto-start My Notes for users in your account: Automatically starts My Notes when users in the account join supported sessions."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083850"
+        quote: "Unless an account owner or admin has locked a setting, users can also manage their personal My Notes settings in the Zoom web portal."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083850"
+        quote: "Under My Notes, click the Enable My Notes toggle to enable or disable it."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083850"
+        quote: "Other meetings: Allows users in the account to use My Notes transcriptions for non-Zoom or third-party meetings."
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/my-notes"
+        quote: "Account admins can restrict My Notes from capturing third-party meeting audio by disabling system audio capture in the account's admin settings."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083850"
+        quote: "Allow participants to transcribe meetings with My Notes: Enables or disables the ability for meeting participants to use My Notes transcription in Zoom meetings."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080354"
+        quote: "Allow Zoom AI to join third-party meetings is enabled"
+        confirmed: true
+  - name: "ZoomMate (AI assistant with a free tier and a paid plan)"
+    what_it_does: "Zoom's AI assistant in the Zoom Workplace app and on the web. It searches Zoom content and connected third-party data sources, generates documents and other content, and can be told to browse the web and use third-party apps. Zoom's help page says its agentic capabilities, together with Internet access, may take unintended actions."
+    plans: "Limited ZoomMate features come with the free Workplace Basic plan. The paid ZoomMate plan is listed on Zoom's pricing page at $16.67 per user per month billed annually, including 2,200 AI credits a month; Zoom's comparison page says 'starting at $20/user/month'. Advanced and metered features (AI agents, third-party app connections) need a ZoomMate licence and use AI credits. Zoom's whitepaper says ZoomMate is currently available only to customers hosted on its United States-based infrastructure, supports only English, and is not available for government, healthcare and education (see contradictions). The $12 Custom AI Companion add-on this record used to list no longer appears on Zoom's pricing, comparison or product pages, but a Zoom support article updated December 17, 2026 still describes Custom AI Companion as a paid add-on sold through its sales team (see contradictions)."
+    default_state: "unknown"
+    default_notes: "Zoom doesn't say whether the 'Show ZoomMate' setting starts on or off. The paid plan has to be bought, but a limited ZoomMate tier is included with the free Basic plan."
+    controlled_by: "both"
+    how_to_turn_off: "Zoom web portal > Admin Center > Settings > Zoom AI. In the ZoomMate section, turn off 'Show ZoomMate' (this removes ZoomMate from the web browser and the Zoom desktop app) and click the lock icon. The same toggle exists at group and user level."
     evidence:
+      - url: "https://library.zoom.com/ai/ai-whitepaper/zoommate"
+        quote: "ZoomMate is currently available for customers hosted on Zoom’s United States-based infrastructure."
+        found_by: "gemini"
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/zoommate"
+        quote: "ZoomMate currently only supports the English language."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0079498"
+        quote: "Custom AI Companion is a paid add-on that requires a Zoom Workplace Pro or higher account."
+        found_by: "gemini"
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "Agentic retrieval, generate content, automate workflows, and agentic task execution, with support for writing, search, and third-party data sources."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083738"
+        quote: "You can also instruct ZoomMate to browse the web, access third-party apps, and use built-in apps to turn conversations into actions."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083738"
+        quote: "ZoomMate utilizes agentic AI capabilities that, together with Internet access, may have unique risks and may take unintended actions."
+        confirmed: true
+      - url: "https://www.zoom.com/en/products/ai-assistant/?usecase=you"
+        quote: "Limited ZoomMate features included with Workplace Basic."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://zoom.us/pricing/aic"
+        quote: "$16.67/user/month"
+        confirmed: true
+      - url: "https://zoom.us/pricing/aic"
+        quote: "/user/month · billed annually‡"
+        confirmed: true
+      - url: "https://zoom.us/pricing/aic"
+        quote: "includes 2,200 AI credits · recurring monthly"
+        confirmed: true
       - url: "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
         quote: "ZoomMate is available starting at $20/user/month with included AI credits."
         found_by: "dot"
         confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/zoommate"
+        quote: "Advanced AI functionality or agentic actions such as AI agents and integrations with third-party applications require a ZoomMate license and consume AI credits."
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/zoommate"
+        quote: "ZoomMate is not currently available for certain industry verticals, including government, healthcare, and education."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+        quote: "Click the Show ZoomMate toggle to enable or disable ZoomMate in the web browser and Zoom desktop app."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+        quote: "This setting needs to be configured in the ZoomMate section under the Zoom AI tab."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "If a feature is grayed out, it has been locked at the account or group level and must be changed by an admin."
+        confirmed: true
+  - name: "AI agents and workflows (ZoomMate and Zoom Chat, including 'Always allow' mode)"
+    what_it_does: "Users can build their own AI agents in Zoom Chat and automated workflows that work across Zoom and connected third-party tools such as Jira, Salesforce and ServiceNow. Agents can make changes, such as editing files, sharing recordings and sending messages; whether they ask for approval first depends on the settings below."
+    plans: "AI agents need a Zoom Pro, Business, Education or Enterprise account plus a ZoomMate licence and available AI credits. Workflows that run only in Zoom applications are listed on the free tier (10 runs a month); workflows that reach third-party applications are listed under the paid ZoomMate plan."
+    default_state: "unknown"
+    default_notes: "Zoom doesn't say whether the 'AI agents' and 'Workflows' settings, or the 'Allow users to enable \"Always allow\" mode' checkbox, start on or off. It does say that by default AI agent read operations do not require approval, and that a workflow's AI tool sets ask for approval by default."
+    controlled_by: "both"
+    how_to_turn_off: "Zoom web portal > Admin Center > Settings > Zoom AI. Under Conversations, turn off 'AI agents' and 'Workflows' and click the lock icon. To keep them but require approval, leave 'Allow users to enable \"Always allow\" mode' and 'Allow users to disable confirmation for sensitive actions' unchecked. 'Allow users to use third-party apps in AI agents' and 'Allow users to connect MCP servers' control outside connections."
+    evidence:
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+        quote: "Enable AI-powered digital agents within Zoom Chat that actively participate in workflows, execute tasks, and coordinate communication directly within chat conversations."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085167"
+        quote: "Additionally, AI agents can be connected to third-party tools like Jira, Salesforce, and ServiceNow using pre-built Model Context Protocol (MCP) connectors."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085167"
+        quote: "This option lets the AI agent perform actions such as editing files, sharing recordings, and sending messages without requiring approval."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085167"
+        quote: "Zoom Pro, Business, Education, or Enterprise account"
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085167"
+        quote: "ZoomMate license and available AI Credits"
+        confirmed: true
+      - url: "https://www.zoom.com/en/products/ai-assistant/?usecase=you"
+        quote: "Workflows running in Zoom applications only (10 runs per month)"
+        confirmed: true
+      - url: "https://zoom.us/pricing/aic"
+        quote: "Workflows with access to Zoom and third-party applications, using advanced AI nodes and tools"
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085693"
+        quote: "By default, AI agent read operations do not require approval."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085380"
+        quote: "can configure the AI reasoning node's tool sets to either always ask for approval (the default) or always allow the tool sets' actions without confirmation."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085167"
+        quote: "This setting allows account owners or admins to enable or disable AI agents for all users in the account."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085167"
+        quote: "This setting allows individual users to enable or disable AI agents for their personal account."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085167"
+        quote: "Under Conversations, click the AI agents toggle to enable or disable it."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+        quote: "Select the Workflows toggle to enable or disable the Workflows features in ZoomMate."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+        quote: "If disabled, all sensitive actions require user approval."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085380"
+        quote: "Admins can also disable the ability to automatically allow actions and force approval for all sensitive write operations across nodes and tool sets."
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+        quote: "Select Allow users to connect MCP servers checkbox to allow users to connect to MCP servers."
+        confirmed: true
   - name: "AI deployment option (Federated, Zoom-hosted Models Plus, Zoom-hosted Models Only)"
-    what_it_does: "Determines whether requests can go to third-party model providers or stay on Zoom-controlled infrastructure."
-    plans: "All customers using Zoom's AI features; changing the option is done through Zoom support or the account team."
+    what_it_does: "Determines where AI requests are processed. Federated connects directly to several third-party model providers as well as Zoom's own models; Zoom-Hosted Models Plus (ZM+) uses Zoom's self-hosted models plus third-party models hosted on Amazon Bedrock; Zoom-Hosted Models Only (ZMO) uses only models hosted in Zoom's infrastructure."
+    plans: "Customers using AI in Zoom Workplace, subject to account and feature availability. Zoom says ZM+ is available in the United States, United Kingdom, Europe and Australia, and that ZMO may reduce the AI features available."
     default_state: "varies"
-    default_notes: "Federated is the full-feature option; ZM+ is the default for customers on Zoom's European infrastructure (per a Zoom community post — confirm on an official page)."
+    default_notes: "Zoom doesn't publish one default; it tells customers to contact Zoom support to learn their default deployment. It says accounts hosted outside the US get supported AI features through ZM+ or ZMO, and accounts hosted in the EU or Australia use ZM+ unless they choose ZMO. Federated service runs on Zoom's United States-based Global Cluster, but Zoom doesn't say in so many words that Federated is the default for US accounts."
     controlled_by: "admin"
-    how_to_turn_off: "Ask Zoom support for Zoom-hosted Models Only (ZMO) to keep data away from third-party model providers; some features become unavailable."
+    how_to_turn_off: "No self-service setting is documented. Zoom says customers can contact Zoom support to select an alternate deployment option. Choosing Zoom-Hosted Models Only keeps processing on models hosted in Zoom's infrastructure, with a reduced set of AI features."
     evidence:
       - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
         quote: "customers interested in ZMO (Zoom-Hosted Models Only) can disregard the outbound Third-Party Model connections."
         confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+        quote: "Direct connections to multiple AI model providers"
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+        quote: "Amazon Bedrock and Zoom’s self-hosted models"
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+        quote: "The Zoom-Hosted Models Only deployment represents the most restrictive AI implementation option, exclusively utilizing models hosted within Zoom's dedicated infrastructure."
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+        quote: "This approach may result in a reduction of available AI features compared to Federated and ZM+ approaches."
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/feature-availability"
+        quote: "ZM+ service is available in the United States, United Kingdom, Europe, and Australia."
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+        quote: "reach out to Zoom support to understand their default deployment and to select their preferred alternate deployment option based upon account and feature availability."
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+        quote: "For customers with accounts specifically hosted in a region outside of the US, supported AI features are made available using ZM+ or ZMO."
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+        quote: "For customers hosted in the EU or AU, Zoom uses ZM+ (or customers can choose ZMO) to support account data residency preferences for available features."
+        confirmed: true
+      - url: "https://library.zoom.com/ai/ai-whitepaper/feature-availability"
+        quote: "Federated service is available on Zoom's United States-based Global Cluster."
+        confirmed: true
 training_on_customer_data:
   status: "opt_in"
   summary: >-
-    Zoom says it does not use audio, video, chat, screen sharing, attachments or other communications-like
-    customer content to train Zoom's or third-party models unless authorized through your account
-    settings. It adds that, as of December 2026, only Zoom Contact Center and Zoom Virtual Agent customers
-    are able to contribute their data for AI training. Note the scope: the commitment is worded around
-    "communications-like" content.
+    Zoom's AI whitepaper, Terms of Service (effective December 7, 2026) and Privacy Statement (updated December 7,
+    2026) all say Zoom does not use audio, video, chat, screen sharing, attachments or other communications-like
+    customer content to train Zoom's or third-party AI models unless authorized through your account settings. The
+    only authorization route Zoom describes is the Zoom AI Enhancement Program for Zoom Contact Center and Zoom
+    Virtual Agent: customers enroll at sign-up or renewal, an 'AI model training' setting is then enabled by default
+    and can be turned off, personal data is redacted first, and Zoom says the data improves only Zoom's own models.
+    Zoom says it is not training AI models on Zoom Workplace (including Meetings) data and does not allow third-party
+    model providers to train on customer data. Note the scope: the commitment is worded around "communications-like"
+    content. Zoom's terms separately say Zoom owns "Service Generated Data" (telemetry, product usage and diagnostic
+    data), and feedback that users choose to submit may be reviewed by Zoom employees to improve the services.
   evidence:
-    - url: "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md"
+    - url: "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy"
       quote: "Zoom does not use any customer audio, video, chat, screen sharing, attachments, or other communications-like customer content"
       confirmed: true
-    - url: "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md"
+    - url: "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy"
       quote: "unless authorized through your account settings"
       confirmed: true
-    - url: "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md"
+    - url: "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy"
+      quote: "to train Zoom’s or its third-party artificial intelligence models, unless authorized through your account settings."
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy"
       quote: "As of December, 2026, only Zoom Contact Center and Zoom Virtual Agent customers are able to contribute their data for AI training."
       found_by: "dot"
       confirmed: true
+    - url: "https://www.zoom.com/en/trust/terms/"
+      quote: "to train Zoom or third-party artificial intelligence models, unless authorized through your account settings."
+      confirmed: true
+    - url: "https://www.zoom.com/en/trust/terms/"
+      quote: "Effective Date: December 7, 2026"
+      confirmed: true
+    - url: "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+      quote: "to train Zoom’s or its third-party artificial intelligence models, unless authorized through your account settings."
+      confirmed: true
+    - url: "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+      quote: "Last updated: December 7, 2026"
+      confirmed: true
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057861"
+      quote: "Zoom does not train on customer data unless the customer consents."
+      confirmed: true
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057861"
+      quote: "We do not allow third-party model providers to use your data to improve or train their models."
+      confirmed: true
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0089183"
+      quote: "Zoom is not training AI models on Zoom Workplace (including Meetings) data or data from Zoom for Government (ZfG) and Zoom for Defense (ZfD) Platforms."
+      confirmed: true
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0089183"
+      quote: "Once enrolled, this setting will be enabled by default."
+      confirmed: true
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0089183"
+      quote: "Under AI model training, click the Zoom Contact Center and Zoom Virtual Agent toggle to enable or disable it."
+      confirmed: true
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0089183"
+      quote: "Data will only be used to improve Zoom AI Models, not third-party models."
+      confirmed: true
+    - url: "https://www.zoom.com/en/lp/zoom-ai-enhancement-whitepaper/"
+      quote: "Enrollment in the Program is limited to new and renewing ZCC and ZVA customers."
+      confirmed: true
+    - url: "https://www.zoom.com/en/trust/terms/"
+      quote: "Personal data will be redacted before training."
+      confirmed: true
+    - url: "https://www.zoom.com/en/trust/terms/"
+      quote: "Zoom owns all rights, title, and interest in and to Service Generated Data."
+      confirmed: true
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057861"
+      quote: "This feedback may be reviewed by Zoom employees to validate the functioning of the features and to improve the services."
+      confirmed: true
 model_providers:
   disclosed: "yes"
-  providers: ["Zoom-hosted models", "Anthropic", "OpenAI", "Google (Gemini)", "Perplexity (web search results)", "ElevenLabs (audio for Clips avatars)", "AWS Rekognition (moderation)"]
+  providers: ["Zoom-hosted models", "Anthropic", "OpenAI", "Google (Gemini)", "Perplexity (web search results)", "ElevenLabs (audio for Clips AI Avatars)", "AWS Rekognition (image moderation)", "Microsoft Azure Speech (live audio translation)", "Amazon Bedrock (hosts third-party models for the ZM+ option)", "Suki AI (AI Clinical Notes, per the subprocessor list)", "Sumit-AI (speech-to-text, per the subprocessor list)"]
   evidence:
+    - url: "https://www.zoom.com/en/trust/subprocessors/"
+      quote: "Suki may process the following data if the AI Clinical Notes feature is enabled:"
+      found_by: "gemini"
+      confirmed: true
+    - url: "https://www.zoom.com/en/trust/subprocessors/"
+      quote: "Speech-to-Text feature converts audio to text from a range of sources, including microphones and audio files."
+      found_by: "gemini"
+      confirmed: true
     - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
       quote: "Zoom-hosted models Anthropic models OpenAI models Google Gemini models"
       confirmed: true
@@ -98,42 +465,191 @@ model_providers:
       quote: "Zoom uses Perplexity to provide certain web content search results."
       found_by: "dot"
       confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "Zoom uses ElevenLabs to generate audio for the Zoom Clips AI Avatars feature."
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "Zoom uses AWS (Amazon Rekognition) to provide moderation services on the generated images for the Virtual Background Generation feature."
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "Zoom uses Azure Speech Translation API to translate live audio."
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "Amazon Bedrock and Zoom’s self-hosted models"
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "including Zoom-customized models and post-trained open-source and open-weight models selected for their suitability for specific tasks."
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "Changes to the models used in federation can occur at any time to improve the service or resolve issues and outages."
+      confirmed: true
+    - url: "https://www.zoom.com/en/trust/subprocessors/"
+      quote: "Anthropic may process the following data if AI features are enabled:"
+      confirmed: true
+    - url: "https://www.zoom.com/en/trust/subprocessors/"
+      quote: "OpenAI may process the following data if AI features are enabled:"
+      confirmed: true
+    - url: "https://www.zoom.com/en/trust/subprocessors/"
+      quote: "Perplexity may process the following data if AI features are enabled:"
+      confirmed: true
+    - url: "https://www.zoom.com/en/trust/subprocessors/"
+      quote: "Cloud Service Provider, Intelligent Features Service Provider"
+      confirmed: true
+    - url: "https://www.zoom.com/en/trust/subprocessors/"
+      quote: "Intelligent Features Service Provider (Text to Speech,Voice Cloning, Dubbing)"
+      confirmed: true
 ai_data_retention:
   summary: >-
-    Zoom says third-party model providers operate under zero-data-retention terms (with limited trust and
-    safety exceptions). For Zoom itself, its AI documentation says AI content is stored in accordance with
-    the retention period of the related Zoom service, and customers can set custom retention periods for
-    certain content. An earlier Zoom page that mentioned "up to 30 days" now redirects to that
-    documentation.
+    Zoom says third-party model providers in its federated approach work under zero-data-retention terms, with limited
+    exceptions for trust and safety purposes such as detecting and reporting CSAM. For Zoom itself, the whitepaper
+    says AI content is stored for the retention period of the related Zoom service, that customers can set custom
+    retention periods for certain content, and that Zoom may keep data longer if the law requires. Zoom documents
+    optional admin settings rather than fixed periods: auto-delete for meeting summaries, for transcripts and for AI
+    conversation history after a chosen number of days, and separate retention settings for My Notes (deleted notes sit
+    in the trash for 30 days; deleted My Notes transcripts are removed at once). With the Meeting
+    transcript setting disabled and locked (or its retention set to zero days), Zoom says the temporary data used to
+    write a summary is discarded once the summary is generated. Two side notes from Zoom's data page: its email
+    provider, Twilio Sendgrid, keeps random samples of emails (which can include meeting summaries) for 7 days, and
+    data ZoomMate collects in a web-browsing session, including screenshots, is saved to the user's conversation
+    history.
   evidence:
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0073651"
+      quote: "When My Notes meet the set deletion criteria, they are automatically moved to the trash, where they remain for 30 days before being permanently deleted."
+      found_by: "gemini"
+      confirmed: true
     - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
       quote: "Zoom has zero data retention policies in place, which provide that these third-party model providers do not retain customer content"
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "with limited exceptions for trust and safety purposes, such as to detect and report CSAM."
       confirmed: true
     - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
       quote: "stored in accordance with the retention period for that service"
       found_by: "dot"
       confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "and customers may also set custom retention periods for certain content."
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "Zoom may retain data for a longer retention period if required by applicable law, including for reasons such as trust and safety."
+      confirmed: true
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057960"
+      quote: "Auto-delete meeting summaries: Enable this to automatically move meeting summaries to the Trash after a set number of days."
+      confirmed: true
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085675"
+      quote: "Delete transcripts after a specified number of days: Choose if you want transcripts deleted automatically after a specified number of days."
+      confirmed: true
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+      quote: "Select the Auto-delete conversation history after(days) check box, then choose to delete conversation history after a specified number of days."
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/my-notes"
+      quote: "Retention for My Notes content, including for My Notes transcripts, is managed through separate My Notes retention settings in the Zoom web portal."
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "Administrators can disable and lock the Meeting transcript setting on the account or group-level."
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "Alternatively, administrators can choose to enable the Meeting transcript setting, but set the transcript retention duration to zero (0) days."
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "once summary generation is successful, the temporary speech-to-text data, OCR, and in-meeting chat data is discarded and cannot later be recovered, re-obtained, or reused."
+      confirmed: true
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057861"
+      quote: "Twilio Sendgrid uses a process that takes random content samples of emails and retains the information for 7 days for anti-fraud purposes and troubleshooting."
+      confirmed: true
+    - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057861"
+      quote: "any data that has been used or collected by ZoomMate for the user's conversation/session, including screenshots, will be saved to the user's conversation history."
+      confirmed: true
 subprocessor_list_url: "https://www.zoom.com/en/trust/subprocessors/"
-ai_terms_url: "https://www.zoom.com/en/lp/zoom-ai-whitepaper"
+ai_terms_url: "https://library.zoom.com/ai/ai-whitepaper"
 pages_to_monitor:
-  - "https://www.zoom.com/en/lp/zoom-ai-whitepaper"
+  - "https://library.zoom.com/ai/ai-whitepaper"
   - "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md"
   - "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage.md"
+  - "https://library.zoom.com/ai/ai-whitepaper/feature-availability.md"
+  - "https://library.zoom.com/ai/ai-whitepaper/zoommate.md"
+  - "https://library.zoom.com/ai/ai-whitepaper/my-notes.md"
   - "https://www.zoom.com/en/trust/subprocessors/"
-  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062333"
+  - "https://www.zoom.com/en/trust/terms/"
+  - "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  - "https://www.zoom.com/en/lp/zoom-ai-enhancement-whitepaper/"
+  - "https://www.zoom.com/en/blog/zooms-term-service-ai/"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057861"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0089183"
   - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057960"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083850"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085167"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085693"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085614"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080363"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083515"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062333"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058013"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057749"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058511"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085675"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060437"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077463"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083738"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085380"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080354"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066432"
+  - "https://news.zoom.com/zoom-agentic-ai/"
   - "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
   - "https://www.zoom.com/en/products/ai-assistant/?usecase=you"
-contradictions: []
+  - "https://zoom.us/pricing/aic"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0076668"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057620"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0079498"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0073651"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0074868"
+contradictions:
+  - >-
+    Zoom's whitepaper page on ZoomMate says "ZoomMate is not currently available for certain industry verticals,
+    including government, healthcare, and education," while its data governance page says Zoom AI and ZoomMate
+    features are available to accounts under a Business Associate Agreement "including healthcare and higher education
+    organizations," and its AI agents article lists Education accounts as eligible (with a ZoomMate licence).
+    https://library.zoom.com/ai/ai-whitepaper/zoommate vs
+    https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy and
+    https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085167
+  - >-
+    Zoom's ZoomMate product page lists "Meeting summaries (for 3 hosted meetings per month)" in the free tier that
+    comes with Workplace Basic, while the support article on enabling Meeting summary lists only paid Zoom Workplace
+    accounts (Pro and above) under requirements. https://www.zoom.com/en/products/ai-assistant/?usecase=you vs
+    https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057960
+  - >-
+    Zoom's support pages say "As of June 22, 2026, the name "AI Companion" has been retired," while a support article
+    updated December 17, 2026 still documents "Custom AI Companion" as a paid add-on with its own settings section.
+    https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0074868 vs
+    https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0079498
 open_questions:
-  - "Are Zoom's AI features off by default for new paid accounts? The only statement found was the 2023 launch post, which now returns 'not found.'"
-  - "Confirm the default deployment option (Federated vs ZM+) for US customers on an official Zoom page."
-  - "Are Meta Llama or NVIDIA Nemotron (named in Zoom announcements) used, and are they on the subprocessor list? Perplexity is now named in Zoom's AI documentation."
-  - "Zoom's admin settings include an 'Always allow' mode that lets AI agents make changes (editing files, sharing recordings, sending messages) without approval. Which plans include AI agents, and is this mode on by default?"
-  - "This record needs a fresh full pass: Zoom renamed the product and moved most of its source pages."
+  - "Do Zoom's AI settings (Meeting summary, in-meeting questions, Smart Recording, the AI chat panel, My Notes, ZoomMate) start on or off for a new account? No current Zoom page says. The only default statements found are about sub-settings: transcripts are not enabled by default, and summaries are by default shared inside the organization."
+  - "Is Federated the default deployment for US-hosted accounts? Zoom says to ask its support team what your default is; it states a default (ZM+) only for accounts hosted in the EU or Australia."
+  - "Which open-weight models does Zoom host itself? A 2025 Zoom press release names NVIDIA Nemotron and a 2023 one names Meta Llama 2, but the AI whitepaper names no open-weight model and neither company is on the subprocessor list."
+  - "Is the 'Allow users to enable \"Always allow\" mode' checkbox for AI agents ticked when an account starts, and are the 'AI agents' and 'Workflows' settings on? Zoom documents the settings but not their starting state. AI agents need a ZoomMate licence and AI credits."
+  - "The subprocessor list names Oracle, Suki AI (AI Clinical Notes) and Sumit-AI (speech-to-text), which the AI whitepaper does not mention. Which Zoom Workplace features, if any, use them?"
+  - "Which AI features does the account-wide 'Allow Zoom AI on this account' switch cover? Zoom says 'several,' on 'select' Pro and Business accounts, and lists account types it doesn't apply to."
+  - "Is Custom AI Companion still sold? Zoom's pricing and product pages no longer list it; one support article updated December 17, 2026 still does."
+  - "How long does Zoom keep meeting summaries, AI conversation history and My Notes when an admin sets no auto-delete period? Zoom's pages describe the optional settings but give no default period."
 incidents: []
-upcoming_changes: []
+upcoming_changes:
+  - date: "2027-02-28"
+    change: "Zoom is phasing in new controls over who receives and can share meeting transcripts. With them, the Meeting Questions setting covers only questions asked during the meeting, and asking Zoom AI about a meeting afterwards requires access to the full transcript. Zoom's December 21, 2026 release note says deployment is expected to complete by February 2027 (no day given; the date shown is the end of that month)."
+    url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080363"
+    confirmed: true
 changelog:
+  - date: "2026-12-23"
+    change: "Full re-research from Zoom's current pages. The single AI entry is now split into six (meeting AI, AI chat panel and writing help, My Notes, ZoomMate, AI agents and workflows, deployment option), each with the current admin path (Admin Center > Settings > Zoom AI), including the account-wide 'Allow Zoom AI on this account' switch. Two independent research passes (Claude and Gemini) were merged. ZoomMate's default changed from 'off' to 'unknown' because a limited free tier now exists, and its price now shows $16.67 per user per month billed annually next to Zoom's 'starting at $20'. Training still reads 'no, unless you opt in', now sourced to the Terms of Service, Privacy Statement and support articles as well as the whitepaper, and it names the opt-in route (the Zoom AI Enhancement Program for Contact Center and Virtual Agent). Added Microsoft Azure Speech and Amazon Bedrock as named providers, Zoom's stated deployment defaults by hosting region, its retention settings, two contradictions, one announced change, and a new set of open questions. Zoom's release notes date the AI Companion name retirement to June 22, 2026."
+    sources:
+      - "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      - "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy"
+      - "https://www.zoom.com/en/trust/terms/"
+      - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623"
+      - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+      - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0089183"
+      - "https://zoom.us/pricing/aic"
   - date: "2026-12-22"
     change: "Weekly review (report from Dot, re-checked by Claude). Zoom has retired the 'AI Companion' name and its AI whitepaper pages now redirect to its documentation library, so nine source quotes were replaced. Training now reads 'no, unless you opt in': Zoom says it doesn't train on communications-like content unless authorized in account settings, and that only Contact Center and Virtual Agent customers can contribute data. The default is now 'unknown' because the 2023 launch post it rested on is gone. The paid add-on is listed as ZoomMate from $20 per user per month. Added Perplexity, ElevenLabs and AWS Rekognition as named providers, My Notes for meetings on other platforms, and the free Basic tier."
     sources:
