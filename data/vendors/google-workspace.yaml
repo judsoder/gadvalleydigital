@@ -2,7 +2,7 @@ vendor: "Google Workspace"
 slug: "google-workspace"
 category: "Productivity suite"
 website: "https://workspace.google.com"
-last_verified: "2026-12-02"
+last_verified: "2026-12-22"
 verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
@@ -12,16 +12,18 @@ access_verification:
   gemini: "2026-12-21"
   jud: "2026-12-22"
 summary: >-
-  Gemini is now built into Google Workspace Business and Enterprise editions (the separate add-ons are no longer
-  sold). Gemini features in Gmail, Docs, Drive, Meet and other apps are on by default in most regions; in the EEA, UK,
-  Switzerland and Japan they depend on "smart features," which start off there. The Gemini app is on by default for
-  licensed users over 18. Google says it doesn't use Workspace data to train its generative AI models without
-  permission. Turning Gemini off in one app doesn't stop Gemini in another app from reaching that app's data, and
-  per-app controls are documented only for Enterprise editions.
+  Gemini is built into Google Workspace Business and Enterprise editions. Gemini features in Gmail, Docs, Drive, Meet
+  and other apps are on by default in most regions; in the EEA, UK, Switzerland and Japan they depend on "smart
+  features," which start off there. The Gemini app is on by default for licensed users over 18. Google says it doesn't
+  use Workspace data to train its generative AI models without permission. Turning Gemini off in one app doesn't stop
+  Gemini in another app from reaching that app's data, and per-app controls are documented only for Enterprise
+  editions. Early-access 'Gemini Beta' features (formerly Gemini Alpha) stay off unless an admin turns the program on,
+  which enables all of them at once; in December 2026 they included a Gemini agent that runs multi-step tasks across
+  Workspace apps.
 ai_features:
   - name: "Gemini in Workspace apps (Gmail, Docs, Sheets, Slides, Drive, Meet, Chat)"
     what_it_does: "Side-panel assistant and in-line tools such as 'Help me write' that draft, summarize and answer questions from your files and email."
-    plans: "Business and Enterprise editions (Gemini add-ons no longer sold separately)."
+    plans: "Business and Enterprise editions."
     default_state: "varies"
     default_notes: "On by default, but it relies on Workspace smart features. Those are on by default in most regions and off by default in the EEA, Japan, Switzerland and the UK, and users can override the admin's smart-features default. Turning Gemini off in one app doesn't stop users from asking Gemini about that app's content from another app."
     controlled_by: "both"
@@ -29,9 +31,6 @@ ai_features:
     evidence:
       - url: "https://support.google.com/a/answer/15698295"
         quote: "The default setting for Gemini features in Workspace services is on."
-        confirmed: true
-      - url: "https://support.google.com/a/answer/14571493?hl=en"
-        quote: "Gemini for Google Workspace add-ons are no longer available for purchase. We're bringing the best of Google AI to all Business and Enterprise Editions"
         confirmed: true
       - url: "https://knowledge.workspace.google.com/admin/security/manage-google-workspace-smart-features-for-your-users"
         quote: "For all other regions, Workspace smart features and controls are turned on by default."
@@ -148,22 +147,35 @@ ai_features:
     default_state: "unknown"
     default_notes: "Neither research pass found a stated default."
     controlled_by: "admin"
-    how_to_turn_off: "Admin console > Generative AI > Gemini Notebook > Service status > Off for everyone."
+    how_to_turn_off: "Admin console > AI and agents > Settings > Gemini Notebook > Service status > Off for everyone."
     evidence:
-      - url: "https://support.google.com/a/answer/15077274"
-        quote: "In the Google Admin console, go to Menu and then Generative AI and then Gemini Notebook."
-        found_by: "gemini"
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-notebook/turn-gemini-notebook-on-or-off-for-users"
+        quote: "As an administrator, you can control who uses Gemini Notebook in your organization."
+        found_by: "dot"
         confirmed: true
-  - name: "Gemini Alpha and Beta features"
-    what_it_does: "Early-access Gemini features before general availability."
+  - name: "Gemini Beta features (formerly Gemini Alpha)"
+    what_it_does: "Early-access Gemini features before general availability. In December 2026 Google's list included a Gemini agent that runs multi-step tasks across Workspace apps, note-taking for video calls held outside Google Meet, and AI-powered steps that act in connected third-party apps from Workspace Studio flows."
     plans: "Varies by feature and edition."
     default_state: "off"
-    default_notes: "Only an admin can turn them on."
+    default_notes: "Only an admin can turn the program on, and doing so turns on every Beta feature at once; Google says you can't control access to individual features. Third-party connector steps have their own switch and are off by default."
     controlled_by: "admin"
-    how_to_turn_off: "Leave off, or turn off under the Gemini Alpha/Beta settings in the Admin console."
+    how_to_turn_off: "Leave Gemini Beta off, or turn it off in the Admin console (see Google's 'Turn access to Google Workspace with Gemini Beta on or off' page)."
     evidence:
-      - url: "https://support.google.com/a/answer/14170809?hl=en"
-        quote: "Gemini Alpha is turned off by default. Only an admin can turn it on."
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off"
+        quote: "Gemini Beta is turned off by default. Only an administrator can turn it on."
+        found_by: "muse"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off"
+        quote: "You can't control access to individual features"
+        found_by: "muse"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off"
+        quote: "Users can run multi-step tasks across Google Workspace apps with the Gemini agent"
+        found_by: "muse"
+        confirmed: true
+      - url: "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off"
+        quote: "By default, third-party connector steps are turned off."
+        found_by: "muse"
         confirmed: true
 training_on_customer_data:
   status: "no"
@@ -195,9 +207,8 @@ ai_data_retention:
     (Google still keeps chats up to 72 hours). Gemini in Workspace apps: Google's privacy hub lists 90 days to
     indefinite, set by admins. Gemini Notebook prompts and responses aren't kept after the session.
   evidence:
-    - url: "https://support.google.com/a/answer/14620100"
-      quote: "When you use the Gemini web app or mobile app with your work or school account, conversation history is saved by default for 18 months."
-      found_by: "gemini"
+    - url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en"
+      quote: "Admins can choose to automatically delete conversations after 3, 18, or 36 months. The default is 18 months."
       confirmed: true
     - url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en"
       quote: "90 days to indefinite, as determined by admins"
@@ -226,6 +237,8 @@ pages_to_monitor:
   - "https://support.google.com/docs/answer/16796422?hl=en"
   - "https://knowledge.workspace.google.com/admin/generative-ai/support-access-to-workspace-integrations"
   - "https://support.google.com/gemini/answer/14959807"
+  - "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off"
+  - "https://knowledge.workspace.google.com/admin/generative-ai/gemini-notebook/turn-gemini-notebook-on-or-off-for-users"
 contradictions:
   - >-
     The privacy hub says admins can enable or disable Gemini features in Gmail, Drive, Docs, Meet and Chat, while the
@@ -238,10 +251,27 @@ upcoming_changes: []
 open_questions:
   - "How can Business Starter/Standard/Plus admins fully turn off Gemini in Workspace apps, given users can override the smart-features default?"
   - "Is Gemini Notebook on by default?"
+  - "Google's Gemini app page refers to a 'Google Workspace with Gemini add-on license' for premium features, and the earlier statement that add-ons are no longer sold is gone from that page. Are add-ons being sold again, and what do they add?"
+  - "Google's Notebook admin page now gives the path as 'AI and agents > Settings.' Have the other Gemini settings moved from 'Generative AI' too?"
 changelog:
   - date: "2026-12-22"
     change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
     sources: []
+  - date: "2026-12-22"
+    change: "Weekly review (reports from Muse and Dot, re-checked by Claude). 'Gemini Alpha' is now 'Gemini Beta' on Google's page. Two cited help pages now redirect to a general hub, so the Notebook and Gemini app retention sources point to Google's current pages. The statement that Gemini add-ons are no longer sold is gone from Google's page and was removed here."
+    sources: []
+  - date: "2026-12-17"
+    change: "Google's Gemini Beta list added AI-powered third-party steps in Workspace Studio flows; Google says connector steps are off by default and an admin must allow them."
+    sources:
+      - "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off"
+  - date: "2026-12-09"
+    change: "Google's Gemini Beta list added 'Take notes for me' for video calls held outside Google Meet."
+    sources:
+      - "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off"
+  - date: "2026-12-07"
+    change: "Google added personal and coworker agents (the Gemini agent) to its Gemini Beta list for Business Plus and Enterprise Plus. Beta features stay off unless an admin turns the program on."
+    sources:
+      - "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off"
   - date: "2026-12-02"
     change: "Jud verified, including three Gemini-found quotes."
     sources: []

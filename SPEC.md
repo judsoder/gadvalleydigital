@@ -119,7 +119,7 @@ Pages that block automated fetching get a monthly manual check, flagged in the r
 |---|---|
 | Claude (Claude Code) | Builds site + pipeline; primary research; diffs Claude vs Gemini findings; drafts PRs. |
 | Gemini | Blind independent research; reviews spec, PRs and code. |
-| Muse | Weekly catch-all scan for vendor AI announcements. |
+| Muse (Meta) and Dot (OpenAI) | Weekly independent reviews: check published quotes against their pages and look for new AI features. Read-only; they report to Jud. Claude re-checks every finding before anything changes (first run Dec 22, 2026; see VERIFY section 10). |
 | Qwen (local) | Later: low-cost diff triage. |
 | Jud | Resolves disagreements; approves every published change; writes the posts. |
 
