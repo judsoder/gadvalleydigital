@@ -225,11 +225,18 @@ features, and Notion's model and data-sharing settings. Those features carry no 
 **Lesson for the next Gemini pass:** have it fetch each cited URL and confirm the quote is on the page before it
 reports. Its quotes are often right and its links often are not.
 
-## 10. Weekly review, Dec 22, 2026 (Muse and Dot). Waiting on Jud.
+## 10. Weekly review, Dec 22, 2026 (Muse and Dot). Jud signed off Dec 22.
 
-> **Not merged.** Branch `vaw/weekly-2026-12-22`, stacked on `vaw/access-register` (PR #15). It also carries the
-> Microsoft Dec 9 change from PR #12, updated, so #12 can be closed. Sign-off page: `tools/verify-weekly-2026-12-22.html`
-> (7 decisions, 14 quotes, 5 vendors).
+> **Signed off, not yet merged.** Jud signed off all five vendors on Dec 22, 2026 (13 of 14 quotes found; see the note
+> on quote 6 below). `last_verified` is now 2026-12-22 on the five files. Branch `vaw/weekly-2026-12-22` (PR #16),
+> stacked on `vaw/access-register` (PR #15). It also carries the Microsoft Dec 9 change from PR #12, updated, so #12
+> can be closed. Sign-off page: `tools/verify-weekly-2026-12-22.html`.
+>
+> **Quote 6, "not found":** "Users can run multi-step tasks across Google Workspace apps with the Gemini agent" is on
+> Google's Gemini Beta page word for word, but inside a collapsed section (Features available today in Gemini Beta >
+> Agents in Workspace > Personal and coworker agent features), so it doesn't show until that row is opened and the
+> "jump to quote" link can't reach it. The connector-steps quote sits in a collapsed row too. Both kept. Lesson for
+> sign-off pages: say when a quote is inside an expandable section.
 
 **What came in.** Two independent agent reports, both first runs:
 - **Muse** (Meta): 3 vendors (Microsoft 365, Google Workspace, Slack), 26 findings.
@@ -274,15 +281,23 @@ in a rendered browser before treating a quote as gone.
   compared now redirects).
 - **Schema:** `found_by` now also accepts `muse` and `dot`.
 
-**Decisions for Jud (on the sign-off page):**
-- [ ] Zoom training: "No, unless you opt in"?
-- [ ] Zoom default: "Not stated"?
-- [ ] Zoom: fresh full research pass?
-- [ ] Google: drop "add-ons are no longer sold"?
-- [ ] Microsoft 365 Copilot (Basic): its own entry, or a note?
-- [ ] Microsoft Teams policy source: keep text marked unconfirmed, or remove?
-- [ ] Which new products get entries next (Gemini for business, Antigravity, Zendesk custom agents and action flows,
-      Slack MCP auto-authorization and regional inference)?
+**Decisions (answered by Jud, Dec 22):**
+- [x] Zoom training: **"No, unless you opt in,"** with the Contact Center / Virtual Agent scope.
+- [x] Zoom default: **"Not stated"** until a current Zoom page says it.
+- [x] Zoom: **yes, a fresh full research pass** (Claude re-researches, Gemini cross-checks, normal sign-off).
+- [x] Google: **drop** "add-ons are no longer sold"; keep the open question.
+- [x] Microsoft 365 Copilot (Basic): **its own feature entry** (Claude researches default, control, off switch).
+- [x] Microsoft Teams policy source: **keep the text, marked unconfirmed**, until the new page is found.
+- [x] New products: **all of them** get draft entries for the next sign-off.
+
+**Queued for the next sign-off** (drafts only; nothing here is on the site yet):
+1. Microsoft 365: a feature entry for "Microsoft 365 Copilot (Basic)" (default, who controls it, off switch).
+2. Google Workspace: entries for "Gemini for business" (Dot: on by default for new self-serve Business customers)
+   and Google Antigravity (Dot: on by default for eligible organizations).
+3. Zendesk: entries for custom agents and advanced action flows.
+4. Slack: entries or field updates for MCP server auto-authorization and regional AI inference.
+5. Zoom: a fresh full research pass of the whole record, then a Gemini blind pass, then sign-off.
+6. Microsoft: find the current page for Copilot's Teams meeting-policy options.
 
 **Confirmed but not yet in the record fields** (quotes verified at the URLs Dot gave):
 - Google: Gemini for business turns on by default for new self-serve Business customers (Workspace Updates blog);

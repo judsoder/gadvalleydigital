@@ -2,7 +2,7 @@ vendor: "Google Workspace"
 slug: "google-workspace"
 category: "Productivity suite"
 website: "https://workspace.google.com"
-last_verified: "2026-12-02"
+last_verified: "2026-12-22"
 verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
