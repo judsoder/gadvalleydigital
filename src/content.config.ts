@@ -111,4 +111,28 @@ const vendors = defineCollection({
   }),
 });
 
-export const collections = { vendors };
+// One file per quote check: how many sourced quotes still matched their page, and why the rest did not.
+const checkRow = z
+  .object({
+    slug: z.string(),
+    tested: z.number().int().nonnegative(),
+    stale: z.number().int().nonnegative(),
+    fact_changed: z.number().int().nonnegative(),
+    source_gone: z.number().int().nonnegative(),
+    reworded_or_moved: z.number().int().nonnegative(),
+  })
+  .refine((r) => r.stale <= r.tested, 'stale cannot exceed tested')
+  .refine((r) => r.fact_changed + r.source_gone + r.reworded_or_moved === r.stale, 'the three buckets must add up to stale');
+
+const checks = defineCollection({
+  loader: glob({ pattern: '**/*.yaml', base: './data/checks' }),
+  schema: z.object({
+    date,
+    verified_from: date.optional(),
+    verified_to: date.optional(),
+    note: z.string().default(''),
+    vendors: z.array(checkRow).min(1),
+  }),
+});
+
+export const collections = { vendors, checks };

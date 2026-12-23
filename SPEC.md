@@ -163,3 +163,12 @@ First six vendors: Microsoft 365, Google Workspace, Slack, Salesforce, Zendesk, 
 **The label.** (Narrowed Dec 21 after Gemini's pass: a read-only connection no longer counts as acting. Jud confirmed the narrowed rule Dec 22.) A feature that reads the organization's data (`reach` is `user` or `assigned`), reads outside content (`outside_inputs` is `yes`) and can act (`actions` is `acts`) is labelled "Review with security." This restates the vendor's documentation and is a prompt to look closer. Per section 7 it is never a "safe" or "unsafe" verdict, and the page says so.
 
 **Later:** alert emails keyed to a saved register (needs the email provider decision in section 11), a one-page board summary, an off-switch runbook export, and a tabletop scenario drawn from the highest-priority row.
+
+## 13. Quote-check tally
+
+Each time every sourced quote for a set of vendors is re-tested against the live pages, the result is recorded in
+`data/checks/YYYY-MM-DD.yaml`: per vendor, quotes `tested`, how many were `stale` (exact wording no longer on the cited
+page in a browser), and three buckets that must add up to `stale`: `fact_changed`, `source_gone`,
+`reworded_or_moved`. The "Latest changes" page shows the newest check and a running total. The point is to show, with
+our own numbers, how quickly an approved record stops matching what the vendor says. Counts are quotes, not facts;
+how each stale quote was bucketed is written up in VERIFY.md so the numbers can be audited. First check: Dec 22, 2026.
