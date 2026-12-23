@@ -11,7 +11,7 @@ const evidence = z.object({
     .refine((q) => q.trim().split(/\s+/).length <= 30, 'Evidence quotes must be short (≈25 words max)')
     .refine((q) => !q.includes('...') && !q.includes('…'), 'Quotes must be verbatim (no ellipses)'),
   // Who found it, and whether Claude re-fetched the page and confirmed the wording.
-  found_by: z.enum(['claude', 'gemini', 'jud']).default('claude'),
+  found_by: z.enum(['claude', 'gemini', 'jud', 'muse', 'dot']).default('claude'),
   confirmed: z.boolean().default(false),
 });
 
@@ -24,6 +24,32 @@ const incident = z.object({
 
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'Use YYYY-MM-DD');
 
+// Access facts (the "AI access register" layer): what a feature can reach, what outside content it reads,
+// what it can do, and what it can connect to. Same evidence rules as everything else. A value other than
+// "unknown" must carry at least one source.
+const sourced = <T extends z.ZodRawShape>(shape: T, isKnown: (v: any) => boolean) =>
+  z
+    .object({ ...shape, summary: z.string().min(1), evidence: z.array(evidence).default([]) })
+    .refine((v) => !isKnown(v) || v.evidence.length > 0, 'A stated access fact needs at least one source');
+
+const access = z.object({
+  // supplied: only what the user hands it. user: what the signed-in user can already open.
+  // assigned: what an admin grants the feature or its agent.
+  reach: sourced({ scope: z.enum(['supplied', 'user', 'assigned', 'unknown']) }, (v) => v.scope !== 'unknown'),
+  // Content people outside the organization can write: web pages, inbound email, shared files, customer tickets.
+  outside_inputs: sourced({ status: z.enum(['yes', 'no', 'unknown']) }, (v) => v.status !== 'unknown'),
+  // answers: read-only. drafts: makes content a person sends or saves. acts: can change records or send things.
+  actions: sourced({ level: z.enum(['answers', 'drafts', 'acts', 'unknown']) }, (v) => v.level !== 'unknown'),
+  // Third-party apps, agents or MCP servers it can link to, and who can authorise that.
+  connections: sourced(
+    {
+      status: z.enum(['yes', 'no', 'unknown']),
+      authorised_by: z.enum(['admin', 'user', 'both', 'unknown']).default('unknown'),
+    },
+    (v) => v.status !== 'unknown',
+  ),
+});
+
 const feature = z.object({
   name: z.string(),
   what_it_does: z.string(),
@@ -33,6 +59,7 @@ const feature = z.object({
   controlled_by: z.enum(['admin', 'user', 'both', 'unknown']),
   how_to_turn_off: z.string(),
   evidence: z.array(evidence).default([]),
+  access: access.optional(),
 });
 
 const vendors = defineCollection({
@@ -48,6 +75,11 @@ const vendors = defineCollection({
       gemini: date.nullable(),
       jud: date.nullable(), // nothing is publicly listed until this is set
     }),
+    // Separate sign-off for the access facts, so adding them never unpublishes a verified vendor page.
+    // Access facts are public only once access_verification.jud is set.
+    access_verification: z
+      .object({ claude: date.nullable(), gemini: date.nullable(), jud: date.nullable() })
+      .default({ claude: null, gemini: null, jud: null }),
     summary: z.string(),
     ai_features: z.array(feature).min(1),
     training_on_customer_data: z.object({

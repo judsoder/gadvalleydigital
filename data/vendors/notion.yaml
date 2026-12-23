@@ -7,6 +7,10 @@ verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
   jud: "2026-12-02"
+access_verification:
+  claude: "2026-12-21"
+  gemini: "2026-12-21"
+  jud: "2026-12-22"
 summary: >-
   Notion AI (Notion Agent, workspace Q&A, research mode, meeting notes, connectors) is bundled into the Business and
   Enterprise plans, with a limited free trial on Free and Plus. Owners get granular controls, but neither research pass
@@ -28,6 +32,54 @@ ai_features:
       - url: "https://www.notion.com/th/help/notion-ai-faqs"
         quote: "Users on the Free and Plus Plans get a limited number of complimentary AI responses so they can try Notion AI features out."
         confirmed: true
+    access:
+      reach:
+        scope: "user"
+        summary: "The same pages and connected-app content the user can view. (Custom Agents work differently: Notion gives each one its own permissions.)"
+        evidence:
+          - url: "https://www.notion.com/help/notion-agent"
+            quote: "Notion Agent has the same permissions you do."
+            confirmed: true
+          - url: "https://www.notion.com/help/notion-agent"
+            quote: "If you can't view or edit specific content, your agent can't either."
+            confirmed: true
+      outside_inputs:
+        status: "yes"
+        summary: "Notion says its agents can read third-party content such as website forms and pages and connect to web search. Workspace owners can turn web search off, restrict which URLs agents can access, and require confirmation before web requests."
+        evidence:
+          - url: "https://www.notion.com/help/how-notion-protects-against-prompt-injection-risks"
+            quote: "Read third party content (website forms/pages)."
+            confirmed: true
+          - url: "https://www.notion.com/help/how-notion-protects-against-prompt-injection-risks"
+            quote: "Connect to external sources like web search."
+            confirmed: true
+          - url: "https://www.notion.com/help/notion-ai-faqs"
+            quote: "Turn this on if you want Notion AI to be able to search the web for information when answering questions."
+            confirmed: true
+      actions:
+        level: "acts"
+        summary: "Creates and edits pages and databases and can take actions in connected apps, such as posting in Slack. Notion says it can't share pages or change page permission levels. Users choose when it asks for approval."
+        evidence:
+          - url: "https://www.notion.com/help/notion-agent"
+            quote: "Take multiple actions on your behalf, using the context of your workspace and connected apps."
+            confirmed: true
+          - url: "https://www.notion.com/help/notion-agent"
+            quote: "Share pages or change page permission levels."
+            confirmed: true
+          - url: "https://www.notion.com/help/how-notion-protects-against-prompt-injection-risks"
+            quote: "Choose when Notion Agent asks for your approval before it changes content or uses a connected tool."
+            confirmed: true
+      connections:
+        status: "yes"
+        authorised_by: "both"
+        summary: "AI connectors such as Slack, and MCP servers that each user connects and authenticates. Workspace owners can control who is allowed to connect custom MCP servers and other third-party tools."
+        evidence:
+          - url: "https://www.notion.com/help/notion-agent"
+            quote: "Once you connect an app and authenticate, your Agent can look up info in that app and may be able to take actions there"
+            confirmed: true
+          - url: "https://www.notion.com/help/how-notion-protects-against-prompt-injection-risks"
+            quote: "can control who is allowed to connect custom MCP servers and other third-party tools"
+            confirmed: true
   - name: "Premium (high credit consumption) models"
     what_it_does: "Lets members pick more expensive models for Notion Agent, which spend Notion credits."
     plans: "Business and Enterprise."
@@ -102,6 +154,8 @@ pages_to_monitor:
   - "https://www.notion.com/help/ai-safety"
   - "https://www.notion.com/legal/notion-ai-and-notion-credit-supplementary-terms"
   - "https://notion.notion.site/Notion-s-List-of-Subprocessors-268fa5bcfa0f46b6bc29436b21676734"
+  - "https://www.notion.com/help/notion-agent"
+  - "https://www.notion.com/help/how-notion-protects-against-prompt-injection-risks"
 contradictions:
   - >-
     The security-practices page says "most models" offer zero data retention; the data-residency page states without
@@ -123,6 +177,9 @@ open_questions:
   - "Gemini reports Notion's trust page says user data is 'never' used to train Notion AI, which conflicts with the opt-in data-sharing setting. Confirm."
   - "The subprocessor list is a JavaScript-rendered Notion page our fetcher can't read; monitor it with a headless browser or monthly manual check."
 changelog:
+  - date: "2026-12-22"
+    change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
+    sources: []
   - date: "2026-12-02"
     change: "Jud verified; default shown as on for Business and Enterprise, with the no-master-switch caveat."
     sources: []

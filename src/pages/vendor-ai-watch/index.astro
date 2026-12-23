@@ -67,6 +67,16 @@ const rows = vendors.map((v) => ({
     </>
   )}
 
+  <h2>Build your own AI access register</h2>
+  <div class="panel">
+    <p style="margin-top:0">
+      Pick the tools you use and get a working record: which AI features are on, what each can reach and do, who
+      approved it, and where the off switch is. It flags tools that changed since you last reviewed them. Everything
+      you enter stays in your browser.
+    </p>
+    <a class="button vaw-cta" href="/vendor-ai-watch/register">Start your register</a>
+  </div>
+
   <h2>Get an alert when a tool you use changes</h2>
   <div class="panel">
     <p class="small muted" style="margin-top:0">
@@ -85,6 +95,10 @@ const rows = vendors.map((v) => ({
     team actually uses, including tools nobody approved, and gives your sales team a trust packet for enterprise buyers.
     <a href="/#contact">Talk to Jud →</a>
   </p>
+
+  <style is:global>
+    .research a.vaw-cta, .research a.vaw-cta:hover { color: #fff }
+  </style>
 
   <script>
     const q = document.getElementById('q') as HTMLInputElement | null;

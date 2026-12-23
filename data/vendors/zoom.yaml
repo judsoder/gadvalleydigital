@@ -2,89 +2,116 @@ vendor: "Zoom"
 slug: "zoom"
 category: "Meetings & communication"
 website: "https://zoom.com"
-last_verified: "2026-12-02"
+last_verified: "2026-12-22"
 verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
   jud: "2026-12-02"
 summary: >-
-  Zoom AI Companion (meeting summaries, smart recordings, in-meeting questions, chat and email drafting)
-  is included at no extra cost with paid Zoom Workplace accounts. Admins control it at the account and
-  group level, and users can adjust settings that aren't locked. Zoom says it does not use communications-like
-  customer content to train its own or third-party models. It routes requests across its own models and
-  third-party models unless a customer chooses a Zoom-hosted-only deployment.
+  Zoom has retired the 'AI Companion' name. The same AI features (meeting summaries, smart recordings, in-meeting
+  questions, chat and email drafting) remain in Zoom Workplace, and Zoom says Workplace plans include core AI features
+  at no additional cost; its paid assistant is called ZoomMate. Admins control AI features at the account and group
+  level. Zoom says it does not use communications-like customer content to train its own or third-party models unless
+  authorized through account settings, and that as of December 2026 only Zoom Contact Center and Zoom Virtual Agent
+  customers can contribute data for training. It routes requests across its own models and third-party models unless a
+  customer chooses a Zoom-hosted-only deployment.
 ai_features:
-  - name: "AI Companion (meeting summaries, smart recordings, in-meeting questions, compose)"
-    what_it_does: "Summarizes meetings, answers questions during meetings, and drafts chat messages, emails and docs."
-    plans: "Included at no additional cost with paid Zoom Workplace accounts; availability can vary by region and industry."
-    default_state: "off"
-    default_notes: "Off by default per Zoom's 2023 launch announcement. Zoom hasn't restated this on a current official page; a 2026 Zoom community answer says admins control which features are enabled."
+  - name: "Zoom AI features, formerly AI Companion (meeting summaries, smart recordings, in-meeting questions, compose)"
+    what_it_does: "Summarizes meetings, answers questions during meetings, and drafts chat messages, emails and docs. My Notes in the Zoom Web App can also take notes during meetings hosted on other platforms."
+    plans: "Core AI features are included at no additional cost with Zoom Workplace plans; a limited set comes with the free Basic plan. Availability can vary by region and industry."
+    default_state: "unknown"
+    default_notes: "Not stated on a current Zoom page. Zoom's 2023 launch post said all capabilities would be off by default, but that page now returns 'not found.' Zoom's support pages describe account, group and user controls."
     controlled_by: "both"
-    how_to_turn_off: "Zoom web portal > Account Management > Account Settings > AI Companion tab (newer portals: Admin Center > Settings > Zoom AI). Turn features off at the account level and lock them so users can't turn them on."
+    how_to_turn_off: "Zoom web portal > Account Management > Account Settings > AI Companion tab (newer portals: Admin Center > Settings > Zoom AI). Turn features off at the account level and lock them so users can't turn them on. Zoom has renamed the AI Companion settings page to 'AI.'"
     evidence:
-      - url: "https://preview.zoom.com/en/blog/it-leaders-guide-to-zoom-ai-companion"
-        quote: "Administrators may enable or disable features for their entire account within the account settings page in the Admin Portal."
-        confirmed: true
-      - url: "https://careers.zoom.us/blogs/zoomblog/meet-zoom-ai-companion-your-new-ai-assistant-unlock-the-benefits-with-a-paid-zoom-account"
-        quote: "all capabilities will be off by default"
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+        quote: "This setting allows account owners or admins to enable or disable Show conversational AI for all users in the account."
         confirmed: true
       - url: "https://news.zoom.com/zoom-agentic-ai/"
         quote: "Zoom AI Companion will continue to be available at no additional cost for paid Zoom Workplace accounts."
         confirmed: true
-  - name: "Custom AI Companion (paid add-on)"
-    what_it_does: "Lets organizations tailor AI Companion with custom agents and skills."
-    plans: "Paid add-on; listed at $12 per user per month on Zoom's comparison page."
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062333"
+        quote: "The AI Companion name has been retired and will no longer be in use."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
+        quote: "Zoom Workplace plans include core AI-powered features at no additional cost."
+        confirmed: true
+      - url: "https://www.zoom.com/en/products/ai-assistant/?usecase=you"
+        quote: "Limited ZoomMate features included with Workplace Basic."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066432"
+        quote: "Zoom Web App supports My Notes for third-party meetings, allowing you to take notes during meetings hosted on other platforms."
+        found_by: "dot"
+        confirmed: true
+  - name: "ZoomMate (paid add-on; previously listed as Custom AI Companion)"
+    what_it_does: "Zoom's paid AI assistant, described on its comparison page as offering agentic search, advanced workflows and document completion."
+    plans: "Paid add-on. Zoom's comparison page says ZoomMate starts at $20 per user per month with included AI credits and consumption-based pricing. The page previously listed a Custom AI Companion add-on at $12 per user per month."
     default_state: "off"
     default_notes: "Requires purchase."
     controlled_by: "admin"
     how_to_turn_off: "Not purchased = not available."
     evidence:
-      - url: "https://www.zoom.com/de/compare/zoom-vs-other-ai-tools"
-        quote: "Additional capabilities and customization is available with the Custom AI Companion add-on for $12 per user per month."
+      - url: "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
+        quote: "ZoomMate is available starting at $20/user/month with included AI credits."
+        found_by: "dot"
         confirmed: true
   - name: "AI deployment option (Federated, Zoom-hosted Models Plus, Zoom-hosted Models Only)"
     what_it_does: "Determines whether requests can go to third-party model providers or stay on Zoom-controlled infrastructure."
-    plans: "All AI Companion customers; changing the option is done through Zoom support or the account team."
+    plans: "All customers using Zoom's AI features; changing the option is done through Zoom support or the account team."
     default_state: "varies"
     default_notes: "Federated is the full-feature option; ZM+ is the default for customers on Zoom's European infrastructure (per a Zoom community post — confirm on an official page)."
     controlled_by: "admin"
     how_to_turn_off: "Ask Zoom support for Zoom-hosted Models Only (ZMO) to keep data away from third-party model providers; some features become unavailable."
     evidence:
-      - url: "https://www.zoom.com/en/lp/zoom-ai-whitepaper"
-        quote: "Zoom offers a Zoom–hosted Models Only (ZMO) option, which means that data will not be sent to third-party models for processing."
+      - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+        quote: "customers interested in ZMO (Zoom-Hosted Models Only) can disregard the outbound Third-Party Model connections."
         confirmed: true
 training_on_customer_data:
-  status: "no"
+  status: "opt_in"
   summary: >-
     Zoom says it does not use audio, video, chat, screen sharing, attachments or other communications-like
-    customer content to train Zoom's or third-party models. Note the scope: the commitment is worded around
+    customer content to train Zoom's or third-party models unless authorized through your account
+    settings. It adds that, as of December 2026, only Zoom Contact Center and Zoom Virtual Agent customers
+    are able to contribute their data for AI training. Note the scope: the commitment is worded around
     "communications-like" content.
   evidence:
-    - url: "https://www.zoom.com/en/lp/zoom-ai-whitepaper"
+    - url: "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md"
       quote: "Zoom does not use any customer audio, video, chat, screen sharing, attachments, or other communications-like customer content"
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md"
+      quote: "unless authorized through your account settings"
+      confirmed: true
+    - url: "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md"
+      quote: "As of December, 2026, only Zoom Contact Center and Zoom Virtual Agent customers are able to contribute their data for AI training."
+      found_by: "dot"
       confirmed: true
 model_providers:
   disclosed: "yes"
-  providers: ["Zoom-hosted models", "Anthropic", "OpenAI", "Google (Gemini)"]
+  providers: ["Zoom-hosted models", "Anthropic", "OpenAI", "Google (Gemini)", "Perplexity (web search results)", "ElevenLabs (audio for Clips avatars)", "AWS Rekognition (moderation)"]
   evidence:
     - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
-      quote: "Zoom-hosted models • Anthropic models • OpenAI models • Google Gemini models"
+      quote: "Zoom-hosted models Anthropic models OpenAI models Google Gemini models"
       confirmed: true
-    - url: "https://www.zoom.com/en/lp/zoom-ai-whitepaper"
-      quote: "artificial intelligence models from third parties, such as Anthropic and OpenAI, may be used for certain AI Companion features"
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "Zoom uses Perplexity to provide certain web content search results."
+      found_by: "dot"
       confirmed: true
 ai_data_retention:
   summary: >-
     Zoom says third-party model providers operate under zero-data-retention terms (with limited trust and
-    safety exceptions). For Zoom itself, its AI whitepaper landing page says it may retain AI Companion
-    content for up to 30 days after providing the service; its documentation library says AI content follows
-    the retention of the related Zoom service.
+    safety exceptions). For Zoom itself, its AI documentation says AI content is stored in accordance with
+    the retention period of the related Zoom service, and customers can set custom retention periods for
+    certain content. An earlier Zoom page that mentioned "up to 30 days" now redirects to that
+    documentation.
   evidence:
-    - url: "https://www.zoom.com/en/products/ai-assistant/resources/privacy-security/"
-      quote: "With respect to third-party model providers for AI Companion, Zoom has zero data retention policies in place"
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "Zoom has zero data retention policies in place, which provide that these third-party model providers do not retain customer content"
       confirmed: true
-    - url: "https://www.zoom.com/en/lp/zoom-ai-whitepaper"
-      quote: "After providing the AI Companion service, Zoom may retain the customer content (see tables below) for up to 30 days"
+    - url: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      quote: "stored in accordance with the retention period for that service"
+      found_by: "dot"
       confirmed: true
 subprocessor_list_url: "https://www.zoom.com/en/trust/subprocessors/"
 ai_terms_url: "https://www.zoom.com/en/lp/zoom-ai-whitepaper"
@@ -93,23 +120,27 @@ pages_to_monitor:
   - "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md"
   - "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage.md"
   - "https://www.zoom.com/en/trust/subprocessors/"
-contradictions:
-  - >-
-    Model lists differ: the whitepaper landing page names Zoom-hosted, Anthropic and OpenAI models; the
-    documentation library adds Google Gemini models. https://www.zoom.com/en/lp/zoom-ai-whitepaper vs
-    https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage
-  - >-
-    Retention wording differs: the landing page mentions up to 30 days; the documentation library ties AI
-    content to the related service's retention. Same two URLs.
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062333"
+  - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464"
+  - "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
+  - "https://www.zoom.com/en/products/ai-assistant/?usecase=you"
+contradictions: []
 open_questions:
-  - "Gemini reports Basic (free) accounts get limited monthly AI Companion usage per Zoom's pricing page. Confirm."
-  - "Are Meta Llama, NVIDIA Nemotron or Perplexity (named in Zoom announcements) on the subprocessor list?"
-  - "Is AI Companion still off by default for new paid accounts? The only statement found is from the 2023 launch."
+  - "Are Zoom's AI features off by default for new paid accounts? The only statement found was the 2023 launch post, which now returns 'not found.'"
   - "Confirm the default deployment option (Federated vs ZM+) for US customers on an official Zoom page."
-  - "The 'no additional cost' and default-state sources are Zoom blog posts on careers.zoom.us and preview.zoom.com; find canonical support.zoom.com equivalents."
+  - "Are Meta Llama or NVIDIA Nemotron (named in Zoom announcements) used, and are they on the subprocessor list? Perplexity is now named in Zoom's AI documentation."
+  - "Zoom's admin settings include an 'Always allow' mode that lets AI agents make changes (editing files, sharing recordings, sending messages) without approval. Which plans include AI agents, and is this mode on by default?"
+  - "This record needs a fresh full pass: Zoom renamed the product and moved most of its source pages."
 incidents: []
 upcoming_changes: []
 changelog:
+  - date: "2026-12-22"
+    change: "Weekly review (report from Dot, re-checked by Claude). Zoom has retired the 'AI Companion' name and its AI whitepaper pages now redirect to its documentation library, so nine source quotes were replaced. Training now reads 'no, unless you opt in': Zoom says it doesn't train on communications-like content unless authorized in account settings, and that only Contact Center and Virtual Agent customers can contribute data. The default is now 'unknown' because the 2023 launch post it rested on is gone. The paid add-on is listed as ZoomMate from $20 per user per month. Added Perplexity, ElevenLabs and AWS Rekognition as named providers, My Notes for meetings on other platforms, and the free Basic tier."
+    sources:
+      - "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md"
+      - "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+      - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062333"
+      - "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1"
   - date: "2026-12-02"
     change: "Jud verified; default shown as off per Zoom's 2023 launch announcement."
     sources: []

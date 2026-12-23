@@ -12,6 +12,24 @@ export const SHOW_DRAFTS =
 
 export const isVerified = (v: Vendor) => Boolean(v.verification.jud);
 
+// Access facts have their own human sign-off. Until it is set they show only where drafts show.
+export const accessVerified = (v: Vendor) => Boolean(v.access_verification.jud);
+export const showAccess = (v: Vendor) => SHOW_DRAFTS || accessVerified(v);
+export const hasAccess = (v: Vendor) => v.ai_features.some((f) => f.access);
+
+export type Access = NonNullable<Vendor['ai_features'][number]['access']>;
+
+// The three things security teams ask about together. This is a prompt to look closer, never a verdict.
+export const accessSignals = (a: Access) => ({
+  reads: a.reach.scope === 'user' || a.reach.scope === 'assigned',
+  outside: a.outside_inputs.status === 'yes',
+  // Acting is what counts. A read-only connection widens reach; it is shown but does not trip the label.
+  acts: a.actions.level === 'acts',
+});
+
+export const latestChange = (v: Vendor) =>
+  v.changelog.map((c) => c.date).sort().at(-1) ?? v.last_verified ?? null;
+
 export async function getVendors(): Promise<Vendor[]> {
   const all = (await getCollection('vendors')).map((e) => e.data);
   return all
@@ -40,4 +58,19 @@ export const label = {
     unclear: 'Unclear',
   },
   disclosed: { yes: 'Disclosed', no: 'Not disclosed', partial: 'Partly disclosed' },
+  reach: {
+    supplied: 'Only what the user gives it',
+    user: 'What the signed-in user can already open',
+    assigned: 'What an admin assigns to it',
+    unknown: 'Not stated',
+  },
+  outside: { yes: 'Yes', no: 'No', unknown: 'Not stated' },
+  actions: {
+    answers: 'Answers only',
+    drafts: 'Drafts for a person to use',
+    acts: 'Can take actions',
+    unknown: 'Not stated',
+  },
+  connections: { yes: 'Yes', no: 'No', unknown: 'Not stated' },
+  authorised: { admin: 'Admin', user: 'Each user', both: 'Admin + users', unknown: 'Not stated' },
 } as const;
