@@ -154,7 +154,7 @@ open_questions:
   - "Confirm the sub-processor page URL and which LLM providers it currently lists."
 changelog:
   - date: "2026-12-25"
-    change: "Quote check. Atlassian changed where admins turn AI off: Atlassian Administration > AI and Rovo > Access, where apps are blocked from Rovo features (it was Apps > AI settings > AI-enabled apps). Turn-off steps updated. Four other sources now point to Atlassian's current pages."
+    change: "Quote check. The admin path in the record was already out of date when it was verified: a copy of Atlassian's page saved on December 3 gives Atlassian Administration > AI and Rovo > Access, where apps are blocked from Rovo features. Turn-off steps corrected. Four other sources now point to Atlassian's current pages."
     sources:
       - "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/"
       - "https://support.atlassian.com/trello/docs/activate-atlassian-intelligence-for-your-trello-workspace/"

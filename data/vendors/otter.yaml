@@ -110,7 +110,7 @@ open_questions:
   - "Retention periods for recordings, transcripts and AI Chat; any Otter statement or consent-flow change after the August 2026 ruling."
 changelog:
   - date: "2026-12-25"
-    change: "Quote check. Otter re-issued its help articles under new addresses (re-stamped December 22, 2026). Five sources updated; the wording is unchanged."
+    change: "Quote check. Five sources now point to the addresses where Otter's help center serves these articles; the addresses recorded on December 3 no longer open. The wording is unchanged."
     sources: []
   - date: "2026-12-03"
     change: "Signed off by Jud; Enterprise training quote corrected to the page's wording. Claude and Gemini drafts merged. Added Enterprise admin controls, AI Chat, AI providers and the August 13, 2026 ruling (court order)."

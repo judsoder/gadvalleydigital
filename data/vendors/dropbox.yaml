@@ -104,7 +104,7 @@ open_questions:
   - "How long does Dropbox keep AI prompt and chat history on its own side?"
 changelog:
   - date: "2026-12-25"
-    change: "Quote check. Dropbox's opt-out article now gives the admin switch under 'Products and features' (it said 'Preferences'); turn-off steps updated. The privacy FAQ, sub-processor list, team stacks article and admin guide moved to new addresses with the same statements."
+    change: "Quote check. Dropbox's opt-out article gives the admin switch under 'Products and features' (the record said 'Preferences'); turn-off steps updated. The privacy FAQ, sub-processor list, team stacks article and admin guide are at different addresses from the ones recorded on December 3, with the same statements."
     sources:
       - "https://help.dropbox.com/installs/dropbox-new-experience"
       - "https://learn.dropbox.com/self-guided-learning/new-dropbox-experience/manage-new-dropbox-experience"

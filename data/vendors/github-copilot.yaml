@@ -139,7 +139,7 @@ open_questions:
   - "Do Google's Gemini models in Copilot carry a formal zero-retention commitment?"
 changelog:
   - date: "2026-12-25"
-    change: "Quote check. GitHub rewrote its default-availability page after October 22, 2026, and it no longer says the policy is 'enabled by default.' The default note now gives what GitHub's changelog and docs say today, and says the starting value is no longer stated. Two other sources moved (trust center, data residency docs)."
+    change: "Quote check. GitHub's default-availability page does not say the policy is 'enabled by default.' The default note now gives what GitHub's changelog and docs say today, and says the starting value is not stated. Two other sources now point to pages that open (trust center, data residency docs)."
     sources:
       - "https://blog.github.com/changelog/2026-09-24-default-enablement-of-copilot-features-for-copilot-business-and-enterprise/"
       - "https://copilot.github.trust.page/faq"

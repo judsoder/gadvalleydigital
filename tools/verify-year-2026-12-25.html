@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Year and repairs sign-off, Dec 25</title>
-<meta name="claude:search" content="A sign-off worksheet for the 2026 timeline and the December 25 quote check in Vendor AI Watch. The reader settles six questions, checks 18 quotes against vendor pages, and ticks seven sign-offs. Answers save as they go. A checklist page with a progress bar, also called a review or verification sheet.">
+<meta name="claude:search" content="A sign-off worksheet for the 2026 timeline and the December 25 quote check in Vendor AI Watch. The reader settles seven questions, checks 18 quotes against vendor pages, and ticks eight sign-offs. Answers save as they go. A checklist page with a progress bar, also called a review or verification sheet.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -73,13 +73,13 @@ pre{white-space:pre-wrap;background:#0a1838;color:#e8ecf7;padding:12px;border-ra
 <body>
 <header class="top">
   <h1>Sign-off: the 2026 timeline and 18 repaired vendors</h1>
-  <p>Six decisions, 18 quotes to eyeball, then seven sign-offs. Your answers save as you go, and Claude can read them directly when you're done. About 25 minutes.</p>
+  <p>Seven decisions, 18 quotes to eyeball, then eight sign-offs. Your answers save as you go, and Claude can read them directly when you're done. About 25 minutes.</p>
 </header>
 <div class="prog" role="status"><b id="pct">0 of 0</b><div class="bar"><i id="barfill"></i></div><span class="save" id="save">Loading saved answers…</span></div>
 <main>
   <section>
-    <div class="step"><span>Step 1</span><h2>Settle six questions</h2></div>
-    <p class="lead">Two things are waiting. First, a dated list of what the 25 vendors changed during 2026. Second, a re-check of every quote for the 18 vendors you signed off on Dec 3: 61 of 184 no longer matched their page (50 reworded or moved, 9 where the vendor now says something different, 2 with no current source). Every stale quote has been replaced or removed, and all 183 quotes now in those records were re-opened. Gemini has not seen these repairs. These six are the places where the record now says something different.</p>
+    <div class="step"><span>Step 1</span><h2>Settle seven questions</h2></div>
+    <p class="lead">Two things are waiting. First, a dated list of what the 25 vendors changed during 2026. Second, a re-check of every quote for the 18 vendors you signed off on Dec 3: 61 of 184 did not match their page. That is not 61 vendor changes. Only 2 have a dated record of changing after Dec 3; 7 were already wrong on Dec 3; for the other 52 there is no dated record, and 36 of those are links you opened that day. Every one has been replaced or removed, and all quotes now in those records were re-opened. Gemini has not seen these repairs.</p>
     <div id="decisions"></div>
   </section>
   <section>
@@ -137,10 +137,47 @@ const DECISIONS = [
   ]
  },
  {
+  "id": "tally",
+  "vendor": "tally",
+  "title": "Publish the cause breakdown on the changes page?",
+  "ctx": "After your question, Claude traced all 104 quotes that did not match across the three checks. 8 have a dated record of changing after sign-off. 24 were our own errors: the vendor's page already said something else on sign-off day (22 of the 24 are Claude's quotes). For 72 there is no dated record either way; 45 of those are links you opened on sign-off day. A second agent, given the evidence but not the conclusions, came out within three rows of this. The changes page now says this, under the line “A mismatch is not proof the vendor changed anything.” It replaces the heading “How fast these records go out of date.”",
+  "links": [
+   [
+    "Preview: the changes page",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/changes/"
+   ],
+   [
+    "The audit, quote by quote",
+    "https://github.com/judsoder/gadvalleydigital/blob/vaw/year-2026/research/2026-12-25/stale-audit.md"
+   ],
+   [
+    "How it was done (VERIFY section 15)",
+    "https://github.com/judsoder/gadvalleydigital/blob/vaw/year-2026/VERIFY.md"
+   ]
+  ],
+  "opts": [
+   [
+    "publish",
+    "Publish it as drafted, including “our own errors”",
+    true
+   ],
+   [
+    "counts",
+    "Publish the mismatch counts without the causes",
+    false
+   ],
+   [
+    "hold",
+    "Take the tally off the page until more is settled",
+    false
+   ]
+  ]
+ },
+ {
   "id": "figma",
   "vendor": "figma",
   "title": "Figma: who can turn AI off?",
-  "ctx": "The record said Organization and Enterprise admins could turn AI off. The help article that said so is gone. Figma's current page says Enterprise organization admins can enable or disable AI features, and for other plans it describes no way to turn AI off once it is on. The branch now says: Enterprise only.",
+  "ctx": "The record said Organization and Enterprise admins could turn AI off, citing a help article that no longer exists. Figma's settings page, last edited Nov 3, says Enterprise organization admins can enable or disable AI features, and for other plans describes no way to turn AI off once it is on. That suggests the record was already out of step on Dec 3, but the old article cannot be dated. The branch now says: Enterprise only.",
   "links": [
    [
     "Preview: Figma",
@@ -173,7 +210,7 @@ const DECISIONS = [
   "id": "salesforce",
   "vendor": "salesforce",
   "title": "Salesforce: Agentforce is on by default, and the separate switch is gone",
-  "ctx": "The record said Salesforce planned to turn Agentforce on in Winter '27. The release note now reports it as done: enabled by default for all orgs with Agentforce access, existing orgs enabled, and the separate Agentforce setting removed as of the week of November 16, 2026, except in Government Cloud. The way to turn the platform off is now the Einstein setting.",
+  "ctx": "The record said Salesforce planned to turn Agentforce on in Winter '27. The release note now reports it as done: enabled by default for all orgs with Agentforce access, existing orgs enabled, and the separate Agentforce setting removed as of the week of November 16, 2026, except in Government Cloud. The way to turn the platform off is now the Einstein setting. You opened the \"we plan to\" wording on Dec 3; there is no saved copy to date the change.",
   "links": [
    [
     "Preview: Salesforce",
@@ -201,7 +238,7 @@ const DECISIONS = [
   "id": "clickup",
   "vendor": "clickup",
   "title": "ClickUp: three changes",
-  "ctx": "(1) The trial sentence now says ClickUp AI is activated on a trial basis \"on existing paid plans\"; it used to say \"in all Workspaces.\" (2) ClickUp's model list adds DeepSeek, Moonshot AI (Kimi) and NVIDIA (Nemotron). (3) The FAQ sentence saying you are still billed after turning the AI ClickApp off is not on any ClickUp page Claude could find. The branch removes that statement and adds an open question.",
+  "ctx": "(1) The trial sentence now says ClickUp AI is activated on a trial basis \"on existing paid plans\"; it used to say \"in all Workspaces.\" (2) ClickUp's model list adds DeepSeek, Moonshot AI (Kimi) and NVIDIA (Nemotron). (3) The FAQ sentence saying you are still billed after turning the AI ClickApp off is not on any ClickUp page Claude could find. The branch removes that statement and adds an open question. ClickUp's help center shows it edited the first two articles on Dec 17 and Dec 11.",
   "links": [
    [
     "Preview: ClickUp",
@@ -230,7 +267,7 @@ const DECISIONS = [
   "id": "github",
   "vendor": "github-copilot",
   "title": "GitHub Copilot: the page no longer says the default policy starts as enabled",
-  "ctx": "On Dec 3 GitHub's docs said the \"Default policy for new features\" was \"enabled by default.\" GitHub rewrote the page after October 22 and that sentence is gone. The branch keeps the default as \"Depends on setup\" and changes the note to say GitHub no longer states what the policy starts as.",
+  "ctx": "On Dec 3 GitHub's docs said the \"Default policy for new features\" was \"enabled by default.\" That sentence is not on the page now, and there is no record of when it went. The branch keeps the default as \"Depends on setup\" and changes the note to say GitHub no longer states what the policy starts as.",
   "links": [
    [
     "Preview: GitHub Copilot",
@@ -258,7 +295,7 @@ const DECISIONS = [
   "id": "small",
   "vendor": "small",
   "title": "Six smaller text changes",
-  "ctx": "Docusign: the no-storage statement is now about third-party model providers in general (it named Azure OpenAI). Atlassian: the admin path is now AI and Rovo > Access. monday.com: the account-wide switch is now under AI Governance > Settings and called \"Enable monday AI.\" Dropbox: the opt-out switch is under \"Products and features.\" Intercom: trial accounts added to the customers excluded from training. Loom: the sentence about Loom AI turning on with Confluence is removed (its source now redirects to a general page). Adobe Acrobat: the note on organizations uses Adobe's current wording.",
+  "ctx": "Two of these were already wrong on Dec 3. Atlassian: the admin path is AI and Rovo > Access (a copy of the page saved Dec 3 shows it). monday.com: the account-wide switch is under AI Governance > Settings and called \"Enable monday AI\" (article last edited Sep 14). The others have no dated proof. Intercom: trial accounts are among the customers excluded from training (article dated Sep 8). Docusign: the no-storage statement is about third-party model providers in general (the record named Azure OpenAI). Dropbox: the opt-out switch is under \"Products and features.\" Loom: the sentence about Loom AI turning on with Confluence is removed (its source now redirects to a general page). Adobe Acrobat: the note on organizations uses Adobe's current wording.",
   "links": [
    [
     "Preview: Docusign",
@@ -445,6 +482,13 @@ const QUOTES = [
 ];
 const VENDORS = [
  {
+  "id": "tally",
+  "name": "The quote-check tally on the changes page",
+  "gist": "The three checks, the cause counts from the audit, and the corrected wording. Leave unticked to keep the changes page as it is on the live site.",
+  "link": "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/changes/",
+  "linktext": "Open the preview"
+ },
+ {
   "id": "timeline",
   "name": "The 2026 timeline",
   "gist": "164 dated changes across 25 vendors, January to November, each linked to the vendor's own page. Signing here records your sign-off date in the timeline file, which is what makes the page public once merged.",
@@ -454,34 +498,34 @@ const VENDORS = [
  {
   "id": "figma",
   "name": "Figma",
-  "gist": "8 of 11 quotes were stale. Turning AI off is now described as Enterprise only. Seven other sources updated."
+  "gist": "8 of 11 quotes did not match. Turning AI off is now described as Enterprise only. Seven other sources updated."
  },
  {
   "id": "salesforce",
   "name": "Salesforce",
-  "gist": "3 of 16 quotes were stale. Agentforce recorded as on by default; the separate setting is gone outside Government Cloud."
+  "gist": "3 of 16 quotes did not match. Agentforce recorded as on by default; the separate setting is gone outside Government Cloud."
  },
  {
   "id": "clickup",
   "name": "ClickUp",
-  "gist": "5 of 9 quotes were stale. Trial scope narrowed, three model providers added, billing statement removed."
+  "gist": "5 of 9 quotes did not match. Trial scope narrowed, three model providers added, billing statement removed."
  },
  {
   "id": "github-copilot",
   "name": "GitHub Copilot",
-  "gist": "3 of 12 quotes were stale. The default-policy note was reworded; the default itself is unchanged."
+  "gist": "3 of 12 quotes did not match. The default-policy note was reworded; the default itself is unchanged."
  },
  {
   "id": "small",
   "name": "Docusign, Atlassian, monday.com, Dropbox, Intercom, Loom, Adobe Acrobat",
-  "gist": "31 of 72 quotes were stale across these seven (the Adobe total leaves out one page that would not open). Each has one small text change, listed in Step 1.",
+  "gist": "31 of 72 quotes did not match across these seven (the Adobe total leaves out one page that would not open). Each has one small text change, listed in Step 1.",
   "link": "https://github.com/judsoder/gadvalleydigital/pull/21/files",
   "linktext": "Open the changed files"
  },
  {
   "id": "sources",
   "name": "Box, Miro, Otter.ai, Gong, Canva, HubSpot, Asana",
-  "gist": "11 of 64 quotes were stale across these seven, all because pages moved or were reworded; Asana, Canva and HubSpot had none. Only source links and quote wording changed.",
+  "gist": "11 of 64 quotes did not match across these seven, each with the same statement at another address or in other words; Asana, Canva and HubSpot had none. Only source links and quote wording changed.",
   "link": "https://github.com/judsoder/gadvalleydigital/pull/21/files",
   "linktext": "Open the changed files"
  }

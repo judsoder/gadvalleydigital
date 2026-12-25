@@ -49,7 +49,7 @@ const data = vendors
         acts: Boolean(pub && f.access && f.access.actions.level === 'acts'),
       })),
       changes: [
-        ...v.changelog.filter((c) => c.date >= '2026-12-01' && c.sources.length > 0).map((c) => ({ date: c.date, change: c.change })),
+        ...v.changelog.filter((c) => c.date >= '2026-12-01' && c.sources.length > 0 && !/^Quote check/i.test(c.change)).map((c) => ({ date: c.date, change: c.change })),
         ...yearEvents.filter((e) => e.vendor === v.slug).map((e) => ({ date: e.date, change: e.change })),
       ].sort((a, b) => b.date.localeCompare(a.date)),
       upcoming: v.upcoming_changes

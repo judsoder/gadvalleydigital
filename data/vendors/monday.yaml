@@ -131,7 +131,7 @@ open_questions:
   - "Confirm the AI terms URL (two versions appeared: /l/legal/ai/ and a beta-terms page)."
 changelog:
   - date: "2026-12-25"
-    change: "Quote check. monday.com renamed its AI permissions article and moved the account-wide switch to Administration > AI Governance > Settings, where it is called 'Enable monday AI'; the AI permissions tab is Enterprise-only. Turn-off steps updated. One other source moved to a new address."
+    change: "Quote check. The turn-off steps in the record did not match monday.com's article, last edited September 14, 2026: the account-wide switch is under Administration > AI Governance > Settings and is called 'Enable monday AI', and the AI permissions tab is Enterprise-only. Steps corrected. One other source now points to an address that opens."
     sources:
       - "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions"
       - "https://support.monday.com/hc/en-us/articles/26084731985042-Executive-Sprint-Summary-with-AI"

@@ -1,0 +1,3274 @@
+{
+ "made": "2026-12-25",
+ "note": "Cause audit of the 104 quotes that did not match their cited page in the Dec 22, Dec 23 and Dec 25 checks. Rules and totals: VERIFY.md section 15. reviewer_cause is the call of a second agent that was given the evidence but not these conclusions.",
+ "rows": [
+  {
+   "n": 1,
+   "check": "2026-12-25",
+   "vendor": "figma",
+   "where": "ai_features[0].evidence[0]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "unknown",
+   "evidence": "Suggests ours: Figma's settings page, which says Enterprise, was last edited Nov 3, 2026; but the article we cited is gone and cannot be dated",
+   "reviewer_cause": "unknown",
+   "old_url": "https://help.figma.com/hc/en-us/articles/30965302901527",
+   "old_quote": "By default, Organization and Enterprise plans are automatically opted in to AI features, but are automatically opted out of content training settings.",
+   "new_url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "help.figma.com",
+     "id": "30965302901527",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "help.figma.com",
+     "id": "17725942479127",
+     "created": "2023-09-22T00:10:18Z",
+     "edited": "2026-11-03T18:50:12Z",
+     "title": "Manage AI settings and content training for your team or organization"
+    }
+   },
+   "saved_copies": {
+    "new@12-21": {
+     "len": 11533,
+     "hash": "b9eb00b0",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 2,
+   "check": "2026-12-25",
+   "vendor": "figma",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://www.figma.com/ai/our-approach/",
+   "old_quote": "As of July 24, 2025, Figma AI features became generally available and this beta setting was removed.",
+   "new_url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": {
+     "host": "help.figma.com",
+     "id": "17725942479127",
+     "created": "2023-09-22T00:10:18Z",
+     "edited": "2026-11-03T18:50:12Z",
+     "title": "Manage AI settings and content training for your team or organization"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 5037,
+     "hash": "bb8fb3fa",
+     "old_q": false,
+     "new_q": false
+    },
+    "new@12-21": {
+     "len": 11533,
+     "hash": "b9eb00b0",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 3,
+   "check": "2026-12-25",
+   "vendor": "figma",
+   "where": "ai_features[1].evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2026-11-20",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls",
+   "old_quote": "Turn on Restrict AI traffic to Figma's AWS environment in the AI features modal.",
+   "new_url": "https://help.figma.com/hc/en-us/articles/45181724424215-Manage-AI-hosting-controls",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "help.figma.com",
+     "id": "32822108740119",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "help.figma.com",
+     "id": "45181724424215",
+     "created": "2026-11-20T15:26:07Z",
+     "edited": "2026-12-08T19:39:21Z",
+     "title": "Manage AI hosting controls"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 4,
+   "check": "2026-12-25",
+   "vendor": "figma",
+   "where": "training_on_customer_data.evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://www.figma.com/ai/our-approach/",
+   "old_quote": "For Starter and Professional, content training is set to ‘on’ by default — admins can opt out",
+   "new_url": "https://www.figma.com/ai/our-approach/",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 5037,
+     "hash": "bb8fb3fa",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 5037,
+     "hash": "bb8fb3fa",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 5,
+   "check": "2026-12-25",
+   "vendor": "figma",
+   "where": "training_on_customer_data.evidence[2]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://www.figma.com/ai/our-approach/",
+   "old_quote": "Do not permit 3rd party model providers to use data that customers upload or create on the Figma platform for training their own models",
+   "new_url": "https://www.figma.com/ai/our-approach/",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 5037,
+     "hash": "bb8fb3fa",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 5037,
+     "hash": "bb8fb3fa",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 6,
+   "check": "2026-12-25",
+   "vendor": "figma",
+   "where": "model_providers.evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://www.figma.com/ai/our-approach/",
+   "old_quote": "We work with multiple vendors, such as OpenAI",
+   "new_url": "https://www.figma.com/ai/our-approach/",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 5037,
+     "hash": "bb8fb3fa",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 5037,
+     "hash": "bb8fb3fa",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 7,
+   "check": "2026-12-25",
+   "vendor": "figma",
+   "where": "model_providers.evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2026-11-20",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls",
+   "old_quote": "This means AI data won't be sent to APIs outside of Figma's AWS environment e.g. OpenAI, Anthropic, or Google Cloud Platform etc.",
+   "new_url": "https://help.figma.com/hc/en-us/articles/45181724424215-Manage-AI-hosting-controls",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "help.figma.com",
+     "id": "32822108740119",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "help.figma.com",
+     "id": "45181724424215",
+     "created": "2026-11-20T15:26:07Z",
+     "edited": "2026-12-08T19:39:21Z",
+     "title": "Manage AI hosting controls"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 8,
+   "check": "2026-12-25",
+   "vendor": "figma",
+   "where": "ai_data_retention.evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2023-09-22",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.figma.com/hc/en-us/articles/33686459159447-Manage-AI-settings-content-training-for-your-team-or-organization",
+   "old_quote": "We take steps to require our 3rd party model providers to delete inputs and outputs after processing.",
+   "new_url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "help.figma.com",
+     "id": "33686459159447",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "help.figma.com",
+     "id": "17725942479127",
+     "created": "2023-09-22T00:10:18Z",
+     "edited": "2026-11-03T18:50:12Z",
+     "title": "Manage AI settings and content training for your team or organization"
+    }
+   },
+   "saved_copies": {
+    "new@12-21": {
+     "len": 11533,
+     "hash": "b9eb00b0",
+     "old_q": true,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 9,
+   "check": "2026-12-25",
+   "vendor": "clickup",
+   "where": "ai_features[0].evidence[0]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "changed_after",
+   "evidence": "ClickUp help center: article last edited Dec 17, 2026",
+   "reviewer_cause": "changed_after",
+   "old_url": "https://help.clickup.com/hc/en-us/articles/37837088720151-Super-Credits-pricing-model",
+   "old_quote": "Brain AI is activated on a trial basis in all Workspaces.",
+   "new_url": "https://help.clickup.com/hc/en-us/articles/37837088720151",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "help.clickup.com",
+     "id": "37837088720151",
+     "created": "2026-01-21T18:50:36Z",
+     "edited": "2026-12-17T19:35:43Z",
+     "title": "How are AI Credits consumed?"
+    },
+    "current": {
+     "host": "help.clickup.com",
+     "id": "37837088720151",
+     "created": "2026-01-21T18:50:36Z",
+     "edited": "2026-12-17T19:35:43Z",
+     "title": "How are AI Credits consumed?"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 10,
+   "check": "2026-12-25",
+   "vendor": "clickup",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "claude",
+   "bucket": "source_gone",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://help.clickup.com/hc/en-us/articles/13826034537623-ClickUp-AI-FAQ",
+   "old_quote": "If you turn off the AI ClickApp, you will still be billed for ClickUp AI.",
+   "new_url": null,
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "help.clickup.com",
+     "id": "13826034537623",
+     "missing": "RecordNotFound"
+    },
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 11,
+   "check": "2026-12-25",
+   "vendor": "clickup",
+   "where": "ai_features[0].evidence[2]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2026-11-04",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.clickup.com/hc/en-us/articles/44785478030615-Manage-ClickUp-AI-access-for-roles-and-people",
+   "old_quote": "Click the All AI Features in This Workspace toggle at the top of the page.",
+   "new_url": "https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "help.clickup.com",
+     "id": "44785478030615",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "help.clickup.com",
+     "id": "44785311467671",
+     "created": "2026-11-04T22:58:08Z",
+     "edited": "2026-12-14T22:03:05Z",
+     "title": "Manage ClickUp AI access for roles and people"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 12,
+   "check": "2026-12-25",
+   "vendor": "clickup",
+   "where": "ai_features[1].evidence[0]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "changed_after",
+   "evidence": "ClickUp help center: article last edited Dec 11, 2026",
+   "reviewer_cause": "changed_after",
+   "old_url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+   "old_quote": "ClickUp Brain and Super Agents use models from OpenAI (ChatGPT), Anthropic (Claude), and Google (Gemini).",
+   "new_url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "help.clickup.com",
+     "id": "15428419095831",
+     "created": "2023-06-19T21:59:00Z",
+     "edited": "2026-12-11T16:54:36Z",
+     "title": "ClickUp AI models, privacy, and security FAQ"
+    },
+    "current": {
+     "host": "help.clickup.com",
+     "id": "15428419095831",
+     "created": "2023-06-19T21:59:00Z",
+     "edited": "2026-12-11T16:54:36Z",
+     "title": "ClickUp AI models, privacy, and security FAQ"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread",
+    "new@12-21": "unread"
+   }
+  },
+  {
+   "n": 13,
+   "check": "2026-12-25",
+   "vendor": "clickup",
+   "where": "model_providers.evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2023-06-19",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.clickup.com/hc/en-us/articles/35394510127127-ClickUp-AI-models-privacy-and-security-FAQ",
+   "old_quote": "Workspace owners and admins can turn these models off in AI settings.",
+   "new_url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "help.clickup.com",
+     "id": "35394510127127",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "help.clickup.com",
+     "id": "15428419095831",
+     "created": "2023-06-19T21:59:00Z",
+     "edited": "2026-12-11T16:54:36Z",
+     "title": "ClickUp AI models, privacy, and security FAQ"
+    }
+   },
+   "saved_copies": {
+    "new@12-21": "unread"
+   }
+  },
+  {
+   "n": 14,
+   "check": "2026-12-25",
+   "vendor": "miro",
+   "where": "training_on_customer_data.evidence[2]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://miro.com/trust/assist-practices/",
+   "old_quote": "Miro neither trains models using customer data nor allows its partners to use customer data to train their models, without the customer’s explicit consent.",
+   "new_url": "https://help.miro.com/hc/articles/22874000865554",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": {
+     "host": "help.miro.com",
+     "id": "22874000865554",
+     "created": "2024-11-26T10:04:13Z",
+     "edited": "2026-09-15T19:09:14Z",
+     "title": "Miro AI quality improvements"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 4723,
+     "hash": "6cb56907",
+     "old_q": false,
+     "new_q": false
+    },
+    "new@12-21": "unread"
+   }
+  },
+  {
+   "n": 15,
+   "check": "2026-12-25",
+   "vendor": "miro",
+   "where": "model_providers.evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://miro.com/trust/assist-practices/",
+   "old_quote": "Miro leverages both external models hosted by partners such as Microsoft Azure OpenAI Service and in-house models hosted by Miro.",
+   "new_url": "https://help.miro.com/hc/en-us/articles/11277533556626-Miro-AI-Admin-security",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": {
+     "host": "help.miro.com",
+     "id": "11277533556626",
+     "created": "2023-05-02T11:08:21Z",
+     "edited": "2026-09-15T19:02:44Z",
+     "title": "Miro AI Admin security"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 4723,
+     "hash": "6cb56907",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 16,
+   "check": "2026-12-25",
+   "vendor": "miro",
+   "where": "model_providers.evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2024-08-26",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.miro.com/hc/en-us/articles/28765795797522-Miro-AI-reference",
+   "old_quote": "Models are generally hosted on provider infrastructure, or Microsoft's Azure AI service or AWS Bedrock.",
+   "new_url": "https://help.miro.com/hc/en-us/articles/20970362792210-Miro-AI-reference",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "help.miro.com",
+     "id": "28765795797522",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "help.miro.com",
+     "id": "20970362792210",
+     "created": "2024-08-26T09:34:26Z",
+     "edited": "2026-12-15T09:33:09Z",
+     "title": "Miro AI reference"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 17,
+   "check": "2026-12-25",
+   "vendor": "monday",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "ours_from_start",
+   "evidence": "monday.com help center: article last edited Sep 14, 2026; our wording is not on it",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions",
+   "old_quote": "All other settings within the AI permissions tab are available on the Enterprise plan only.",
+   "new_url": "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "support.monday.com",
+     "id": "30934592475410",
+     "created": "2025-11-10T09:57:04Z",
+     "edited": "2026-09-14T09:32:17Z",
+     "title": "AI Permissions and Governance"
+    },
+    "current": {
+     "host": "support.monday.com",
+     "id": "30934592475410",
+     "created": "2025-11-10T09:57:04Z",
+     "edited": "2026-09-14T09:32:17Z",
+     "title": "AI Permissions and Governance"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread",
+    "new@12-21": "unread"
+   }
+  },
+  {
+   "n": 18,
+   "check": "2026-12-25",
+   "vendor": "monday",
+   "where": "ai_features[1].evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2025-04-16",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.monday.com/hc/articles/26110522716434-Executive-Sprint-Summary-with-AI",
+   "old_quote": "The sprint summary feature is turned on by default.",
+   "new_url": "https://support.monday.com/hc/en-us/articles/26084731985042-Executive-Sprint-Summary-with-AI",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "support.monday.com",
+     "id": "26110522716434",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "support.monday.com",
+     "id": "26084731985042",
+     "created": "2025-04-16T13:31:50Z",
+     "edited": "2025-04-22T08:30:24Z",
+     "title": "Executive Sprint Summary with AI"
+    }
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 19,
+   "check": "2026-12-25",
+   "vendor": "atlassian",
+   "where": "ai_features[0].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Dec 3 saved copy of the cited address already has Atlassian's current wording, not ours",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features",
+   "old_quote": "AI is available and automatically activated for all apps on Standard, Premium, and Enterprise plans.",
+   "new_url": "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 3988,
+     "hash": "10b18e41",
+     "old_q": false,
+     "new_q": true
+    },
+    "old@12-21": {
+     "len": 3988,
+     "hash": "10b18e41",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 20,
+   "check": "2026-12-25",
+   "vendor": "atlassian",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "ours_from_start",
+   "evidence": "Dec 3 saved copy of the cited address already has Atlassian's current wording, not ours",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features",
+   "old_quote": "Organization admins can manage AI preferences from Apps > AI settings > AI-enabled apps in Atlassian Administration.",
+   "new_url": "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 3988,
+     "hash": "10b18e41",
+     "old_q": false,
+     "new_q": true
+    },
+    "old@12-21": {
+     "len": 3988,
+     "hash": "10b18e41",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 21,
+   "check": "2026-12-25",
+   "vendor": "atlassian",
+   "where": "ai_features[2].evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.atlassian.com/trello/docs/activate-ai-for-your-trello-workspace-or-enterprise/",
+   "old_quote": "AI is automatically activated in all Standard and Premium Workspaces unless you have opted out of this experience before 9 July 2024.",
+   "new_url": "https://support.atlassian.com/trello/docs/activate-atlassian-intelligence-for-your-trello-workspace/",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 22,
+   "check": "2026-12-25",
+   "vendor": "atlassian",
+   "where": "model_providers.evidence[1]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://atlassian.com/trust/atlassian-intelligence",
+   "old_quote": "Atlassian Intelligence and Rovo leverage dynamic routing between models, and do not support provider selection.",
+   "new_url": "https://www.atlassian.com/trust/ai",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "new@12-03": {
+     "len": 669,
+     "hash": "a59351a2",
+     "old_q": false,
+     "new_q": false
+    },
+    "new@12-21": {
+     "len": 669,
+     "hash": "a59351a2",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 23,
+   "check": "2026-12-25",
+   "vendor": "atlassian",
+   "where": "ai_data_retention.evidence[2]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.atlassian.com/rovo/docs/open-and-manage-rovo-chat-conversations/",
+   "old_quote": "Rovo Chat stores your prompts and the answers you receive for 30 days, allowing the opportunity to retrieve your conversation history.",
+   "new_url": "https://support.atlassian.com/rovo/docs/accessing-chat/",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 24,
+   "check": "2026-12-25",
+   "vendor": "loom",
+   "where": "ai_features[0].evidence[3]",
+   "found_by": "claude",
+   "bucket": "source_gone",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://support.atlassian.com/confluence-cloud/docs/enable-loom-in-confluence-for-your-team",
+   "old_quote": "are automatically enabled for your workspace when you enable Loom in Confluence.",
+   "new_url": null,
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 25,
+   "check": "2026-12-25",
+   "vendor": "dropbox",
+   "where": "ai_features[0].evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.dropbox.com/teams-admins/admin-permissions/manage-new-dropbox-experience",
+   "old_quote": "Turn on the toggle next to it to give your team access.",
+   "new_url": "https://learn.dropbox.com/self-guided-learning/new-dropbox-experience/manage-new-dropbox-experience",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 26,
+   "check": "2026-12-25",
+   "vendor": "dropbox",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "unknown",
+   "evidence": "The page prints 'Updated Dec 22, 2026', but the Dec 21 saved copy already has the current wording, so that date does not place the change",
+   "reviewer_cause": "changed_after",
+   "old_url": "https://help.dropbox.com/installs/dropbox-new-experience",
+   "old_quote": "Under Preferences, toggle the New Dropbox experience to Off.",
+   "new_url": "https://help.dropbox.com/installs/dropbox-new-experience",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 5596,
+     "hash": "60f9758d",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 5596,
+     "hash": "60f9758d",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 27,
+   "check": "2026-12-25",
+   "vendor": "dropbox",
+   "where": "training_on_customer_data.evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://www.dropbox.com/privacy_faq",
+   "old_quote": "These models may be trained on your documents and metadata",
+   "new_url": "https://help.dropbox.com/security/privacy-policy-faq",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 28,
+   "check": "2026-12-25",
+   "vendor": "dropbox",
+   "where": "training_on_customer_data.evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://www.dropbox.com/privacy_faq",
+   "old_quote": "We may build models that identify keywords and topics from a given document.",
+   "new_url": "https://help.dropbox.com/security/privacy-policy-faq",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 29,
+   "check": "2026-12-25",
+   "vendor": "dropbox",
+   "where": "model_providers.evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://www.dropbox.com/legal/sub-processor-list",
+   "old_quote": "Large Language Model Processing (e.g. video captioning, summarization, enhanced search)",
+   "new_url": "https://www.dropbox.com/privacy/subprocessor/dropbox",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 30,
+   "check": "2026-12-25",
+   "vendor": "dropbox",
+   "where": "ai_data_retention.evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.dropbox.com/dash/manage-stacks-teams",
+   "old_quote": "Your data is never used to train their internal models, and is deleted from third-party servers within 30 days.",
+   "new_url": "https://help.dropbox.com/organize/team-stacks",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 31,
+   "check": "2026-12-25",
+   "vendor": "box",
+   "where": "ai_features[2].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Box help center: article last edited Sep 11, 2026; our wording is not on it",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://support.box.com/hc/en-us/articles/54344125154067-ChatGPT-and-Claude-moving-to-Added-by-Default-on-September-8",
+   "old_quote": "Starting September 8, 2026, the ChatGPT and Claude integrations will move from “Available” to “Added by Default” in the Admin Console.",
+   "new_url": "https://support.box.com/hc/en-us/articles/54344125154067-ChatGPT-and-Claude-moving-to-Added-by-Default",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "support.box.com",
+     "id": "54344125154067",
+     "created": "2026-08-12T15:18:38Z",
+     "edited": "2026-09-11T15:50:41Z",
+     "title": "ChatGPT and Claude moving to “Added by Default”"
+    },
+    "current": {
+     "host": "support.box.com",
+     "id": "54344125154067",
+     "created": "2026-08-12T15:18:38Z",
+     "edited": "2026-09-11T15:50:41Z",
+     "title": "ChatGPT and Claude moving to “Added by Default”"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 2206,
+     "hash": "ec2c4445",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 32,
+   "check": "2026-12-25",
+   "vendor": "box",
+   "where": "ai_data_retention.evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://docs.box.com/docs/accessing-box-ai",
+   "old_quote": "AI Home offers a comprehensive session history, a central prompt library, and the ability to aggregate context from files, folders, and Hubs",
+   "new_url": "https://docs.box.com/en/box-ai/using-box-ai",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 33,
+   "check": "2026-12-25",
+   "vendor": "docusign",
+   "where": "ai_features[0].evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=pik1583277475390.html",
+   "old_quote": "This setting is turned on by default.",
+   "new_url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=task-5373.html",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 34,
+   "check": "2026-12-25",
+   "vendor": "docusign",
+   "where": "ai_features[1].evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.docusign.com/s/document-item?bundleId=centric-repos-g-v1&topicId=haf1759779313463.html",
+   "old_quote": "These summarization and Q&A features are available in all Docusign plans, including both eSignature and IAM plans.",
+   "new_url": "https://www.docusign.com/learn/how-to-summarize-a-contract-with-docusign-ai",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 35,
+   "check": "2026-12-25",
+   "vendor": "docusign",
+   "where": "training_on_customer_data.evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=gyp1715878482433.html",
+   "old_quote": "If your organization has consented to sharing data, the AI data controls setting is turned on by default.",
+   "new_url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=dcs1708531444159.html",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 36,
+   "check": "2026-12-25",
+   "vendor": "docusign",
+   "where": "training_on_customer_data.evidence[3]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Docusign's AI Attachment is still Version Date July 8, 2026; our wording is not in it",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services",
+   "old_quote": "For Docusign eSignature, when used as a standalone service, Section 4 below will not apply",
+   "new_url": "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 7604,
+     "hash": "39dd2c49",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 7604,
+     "hash": "39dd2c49",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 37,
+   "check": "2026-12-25",
+   "vendor": "docusign",
+   "where": "ai_data_retention.evidence[0]",
+   "found_by": "gemini",
+   "bucket": "fact_changed",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.docusign.com/s/article/Docusign-FAQs-for-AI",
+   "old_quote": "No persistent data storage during AI processing: Data from Docusign customers is not persistently stored in the Azure OpenAI Service.",
+   "new_url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=uss1707173279973.html",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 38,
+   "check": "2026-12-25",
+   "vendor": "intercom",
+   "where": "ai_features[0].evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://www.intercom.com/pricing",
+   "old_quote": "Fin AI Agent costs $0.99 per outcome on every plan. You only pay when Fin delivers a successful result.",
+   "new_url": "https://www.intercom.com/pricing",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 39,
+   "check": "2026-12-25",
+   "vendor": "intercom",
+   "where": "ai_features[1].evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://www.intercom.com/help/en/articles/9672322-copilot-included-and-unlimited-usage",
+   "old_quote": "For each teammate, you can decide whether they should have Copilot unlimited usage, included usage, or turn it off for them completely.",
+   "new_url": "https://www.intercom.com/help/en/articles/9121384-copilot-included-and-unlimited-usage",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 40,
+   "check": "2026-12-25",
+   "vendor": "intercom",
+   "where": "ai_features[1].evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://www.intercom.com/help/en/articles/10427352-create-and-manage-internal-articles",
+   "old_quote": "By default, new internal articles are automatically enabled for Copilot but disabled for Fin.",
+   "new_url": "https://www.intercom.com/help/en/articles/9357937-create-and-manage-internal-articles",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 41,
+   "check": "2026-12-25",
+   "vendor": "intercom",
+   "where": "training_on_customer_data.evidence[1]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "unknown",
+   "evidence": "Suggests ours: Intercom's article is dated September 8, 2026 and our quote reads like a summary of its list; the date is when it was written, not proof of no later edit",
+   "reviewer_cause": "unknown",
+   "old_url": "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning-opt-out",
+   "old_quote": "Customers with a BAA, those using EU or AU regionally hosted workspaces, or customers previously granted an opt-out are automatically excluded",
+   "new_url": "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "new@12-21": {
+     "len": 5746,
+     "hash": "fc781ba9",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 42,
+   "check": "2026-12-25",
+   "vendor": "intercom",
+   "where": "model_providers.evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Intercom's list is 'Effective June 25, 2026'; our quote stitched table cells together and is not on it",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://www.intercom.com/legal/subprocessors-list",
+   "old_quote": "OpenAI, L.L.C. • AI processing. USA or EU dependent upon customer's selected region.",
+   "new_url": "https://www.intercom.com/legal/subprocessors-list",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 7347,
+     "hash": "4179cf0c",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 7347,
+     "hash": "4179cf0c",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 43,
+   "check": "2026-12-25",
+   "vendor": "intercom",
+   "where": "ai_data_retention.evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://www.intercom.com/help/en/articles/9354060-changes-to-your-eu-au-hosted-workspace",
+   "old_quote": "AU hosted workspaces can use Fin AI Agent, but data processing is US-based. Regional data hosting for these workspaces is currently not planned.",
+   "new_url": "https://www.intercom.com/help/en/articles/8699600-changes-to-your-eu-au-hosted-workspace",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 44,
+   "check": "2026-12-25",
+   "vendor": "otter",
+   "where": "ai_features[0].evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2023-03-07",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.otter.ai/hc/en-us/articles/360046039574-Stop-Otter-Notetaker-from-automatically-joining-your-meetings",
+   "old_quote": "On the Meetings tab, click on AI Notetaker settings and select Meetings I manually select.",
+   "new_url": "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-Otter-Notetaker-from-automatically-joining-your-meetings",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "help.otter.ai",
+     "id": "360046039574",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "help.otter.ai",
+     "id": "12906714508823",
+     "created": "2023-03-07T00:03:14Z",
+     "edited": "2026-05-04T23:21:04Z",
+     "title": "Stop Otter Notetaker from automatically joining your meetings"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 45,
+   "check": "2026-12-25",
+   "vendor": "otter",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2023-03-24",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.otter.ai/hc/en-us/articles/41786738869911-Manage-Otter-Notetaker-for-your-workspace",
+   "old_quote": "Enterprise admins can control whether individual workspace members can use Notetaker, helping organizations manage meeting-recording policies, security, and compliance across the workspace.",
+   "new_url": "https://help.otter.ai/hc/en-us/articles/13352888993815-Manage-Otter-Notetaker-for-your-workspace",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "help.otter.ai",
+     "id": "41786738869911",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "help.otter.ai",
+     "id": "13352888993815",
+     "created": "2023-03-24T22:45:13Z",
+     "edited": "2026-07-07T21:38:01Z",
+     "title": "Manage Otter Notetaker for your workspace"
+    }
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 46,
+   "check": "2026-12-25",
+   "vendor": "otter",
+   "where": "ai_features[1].evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2023-08-11",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.otter.ai/hc/en-us/articles/24361546990487-Opt-out-of-Otter-AI-Chat",
+   "old_quote": "Opting out of AI Chat will remove the AI Chat feature from your workspace.",
+   "new_url": "https://help.otter.ai/hc/en-us/articles/16710185962775-Opt-out-of-Otter-AI-Chat",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "help.otter.ai",
+     "id": "24361546990487",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "help.otter.ai",
+     "id": "16710185962775",
+     "created": "2023-08-11T22:38:01Z",
+     "edited": "2026-04-08T18:09:12Z",
+     "title": "Opt out of Otter AI Chat"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 47,
+   "check": "2026-12-25",
+   "vendor": "otter",
+   "where": "training_on_customer_data.evidence[1]",
+   "found_by": "jud",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2023-03-24",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.otter.ai/hc/en-us/articles/360037372294-Enterprise-Admin-Controls-Overview",
+   "old_quote": "By default, Enterprise workspaces are opted out of AI model training.",
+   "new_url": "https://help.otter.ai/hc/en-us/articles/13352505516695-Enterprise-Admin-Controls-Overview",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, other wording on page",
+   "help_center": {
+    "cited": {
+     "host": "help.otter.ai",
+     "id": "360037372294",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "help.otter.ai",
+     "id": "13352505516695",
+     "created": "2023-03-24T22:24:05Z",
+     "edited": "2026-12-22T22:24:03Z",
+     "title": "Enterprise Admin Controls Overview"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 48,
+   "check": "2026-12-25",
+   "vendor": "otter",
+   "where": "ai_data_retention.evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2020-05-12",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.otter.ai/hc/en-us/articles/4405391480087-Data-security-and-privacy-policies",
+   "old_quote": "Otter uses AWS services for its data storage in the AWS region West, United States.",
+   "new_url": "https://help.otter.ai/hc/en-us/articles/360048258953-Data-security-and-privacy-policies",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "help.otter.ai",
+     "id": "4405391480087",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "help.otter.ai",
+     "id": "360048258953",
+     "created": "2020-05-12T20:35:55Z",
+     "edited": "2022-10-06T19:13:39Z",
+     "title": "Data security and privacy policies"
+    }
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 49,
+   "check": "2026-12-25",
+   "vendor": "github-copilot",
+   "where": "ai_features[0].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://docs.github.com/en/copilot/concepts/enterprise/default-availability",
+   "old_quote": "This policy is enabled by default. If you don't take action, unconfigured features will be enabled on October 22.",
+   "new_url": "https://blog.github.com/changelog/2026-09-24-default-enablement-of-copilot-features-for-copilot-business-and-enterprise/",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 6118,
+     "hash": "dd151042",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 50,
+   "check": "2026-12-25",
+   "vendor": "github-copilot",
+   "where": "ai_data_retention.evidence[0]",
+   "found_by": "jud",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://resources.github.com/copilot-trust-center/",
+   "old_quote": "Inputs and Outputs: Retained for the life of the account.",
+   "new_url": "https://copilot.github.trust.page/faq",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, other wording on page",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 3475,
+     "hash": "fa5c0210",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 51,
+   "check": "2026-12-25",
+   "vendor": "github-copilot",
+   "where": "ai_data_retention.evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://docs.github.com/en/copilot/managing-copilot/managing-copilot-for-your-enterprise/github-copilot-with-data-residency",
+   "old_quote": "Your code, prompts, and Copilot responses never leave your region during inference processing.",
+   "new_url": "https://docs.github.com/en/enterprise-cloud@latest/admin/data-residency/github-copilot-with-data-residency",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 52,
+   "check": "2026-12-25",
+   "vendor": "gong",
+   "where": "ai_features[0].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Gong's article says 'Updated on Nov 22, 2026'; our wording is not on it",
+   "reviewer_cause": "unknown",
+   "old_url": "https://help.gong.io/hc/en-us/sections/360009895272-General-settings",
+   "old_quote": "Turn on Allow automatic review to allow your company to automatically review calls with Gong AI.",
+   "new_url": "https://help.gong.io/docs/manage-general-company-settings",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 53,
+   "check": "2026-12-25",
+   "vendor": "salesforce",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "gemini",
+   "bucket": "fact_changed",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm",
+   "old_quote": "In Winter ʼ27, we plan to turn on the Agentforce platform for all orgs with Agentforce access.",
+   "new_url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm&release=264&type=5",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 54,
+   "check": "2026-12-25",
+   "vendor": "salesforce",
+   "where": "model_providers.evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5",
+   "old_quote": "We have a zero data retention policy in place with external partner model providers, such as OpenAI or Azure OpenAI.",
+   "new_url": "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "new@12-03": {
+     "len": 3398,
+     "hash": "4de9e30e",
+     "old_q": false,
+     "new_q": true
+    },
+    "old@12-21": "unread",
+    "new@12-21": {
+     "len": 3398,
+     "hash": "4de9e30e",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 55,
+   "check": "2026-12-25",
+   "vendor": "salesforce",
+   "where": "ai_data_retention.evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5",
+   "old_quote": "The policy states that data sent to the LLM from Salesforce isn't retained and is deleted after a response is sent back to Salesforce.",
+   "new_url": "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "new@12-03": {
+     "len": 3398,
+     "hash": "4de9e30e",
+     "old_q": false,
+     "new_q": true
+    },
+    "old@12-21": "unread",
+    "new@12-21": {
+     "len": 3398,
+     "hash": "4de9e30e",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 56,
+   "check": "2026-12-25",
+   "vendor": "adobe-acrobat",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://www.adobe.com/devnet-docs/acrobatetk/tools/PrefRef/Windows/FeatureLockDown.html",
+   "old_quote": "Default, Generative AI features are enabled.",
+   "new_url": "https://www.adobe.com/devnet-docs/acrobatetk/tools/PrefRef/Macintosh/FeatureLockDown.html",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 72617,
+     "hash": "261cf45d",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 57,
+   "check": "2026-12-25",
+   "vendor": "adobe-acrobat",
+   "where": "ai_features[0].evidence[2]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://helpx.adobe.com/lv/acrobat/using/data-usage-and-handling.html",
+   "old_quote": "Users with Enterprise entitlements may only receive Acrobat generative AI features when their admin assigns them with a paid or trial license",
+   "new_url": "https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/set-up-acrobat-generative-ai/acrobat-studio-enterprise.html",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 58,
+   "check": "2026-12-25",
+   "vendor": "adobe-acrobat",
+   "where": "ai_features[1].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://helpx.adobe.com/ph_fil/acrobat/using/data-usage-and-handling.html",
+   "old_quote": "Enterprise admins can disable saving AI Assistant chat history on cloud from the Adobe Admin Console.",
+   "new_url": "https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/generative-ai-features/chat-history.html",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 59,
+   "check": "2026-12-25",
+   "vendor": "adobe-acrobat",
+   "where": "training_on_customer_data.evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://helpx.adobe.com/ph_fil/acrobat/using/data-usage-and-handling.html",
+   "old_quote": "Your content will not be used to train any LLMs that deliver Acrobat’s generative AI capability.",
+   "new_url": "https://blog.adobe.com/en/publish/2024/02/20/adobes-approach-generative-ai-digital-documents",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 60,
+   "check": "2026-12-25",
+   "vendor": "adobe-acrobat",
+   "where": "training_on_customer_data.evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://helpx.adobe.com/content/dam/help/en/document-cloud/pdf-ai-assistant-security-whitepaper/jcr%3acontent/renditions/pdf1/original/PDF_AI_Assistant_Security_Whitepaper.pdf",
+   "old_quote": "Adobe has disabled Azure OpenAI's abuse monitoring service so that Microsoft cannot access or use Adobe customer data to train LLMs.",
+   "new_url": "https://www.adobe.com/dc-shared/assets/pdf/acrobat/business/gen-ai/adobe-acrobat-aiassistant-security-fact-sheet.pdf",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 61,
+   "check": "2026-12-25",
+   "vendor": "adobe-acrobat",
+   "where": "ai_data_retention.evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://helpx.adobe.com/acrobat/using/generative-ai-overview.html",
+   "old_quote": "The encrypted data is temporarily cached in Adobe Cloud Storage for up to 12 hours to ensure a fast response time.",
+   "new_url": "https://helpx.adobe.com/acrobat/web/manage-cloud-storage/manage-adobe-cloud-files/cloud-storage-data-centers.html",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 62,
+   "check": "2026-12-22",
+   "vendor": "microsoft-365",
+   "where": "ai_features[0].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Microsoft's page timestamp is Nov 3, 2026 and the Dec 3 and Dec 21 saved copies are identical; our wording is not on it",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://learn.microsoft.com/copilot/manage",
+   "old_quote": "Microsoft Copilot Chat is pinned by default for most users who are eligible for Copilot Chat.",
+   "new_url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/pin-copilot",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 9503,
+     "hash": "241cfb66",
+     "old_q": false,
+     "new_q": false
+    },
+    "old@12-21": {
+     "len": 9503,
+     "hash": "241cfb66",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 63,
+   "check": "2026-12-22",
+   "vendor": "microsoft-365",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Microsoft's page timestamp is Nov 3, 2026 and the Dec 3 and Dec 21 saved copies are identical; our wording is not on it",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://learn.microsoft.com/copilot/manage",
+   "old_quote": "users can still access Microsoft Copilot Chat through other available entry points unless administrators separately restrict access.",
+   "new_url": "https://learn.microsoft.com/copilot/manage",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 9503,
+     "hash": "241cfb66",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-03": {
+     "len": 9503,
+     "hash": "241cfb66",
+     "old_q": false,
+     "new_q": true
+    },
+    "old@12-21": {
+     "len": 9503,
+     "hash": "241cfb66",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 9503,
+     "hash": "241cfb66",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 64,
+   "check": "2026-12-22",
+   "vendor": "microsoft-365",
+   "where": "ai_features[0].evidence[2]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Microsoft's page timestamp is Nov 3, 2026 and the Dec 3 and Dec 21 saved copies are identical; our wording is not on it",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://learn.microsoft.com/copilot/manage",
+   "old_quote": "Microsoft Copilot Chat is available at no extra cost for eligible users who sign in with a Microsoft Entra work or school account",
+   "new_url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 9503,
+     "hash": "241cfb66",
+     "old_q": false,
+     "new_q": false
+    },
+    "old@12-21": {
+     "len": 9503,
+     "hash": "241cfb66",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 65,
+   "check": "2026-12-22",
+   "vendor": "microsoft-365",
+   "where": "ai_features[1].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Microsoft's page timestamp is Nov 3, 2026 and the Dec 3 and Dec 21 saved copies are identical; our wording is not on it",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://learn.microsoft.com/copilot/manage",
+   "old_quote": "Access to Copilot capabilities in Microsoft 365 apps, organizational data, advanced agents, and priority service depends on licensing and tenant configuration.",
+   "new_url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 9503,
+     "hash": "241cfb66",
+     "old_q": false,
+     "new_q": false
+    },
+    "old@12-21": {
+     "len": 9503,
+     "hash": "241cfb66",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 66,
+   "check": "2026-12-22",
+   "vendor": "microsoft-365",
+   "where": "ai_features[1].evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/licensing",
+   "old_quote": "Microsoft 365 E7, which includes Microsoft Copilot",
+   "new_url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-02: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 67,
+   "check": "2026-12-22",
+   "vendor": "microsoft-365",
+   "where": "ai_features[2].evidence[0]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "changed_after",
+   "evidence": "Dec 3 saved copy still has '(excluding EU/EFTA and UK)'; the Dec 21 copy does not (Microsoft's Dec 9 change)",
+   "reviewer_cause": "changed_after",
+   "old_url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor",
+   "old_quote": "Microsoft enables Anthropic models on by default for most customers in commercial cloud (excluding EU/EFTA and UK).",
+   "new_url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 11436,
+     "hash": "c0a85048",
+     "old_q": false,
+     "new_q": false
+    },
+    "new@12-03": {
+     "len": 11436,
+     "hash": "c0a85048",
+     "old_q": false,
+     "new_q": false
+    },
+    "old@12-21": {
+     "len": 12112,
+     "hash": "f2583768",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 12112,
+     "hash": "f2583768",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 68,
+   "check": "2026-12-22",
+   "vendor": "microsoft-365",
+   "where": "ai_features[3].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Microsoft serves the same English document at the Norwegian-locale address we cited; its timestamp is Nov 3, 2026 and our sentence is not on it",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://learn.microsoft.com/nb-no/copilot/manage",
+   "old_quote": "If you don't configure the Allow web search in Copilot policy, web search is available to users by default",
+   "new_url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 69,
+   "check": "2026-12-22",
+   "vendor": "microsoft-365",
+   "where": "model_providers.evidence[1]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "ours_from_start",
+   "evidence": "Dec 3 saved copy of the cited page has only a pointer to another page, not our sentence, and is identical to the Dec 21 copy",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+   "old_quote": "Models provided by Anthropic as a subprocessor are currently excluded from the EU Data Boundary.",
+   "new_url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 23215,
+     "hash": "f35a51d9",
+     "old_q": false,
+     "new_q": false
+    },
+    "new@12-03": {
+     "len": 11436,
+     "hash": "c0a85048",
+     "old_q": false,
+     "new_q": false
+    },
+    "old@12-21": {
+     "len": 23215,
+     "hash": "f35a51d9",
+     "old_q": false,
+     "new_q": false
+    },
+    "new@12-21": {
+     "len": 12112,
+     "hash": "f2583768",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 70,
+   "check": "2026-12-22",
+   "vendor": "microsoft-365",
+   "where": "ai_data_retention.evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Dec 3 saved copy of Microsoft's English page already has the current wording; we cited a Slovenian-locale address",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://learn.microsoft.com/sl-SI/purview/retention-policies-copilot",
+   "old_quote": "Data from Copilot messages is stored in a hidden folder in the mailbox of the user who runs Copilot.",
+   "new_url": "https://learn.microsoft.com/en-us/purview/retention-policies-copilot",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "new@12-03": {
+     "len": 10323,
+     "hash": "ecd33722",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 10323,
+     "hash": "ecd33722",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 71,
+   "check": "2026-12-22",
+   "vendor": "google-workspace",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "claude",
+   "bucket": "source_gone",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://support.google.com/a/answer/14571493?hl=en",
+   "old_quote": "Gemini for Google Workspace add-ons are no longer available for purchase. We're bringing the best of Google AI to all Business and Enterprise Editions",
+   "new_url": "https://knowledge.workspace.google.com/admin/security/manage-google-workspace-smart-features-for-your-users",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 72,
+   "check": "2026-12-22",
+   "vendor": "google-workspace",
+   "where": "ai_features[2].evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.google.com/a/answer/15077274",
+   "old_quote": "In the Google Admin console, go to Menu and then Generative AI and then Gemini Notebook.",
+   "new_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-notebook/turn-gemini-notebook-on-or-off-for-users",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-02: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 73,
+   "check": "2026-12-22",
+   "vendor": "google-workspace",
+   "where": "ai_features[3].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://support.google.com/a/answer/14170809?hl=en",
+   "old_quote": "Gemini Alpha is turned off by default. Only an admin can turn it on.",
+   "new_url": "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 74,
+   "check": "2026-12-22",
+   "vendor": "google-workspace",
+   "where": "ai_data_retention.evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.google.com/a/answer/14620100",
+   "old_quote": "When you use the Gemini web app or mobile app with your work or school account, conversation history is saved by default for 18 months.",
+   "new_url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-02: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 593,
+     "hash": "3a38d7bc",
+     "old_q": false,
+     "new_q": false
+    },
+    "new@12-03": {
+     "len": 29101,
+     "hash": "cec35fda",
+     "old_q": false,
+     "new_q": true
+    },
+    "old@12-21": {
+     "len": 535,
+     "hash": "0b8ecce3",
+     "old_q": false,
+     "new_q": false
+    },
+    "new@12-21": {
+     "len": 32886,
+     "hash": "73a86ced",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 75,
+   "check": "2026-12-22",
+   "vendor": "slack",
+   "where": "ai_features[1].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Dec 3 saved copy of the same Slack page already has the current wording, not ours",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack",
+   "old_quote": "Slackbot may be available to preview in a limited capacity for workspaces on the free and Pro plans.",
+   "new_url": "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 7919,
+     "hash": "db123893",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-03": {
+     "len": 7919,
+     "hash": "db123893",
+     "old_q": false,
+     "new_q": true
+    },
+    "old@12-21": {
+     "len": 8041,
+     "hash": "a13b3608",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 8041,
+     "hash": "a13b3608",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 76,
+   "check": "2026-12-22",
+   "vendor": "slack",
+   "where": "training_on_customer_data.evidence[2]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Dec 3 saved copy of Slack's own page already says 'predictive models'; we cited an api.slack.com mirror address",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://api.slack.com/trust/data-management/privacy-principles",
+   "old_quote": "To develop non-generative AI/ML models for features such as emoji and channel recommendations, our systems analyze Customer Data",
+   "new_url": "https://api.slack.com/trust/data-management/privacy-principles",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 77,
+   "check": "2026-12-22",
+   "vendor": "slack",
+   "where": "model_providers.evidence[0]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "ours_from_start",
+   "evidence": "Dec 3 saved copy of Slack's own page already has the current wording; we cited a mirror address",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://slack.zendesk.com/hc/en-gb/articles/28310650165907-Security-for-Slack-AI",
+   "old_quote": "Slack AI uses third-party large language models (LLMs) hosted within Slack's secure Amazon Web Services (AWS) infrastructure",
+   "new_url": "https://slack.com/help/articles/28310650165907-Security-for-Slack-AI",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "new@12-03": {
+     "len": 7848,
+     "hash": "248401ad",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 7848,
+     "hash": "248401ad",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 78,
+   "check": "2026-12-22",
+   "vendor": "zendesk",
+   "where": "ai_features[1].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "changed_after",
+   "evidence": "Dec 3 saved copy has our wording; Zendesk help center: edited Dec 4, 2026",
+   "reviewer_cause": "changed_after",
+   "old_url": "https://support.zendesk.com/hc/en-us/articles/10519557362202",
+   "old_quote": "AI agents are managed separately by unpublishing them or removing their channel connections.",
+   "new_url": "https://support.zendesk.com/hc/en-us/articles/10519557362202",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "support.zendesk.com",
+     "id": "10519557362202",
+     "created": "2026-04-07T22:13:34Z",
+     "edited": "2026-12-04T18:33:11Z",
+     "title": "Turning Zendesk AI features on or off"
+    },
+    "current": {
+     "host": "support.zendesk.com",
+     "id": "10519557362202",
+     "created": "2026-04-07T22:13:34Z",
+     "edited": "2026-12-04T18:33:11Z",
+     "title": "Turning Zendesk AI features on or off"
+    }
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 4793,
+     "hash": "3a00f068",
+     "old_q": true,
+     "new_q": true
+    },
+    "new@12-03": {
+     "len": 4793,
+     "hash": "3a00f068",
+     "old_q": true,
+     "new_q": true
+    },
+    "old@12-21": {
+     "len": 4987,
+     "hash": "3fee8089",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 4987,
+     "hash": "3fee8089",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 79,
+   "check": "2026-12-22",
+   "vendor": "zendesk",
+   "where": "training_on_customer_data.evidence[2]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Zendesk help center: article last edited Nov 26, 2026; our wording is not on it",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://support.zendesk.com/hc/en-us/articles/5729714731290-Zendesk-AI-Data-Use-Information",
+   "old_quote": "Zendesk offers features supported by third-party large language models (LLMs) that are generative in nature, but these features are not trained on Zendesk customer data.",
+   "new_url": "https://support.zendesk.com/hc/en-us/articles/5729714731290-Zendesk-AI-Data-Use-Information",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "support.zendesk.com",
+     "id": "5729714731290",
+     "created": "2023-05-22T17:46:33Z",
+     "edited": "2026-11-26T17:55:49Z",
+     "title": "Zendesk AI Data Use Information"
+    },
+    "current": {
+     "host": "support.zendesk.com",
+     "id": "5729714731290",
+     "created": "2023-05-22T17:46:33Z",
+     "edited": "2026-11-26T17:55:49Z",
+     "title": "Zendesk AI Data Use Information"
+    }
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 80,
+   "check": "2026-12-22",
+   "vendor": "zendesk",
+   "where": "training_on_customer_data.evidence[3]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://www.zendesk.com/company/agreements-and-terms/main-services-agreement/",
+   "old_quote": "6.4 Service Data. Zendesk will, and Subscriber hereby instructs Zendesk to, access Service Data to provide, secure and improve the Services.",
+   "new_url": "https://www.zendesk.com/company/agreements-and-terms/main-services-agreement/",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 32410,
+     "hash": "275801a9",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 32410,
+     "hash": "275801a9",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 81,
+   "check": "2026-12-22",
+   "vendor": "zendesk",
+   "where": "model_providers.evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "same; Dec 3 and Dec 21 saved copies identical",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://support.zendesk.com/hc/en-us/articles/5729714731290",
+   "old_quote": "Generative AI features provided through OpenAI",
+   "new_url": "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "support.zendesk.com",
+     "id": "5729714731290",
+     "created": "2023-05-22T17:46:33Z",
+     "edited": "2026-11-26T17:55:49Z",
+     "title": "Zendesk AI Data Use Information"
+    },
+    "current": {
+     "host": "support.zendesk.com",
+     "id": "4408883061530",
+     "created": "2021-10-16T16:26:45Z",
+     "edited": "2026-11-10T16:38:18Z",
+     "title": "Sub-processor Policy"
+    }
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 3748,
+     "hash": "a0980834",
+     "old_q": false,
+     "new_q": false
+    },
+    "old@12-21": {
+     "len": 3748,
+     "hash": "a0980834",
+     "old_q": false,
+     "new_q": false
+    },
+    "new@12-21": {
+     "len": 17006,
+     "hash": "c4c72a6d",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 82,
+   "check": "2026-12-22",
+   "vendor": "zendesk",
+   "where": "ai_data_retention.evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Zendesk help center: article last edited Nov 10, 2026; our quote stitched table cells together",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy",
+   "old_quote": "GenAI Functionality, No hosting of Service Data.",
+   "new_url": "https://support.zendesk.com/hc/en-us/articles/5729714731290-Zendesk-AI-Data-Use-Information",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "support.zendesk.com",
+     "id": "4408883061530",
+     "created": "2021-10-16T16:26:45Z",
+     "edited": "2026-11-10T16:38:18Z",
+     "title": "Sub-processor Policy"
+    },
+    "current": {
+     "host": "support.zendesk.com",
+     "id": "5729714731290",
+     "created": "2023-05-22T17:46:33Z",
+     "edited": "2026-11-26T17:55:49Z",
+     "title": "Zendesk AI Data Use Information"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": {
+     "len": 17006,
+     "hash": "c4c72a6d",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 83,
+   "check": "2026-12-22",
+   "vendor": "zoom",
+   "where": "ai_features[0].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://preview.zoom.com/en/blog/it-leaders-guide-to-zoom-ai-companion",
+   "old_quote": "Administrators may enable or disable features for their entire account within the account settings page in the Admin Portal.",
+   "new_url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 84,
+   "check": "2026-12-22",
+   "vendor": "zoom",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "claude",
+   "bucket": "source_gone",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://careers.zoom.us/blogs/zoomblog/meet-zoom-ai-companion-your-new-ai-assistant-unlock-the-benefits-with-a-paid-zoom-account",
+   "old_quote": "all capabilities will be off by default",
+   "new_url": "https://news.zoom.com/zoom-agentic-ai/",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 85,
+   "check": "2026-12-22",
+   "vendor": "zoom",
+   "where": "ai_features[1].evidence[0]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://www.zoom.com/de/compare/zoom-vs-other-ai-tools",
+   "old_quote": "Additional capabilities and customization is available with the Custom AI Companion add-on for $12 per user per month.",
+   "new_url": "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 86,
+   "check": "2026-12-22",
+   "vendor": "zoom",
+   "where": "ai_features[2].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://www.zoom.com/en/lp/zoom-ai-whitepaper",
+   "old_quote": "Zoom offers a Zoom–hosted Models Only (ZMO) option, which means that data will not be sent to third-party models for processing.",
+   "new_url": "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 1909,
+     "hash": "0abb083a",
+     "old_q": false,
+     "new_q": false
+    },
+    "old@12-21": {
+     "len": 1909,
+     "hash": "261d786c",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 87,
+   "check": "2026-12-22",
+   "vendor": "zoom",
+   "where": "training_on_customer_data.evidence[0]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "unknown",
+   "evidence": "The same sentence was on a sub-page of Zoom's whitepaper on Dec 3; the saved copy of the address we cited is only the front page",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://www.zoom.com/en/lp/zoom-ai-whitepaper",
+   "old_quote": "Zoom does not use any customer audio, video, chat, screen sharing, attachments, or other communications-like customer content",
+   "new_url": "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md",
+   "same_words_other_address": true,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 1909,
+     "hash": "0abb083a",
+     "old_q": false,
+     "new_q": false
+    },
+    "new@12-03": {
+     "len": 14611,
+     "hash": "75808836",
+     "old_q": true,
+     "new_q": true
+    },
+    "old@12-21": {
+     "len": 1909,
+     "hash": "261d786c",
+     "old_q": false,
+     "new_q": false
+    },
+    "new@12-21": {
+     "len": 14796,
+     "hash": "32458ec3",
+     "old_q": true,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 88,
+   "check": "2026-12-22",
+   "vendor": "zoom",
+   "where": "model_providers.evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Dec 3 saved copy shows the four items as a bulleted list; our quote ran them together with bullet characters",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage",
+   "old_quote": "Zoom-hosted models • Anthropic models • OpenAI models • Google Gemini models",
+   "new_url": "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 89,
+   "check": "2026-12-22",
+   "vendor": "zoom",
+   "where": "model_providers.evidence[1]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://www.zoom.com/en/lp/zoom-ai-whitepaper",
+   "old_quote": "artificial intelligence models from third parties, such as Anthropic and OpenAI, may be used for certain AI Companion features",
+   "new_url": "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 1909,
+     "hash": "0abb083a",
+     "old_q": false,
+     "new_q": false
+    },
+    "old@12-21": {
+     "len": 1909,
+     "hash": "261d786c",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 90,
+   "check": "2026-12-22",
+   "vendor": "zoom",
+   "where": "ai_data_retention.evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://www.zoom.com/en/products/ai-assistant/resources/privacy-security/",
+   "old_quote": "With respect to third-party model providers for AI Companion, Zoom has zero data retention policies in place",
+   "new_url": "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 91,
+   "check": "2026-12-22",
+   "vendor": "zoom",
+   "where": "ai_data_retention.evidence[1]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://www.zoom.com/en/lp/zoom-ai-whitepaper",
+   "old_quote": "After providing the AI Companion service, Zoom may retain the customer content (see tables below) for up to 30 days",
+   "new_url": "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 1909,
+     "hash": "0abb083a",
+     "old_q": false,
+     "new_q": false
+    },
+    "old@12-21": {
+     "len": 1909,
+     "hash": "261d786c",
+     "old_q": false,
+     "new_q": false
+    }
+   }
+  },
+  {
+   "n": 92,
+   "check": "2026-12-23",
+   "vendor": "grammarly",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "jud",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2024-12-16",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.grammarly.com/hc/en-us/articles/360046889411-Manage-your-team-s-feature-access",
+   "old_quote": "If access to docs is enabled, all agents are available by default.",
+   "new_url": "https://support.grammarly.com/hc/en-us/articles/32752750261517-Manage-your-team-s-feature-access",
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-03: same address, other wording on page",
+   "help_center": {
+    "cited": {
+     "host": "support.grammarly.com",
+     "id": "360046889411",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "support.grammarly.com",
+     "id": "32752750261517",
+     "created": "2024-12-16T15:08:33Z",
+     "edited": "2026-12-02T16:22:29Z",
+     "title": "Manage your team’s feature access"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 93,
+   "check": "2026-12-23",
+   "vendor": "grammarly",
+   "where": "training_on_customer_data.evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "changed_after",
+   "evidence": "Dec 3 saved copy has our wording; Grammarly help center: edited Dec 16, 2026",
+   "reviewer_cause": "changed_after",
+   "old_url": "https://support.grammarly.com/hc/en-us/articles/25555503115277",
+   "old_quote": "Product Improvement and Training is on for individual users by default.",
+   "new_url": "https://support.grammarly.com/hc/en-us/articles/25555503115277",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "support.grammarly.com",
+     "id": "25555503115277",
+     "created": "2024-04-02T17:11:29Z",
+     "edited": "2026-12-16T18:40:46Z",
+     "title": "Data Training Control"
+    },
+    "current": {
+     "host": "support.grammarly.com",
+     "id": "25555503115277",
+     "created": "2024-04-02T17:11:29Z",
+     "edited": "2026-12-16T18:40:46Z",
+     "title": "Data Training Control"
+    }
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 13470,
+     "hash": "fcae46f6",
+     "old_q": true,
+     "new_q": false
+    },
+    "new@12-03": {
+     "len": 13470,
+     "hash": "fcae46f6",
+     "old_q": true,
+     "new_q": false
+    },
+    "old@12-21": {
+     "len": 8385,
+     "hash": "c4849445",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 8385,
+     "hash": "c4849445",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 94,
+   "check": "2026-12-23",
+   "vendor": "grammarly",
+   "where": "training_on_customer_data.evidence[1]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "changed_after",
+   "evidence": "Dec 3 saved copy has our wording; Grammarly help center: edited Dec 16, 2026",
+   "reviewer_cause": "changed_after",
+   "old_url": "https://support.grammarly.com/hc/en-us/articles/25555503115277",
+   "old_quote": "For multi-user team accounts purchased directly through our website, Product Improvement and Training will initially be on",
+   "new_url": "https://support.grammarly.com/hc/en-us/articles/25555503115277",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "support.grammarly.com",
+     "id": "25555503115277",
+     "created": "2024-04-02T17:11:29Z",
+     "edited": "2026-12-16T18:40:46Z",
+     "title": "Data Training Control"
+    },
+    "current": {
+     "host": "support.grammarly.com",
+     "id": "25555503115277",
+     "created": "2024-04-02T17:11:29Z",
+     "edited": "2026-12-16T18:40:46Z",
+     "title": "Data Training Control"
+    }
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 13470,
+     "hash": "fcae46f6",
+     "old_q": true,
+     "new_q": false
+    },
+    "new@12-03": {
+     "len": 13470,
+     "hash": "fcae46f6",
+     "old_q": true,
+     "new_q": false
+    },
+    "old@12-21": {
+     "len": 8385,
+     "hash": "c4849445",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 8385,
+     "hash": "c4849445",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 95,
+   "check": "2026-12-23",
+   "vendor": "grammarly",
+   "where": "training_on_customer_data.evidence[2]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "changed_after",
+   "evidence": "Dec 3 saved copy has our wording; Grammarly help center: edited Dec 16, 2026",
+   "reviewer_cause": "changed_after",
+   "old_url": "https://support.grammarly.com/hc/en-us/articles/25555503115277",
+   "old_quote": "For all Grammarly for Education, Grammarly Business, Pro, and Grammarly Enterprise accounts purchased through our Sales team, Product Improvement and Training is automatically off",
+   "new_url": "https://support.grammarly.com/hc/en-us/articles/25555503115277",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "support.grammarly.com",
+     "id": "25555503115277",
+     "created": "2024-04-02T17:11:29Z",
+     "edited": "2026-12-16T18:40:46Z",
+     "title": "Data Training Control"
+    },
+    "current": {
+     "host": "support.grammarly.com",
+     "id": "25555503115277",
+     "created": "2024-04-02T17:11:29Z",
+     "edited": "2026-12-16T18:40:46Z",
+     "title": "Data Training Control"
+    }
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 13470,
+     "hash": "fcae46f6",
+     "old_q": true,
+     "new_q": true
+    },
+    "new@12-03": {
+     "len": 13470,
+     "hash": "fcae46f6",
+     "old_q": true,
+     "new_q": true
+    },
+    "old@12-21": {
+     "len": 8385,
+     "hash": "c4849445",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 8385,
+     "hash": "c4849445",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 96,
+   "check": "2026-12-23",
+   "vendor": "grammarly",
+   "where": "training_on_customer_data.evidence[3]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "changed_after",
+   "evidence": "Dec 3 saved copy has our wording; Grammarly help center: edited Dec 16, 2026",
+   "reviewer_cause": "changed_after",
+   "old_url": "https://support.grammarly.com/hc/en-us/articles/25555503115277",
+   "old_quote": "Only admins can change the Product Improvement and Training setting for multi-user accounts.",
+   "new_url": "https://support.grammarly.com/hc/en-us/articles/25555503115277",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": {
+     "host": "support.grammarly.com",
+     "id": "25555503115277",
+     "created": "2024-04-02T17:11:29Z",
+     "edited": "2026-12-16T18:40:46Z",
+     "title": "Data Training Control"
+    },
+    "current": {
+     "host": "support.grammarly.com",
+     "id": "25555503115277",
+     "created": "2024-04-02T17:11:29Z",
+     "edited": "2026-12-16T18:40:46Z",
+     "title": "Data Training Control"
+    }
+   },
+   "saved_copies": {
+    "old@12-03": {
+     "len": 13470,
+     "hash": "fcae46f6",
+     "old_q": true,
+     "new_q": false
+    },
+    "new@12-03": {
+     "len": 13470,
+     "hash": "fcae46f6",
+     "old_q": true,
+     "new_q": false
+    },
+    "old@12-21": {
+     "len": 8385,
+     "hash": "c4849445",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 8385,
+     "hash": "c4849445",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 97,
+   "check": "2026-12-23",
+   "vendor": "grammarly",
+   "where": "model_providers.evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2024-06-25",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.grammarly.com/hc/en-us/articles/21045235805581-Bring-Your-Own-Key-FAQs",
+   "old_quote": "Grammarly does not allow Microsoft Azure OpenAI, our large language model provider, to retain any data we send",
+   "new_url": "https://support.grammarly.com/hc/en-us/articles/27895143707405-Bring-Your-Own-Key-FAQs",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "support.grammarly.com",
+     "id": "21045235805581",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "support.grammarly.com",
+     "id": "27895143707405",
+     "created": "2024-06-25T22:10:35Z",
+     "edited": "2026-12-17T17:50:41Z",
+     "title": "Bring Your Own Key FAQs"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 98,
+   "check": "2026-12-23",
+   "vendor": "grammarly",
+   "where": "ai_data_retention.evidence[0]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2024-06-25",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.grammarly.com/hc/en-us/articles/21045235805581-Bring-Your-Own-Key-FAQs",
+   "old_quote": "Grammarly does not allow Microsoft Azure OpenAI, our large language model provider, to retain any data we send",
+   "new_url": "https://support.grammarly.com/hc/en-us/articles/27895143707405-Bring-Your-Own-Key-FAQs",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "support.grammarly.com",
+     "id": "21045235805581",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "support.grammarly.com",
+     "id": "27895143707405",
+     "created": "2024-06-25T22:10:35Z",
+     "edited": "2026-12-17T17:50:41Z",
+     "title": "Bring Your Own Key FAQs"
+    }
+   },
+   "saved_copies": {
+    "old@12-21": "unread"
+   }
+  },
+  {
+   "n": 99,
+   "check": "2026-12-23",
+   "vendor": "grammarly",
+   "where": "ai_data_retention.evidence[1]",
+   "found_by": "gemini",
+   "bucket": "reworded_or_moved",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day. Against: help center has no record of the address we cited; the article with these words has been at its current address since 2024-08-23",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://support.grammarly.com/hc/en-us/articles/36003258786573-Introducing-Authorship",
+   "old_quote": "The data remains on our servers for up to 10 years.",
+   "new_url": "https://support.grammarly.com/hc/en-us/articles/29548735595405-Introducing-Authorship",
+   "same_words_other_address": true,
+   "jud_opened": "opened 2026-12-03: same address, same words",
+   "help_center": {
+    "cited": {
+     "host": "support.grammarly.com",
+     "id": "36003258786573",
+     "missing": "RecordNotFound"
+    },
+    "current": {
+     "host": "support.grammarly.com",
+     "id": "29548735595405",
+     "created": "2024-08-23T19:58:37Z",
+     "edited": "2026-11-19T18:18:44Z",
+     "title": "Introducing Authorship"
+    }
+   },
+   "saved_copies": {}
+  },
+  {
+   "n": 100,
+   "check": "2026-12-23",
+   "vendor": "notion",
+   "where": "ai_features[0].evidence[1]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "unknown",
+   "evidence": "No dated record either way",
+   "reviewer_cause": "unknown",
+   "old_url": "https://www.notion.com/th/help/notion-ai-faqs",
+   "old_quote": "Users on the Free and Plus Plans get a limited number of complimentary AI responses so they can try Notion AI features out.",
+   "new_url": "https://www.notion.com/help/notion-ai-faqs",
+   "same_words_other_address": true,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "new@12-03": {
+     "len": 10049,
+     "hash": "0b12a8dc",
+     "old_q": true,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 10049,
+     "hash": "0b12a8dc",
+     "old_q": true,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 101,
+   "check": "2026-12-23",
+   "vendor": "notion",
+   "where": "ai_features[1].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Dec 3 saved copy of Notion's English page already has the current wording; we cited a German-locale address",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://www.notion.com/de/help/manage-ai-models-and-member-credit-spend",
+   "old_quote": "Premium models stay switched off in every workspace until a workspace owner or admin turns them on",
+   "new_url": "https://www.notion.com/help/manage-ai-models-and-member-credit-spend",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "new@12-03": {
+     "len": 9291,
+     "hash": "53eb9652",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 11024,
+     "hash": "a5a56efe",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 102,
+   "check": "2026-12-23",
+   "vendor": "notion",
+   "where": "ai_features[2].evidence[0]",
+   "found_by": "claude",
+   "bucket": "reworded_or_moved",
+   "cause": "ours_from_start",
+   "evidence": "Dec 3 saved copy of Notion's English security page has no web-search sentence; we cited a Finnish-locale address and our quote had two words run together",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://www.notion.com/fi/help/notion-ai-security-practices",
+   "old_quote": "Workspace owners on any Notion plan can go to SettingsNotion AI and adjust settings for Notion AI's web search functionality.",
+   "new_url": "https://www.notion.com/help/notion-ai-faqs",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "new@12-03": {
+     "len": 10049,
+     "hash": "0b12a8dc",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 10049,
+     "hash": "0b12a8dc",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 103,
+   "check": "2026-12-23",
+   "vendor": "notion",
+   "where": "model_providers.evidence[0]",
+   "found_by": "claude",
+   "bucket": "fact_changed",
+   "cause": "ours_from_start",
+   "evidence": "Dec 3 saved copy of Notion's English security page already lacks our sentence; we cited a Danish-locale address",
+   "reviewer_cause": "ours_from_start",
+   "old_url": "https://www.notion.com/da/help/notion-ai-security-practices",
+   "old_quote": "Notion currently utilizes various large language models (LLMs) hosted by Notion as well as by organizations such as Anthropic and OpenAI.",
+   "new_url": "https://www.notion.com/help/ai-safety",
+   "same_words_other_address": false,
+   "jud_opened": null,
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {
+    "new@12-03": {
+     "len": 3076,
+     "hash": "6d1aad79",
+     "old_q": false,
+     "new_q": true
+    },
+    "new@12-21": {
+     "len": 3076,
+     "hash": "6d1aad79",
+     "old_q": false,
+     "new_q": true
+    }
+   }
+  },
+  {
+   "n": 104,
+   "check": "2026-12-22",
+   "vendor": "microsoft-365",
+   "where": "ai_features[4].evidence[0]",
+   "found_by": "gemini",
+   "bucket": "source_gone",
+   "cause": "unproven_opened_by_jud",
+   "evidence": "You opened this address on sign-off day and recorded the quote found; no saved copy from that day",
+   "reviewer_cause": "unproven_opened_by_jud",
+   "old_url": "https://learn.microsoft.com/en-us/microsoftteams/manage-copilot-meetings",
+   "old_quote": "In the dropdown list, choose On, On with saved transcript required, On with transcript saved by default, or Off.",
+   "new_url": null,
+   "same_words_other_address": false,
+   "jud_opened": "opened 2026-12-02: same address",
+   "help_center": {
+    "cited": null,
+    "current": null
+   },
+   "saved_copies": {}
+  }
+ ]
+}

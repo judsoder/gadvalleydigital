@@ -104,7 +104,7 @@ open_questions:
   - "Full list of Box AI model providers (Anthropic? IBM? others) and the subprocessor list URL."
 changelog:
   - date: "2026-12-25"
-    change: "Quote check. Two sources updated: Box retitled its ChatGPT and Claude announcement and marked it launched, and docs.box.com moved its Box AI pages. No change to what the record says."
+    change: "Quote check. Two sources updated: Box's ChatGPT and Claude announcement is retitled and marked launched (last edited September 11, 2026), and the Box AI page is at a different docs.box.com address. No change to what the record says."
     sources: []
   - date: "2026-12-03"
     change: "Jud verified; ChatGPT/Claude 'Added by Default' date confirmed as September 8, 2026."

@@ -113,7 +113,7 @@ open_questions:
   - "Admin security page says 'Enterprise customers will be opt-out by default and need to explicitly opt in.' To what does that apply (beta features)?"
 changelog:
   - date: "2026-12-25"
-    change: "Quote check. Miro's trust pages now redirect to a new trust center without the quoted sentences; three sources now point to Miro help articles that say the same things. No change to what the record says."
+    change: "Quote check. Miro's trust pages redirect to a trust center that does not have the quoted sentences; two sources now point to Miro help articles that say the same things, and one to the address where the Miro AI reference article opens. No change to what the record says."
     sources: []
   - date: "2026-12-03"
     change: "Jud verified."

@@ -123,7 +123,7 @@ open_questions:
   - "Intercom-side retention for AI prompts, outputs and Fin memory; whether Anthropic and Google processing stays in the EU for EU workspaces."
 changelog:
   - date: "2026-12-25"
-    change: "Quote check. Intercom rewrote its AI training article (dated September 8, 2026); the list of customers excluded automatically now includes trial accounts, added here. Five other sources updated (new article addresses, a reworded pricing page, and a subprocessor list with one OpenAI line per hosting region)."
+    change: "Quote check. The record's list of customers excluded from training did not match Intercom's article, dated September 8, 2026, which also lists trial accounts; added here. Five other sources updated (addresses that no longer open, a pricing page worded differently, and a subprocessor list with one OpenAI line per hosting region)."
     sources:
       - "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning"
       - "https://www.intercom.com/pricing"

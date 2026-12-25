@@ -106,7 +106,7 @@ open_questions:
   - "Figma's S-1 reportedly notes most new Organization/Enterprise customers include people from Professional plans, whose earlier content may already have trained models. Worth a note?"
 changelog:
   - date: "2026-12-25"
-    change: "Quote check. The help article that said Organization and Enterprise plans could turn AI off is gone. Figma's current help page says Enterprise organization admins can enable or disable AI features; for other plans it describes no way to turn AI off once it is on. The default note, turn-off steps and summary now follow that page. Seven other sources updated (new article addresses, small rewording)."
+    change: "Quote check. The record said Organization and Enterprise admins could turn AI off, citing a help article that no longer exists. Figma's settings help page, last edited November 3, 2026, says Enterprise organization admins can enable or disable AI features and describes no way to turn AI off on other plans once it is on. The default note, turn-off steps and summary now follow that page. Seven other sources updated (addresses that no longer open, small wording differences)."
     sources:
       - "https://help.figma.com/hc/en-us/articles/17725942479127"
       - "https://help.figma.com/hc/en-us/articles/45181724424215-Manage-AI-hosting-controls"

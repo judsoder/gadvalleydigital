@@ -101,7 +101,7 @@ open_questions:
   - "Does turning off the AI ClickApp also disable AI Notetaker, Brain MAX desktop/mobile apps and the BrainGPT Chrome extension?"
 changelog:
   - date: "2026-12-25"
-    change: "Quote check. ClickUp now says ClickUp AI is activated on a trial basis 'on existing paid plans' (it said 'in all Workspaces'). Its model list adds DeepSeek, Moonshot AI (Kimi) and NVIDIA (Nemotron) models. The FAQ sentence saying billing continues after the AI ClickApp is turned off is not on any ClickUp page we could find, so that statement was removed and an open question added. Two other sources moved to new addresses."
+    change: "Quote check. ClickUp says ClickUp AI is activated on a trial basis 'on existing paid plans' (the record said 'in all Workspaces'; ClickUp edited the article on December 17, 2026). Its model list adds DeepSeek, Moonshot AI (Kimi) and NVIDIA (Nemotron) models (edited December 11). The FAQ sentence saying billing continues after the AI ClickApp is turned off is not on any ClickUp page we could find, so that statement was removed and an open question added. Two other sources now point to addresses that open."
     sources:
       - "https://help.clickup.com/hc/en-us/articles/37837088720151"
       - "https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people"

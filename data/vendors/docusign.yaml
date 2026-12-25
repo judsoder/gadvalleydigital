@@ -111,7 +111,7 @@ open_questions:
   - "Defaults for AI-assisted review and standard Agreement Manager extractions."
 changelog:
   - date: "2026-12-25"
-    change: "Quote check. Docusign's AI FAQ moved into its Iris guide; its no-storage statement is now about third-party model providers not storing customer data persistently after processing (the old one named Azure OpenAI). The retention summary follows the new wording. Four other sources now point to current pages."
+    change: "Quote check. Docusign's AI FAQ is a topic in its Iris guide; the address recorded on December 3 no longer opens. Its no-storage statement is about third-party model providers not storing customer data persistently after processing (the record's quote named Azure OpenAI). The retention summary follows that wording. Four other sources now point to pages that open."
     sources:
       - "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=uss1707173279973.html"
       - "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=task-5373.html"

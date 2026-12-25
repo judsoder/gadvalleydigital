@@ -21,7 +21,9 @@ const kindLabel: Record<string, string> = {
   renamed: 'Renamed',
   recorded: 'From the vendor record',
 };
-// Backfilled events (January to November), plus dated entries from each vendor record's change log after that.
+// Backfilled events (January to November), plus entries from each vendor record's change log after that. A change-log
+// date is the day we recorded the change, so those show as "Recorded". Quote-check entries are our own repairs, not
+// vendor changes, and are left out.
 const backfill = show
   ? tl!.events
       .filter((e) => e.checked && nameOf.has(e.vendor))
@@ -29,7 +31,7 @@ const backfill = show
   : [];
 const recorded = vendors.flatMap((v) =>
   v.changelog
-    .filter((c) => c.date >= '2026-12-01' && c.date <= '2026-12-31' && c.sources.length > 0)
+    .filter((c) => c.date >= '2026-12-01' && c.date <= '2026-12-31' && c.sources.length > 0 && !/^Quote check/i.test(c.change))
     .map((c) => ({ date: c.date, precision: 'day', slug: v.slug, kind: 'recorded', change: c.change, url: c.sources[0] })),
 );
 const events = [...backfill, ...recorded].sort((a, b) => a.date.localeCompare(b.date) || a.slug.localeCompare(b.slug));
@@ -52,8 +54,9 @@ const vendorCount = new Set(events.map((e) => e.slug)).size;
   <p class="eyebrow"><a href="/vendor-ai-watch" style="text-decoration:none">Vendor AI Watch</a> · The year</p>
   <h1>2026 in vendor AI</h1>
   <p class="lede">
-    What arrived during 2026 inside tools companies already ran. None of it needed a new contract. Each entry is dated
-    by the vendor and links to the vendor's own page.
+    What arrived during 2026 inside tools companies already ran. None of it needed a new contract. Each entry links to
+    the vendor's own page. January to November entries carry the vendor's date; December entries carry the day we
+    recorded them.
   </p>
 
   {!show && (
@@ -77,7 +80,7 @@ const vendorCount = new Set(events.map((e) => e.slug)).size;
           <ul>
             {events.filter((e) => e.date.startsWith(m)).map((e) => (
               <li data-kind={e.kind}>
-                <span class="yr-when">{day(e)}</span>
+                <span class="yr-when">{e.kind === 'recorded' ? `Recorded ${day(e)}` : day(e)}</span>
                 <span class="yr-body">
                   <a class="yr-vendor" href={`/vendor-ai-watch/${e.slug}`}>{nameOf.get(e.slug)}</a>
                   <span class={`pill ${e.kind === 'default_changed' ? 'on' : e.kind === 'can_act' ? 'mixed' : ''}`}>{kindLabel[e.kind]}</span>
@@ -90,8 +93,9 @@ const vendorCount = new Set(events.map((e) => e.slug)).size;
         </section>
       ))}
       <p class="small muted">
-        Dates are the vendor's own: an effective date, a rollout start or a release-note date. Where a vendor gives only
-        a month or a week, the entry says so. This page describes what each vendor published. It is informational and
+        January to November dates are the vendor's own: an effective date, a rollout start or a release-note date. Where
+        a vendor gives only a month or a week, the entry says so. Entries marked "Recorded" are from December, when
+        these records began; the date is the day we recorded the change, which can be later than the vendor's. This page describes what each vendor published. It is informational and
         is not legal advice.
       </p>
     </>

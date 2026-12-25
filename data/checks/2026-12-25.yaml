@@ -4,7 +4,9 @@
 date: "2026-12-25"
 verified_from: "2026-12-03"
 verified_to: "2026-12-03"
-note: "Third check, covering the 18 vendors not yet re-opened, three weeks after their records were verified. With this check every sourced quote for all 25 vendors has been re-opened once. One Adobe quote is left out because its page could not be opened that day; a quote whose old address forwards to a page with the same words is not counted as stale."
+note: "Third check, covering the 18 vendors not yet re-opened, three weeks after their records were verified. With this check every sourced quote for all 25 vendors has been re-opened once. One Adobe quote is left out because its page could not be opened that day; a quote whose old address forwards to a page with the same words is not counted. A mismatch is not proof the vendor changed anything: see causes."
+# Cause audit, Dec 25, 2026 (VERIFY.md section 15; one row per quote in research/2026-12-25/stale-audit.md).
+causes: { changed_after: 2, ours_from_start: 7, opened_unproven: 36, unknown: 16 }
 vendors:
   - { slug: "adobe-acrobat", tested: 7, stale: 6, fact_changed: 0, source_gone: 0, reworded_or_moved: 6 }
   - { slug: "asana", tested: 10, stale: 0, fact_changed: 0, source_gone: 0, reworded_or_moved: 0 }
