@@ -24,11 +24,11 @@ ai_features:
     controlled_by: "both"
     how_to_turn_off: "User: Meetings tab > AI Notetaker settings > 'Meetings I manually select'. Enterprise admin: Workspace > Manage Workspace > Members > turn Notetaker off. Hosts outside Otter can remove the bot or block the app in Zoom/Teams admin settings."
     evidence:
-      - url: "https://help.otter.ai/hc/en-us/articles/360046039574-Stop-Otter-Notetaker-from-automatically-joining-your-meetings"
+      - url: "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-Otter-Notetaker-from-automatically-joining-your-meetings"
         quote: "On the Meetings tab, click on AI Notetaker settings and select Meetings I manually select."
         found_by: "gemini"
         confirmed: true
-      - url: "https://help.otter.ai/hc/en-us/articles/41786738869911-Manage-Otter-Notetaker-for-your-workspace"
+      - url: "https://help.otter.ai/hc/en-us/articles/13352888993815-Manage-Otter-Notetaker-for-your-workspace"
         quote: "Enterprise admins can control whether individual workspace members can use Notetaker, helping organizations manage meeting-recording policies, security, and compliance across the workspace."
         found_by: "gemini"
         confirmed: true
@@ -40,7 +40,7 @@ ai_features:
     controlled_by: "admin"
     how_to_turn_off: "Submit Otter's 'Opt out of Otter AI Chat' form (help center)."
     evidence:
-      - url: "https://help.otter.ai/hc/en-us/articles/24361546990487-Opt-out-of-Otter-AI-Chat"
+      - url: "https://help.otter.ai/hc/en-us/articles/16710185962775-Opt-out-of-Otter-AI-Chat"
         quote: "Opting out of AI Chat will remove the AI Chat feature from your workspace."
         found_by: "gemini"
         confirmed: true
@@ -55,7 +55,7 @@ training_on_customer_data:
       quote: "Improve and monitor the Services, including training our proprietary AI technology on de-identified audio recordings and on transcriptions (which may contain Personal Information)"
       found_by: "claude"
       confirmed: true
-    - url: "https://help.otter.ai/hc/en-us/articles/360037372294-Enterprise-Admin-Controls-Overview"
+    - url: "https://help.otter.ai/hc/en-us/articles/13352505516695-Enterprise-Admin-Controls-Overview"
       quote: "By default, Enterprise workspaces are opted out of AI model training."
       found_by: "jud"
       confirmed: true
@@ -78,7 +78,7 @@ model_providers:
 ai_data_retention:
   summary: "AI providers don't store customer data sent through their APIs. Otter stores data in AWS US West. Default retention periods for recordings, transcripts and AI Chat weren't found."
   evidence:
-    - url: "https://help.otter.ai/hc/en-us/articles/4405391480087-Data-security-and-privacy-policies"
+    - url: "https://help.otter.ai/hc/en-us/articles/360048258953-Data-security-and-privacy-policies"
       quote: "Otter uses AWS services for its data storage in the AWS region West, United States."
       found_by: "gemini"
       confirmed: true
@@ -88,9 +88,9 @@ pages_to_monitor:
   - "https://otter.ai/privacy-policy"
   - "https://otter.ai/subprocessors"
   - "https://otter.ai/terms-of-service"
-  - "https://help.otter.ai/hc/en-us/articles/360046039574-Stop-Otter-Notetaker-from-automatically-joining-your-meetings"
-  - "https://help.otter.ai/hc/en-us/articles/360037372294-Enterprise-Admin-Controls-Overview"
-  - "https://help.otter.ai/hc/en-us/articles/24361546990487-Opt-out-of-Otter-AI-Chat"
+  - "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-Otter-Notetaker-from-automatically-joining-your-meetings"
+  - "https://help.otter.ai/hc/en-us/articles/13352505516695-Enterprise-Admin-Controls-Overview"
+  - "https://help.otter.ai/hc/en-us/articles/16710185962775-Opt-out-of-Otter-AI-Chat"
 contradictions:
   - >-
     Otter's privacy policy permits training its own AI on de-identified recordings and transcripts, while its Enterprise
@@ -109,6 +109,9 @@ open_questions:
   - "Do Basic, Pro or Business customers have any opt-out from Otter's own AI training?"
   - "Retention periods for recordings, transcripts and AI Chat; any Otter statement or consent-flow change after the August 2026 ruling."
 changelog:
+  - date: "2026-12-25"
+    change: "Quote check. Otter re-issued its help articles under new addresses (re-stamped December 22, 2026). Five sources updated; the wording is unchanged."
+    sources: []
   - date: "2026-12-03"
     change: "Signed off by Jud; Enterprise training quote corrected to the page's wording. Claude and Gemini drafts merged. Added Enterprise admin controls, AI Chat, AI providers and the August 13, 2026 ruling (court order)."
     sources: []

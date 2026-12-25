@@ -1,0 +1,745 @@
+{
+  "vendors": [
+    {
+      "slug": "otter",
+      "quotes": [
+        {
+          "where": "ai_features[0].evidence[0]",
+          "old_url": "https://help.otter.ai/hc/en-us/articles/360046039574-Stop-Otter-Notetaker-from-automatically-joining-your-meetings",
+          "old_quote": "On the Meetings tab, click on AI Notetaker settings and select Meetings I manually select.",
+          "verdict": "reworded_or_moved",
+          "reason": "Same article, same wording; the old article ID returns 404 and the article now lives under ID 12906714508823 (Otter's help center API shows every article re-stamped on 22-23 Dec 2026).",
+          "new_url": "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-Otter-Notetaker-from-automatically-joining-your-meetings",
+          "new_quote": "On the Meetings tab, click on AI Notetaker settings and select Meetings I manually select.",
+          "where_on_page": "Section 'Homepage AI Notetaker Settings'",
+          "check": "visible",
+          "field_change": null
+        },
+        {
+          "where": "ai_features[0].evidence[1]",
+          "old_url": "https://help.otter.ai/hc/en-us/articles/41786738869911-Manage-Otter-Notetaker-for-your-workspace",
+          "old_quote": "Enterprise admins can control whether individual workspace members can use Notetaker, helping organizations manage meeting-recording policies, security, and compliance across the workspace.",
+          "verdict": "reworded_or_moved",
+          "reason": "Same article, same wording, new article ID 13352888993815; old ID is 404.",
+          "new_url": "https://help.otter.ai/hc/en-us/articles/13352888993815-Manage-Otter-Notetaker-for-your-workspace",
+          "new_quote": "Enterprise admins can control whether individual workspace members can use Notetaker, helping organizations manage meeting-recording policies, security, and compliance across the workspace.",
+          "where_on_page": "",
+          "check": "visible",
+          "field_change": null
+        },
+        {
+          "where": "ai_features[1].evidence[0]",
+          "old_url": "https://help.otter.ai/hc/en-us/articles/24361546990487-Opt-out-of-Otter-AI-Chat",
+          "old_quote": "Opting out of AI Chat will remove the AI Chat feature from your workspace.",
+          "verdict": "reworded_or_moved",
+          "reason": "Same article, same wording, new article ID 16710185962775; old ID is 404.",
+          "new_url": "https://help.otter.ai/hc/en-us/articles/16710185962775-Opt-out-of-Otter-AI-Chat",
+          "new_quote": "Opting out of AI Chat will remove the AI Chat feature from your workspace.",
+          "where_on_page": "",
+          "check": "visible",
+          "field_change": null
+        },
+        {
+          "where": "training_on_customer_data.evidence[1]",
+          "old_url": "https://help.otter.ai/hc/en-us/articles/360037372294-Enterprise-Admin-Controls-Overview",
+          "old_quote": "By default, Enterprise workspaces are opted out of AI model training.",
+          "verdict": "reworded_or_moved",
+          "reason": "Same article, same wording, new article ID 13352505516695 (article last edited by Otter 22 Dec 2026; the sentence is unchanged); old ID is 404.",
+          "new_url": "https://help.otter.ai/hc/en-us/articles/13352505516695-Enterprise-Admin-Controls-Overview",
+          "new_quote": "By default, Enterprise workspaces are opted out of AI model training.",
+          "where_on_page": "Section 'No AI model training for Enterprise workspaces'",
+          "check": "visible",
+          "field_change": null
+        },
+        {
+          "where": "ai_data_retention.evidence[0]",
+          "old_url": "https://help.otter.ai/hc/en-us/articles/4405391480087-Data-security-and-privacy-policies",
+          "old_quote": "Otter uses AWS services for its data storage in the AWS region West, United States.",
+          "verdict": "reworded_or_moved",
+          "reason": "Same article, same wording, new article ID 360048258953; old ID is 404.",
+          "new_url": "https://help.otter.ai/hc/en-us/articles/360048258953-Data-security-and-privacy-policies",
+          "new_quote": "Otter uses AWS services for its data storage in the AWS region West, United States.",
+          "where_on_page": "",
+          "check": "visible",
+          "field_change": null
+        }
+      ],
+      "other_findings": [
+        {
+          "field": "pages_to_monitor and contradictions",
+          "finding": "Three pages_to_monitor URLs and the contradictions URL use the old article IDs (360046039574, 360037372294, 24361546990487) that now return 404. Replace with the new IDs: 12906714508823 (Stop Otter Notetaker...), 13352505516695 (Enterprise Admin Controls Overview), 16710185962775 (Opt out of Otter AI Chat).",
+          "url": "https://help.otter.ai/hc/en-us/articles/13352505516695-Enterprise-Admin-Controls-Overview",
+          "quote": "By default, Enterprise workspaces are opted out of AI model training.",
+          "check": "visible"
+        },
+        {
+          "field": "ai_features[0].how_to_turn_off (nuance, not a change: article last edited July 2026)",
+          "finding": "The per-member Notetaker toggle exists only after Otter enables 'Manage Notetaker for Workspace' for the workspace, and once enabled Notetaker is off for all members until an admin turns it on. The record's how_to_turn_off gives the Members path without this condition.",
+          "url": "https://help.otter.ai/hc/en-us/articles/13352888993815-Manage-Otter-Notetaker-for-your-workspace",
+          "quote": "To manage Notetaker for your workspace, contact your Otter account manager.",
+          "check": "visible",
+          "second_quote": "Note: When Manage Notetaker for Workspace is enabled, Notetaker is turned off by default for all workspace members unless an admin enables it.",
+          "second_check": "visible (23 words)"
+        }
+      ],
+      "notes": "All five are the same articles with the same wording under new Zendesk article IDs. Found through the help center's own search API; all five pass a fresh check.mjs run."
+    },
+    {
+      "slug": "github-copilot",
+      "quotes": [
+        {
+          "where": "ai_features[0].evidence[0]",
+          "old_url": "https://docs.github.com/en/copilot/concepts/enterprise/default-availability",
+          "old_quote": "This policy is enabled by default. If you don't take action, unconfigured features will be enabled on October 22.",
+          "verdict": "reworded_or_moved",
+          "reason": "GitHub rewrote the docs page after the date passed: both sentences are gone. The October 22 date is still stated in GitHub's changelog; 'This policy is enabled by default' (for the feature policy) is no longer stated on any GitHub page I found, so that half of the old quote has lost its source (it is not contradicted).",
+          "new_url": "https://blog.github.com/changelog/2026-09-24-default-enablement-of-copilot-features-for-copilot-business-and-enterprise/",
+          "new_quote": "Starting October 22, the policy takes effect.",
+          "where_on_page": "",
+          "check": "visible",
+          "field_change": {
+            "field": "ai_features[0].default_notes (the summary repeats the same claim: 'a default-availability policy, itself on by default, turned on unconfigured generally available features on October 22, 2026')",
+            "now_says": "The docs page describes the policy's states but no longer says what it is set to by default. The changelog (22 Oct 2026) says enforcement rolled out through October 26 and that unconfigured features 'will be set according to the selected global default of Enabled, Disabled, or Let organizations decide'. For the separate model policy, the 26 Aug 2026 changelog still says enabled is the default.",
+            "replacement_text": "Users get Copilot only once an organization assigns a license. Within a license, a 'Default policy for new features' took effect from October 22, 2026 (rolled out through October 26): generally available features an admin had left unconfigured were set to that policy's value (Enabled, Disabled, or Let organizations decide). GitHub's pages no longer say what the policy is set to when an admin never chose; its docs said 'enabled by default' when last verified on December 3.",
+            "kind": "source lost for part of the claim, not a contradiction; a person should decide whether to keep 'enabled by default'"
+          },
+          "alternates": [
+            {
+              "url": "https://blog.github.com/changelog/2026-10-22-global-default-for-copilot-features-generally-available/",
+              "quote": "Eligible generally available features and capabilities left Unconfigured will be set according to the selected global default of Enabled, Disabled, or Let organizations decide.",
+              "check": "visible (24 words)",
+              "supports": "what happened on October 22-26"
+            },
+            {
+              "url": "https://docs.github.com/en/copilot/concepts/enterprise/default-availability",
+              "quote": "If these policies are enabled, users benefit from the latest features and models without the need for administrator intervention.",
+              "check": "visible",
+              "supports": "mechanism, on the originally cited page"
+            },
+            {
+              "url": "https://blog.github.com/changelog/2026-08-26-global-model-policy-generally-available/",
+              "quote": "If your policy is enabled — which is the default — those models will become available to your users.",
+              "check": "visible",
+              "supports": "default-on, but for the MODEL policy only"
+            }
+          ]
+        },
+        {
+          "where": "ai_data_retention.evidence[0]",
+          "old_url": "https://resources.github.com/copilot-trust-center/",
+          "old_quote": "Inputs and Outputs: Retained for the life of the account.",
+          "verdict": "reworded_or_moved",
+          "reason": "resources.github.com/copilot-trust-center now redirects to github.com/trust-center, which links ('See the GitHub Copilot Trust Center') to copilot.github.trust.page; the FAQ there carries the exact sentence. Note the host: github.trust.page is GitHub's trust center on a Vanta-hosted domain, not github.com.",
+          "new_url": "https://copilot.github.trust.page/faq",
+          "new_quote": "Inputs and Outputs: Retained for the life of the account.",
+          "where_on_page": "FAQ 'How long does GitHub retain Copilot data for Business and Enterprise customers?', under 'Other GitHub Copilot access and use' (deep link, inferred from the order of the page and not clicked: https://copilot.github.trust.page/faq?s=b9buqrq7o9ssfk3ta50x6)",
+          "check": "visible",
+          "field_change": null,
+          "alternates": [
+            {
+              "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github",
+              "quote": "Data is retained for the life of the account.",
+              "check": "visible",
+              "supports": "on docs.github.com, but narrower: a table cell, row 'Chat data retention', column 'Cloud sandbox' (Copilot in the cloud); the 'GitHub Actions' column of the same row says 28 days"
+            }
+          ],
+          "judgment_call": "Does a github.trust.page URL count as the vendor's own domain? If not, use the docs.github.com alternate and narrow the retention summary accordingly."
+        },
+        {
+          "where": "ai_data_retention.evidence[1]",
+          "old_url": "https://docs.github.com/en/copilot/managing-copilot/managing-copilot-for-your-enterprise/github-copilot-with-data-residency",
+          "old_quote": "Your code, prompts, and Copilot responses never leave your region during inference processing.",
+          "verdict": "reworded_or_moved",
+          "reason": "The article moved from the Copilot docs tree to the data residency admin docs; same sentence.",
+          "new_url": "https://docs.github.com/en/enterprise-cloud@latest/admin/data-residency/github-copilot-with-data-residency",
+          "new_quote": "Your code, prompts, and Copilot responses never leave your region during inference processing.",
+          "where_on_page": "Section 'How restrictions are enforced'",
+          "check": "visible",
+          "field_change": null
+        }
+      ],
+      "other_findings": [
+        {
+          "field": "ai_data_retention.summary",
+          "finding": "The summary says access outside the editor is kept for the life of the account, 'replacing the earlier 28-day rule'. GitHub's docs still give 28 days for one case: Copilot in the cloud sessions that run on GitHub Actions; cloud sandbox sessions are kept for the life of the account.",
+          "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github",
+          "quote": "Data is retained for 28 days.",
+          "check": "visible (table cell, row 'Chat data retention', column 'GitHub Actions')"
+        },
+        {
+          "field": "ai_data_retention.summary and ai_features[2]",
+          "finding": "The summary says generally available Anthropic models run under zero data retention except Claude Fable. The default-availability page now also lists Claude Opus 5.6 as disabled by default unless the enterprise is approved for zero data retention access.",
+          "url": "https://docs.github.com/en/copilot/concepts/enterprise/default-availability",
+          "quote": "Claude Opus 5.6, unless your enterprise has been approved for zero data retention (ZDR) access.",
+          "check": "visible"
+        },
+        {
+          "field": "evidence URLs and pages_to_monitor",
+          "finding": "github.blog now 301-redirects to blog.github.com (same paths); the record's two github.blog URLs still resolve. resources.github.com/copilot-trust-center in pages_to_monitor now lands on github.com/trust-center, which has no retention text; monitor https://copilot.github.trust.page/faq instead. The 404 data-residency URL is not in pages_to_monitor.",
+          "url": "https://blog.github.com/changelog/2026-08-26-global-model-policy-generally-available/",
+          "quote": "Open-weight models and any models that require data retention are disabled by default.",
+          "check": "visible"
+        }
+      ],
+      "notes": "Two judgment calls: (1) whether to keep 'enabled by default' for the feature policy now that no live GitHub page says it; (2) whether copilot.github.trust.page counts as GitHub's own domain."
+    },
+    {
+      "slug": "gong",
+      "quotes": [
+        {
+          "where": "ai_features[0].evidence[0]",
+          "old_url": "https://help.gong.io/hc/en-us/sections/360009895272-General-settings",
+          "old_quote": "Turn on Allow automatic review to allow your company to automatically review calls with Gong AI.",
+          "verdict": "reworded_or_moved",
+          "reason": "The old Zendesk section URL now redirects to a rewritten article (page says 'Updated on Nov 22, 2026'); the old sentence is gone and the same setting is described in new words.",
+          "new_url": "https://help.gong.io/docs/manage-general-company-settings",
+          "new_quote": "Click the Allow automatic review toggle to enable or disable automatic review.",
+          "where_on_page": "Section 'AI Call Reviewer'",
+          "check": "visible",
+          "field_change": null,
+          "alternates": [
+            {
+              "url": "https://help.gong.io/docs/answer-scorecard-questions-with-ai-call-reviewer",
+              "quote": "Note: Automatic review must be enabled at the company level by a tech admin in Admin center before any automatic scorecards score calls.",
+              "check": "visible (23 words)",
+              "supports": "closer support for default_notes ('stays off until an admin turns on Allow automatic review')"
+            }
+          ]
+        },
+        {
+          "where": "ai_features[0].evidence[1]",
+          "old_url": "https://help.gong.io/docs/about-gong-credits",
+          "old_quote": "A Gong credit is a usage unit for select AI-powered features.",
+          "verdict": "still_there",
+          "reason": "The 429 was rate limiting; the page loads normally now and the exact sentence is visible.",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "Opening section of the article",
+          "check": "visible (fresh check.mjs run on the cited URL)",
+          "field_change": null
+        },
+        {
+          "where": "training_on_customer_data.evidence[1]",
+          "old_url": "https://help.gong.io/docs/explainer-under-the-hood-of-deal-likelihood-scores",
+          "old_quote": "Our base model is lab-trained on the complete life cycle and behavior of both won and lost deals, across a large number of customers.",
+          "verdict": "still_there",
+          "reason": "The 429 was rate limiting; the page loads normally now and the exact sentence is visible.",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "'About the AI model', Step 1: Pre-trained base model",
+          "check": "visible (fresh check.mjs run on the cited URL)",
+          "field_change": null
+        }
+      ],
+      "other_findings": [],
+      "notes": "help.gong.io answered normally today (one page at a time, then a batch of five, no 429)."
+    },
+    {
+      "slug": "salesforce",
+      "quotes": [
+        {
+          "where": "ai_features[0].evidence[0]",
+          "old_url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_enable.htm&type=5",
+          "old_quote": "This step isn't needed for new orgs because the Einstein setting is automatically turned on.",
+          "verdict": "still_there",
+          "reason": "The article renders in full (about 186,000 characters) once the framework files load; the exact sentence is in 'Step 2: Turn On Einstein Generative AI'.",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "Step 2: Turn On Einstein Generative AI",
+          "check": "check.mjs: missing (shell, len 1472). Workaround renderer on the cited URL: visible.",
+          "field_change": null,
+          "tool_note": "check.mjs cannot read help.salesforce.com: in the tool's headless Chrome the site's framework files (/s/sfsites/l/.../app.js, bootstrap.js, resources.js) come back HTTP 400, so only a ~1,470-character 'CSS Error' shell renders. The same files return 200 when fetched outside Chromium. I read the pages with a copy of the renderer that re-fetches just those files through Playwright's request API (scratchpad r3/sfcheck.mjs, same match() as check.mjs).",
+          "alternate_passing_check": {
+            "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/org-setup.html",
+            "quote": "This step isn't needed for new orgs because the Einstein setting is automatically turned on.",
+            "check": "visible"
+          }
+        },
+        {
+          "where": "ai_features[0].evidence[1]",
+          "old_url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm",
+          "old_quote": "In Winter ʼ27, we plan to turn on the Agentforce platform for all orgs with Agentforce access.",
+          "verdict": "fact_changed",
+          "reason": "The cited URL now resolves to the Winter '27 edition of the release note (&release=264), which reports the change as done; the 'we plan to' sentence survives only in the Summer '26 edition (&release=262).",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "",
+          "check": "no check.mjs-readable source found for the new wording",
+          "field_change": {
+            "field": "ai_features[0].how_to_turn_off",
+            "now_says": "Enabled by default for all orgs with Agentforce access; existing orgs have been auto-enabled and the Agentforce setting was removed as of the week of November 16, 2026. The change does not apply to Government Cloud. To turn the platform off, turn off the Einstein setting.",
+            "replacement_text": "Setup > Einstein Setup > turn off the Einstein setting (this turns off the Agentforce platform too). The separate Agentforce setting on the Agentforce Agents page was removed the week of November 16, 2026, except in Government Cloud, where admins still use it to turn Agentforce on. Deactivate individual agents in Agentforce Builder.",
+            "also": [
+              {
+                "field": "ai_features[0].default_notes",
+                "replacement_text": "Salesforce's help says the Einstein setting is automatically on for new orgs. Its Winter '27 release note says the Agentforce platform is enabled by default for all orgs with Agentforce access: new orgs at creation, and existing orgs were auto-enabled, with the Agentforce setting removed as of the week of November 16, 2026. Government Cloud is excluded. Individual agents are available to end users only when an agent is active."
+              },
+              {
+                "field": "summary",
+                "replacement_text": "Change 'with the Winter '27 release Salesforce turns on the Agentforce platform ... removing the Setup toggle' to past tense with the date (week of November 16, 2026) and add the Government Cloud exception."
+              }
+            ]
+          },
+          "candidate_url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm&release=264&type=5",
+          "candidate_quote": "In Winter ’27, the Agentforce platform is enabled by default for all orgs with Agentforce access, as granted by SKUs, licensing, and editions.",
+          "candidate_check": "workaround renderer: visible (23 words). check.mjs: missing (shell).",
+          "more_candidate_quotes": [
+            {
+              "quote": "Agentforce has been enabled in all existing orgs and the Agentforce setting has been removed as of the week of November 16, 2026.",
+              "check": "workaround renderer: visible (23 words)",
+              "where_on_page": "'When:' paragraph"
+            },
+            {
+              "quote": "To turn off the Agentforce platform, in Setup, turn off the Einstein setting on the Einstein Setup page.",
+              "check": "workaround renderer: visible"
+            },
+            {
+              "quote": "This change doesn't apply to Government Cloud.",
+              "check": "workaround renderer: visible",
+              "where_on_page": "NOTE under 'Where:'"
+            }
+          ],
+          "tool_note": "check.mjs cannot read help.salesforce.com: in the tool's headless Chrome the site's framework files (/s/sfsites/l/.../app.js, bootstrap.js, resources.js) come back HTTP 400, so only a ~1,470-character 'CSS Error' shell renders. The same files return 200 when fetched outside Chromium. I read the pages with a copy of the renderer that re-fetches just those files through Playwright's request API (scratchpad r3/sfcheck.mjs, same match() as check.mjs)."
+        },
+        {
+          "where": "ai_features[0].evidence[2]",
+          "old_url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm",
+          "old_quote": "This change applies to Lightning Experience in Enterprise, Performance, Unlimited, and Developer Editions with Foundations or Agentforce 1 Editions.",
+          "verdict": "still_there",
+          "reason": "Unchanged sentence in the 'Where:' paragraph of the release note (both the Winter '27 edition the URL now resolves to and the Summer '26 edition).",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "'Where:' paragraph",
+          "check": "check.mjs: missing (shell). Workaround renderer on the cited URL: visible.",
+          "field_change": null,
+          "tool_note": "check.mjs cannot read help.salesforce.com: in the tool's headless Chrome the site's framework files (/s/sfsites/l/.../app.js, bootstrap.js, resources.js) come back HTTP 400, so only a ~1,470-character 'CSS Error' shell renders. The same files return 200 when fetched outside Chromium. I read the pages with a copy of the renderer that re-fetches just those files through Playwright's request API (scratchpad r3/sfcheck.mjs, same match() as check.mjs)."
+        },
+        {
+          "where": "ai_features[0].access.reach.evidence[0]",
+          "old_url": "https://help.salesforce.com/s/articleView?id=ai.agent_execution_data.htm&type=5",
+          "old_quote": "Employee agents operate under the logged-in user's execution context.",
+          "verdict": "still_there",
+          "reason": "Exact sentence is on the cited article ('Agent Execution Context and Data Access by Type').",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "",
+          "check": "check.mjs: missing (shell). Workaround renderer on the cited URL: visible.",
+          "field_change": null,
+          "tool_note": "check.mjs cannot read help.salesforce.com: in the tool's headless Chrome the site's framework files (/s/sfsites/l/.../app.js, bootstrap.js, resources.js) come back HTTP 400, so only a ~1,470-character 'CSS Error' shell renders. The same files return 200 when fetched outside Chromium. I read the pages with a copy of the renderer that re-fetches just those files through Playwright's request API (scratchpad r3/sfcheck.mjs, same match() as check.mjs)."
+        },
+        {
+          "where": "ai_features[0].access.reach.evidence[1]",
+          "old_url": "https://help.salesforce.com/s/articleView?id=ai.agent_execution_data.htm&type=5",
+          "old_quote": "Without additional configuration, the customer has access to all of the records that the agent user has access to.",
+          "verdict": "still_there",
+          "reason": "Exact sentence is on the cited article.",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "",
+          "check": "check.mjs: missing (shell). Workaround renderer on the cited URL: visible.",
+          "field_change": null,
+          "tool_note": "check.mjs cannot read help.salesforce.com: in the tool's headless Chrome the site's framework files (/s/sfsites/l/.../app.js, bootstrap.js, resources.js) come back HTTP 400, so only a ~1,470-character 'CSS Error' shell renders. The same files return 200 when fetched outside Chromium. I read the pages with a copy of the renderer that re-fetches just those files through Playwright's request API (scratchpad r3/sfcheck.mjs, same match() as check.mjs)."
+        },
+        {
+          "where": "ai_features[0].access.outside_inputs.evidence[0]",
+          "old_url": "https://help.salesforce.com/s/articleView?id=ai.agent_execution_data.htm&type=5",
+          "old_quote": "Agentforce Service agents are intended for customer-facing use cases and connect to enhanced Messaging channels, which support authenticated and unauthenticated external users.",
+          "verdict": "still_there",
+          "reason": "Exact sentence is on the cited article.",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "",
+          "check": "check.mjs: missing (shell). Workaround renderer on the cited URL: visible.",
+          "field_change": null,
+          "tool_note": "check.mjs cannot read help.salesforce.com: in the tool's headless Chrome the site's framework files (/s/sfsites/l/.../app.js, bootstrap.js, resources.js) come back HTTP 400, so only a ~1,470-character 'CSS Error' shell renders. The same files return 200 when fetched outside Chromium. I read the pages with a copy of the renderer that re-fetches just those files through Playwright's request API (scratchpad r3/sfcheck.mjs, same match() as check.mjs)."
+        },
+        {
+          "where": "ai_features[0].access.actions.evidence[0]",
+          "old_url": "https://www.salesforce.com/agentforce/ai-software-development/",
+          "old_quote": "Actions enable agents to execute logic and integrate with external systems.",
+          "verdict": "still_there",
+          "reason": "Exact sentence is in the live page HTML (list item 'Ability to take action').",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "List item 'Ability to take action'",
+          "check": "check.mjs: 403. curl -sSL: 200, quote in body HTML (visible vs collapsed not established).",
+          "field_change": null,
+          "tool_note": "check.mjs gets HTTP 403 (Akamai blocks the headless browser, whatever the user agent). A plain curl -sSL of the same URL returns 200 and the full page; the quote is in the page's body HTML."
+        },
+        {
+          "where": "ai_features[0].access.actions.evidence[1]",
+          "old_url": "https://help.salesforce.com/s/articleView?id=ai.agent_execution_data.htm&type=5",
+          "old_quote": "They can operate 24/7, sending customized emails, booking meetings, and answering prospect questions.",
+          "verdict": "still_there",
+          "reason": "Exact sentence is on the cited article.",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "",
+          "check": "check.mjs: missing (shell). Workaround renderer on the cited URL: visible.",
+          "field_change": null,
+          "tool_note": "check.mjs cannot read help.salesforce.com: in the tool's headless Chrome the site's framework files (/s/sfsites/l/.../app.js, bootstrap.js, resources.js) come back HTTP 400, so only a ~1,470-character 'CSS Error' shell renders. The same files return 200 when fetched outside Chromium. I read the pages with a copy of the renderer that re-fetches just those files through Playwright's request API (scratchpad r3/sfcheck.mjs, same match() as check.mjs)."
+        },
+        {
+          "where": "ai_features[0].access.connections.evidence[0]",
+          "old_url": "https://www.salesforce.com/agentforce/ai-software-development/",
+          "old_quote": "developers can build custom actions that can act on Salesforce or external systems using code, APIs, flows, and prompt templates",
+          "verdict": "still_there",
+          "reason": "Exact wording is in the live page HTML (same list item 'Ability to take action'; the page's sentence ends with a full stop after 'prompt templates').",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "List item 'Ability to take action'",
+          "check": "check.mjs: 403. curl -sSL: 200, quote in body HTML (visible vs collapsed not established).",
+          "field_change": null,
+          "tool_note": "check.mjs gets HTTP 403 (Akamai blocks the headless browser, whatever the user agent). A plain curl -sSL of the same URL returns 200 and the full page; the quote is in the page's body HTML."
+        },
+        {
+          "where": "ai_features[1].evidence[0]",
+          "old_url": "https://www.salesforce.com/blog/debunking-myths-salesforce-einstein-and-agentforce/",
+          "old_quote": "These features are not enabled by default—customer administrators must actively turn them on and configure the specific data they want the AI/ML models to use.",
+          "verdict": "still_there",
+          "reason": "Exact sentence is in the live blog post HTML, under 'Myth #2: Einstein works out-of-the-box with no setup'.",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "Under 'Myth #2'",
+          "check": "check.mjs: 403. curl -sSL: 200, quote in body HTML.",
+          "field_change": null,
+          "tool_note": "check.mjs gets HTTP 403 (Akamai blocks the headless browser, whatever the user agent). A plain curl -sSL of the same URL returns 200 and the full page; the quote is in the page's body HTML."
+        },
+        {
+          "where": "training_on_customer_data.evidence[0]",
+          "old_url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_consent_optout.htm&type=5",
+          "old_quote": "Customer data access is allowed by default unless your organization",
+          "verdict": "still_there",
+          "reason": "Exact wording is on the cited article (the page's line continues with a colon and a two-item list: uses Government Cloud, or has opted out).",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "Section 'Government Cloud or Organizational Consent'",
+          "check": "check.mjs: missing (shell). Workaround renderer on the cited URL: visible.",
+          "field_change": null,
+          "tool_note": "check.mjs cannot read help.salesforce.com: in the tool's headless Chrome the site's framework files (/s/sfsites/l/.../app.js, bootstrap.js, resources.js) come back HTTP 400, so only a ~1,470-character 'CSS Error' shell renders. The same files return 200 when fetched outside Chromium. I read the pages with a copy of the renderer that re-fetches just those files through Playwright's request API (scratchpad r3/sfcheck.mjs, same match() as check.mjs)."
+        },
+        {
+          "where": "training_on_customer_data.evidence[1]",
+          "old_url": "https://www.salesforce.com/blog/debunking-myths-salesforce-einstein-and-agentforce/",
+          "old_quote": "The global models are trained using anonymized, de-identified customer data that is aggregated into a broader dataset—only if the customer hasn’t explicitly opted out.",
+          "verdict": "still_there",
+          "reason": "Exact sentence is in the live blog post HTML, under 'Myth #4: Salesforce uses customer data to train global models by default'.",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "Under 'Myth #4'",
+          "check": "check.mjs: 403. curl -sSL: 200, quote in body HTML.",
+          "field_change": null,
+          "tool_note": "check.mjs gets HTTP 403 (Akamai blocks the headless browser, whatever the user agent). A plain curl -sSL of the same URL returns 200 and the full page; the quote is in the page's body HTML."
+        },
+        {
+          "where": "training_on_customer_data.evidence[2]",
+          "old_url": "https://www.salesforce.com/blog/debunking-myths-salesforce-einstein-and-agentforce/",
+          "old_quote": "Einstein Generative AI features, including Agentforce, do not rely on global models.",
+          "verdict": "still_there",
+          "reason": "Exact sentence is in the live blog post HTML, under 'Myth #4' (the word Agentforce is a link).",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "Under 'Myth #4'",
+          "check": "check.mjs: 403. curl -sSL: 200, quote in body HTML.",
+          "field_change": null,
+          "tool_note": "check.mjs gets HTTP 403 (Akamai blocks the headless browser, whatever the user agent). A plain curl -sSL of the same URL returns 200 and the full page; the quote is in the page's body HTML."
+        },
+        {
+          "where": "model_providers.evidence[0]",
+          "old_url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5",
+          "old_quote": "We have a zero data retention policy in place with external partner model providers, such as OpenAI or Azure OpenAI.",
+          "verdict": "reworded_or_moved",
+          "reason": "The sentence is not on the cited overview article ('Einstein Trust Layer'), which now names only OpenAI; it is word for word on the sibling article 'Einstein Trust Layer: Designed for Trust' (ai.generative_ai_trust_arch.htm). new_url below is a weaker statement on a page check.mjs can read; the same-wording source is the candidate.",
+          "new_url": "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html",
+          "new_quote": "To keep your data secure, Salesforce has agreements in place with LLM providers, such as OpenAI.",
+          "where_on_page": "Section 'Zero Data Retention'",
+          "check": "visible",
+          "field_change": null,
+          "candidate_url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_arch.htm&type=5",
+          "candidate_quote": "We have a zero data retention policy in place with external partner model providers, such as OpenAI or Azure OpenAI.",
+          "candidate_check": "workaround renderer: visible (20 words). check.mjs: missing (shell).",
+          "alternates": [
+            {
+              "url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5",
+              "quote": "We partner with all our external model providers, such as OpenAI, to enforce the zero-data retention policy.",
+              "check": "workaround renderer: visible",
+              "supports": "current wording on the originally cited article (no Azure OpenAI)"
+            }
+          ],
+          "tool_note": "check.mjs cannot read help.salesforce.com: in the tool's headless Chrome the site's framework files (/s/sfsites/l/.../app.js, bootstrap.js, resources.js) come back HTTP 400, so only a ~1,470-character 'CSS Error' shell renders. The same files return 200 when fetched outside Chromium. I read the pages with a copy of the renderer that re-fetches just those files through Playwright's request API (scratchpad r3/sfcheck.mjs, same match() as check.mjs)."
+        },
+        {
+          "where": "ai_data_retention.evidence[0]",
+          "old_url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5",
+          "old_quote": "The policy states that data sent to the LLM from Salesforce isn't retained and is deleted after a response is sent back to Salesforce.",
+          "verdict": "reworded_or_moved",
+          "reason": "Same as above: not on the cited overview article, word for word on 'Einstein Trust Layer: Designed for Trust' (ai.generative_ai_trust_arch.htm). new_url is a weaker check.mjs-readable statement that does not say 'deleted after a response is sent back'.",
+          "new_url": "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html",
+          "new_quote": "include commitments for zero data retention, allowing you to use generative AI capabilities without worrying about your private data being retained by third-party LLM providers.",
+          "where_on_page": "Section 'Zero Data Retention' (quote starts mid-sentence, after 'These agreements')",
+          "check": "visible",
+          "field_change": null,
+          "candidate_url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_arch.htm&type=5",
+          "candidate_quote": "The policy states that data sent to the LLM from Salesforce isn't retained and is deleted after a response is sent back to Salesforce.",
+          "candidate_check": "workaround renderer: visible (24 words). check.mjs: missing (shell).",
+          "alternates": [
+            {
+              "url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5",
+              "quote": "No data is retained by the third-party LLMs.",
+              "check": "workaround renderer: visible",
+              "supports": "current wording on the originally cited article"
+            }
+          ],
+          "tool_note": "check.mjs cannot read help.salesforce.com: in the tool's headless Chrome the site's framework files (/s/sfsites/l/.../app.js, bootstrap.js, resources.js) come back HTTP 400, so only a ~1,470-character 'CSS Error' shell renders. The same files return 200 when fetched outside Chromium. I read the pages with a copy of the renderer that re-fetches just those files through Playwright's request API (scratchpad r3/sfcheck.mjs, same match() as check.mjs)."
+        }
+      ],
+      "other_findings": [
+        {
+          "field": "model_providers.providers and the open question on other LLM providers",
+          "finding": "Salesforce's supported-models article lists Salesforce-managed models from Amazon Bedrock (Amazon Nova, Anthropic Claude, Mistral, NVIDIA), OpenAI and Azure OpenAI, Google Vertex AI (Gemini) and Salesforce's own Koa Express. The record lists only OpenAI, Azure OpenAI, in-house models and bring-your-own.",
+          "url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_large_language_model_support.htm&type=5",
+          "quote": "Salesforce-managed models are enabled by default to speed up the configuration process.",
+          "check": "workaround renderer: visible; check.mjs cannot read help.salesforce.com",
+          "more_quotes": [
+            "Bedrock (Anthropic)",
+            "Vertex AI (Google)"
+          ],
+          "more_quotes_note": "table cells in the 'Model provider' column; workaround renderer: visible"
+        },
+        {
+          "field": "ai_features[0].how_to_turn_off (additional documented off-switch)",
+          "finding": "Admins can turn individual model providers on or off at Setup > Einstein Setup > Configure Model Providers; Salesforce says providers are usually on by default.",
+          "url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_model_provider.htm&type=5",
+          "quote": "Usually, model providers are enabled by default.",
+          "check": "workaround renderer: visible; check.mjs cannot read help.salesforce.com"
+        },
+        {
+          "field": "contradictions[0]",
+          "finding": "The developer setup guide no longer says you 'must turn on Einstein'. It now carries the same new-orgs sentence as the help center, so the recorded contradiction no longer exists on the live pages.",
+          "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/org-setup.html",
+          "quote": "This step isn't needed for new orgs because the Einstein setting is automatically turned on.",
+          "check": "visible ('must turn on Einstein' is missing from the page)"
+        }
+      ],
+      "notes": "Nothing is gone. 12 of 15 quotes are still on the cited pages, 2 sit word for word on a sibling help article, 1 changed because the release note moved from 'planned' to 'done'. None of the help.salesforce.com or www.salesforce.com pages can be confirmed with check.mjs as it stands (see tool_note on each); new_url is filled only where a check.mjs-readable page exists. A three-line page.route() addition to render.mjs would make help.salesforce.com readable; www.salesforce.com needs a curl fallback."
+    },
+    {
+      "slug": "adobe-acrobat",
+      "quotes": [
+        {
+          "where": "ai_features[0].evidence[0]",
+          "old_url": "https://helpx.adobe.com/ro/acrobat/using/disable-generative-ai.html",
+          "old_quote": "Generative AI features are enabled by default, but you have control over their use.",
+          "verdict": "reworded_or_moved",
+          "reason": "Adobe reorganised its Acrobat help: the old path (with or without /ro/) 301-redirects to a new 'Turn off generative AI features' page (last updated Apr 28, 2026) that carries the exact sentence.",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "Intro paragraph",
+          "check": "check.mjs: 403. curl -sSL: 200, quote in body HTML.",
+          "field_change": null,
+          "candidate_url": "https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/set-up-acrobat-generative-ai/turn-off-ai.html",
+          "candidate_quote": "Generative AI features are enabled by default, but you have control over their use.",
+          "candidate_check": "curl: in page HTML (14 words). check.mjs: 403.",
+          "tool_note": "check.mjs gets HTTP 403 from Adobe (the block is on the tool's Chrome user agent and on the headless browser). A plain curl -sSL with curl's default user agent returns 200. Verified in the live page HTML (or pdftotext for PDFs) only, so visible vs collapsed is not established."
+        },
+        {
+          "where": "ai_features[0].evidence[1]",
+          "old_url": "https://www.adobe.com/devnet-docs/acrobatetk/tools/PrefRef/Windows/FeatureLockDown.html",
+          "old_quote": "Default, Generative AI features are enabled.",
+          "verdict": "reworded_or_moved",
+          "reason": "The Windows page as served today has no 'Generative AI' section and no bEnableGentech entry (nor does any other page of the Windows reference), although Adobe's own link adobe.com/go/update-registry still points to Windows/FeatureLockDown.html#GenerativeAI. The Macintosh view of the same reference has the entry, with the default in a table cell.",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "Section 'Generative AI', entry bEnableGentech (click the entry to expand its table), row 'Default'",
+          "check": "check.mjs: 403. curl -sSL: 200, quote in body HTML (expandable table: likely 'collapsed').",
+          "field_change": null,
+          "candidate_url": "https://www.adobe.com/devnet-docs/acrobatetk/tools/PrefRef/Macintosh/FeatureLockDown.html",
+          "candidate_quote": "Generative AI features are enabled",
+          "candidate_check": "curl: in page HTML (table cell, 5 words). check.mjs: 403.",
+          "tool_note": "check.mjs gets HTTP 403 from Adobe (the block is on the tool's Chrome user agent and on the headless browser). A plain curl -sSL with curl's default user agent returns 200. Verified in the live page HTML (or pdftotext for PDFs) only, so visible vs collapsed is not established."
+        },
+        {
+          "where": "ai_features[0].evidence[2]",
+          "old_url": "https://helpx.adobe.com/lv/acrobat/using/data-usage-and-handling.html",
+          "old_quote": "Users with Enterprise entitlements may only receive Acrobat generative AI features when their admin assigns them with a paid or trial license",
+          "verdict": "reworded_or_moved",
+          "reason": "The 'data usage and handling' page is retired: in every locale it now 301-redirects to Adobe's general 'Content analysis FAQ', which does not contain this sentence. No current Adobe page I found repeats 'paid or trial license'; the enterprise administration page says the same thing in other words (admins assign the licence).",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "Section 'Assigning AI Assistant to Acrobat Studio'",
+          "check": "check.mjs: 403. curl -sSL: 200, quote in body HTML.",
+          "field_change": {
+            "field": "ai_features[0].default_notes",
+            "now_says": "Adobe's enterprise page says admins must assign licences and users sign in with an enterprise ID to reach their assigned AI Assistant licence; the words 'paid or trial' are no longer on a live page I could find.",
+            "replacement_text": "On by default for individual users; in organisations, Adobe says admins must assign the licence in the Admin Console and users sign in with an enterprise ID to use their assigned AI Assistant licence.",
+            "kind": "wording to match the surviving source; not a reversal"
+          },
+          "candidate_url": "https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/set-up-acrobat-generative-ai/acrobat-studio-enterprise.html",
+          "candidate_quote": "Admins must assign users to Acrobat Studio licenses in the Admin Console.",
+          "candidate_check": "curl: in page HTML (12 words). check.mjs: 403.",
+          "alternates": [
+            {
+              "url": "https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/set-up-acrobat-generative-ai/acrobat-studio-enterprise.html",
+              "quote": "Users sign in with their enterprise ID to access their assigned AI Assistant license.",
+              "check": "curl: in page HTML"
+            },
+            {
+              "url": "https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/set-up-acrobat-generative-ai/acrobat-studio-enterprise.html",
+              "quote": "To revoke access to AI Assistant, disable AI Assistant, and Adobe Express in the product profile.",
+              "check": "curl: in page HTML",
+              "supports": "how_to_turn_off (enterprise)"
+            }
+          ],
+          "tool_note": "check.mjs gets HTTP 403 from Adobe (the block is on the tool's Chrome user agent and on the headless browser). A plain curl -sSL with curl's default user agent returns 200. Verified in the live page HTML (or pdftotext for PDFs) only, so visible vs collapsed is not established."
+        },
+        {
+          "where": "ai_features[1].evidence[0]",
+          "old_url": "https://helpx.adobe.com/ph_fil/acrobat/using/data-usage-and-handling.html",
+          "old_quote": "Enterprise admins can disable saving AI Assistant chat history on cloud from the Adobe Admin Console.",
+          "verdict": "reworded_or_moved",
+          "reason": "Source page retired (redirects to the general Content analysis FAQ). The same fact is on the new chat history page (last updated Oct 22, 2026) in new words.",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "Section 'Review chat history controls'",
+          "check": "check.mjs: 403. curl -sSL: 200, quote in body HTML.",
+          "field_change": null,
+          "candidate_url": "https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/generative-ai-features/chat-history.html",
+          "candidate_quote": "End users can't turn off chat history, but enterprise admins can do so via the Adobe Admin Console.",
+          "candidate_check": "curl: in page HTML (18 words). check.mjs: 403.",
+          "tool_note": "check.mjs gets HTTP 403 from Adobe (the block is on the tool's Chrome user agent and on the headless browser). A plain curl -sSL with curl's default user agent returns 200. Verified in the live page HTML (or pdftotext for PDFs) only, so visible vs collapsed is not established."
+        },
+        {
+          "where": "training_on_customer_data.evidence[0]",
+          "old_url": "https://helpx.adobe.com/ph_fil/acrobat/using/data-usage-and-handling.html",
+          "old_quote": "Your content will not be used to train any LLMs that deliver Acrobat’s generative AI capability.",
+          "verdict": "reworded_or_moved",
+          "reason": "Source page retired (redirects to the general Content analysis FAQ). Adobe makes the same commitment in new words on several live pages.",
+          "new_url": "https://blog.adobe.com/en/publish/2024/02/20/adobes-approach-generative-ai-digital-documents",
+          "new_quote": "We specifically prohibit third parties from manually reviewing or training their LLMs on Adobe customer data.",
+          "where_on_page": "Bullet 'Guardrails for LLMs' (the sentence appears twice in the post). 2024 post; covers third-party LLMs only.",
+          "check": "visible",
+          "field_change": null,
+          "candidate_url": "https://www.adobe.com/acrobat/online/ai-chat-pdf.html",
+          "candidate_quote": "not use Adobe customer content to train the large language models (LLMs) — ours or a third party’s — that deliver Acrobat generative AI capabilities.",
+          "candidate_check": "curl: in page HTML (25 words; starts mid-sentence after 'Adobe and its service providers do'). check.mjs: 403.",
+          "candidate_where_on_page": "FAQ 'Is AI Assistant a secure tool to use to chat with PDFs?' (probably an expandable item)",
+          "alternates": [
+            {
+              "url": "https://helpx.adobe.com/acrobat/web/manage-cloud-storage/manage-adobe-cloud-files/cloud-storage-data-centers.html",
+              "quote": "Your data stays within Adobe’s secure environment and is not used to train AI models.",
+              "check": "curl: in page HTML (15 words)"
+            },
+            {
+              "url": "https://www.adobe.com/cc-shared/assets/pdf/trust-center/ungated/whitepapers/doc-cloud/adobe-acrobat-studio-security-overview.pdf",
+              "quote": "Adobe does not use any customer data to train or fine-tune third-party LLMs.",
+              "check": "curl + pdftotext: in PDF (August 2026 'Acrobat Studio for Enterprise' security overview, section 'Model training')"
+            },
+            {
+              "url": "https://www.adobe.com/acrobat/generative-ai-pdf.html",
+              "quote": "When you use AI Assistant, your content stays yours because it’s never used to train Adobe’s AI models.",
+              "check": "curl: in page HTML"
+            }
+          ],
+          "tool_note": "check.mjs gets HTTP 403 from Adobe (the block is on the tool's Chrome user agent and on the headless browser). A plain curl -sSL with curl's default user agent returns 200. Verified in the live page HTML (or pdftotext for PDFs) only, so visible vs collapsed is not established."
+        },
+        {
+          "where": "training_on_customer_data.evidence[1]",
+          "old_url": "https://helpx.adobe.com/content/dam/help/en/document-cloud/pdf-ai-assistant-security-whitepaper/jcr%3acontent/renditions/pdf1/original/PDF_AI_Assistant_Security_Whitepaper.pdf",
+          "old_quote": "Adobe has disabled Azure OpenAI's abuse monitoring service so that Microsoft cannot access or use Adobe customer data to train LLMs.",
+          "verdict": "reworded_or_moved",
+          "reason": "The helpx PDF path returns 404. The exact sentence is in Adobe's 'Security fact sheet: Adobe Acrobat AI Assistant for enterprise' (dated November 2024) on www.adobe.com.",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "Section 'How it Works' (page 2 of the PDF)",
+          "check": "check.mjs: 403. curl + pdftotext: quote in PDF text.",
+          "field_change": null,
+          "candidate_url": "https://www.adobe.com/dc-shared/assets/pdf/acrobat/business/gen-ai/adobe-acrobat-aiassistant-security-fact-sheet.pdf",
+          "candidate_quote": "Adobe has disabled Azure OpenAI’s abuse monitoring service so that Microsoft cannot access or use Adobe customer data to train LLMs.",
+          "candidate_check": "curl + pdftotext: in PDF (21 words). check.mjs: 403.",
+          "note": "The August 2026 Acrobat Studio security overview says the same in a 26-word sentence (too long to quote whole): 'Adobe has disabled the abuse monitoring service in Azure OpenAI, helping ensure that Microsoft does not access or use Adobe customer data to train Azure OpenAI.'",
+          "tool_note": "check.mjs gets HTTP 403 from Adobe (the block is on the tool's Chrome user agent and on the headless browser). A plain curl -sSL with curl's default user agent returns 200. Verified in the live page HTML (or pdftotext for PDFs) only, so visible vs collapsed is not established."
+        },
+        {
+          "where": "model_providers.evidence[0]",
+          "old_url": "https://business.adobe.com/blog/adobe-acrobat-ai-assistant-enterprise-our-commitment-data-governance-security",
+          "old_quote": "For Adobe Acrobat’s generative AI features, we currently leverage Microsoft Azure OpenAI Service",
+          "verdict": "unreadable",
+          "reason": "business.adobe.com could not be read by any means today: the home page answers 200 but every other path, including this post, fails with an HTTP/2 stream error or an empty reply (502 in the tool). That is not evidence the post is gone. new_url is an older Adobe post that states the same provider and passes check.mjs.",
+          "new_url": "https://blog.adobe.com/en/publish/2024/02/20/adobes-approach-generative-ai-digital-documents",
+          "new_quote": "For AI Assistant features in Reader and Acrobat, we are currently leveraging the Microsoft Azure OpenAI Service.",
+          "where_on_page": "Paragraph before the 'Guardrails' list (February 2024 post)",
+          "check": "visible",
+          "field_change": null,
+          "alternates": [
+            {
+              "url": "https://www.adobe.com/acrobat/online/ai-chat-pdf.html",
+              "quote": "In addition, Adobe has integrated the trusted Microsoft Azure OpenAI Service AI model with our proprietary technologies to provide generative AI capability in Acrobat.",
+              "check": "curl: in page HTML (24 words); check.mjs: 403"
+            },
+            {
+              "url": "https://helpx.adobe.com/acrobat/web/manage-cloud-storage/manage-adobe-cloud-files/cloud-storage-data-centers.html",
+              "quote": "Content extracted from your documents is split and encrypted before being sent to Microsoft Azure OpenAI for processing.",
+              "check": "curl: in page HTML; check.mjs: 403"
+            }
+          ],
+          "tool_note": "check.mjs gets HTTP 403 from Adobe (the block is on the tool's Chrome user agent and on the headless browser). A plain curl -sSL with curl's default user agent returns 200. Verified in the live page HTML (or pdftotext for PDFs) only, so visible vs collapsed is not established."
+        },
+        {
+          "where": "ai_data_retention.evidence[0]",
+          "old_url": "https://helpx.adobe.com/acrobat/using/generative-ai-overview.html",
+          "old_quote": "The encrypted data is temporarily cached in Adobe Cloud Storage for up to 12 hours to ensure a fast response time.",
+          "verdict": "reworded_or_moved",
+          "reason": "The generative AI overview URL returns 404 (its successor page, acrobat-ai-overview.html, has no cache statement). The exact sentence is on Adobe's cloud storage data centers help page (last updated Oct 10, 2025).",
+          "new_url": null,
+          "new_quote": null,
+          "where_on_page": "Generative AI paragraph of the page",
+          "check": "check.mjs: 403. curl -sSL: 200, quote in body HTML.",
+          "field_change": null,
+          "candidate_url": "https://helpx.adobe.com/acrobat/web/manage-cloud-storage/manage-adobe-cloud-files/cloud-storage-data-centers.html",
+          "candidate_quote": "The encrypted data is temporarily cached in Adobe Cloud Storage for up to 12 hours to ensure a fast response time.",
+          "candidate_check": "curl: in page HTML (21 words). check.mjs: 403.",
+          "note": "The other half of the record's contradiction is on the same page now: 'The generative AI tools process your input in real time and do not retain your document content after the session ends.' (curl: in page HTML, 21 words). The contradictions URL should move to this page.",
+          "tool_note": "check.mjs gets HTTP 403 from Adobe (the block is on the tool's Chrome user agent and on the headless browser). A plain curl -sSL with curl's default user agent returns 200. Verified in the live page HTML (or pdftotext for PDFs) only, so visible vs collapsed is not established."
+        }
+      ],
+      "other_findings": [
+        {
+          "field": "pages_to_monitor",
+          "finding": "All seven monitored URLs have changed: disable-generative-ai.html redirects to .../use-acrobat-ai/set-up-acrobat-generative-ai/turn-off-ai.html; data-usage-and-handling.html redirects to the general Content analysis FAQ (account/individual/terms-policies-and-regulations/content-analysis-faq.html); administer-acrobat-ai-assistant-for-enterprises.html redirects to .../set-up-acrobat-generative-ai/acrobat-studio-enterprise.html; generative-ai-overview.html and ai-assistant-chat-history.html return 404 (successors: .../get-started-with-generative-ai/acrobat-ai-overview.html and .../generative-ai-features/chat-history.html); the Windows FeatureLockDown page has lost its Generative AI section; the business.adobe.com post could not be reached.",
+          "url": "https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/generative-ai-features/chat-history.html",
+          "quote": "End users can't turn off chat history, but enterprise admins can do so via the Adobe Admin Console.",
+          "check": "curl: in page HTML; check.mjs: 403"
+        },
+        {
+          "field": "ai_features[0].how_to_turn_off and summary ('IT can lock it off with a registry or plist key')",
+          "finding": "Adobe's reference describes bEnableGentech as controlling whether generative AI features are shown in Acrobat Reader for signed-out users, and gives its Lock Path as 'Not lockable'. A person should re-read whether 'IT can lock it off' is still what Adobe says.",
+          "url": "https://www.adobe.com/devnet-docs/acrobatetk/tools/PrefRef/Macintosh/FeatureLockDown.html",
+          "quote": "Specifies whether to display the generative AI features in Acrobat Reader (64-bit) for signed out users.",
+          "check": "curl: in page HTML (16 words); check.mjs: 403"
+        },
+        {
+          "field": "model_providers.providers and the open question on providers",
+          "finding": "Adobe's August 2026 'Acrobat Studio for Enterprise' security overview names Google services alongside Azure OpenAI: Google Chirp (text-to-speech for generated podcasts) and Google Gemini (image generation for generated presentations, through Adobe Firefly). The record lists only Microsoft Azure OpenAI.",
+          "url": "https://www.adobe.com/cc-shared/assets/pdf/trust-center/ungated/whitepapers/doc-cloud/adobe-acrobat-studio-security-overview.pdf",
+          "quote": "No Adobe customer data is stored by Google Chirp.",
+          "check": "curl + pdftotext: in PDF (9 words); check.mjs: 403"
+        },
+        {
+          "field": "open_questions[0]",
+          "finding": "The locale copies the quotes came from (/ro/, /lv/, /ph_fil/) no longer exist as separate pages: they redirect like the English URLs. The English canonical URLs are given above.",
+          "url": "https://helpx.adobe.com/acrobat/desktop/use-acrobat-ai/set-up-acrobat-generative-ai/turn-off-ai.html",
+          "quote": "Generative AI features are enabled by default, but you have control over their use.",
+          "check": "curl: in page HTML; check.mjs: 403"
+        }
+      ],
+      "notes": "Adobe's pages are readable with plain curl (default user agent) but not with the tool, so every Adobe candidate below is verified against live page HTML or PDF text only, and none passes check.mjs; new_url is filled only for blog.adobe.com, which the tool can read. Adobe has retired or moved every helpx page the record cites; business.adobe.com could not be reached at all."
+    }
+  ],
+  "instructions_found_in_pages": [
+    {
+      "url": "https://help.gong.io/docs/about-gong-credits (the same banner is at the top of every help.gong.io/docs page I opened)",
+      "text": "Documentation Index Fetch the complete documentation index at: https://help.gong.io/llms.txt Use this file to discover all available pages before exploring further.",
+      "action": "Not followed; llms.txt was not fetched."
+    }
+  ]
+}

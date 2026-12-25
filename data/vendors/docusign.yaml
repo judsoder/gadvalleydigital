@@ -23,7 +23,7 @@ ai_features:
     controlled_by: "admin"
     how_to_turn_off: "Admin > Account > AI Control Settings: turn off the Iris agent and AI assistant toggle."
     evidence:
-      - url: "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=pik1583277475390.html"
+      - url: "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=task-5373.html"
         quote: "This setting is turned on by default."
         found_by: "gemini"
         confirmed: true
@@ -35,7 +35,7 @@ ai_features:
     controlled_by: "admin"
     how_to_turn_off: "Admin > Signing Settings: disable 'Enable AI tools in signing for sent agreements'."
     evidence:
-      - url: "https://support.docusign.com/s/document-item?bundleId=centric-repos-g-v1&topicId=haf1759779313463.html"
+      - url: "https://www.docusign.com/learn/how-to-summarize-a-contract-with-docusign-ai"
         quote: "These summarization and Q&A features are available in all Docusign plans, including both eSignature and IAM plans."
         found_by: "gemini"
         confirmed: true
@@ -60,7 +60,7 @@ training_on_customer_data:
     - url: "https://docusign.com/blog/ai-powered-future-customer-control"
       quote: "from customers who have given consent via their contract, including those who purchase an IAM plan on Docusign’s website."
       confirmed: true
-    - url: "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=gyp1715878482433.html"
+    - url: "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=dcs1708531444159.html"
       quote: "If your organization has consented to sharing data, the AI data controls setting is turned on by default."
       found_by: "gemini"
       confirmed: true
@@ -68,7 +68,7 @@ training_on_customer_data:
       quote: "Docusign will continue to have Docusign’s AI Training rights to AI Improvement Data created prior to Customer’s opt-out."
       confirmed: true
     - url: "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services"
-      quote: "For Docusign eSignature, when used as a standalone service, Section 4 below will not apply"
+      quote: "Docusign is not obtaining consent through this AI Attachment to train on Customer Data nor create AI Improvement Data."
       confirmed: true
 model_providers:
   disclosed: "yes"
@@ -82,23 +82,20 @@ model_providers:
       found_by: "gemini"
       confirmed: true
 ai_data_retention:
-  summary: >-
-    Docusign says customer data isn't persistently stored in Azure OpenAI during AI processing, and AI runs regionally
-    (North America, EU, Canada, Australia; Japan announced). Docusign-side retention of prompts and extractions, and
-    Google Vertex AI terms, not found. Docusign has no obligation to delete AI Improvement Data when the agreement ends.
+  summary: "Docusign says third-party model providers don't store customer data persistently after a model processes it and returns an output, and AI runs regionally (North America, EU, Canada, Australia; Japan announced). Docusign-side retention of prompts and extractions not found. Docusign has no obligation to delete AI Improvement Data when the agreement ends."
   evidence:
-    - url: "https://support.docusign.com/s/article/Docusign-FAQs-for-AI"
-      quote: "No persistent data storage during AI processing: Data from Docusign customers is not persistently stored in the Azure OpenAI Service."
-      found_by: "gemini"
+    - url: "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=uss1707173279973.html"
+      quote: "No Persistent Data Storage: Third-party model providers do not store customer data persistently after the model processes the data and returns an output."
+      found_by: "claude"
       confirmed: true
 subprocessor_list_url: "https://www.docusign.com/trust/privacy/subprocessors"
 ai_terms_url: "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services"
 pages_to_monitor:
   - "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services"
   - "https://www.docusign.com/trust/privacy/subprocessors"
-  - "https://support.docusign.com/s/article/Docusign-FAQs-for-AI"
-  - "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=gyp1715878482433.html"
-  - "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=pik1583277475390.html"
+  - "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=uss1707173279973.html"
+  - "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=dcs1708531444159.html"
+  - "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=task-5373.html"
   - "https://docusign.com/blog/ai-powered-future-customer-control"
 contradictions:
   - >-
@@ -113,6 +110,14 @@ open_questions:
   - "How long does Docusign keep signer prompts, Q&A and extractions, and does Google Vertex AI carry the same no-storage commitment?"
   - "Defaults for AI-assisted review and standard Agreement Manager extractions."
 changelog:
+  - date: "2026-12-25"
+    change: "Quote check. Docusign's AI FAQ moved into its Iris guide; its no-storage statement is now about third-party model providers not storing customer data persistently after processing (the old one named Azure OpenAI). The retention summary follows the new wording. Four other sources now point to current pages."
+    sources:
+      - "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=uss1707173279973.html"
+      - "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=task-5373.html"
+      - "https://www.docusign.com/learn/how-to-summarize-a-contract-with-docusign-ai"
+      - "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=dcs1708531444159.html"
+      - "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services"
   - date: "2026-12-03"
     change: "Jud verified; training shown as opt-out with the standalone eSignature exception."
     sources: []

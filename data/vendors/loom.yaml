@@ -19,7 +19,7 @@ ai_features:
     what_it_does: "Generates titles, summaries and chapters for videos, and turns videos into documents, messages and Jira work items."
     plans: "Business + AI, Enterprise and Atlassian's Teamwork Collection; auto titles on all plans, including Starter (Free)."
     default_state: "on"
-    default_notes: "Included automatically on Business + AI and Enterprise; admins choose whether to keep it on. Loom AI in the Confluence integration turns on automatically when Loom is enabled in Confluence."
+    default_notes: "Included automatically on Business + AI and Enterprise; admins choose whether to keep it on."
     controlled_by: "admin"
     how_to_turn_off: "Atlassian-linked workspaces: Atlassian Administration > AI and Rovo > Access > Loom > remove AI access. Standalone workspaces: Workspace settings > Loom AI tab."
     evidence:
@@ -33,10 +33,6 @@ ai_features:
         confirmed: true
       - url: "https://support.atlassian.com/loom/docs/loom-ai-features/"
         quote: "Auto titles are now available on all plans for any new videos that you record."
-        found_by: "claude"
-        confirmed: true
-      - url: "https://support.atlassian.com/confluence-cloud/docs/enable-loom-in-confluence-for-your-team"
-        quote: "are automatically enabled for your workspace when you enable Loom in Confluence."
         found_by: "claude"
         confirmed: true
 training_on_customer_data:
@@ -95,11 +91,15 @@ contradictions:
 incidents: []
 upcoming_changes: []
 open_questions:
+  - "Does Loom AI still turn on automatically when Loom is enabled in Confluence? Atlassian's article that said so now redirects to a general page (checked Dec 25, 2026)."
   - "When will data-contribution settings (and Atlassian training on Loom data) come to Loom? Watch the availability page."
   - "Does Google Gemini's processing of Loom video and audio fall under the same zero-retention terms as OpenAI's?"
   - "An older Loom 'Privacy for Humans' page said OpenAI kept transcripts for up to 30 days; confirm it's superseded by Atlassian's ZDR statement."
   - "Does EU data residency keep Loom AI processing in the EU?"
 changelog:
+  - date: "2026-12-25"
+    change: "Quote check. Atlassian's Confluence article that said Loom AI features turn on automatically when Loom is enabled in Confluence now redirects to a general page that does not mention Loom AI. That statement was removed and an open question added."
+    sources: []
   - date: "2026-12-03"
     change: "Signed off by Jud. Claude and Gemini drafts merged. Training changed from unclear to no (Loom excluded from data contribution); providers added."
     sources: []

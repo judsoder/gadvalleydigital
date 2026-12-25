@@ -24,8 +24,8 @@ ai_features:
     controlled_by: "admin"
     how_to_turn_off: "No company-wide AI switch is documented. Admin center > Agent studio (per agent); Settings > People > Permission profiles; Settings > Data capture > Data protection & privacy."
     evidence:
-      - url: "https://help.gong.io/hc/en-us/sections/360009895272-General-settings"
-        quote: "Turn on Allow automatic review to allow your company to automatically review calls with Gong AI."
+      - url: "https://help.gong.io/docs/manage-general-company-settings"
+        quote: "Click the Allow automatic review toggle to enable or disable automatic review."
         found_by: "claude"
         confirmed: true
       - url: "https://help.gong.io/docs/about-gong-credits"
@@ -105,6 +105,9 @@ open_questions:
   - "Does Gong have published AI terms, and zero-retention commitments from AWS, Google and Microsoft for AI processing?"
   - "Which agents are on for a new customer, and how long are AI Briefer and Ask Anything prompts kept?"
 changelog:
+  - date: "2026-12-25"
+    change: "Quote check. One source updated: Gong rewrote its general settings article (same automatic review setting, new words). No change to what the record says."
+    sources: []
   - date: "2026-12-03"
     change: "Signed off by Jud. Claude and Gemini drafts merged. Added cross-customer deal-likelihood training, AI sub-processors, retention policy and EU vs global endpoints contradiction."
     sources: []

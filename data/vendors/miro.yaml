@@ -57,17 +57,17 @@ training_on_customer_data:
     - url: "https://help.miro.com/hc/articles/22874000865554"
       quote: "Only interaction data from users in the Free Plan are used to improve Miro AI."
       confirmed: true
-    - url: "https://miro.com/trust/assist-practices/"
-      quote: "Miro neither trains models using customer data nor allows its partners to use customer data to train their models, without the customer’s explicit consent."
+    - url: "https://help.miro.com/hc/articles/22874000865554"
+      quote: "Miro doesn't share AI interactions with third-party model providers or developers for their model training."
       confirmed: true
 model_providers:
   disclosed: "yes"
   providers: ["Microsoft Azure OpenAI", "OpenAI", "Anthropic", "AWS Bedrock", "Google (listed for AI functionality)", "Miro in-house models"]
   evidence:
-    - url: "https://miro.com/trust/assist-practices/"
-      quote: "Miro leverages both external models hosted by partners such as Microsoft Azure OpenAI Service and in-house models hosted by Miro."
+    - url: "https://help.miro.com/hc/en-us/articles/11277533556626-Miro-AI-Admin-security"
+      quote: "Depending on the AI feature used, the AI model might be hosted in Miro or in Microsoft Azure AI."
       confirmed: true
-    - url: "https://help.miro.com/hc/en-us/articles/28765795797522-Miro-AI-reference"
+    - url: "https://help.miro.com/hc/en-us/articles/20970362792210-Miro-AI-reference"
       quote: "Models are generally hosted on provider infrastructure, or Microsoft's Azure AI service or AWS Bedrock."
       found_by: "gemini"
       confirmed: true
@@ -86,10 +86,10 @@ pages_to_monitor:
   - "https://help.miro.com/hc/articles/35932375411346"
   - "https://help.miro.com/hc/articles/22874000865554"
   - "https://help.miro.com/hc/articles/32486862599442"
-  - "https://miro.com/trust/assist-practices/"
+  - "https://help.miro.com/hc/en-us/articles/11277533556626-Miro-AI-Admin-security"
   - "https://miro.com/legal/ai-features-addendum/"
   - "https://miro.com/static/legal/Miro-Current-Subprocessors-List.pdf"
-  - "https://help.miro.com/hc/en-us/articles/28765795797522-Miro-AI-reference"
+  - "https://help.miro.com/hc/en-us/articles/20970362792210-Miro-AI-reference"
 contradictions:
   - >-
     Miro's admin security page says "Miro doesn't use customer data for training or refining models," while a Miro help
@@ -112,6 +112,9 @@ open_questions:
   - "Is there any way for Business-plan customers to turn AI off (community answers say no)?"
   - "Admin security page says 'Enterprise customers will be opt-out by default and need to explicitly opt in.' To what does that apply (beta features)?"
 changelog:
+  - date: "2026-12-25"
+    change: "Quote check. Miro's trust pages now redirect to a new trust center without the quoted sentences; three sources now point to Miro help articles that say the same things. No change to what the record says."
+    sources: []
   - date: "2026-12-03"
     change: "Jud verified."
     sources: []

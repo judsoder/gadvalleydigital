@@ -94,7 +94,7 @@ model_providers:
       quote: "AI service providers are third parties, such as OpenAI, that HubSpot engages to help deliver its AI-powered features and functionality."
       confirmed: true
     - url: "https://legal.hubspot.com/sub-processors-page"
-      quote: "Bright Data Ltd. (Effective October 16, 2026). Web Search Results, HubSpot AI, United States, United States, United States, United States"
+      quote: "Bright Data Ltd. (Effective October 16, 2026)"
       found_by: "gemini"
       confirmed: true
 ai_data_retention:
@@ -129,6 +129,9 @@ open_questions:
   - "Which AI providers or features don't get zero-day retention ('where possible')?"
   - "Does the 'by default' state apply to accounts created before the AI settings page existed, or only to accounts that never configured it?"
 changelog:
+  - date: "2026-12-25"
+    change: "Quote check. One quote shortened to the words that appear together in HubSpot's table. No change to what the record says."
+    sources: []
   - date: "2026-12-03"
     change: "Jud verified; US-only web-search sub-processors included with the contradiction."
     sources: []

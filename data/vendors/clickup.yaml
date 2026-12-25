@@ -9,9 +9,10 @@ verification:
   jud: "2026-12-03"
 summary: >-
   ClickUp's AI (Brain², Super Agents, AI fields, AI Notetaker, Brain MAX apps) now ships with every new plan and runs
-  on a trial basis in existing workspaces, so it's effectively on. Owners and admins can turn the AI ClickApp off for
-  the whole workspace, but individual users can't opt out, and billing continues. ClickUp says it doesn't train on
-  workspace data and bars its main LLM partners (OpenAI, Anthropic, Google) from training or retaining it. Its own
+  on a trial basis on existing paid plans, so it's effectively on. Owners and admins can turn the AI ClickApp off for
+  the whole workspace, but individual users can't opt out. ClickUp says it doesn't train on
+  workspace data and bars its main LLM partners (OpenAI, Anthropic, Google) from training or retaining it; its model list now also names
+  DeepSeek, Moonshot AI and NVIDIA models. Its own
   privacy FAQ carves out two providers: ByteDance's Seedance video models and ElevenLabs, which may keep data, and
   ElevenLabs may train on it. That cuts against ClickUp's marketing claim of zero third-party retention.
 ai_features:
@@ -19,17 +20,14 @@ ai_features:
     what_it_does: "AI assistant and agents with workspace-wide context: answers, writing, task creation, artifacts, connected search."
     plans: "Included in all new plans (Core, Business and up); existing plans get trial usage or Brain AI add-ons."
     default_state: "on"
-    default_notes: "ClickUp says Brain AI is activated on a trial basis in all workspaces, and new plans include AI."
+    default_notes: "ClickUp says ClickUp AI is activated on a trial basis on existing paid plans, and AI features are built into the new plans."
     controlled_by: "admin"
-    how_to_turn_off: "All settings > AI > AI in My Workspace > turn off 'All AI Features in This Workspace' (owners and admins; older workspaces: Apps > ClickApps > AI & Search). Admins can also limit AI tools and models by role. Turning AI off doesn't stop AI billing."
+    how_to_turn_off: "All settings > AI > AI in My Workspace > turn off 'All AI Features in This Workspace' (owners and admins; older workspaces: Apps > ClickApps > AI & Search). Admins can also limit AI tools and models by role. ClickUp says per-person AI settings don't change billing; it doesn't say what happens to billing when AI is turned off for the whole workspace."
     evidence:
-      - url: "https://help.clickup.com/hc/en-us/articles/37837088720151-Super-Credits-pricing-model"
-        quote: "Brain AI is activated on a trial basis in all Workspaces."
+      - url: "https://help.clickup.com/hc/en-us/articles/37837088720151"
+        quote: "On existing paid plans, ClickUp AI is activated on a trial basis."
         confirmed: true
-      - url: "https://help.clickup.com/hc/en-us/articles/13826034537623-ClickUp-AI-FAQ"
-        quote: "If you turn off the AI ClickApp, you will still be billed for ClickUp AI."
-        confirmed: true
-      - url: "https://help.clickup.com/hc/en-us/articles/44785478030615-Manage-ClickUp-AI-access-for-roles-and-people"
+      - url: "https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people"
         quote: "Click the All AI Features in This Workspace toggle at the top of the page."
         found_by: "gemini"
         confirmed: true
@@ -42,7 +40,7 @@ ai_features:
     how_to_turn_off: "Admins: 'Manage AI models in your Workspace' to switch models off by role."
     evidence:
       - url: "https://help.clickup.com/hc/en-us/articles/15428419095831"
-        quote: "ClickUp Brain and Super Agents use models from OpenAI (ChatGPT), Anthropic (Claude), and Google (Gemini)."
+        quote: "ClickUp Brain uses models from OpenAI (ChatGPT), Anthropic (Claude), Google (Gemini), DeepSeek, Moonshot AI (Kimi), and NVIDIA (Nemotron)."
         confirmed: true
 training_on_customer_data:
   status: "varies"
@@ -59,14 +57,14 @@ training_on_customer_data:
       confirmed: true
 model_providers:
   disclosed: "yes"
-  providers: ["OpenAI", "Anthropic", "Google (Gemini)", "ByteDance (Seedance)", "ElevenLabs"]
+  providers: ["OpenAI", "Anthropic", "Google (Gemini)", "DeepSeek", "Moonshot AI (Kimi)", "NVIDIA (Nemotron)", "ByteDance (Seedance)", "ElevenLabs", "Vercel AI Gateway and Amazon Bedrock (hosting for some models)"]
   evidence:
     - url: "https://help.clickup.com/hc/en-us/articles/15428419095831"
       quote: "Seedance models from ByteDance and ElevenLabs models don't offer zero data retention."
       confirmed: true
-    - url: "https://help.clickup.com/hc/en-us/articles/35394510127127-ClickUp-AI-models-privacy-and-security-FAQ"
-      quote: "Workspace owners and admins can turn these models off in AI settings."
-      found_by: "gemini"
+    - url: "https://help.clickup.com/hc/en-us/articles/15428419095831"
+      quote: "Workspace owners and admins can turn these models off."
+      found_by: "claude"
       confirmed: true
 ai_data_retention:
   summary: >-
@@ -81,12 +79,12 @@ ai_terms_url: "https://clickup.com/terms/ai"
 pages_to_monitor:
   - "https://help.clickup.com/hc/en-us/articles/15428419095831"
   - "https://help.clickup.com/hc/en-us/articles/13826034537623-ClickUp-AI-FAQ"
-  - "https://help.clickup.com/hc/en-us/articles/37837088720151-Super-Credits-pricing-model"
+  - "https://help.clickup.com/hc/en-us/articles/37837088720151"
   - "https://help.clickup.com/hc/en-us/articles/42972527662359-New-plans-and-pricing-options"
   - "https://clickup.com/terms/ai"
   - "https://clickup.com/ai"
   - "https://clickup.com/terms/security-policy"
-  - "https://help.clickup.com/hc/en-us/articles/44785478030615-Manage-ClickUp-AI-access-for-roles-and-people"
+  - "https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people"
   - "https://clickup.com/subprocessors"
 contradictions:
   - >-
@@ -97,10 +95,17 @@ contradictions:
 incidents: []
 upcoming_changes: []
 open_questions:
+  - "Does ClickUp still bill for AI after the AI ClickApp is turned off for the whole workspace? The FAQ sentence that said so is gone (checked Dec 25, 2026) and no current ClickUp page we found says either way."
   - "Which features route to Seedance or ElevenLabs (video generation? voice/Talk to Text?), and are they on by default?"
   - "Brain Artifacts published to run.clickup.ai are reportedly viewable by anyone with the link (feature request, 2026). Confirm the default and any admin control."
   - "Does turning off the AI ClickApp also disable AI Notetaker, Brain MAX desktop/mobile apps and the BrainGPT Chrome extension?"
 changelog:
+  - date: "2026-12-25"
+    change: "Quote check. ClickUp now says ClickUp AI is activated on a trial basis 'on existing paid plans' (it said 'in all Workspaces'). Its model list adds DeepSeek, Moonshot AI (Kimi) and NVIDIA (Nemotron) models. The FAQ sentence saying billing continues after the AI ClickApp is turned off is not on any ClickUp page we could find, so that statement was removed and an open question added. Two other sources moved to new addresses."
+    sources:
+      - "https://help.clickup.com/hc/en-us/articles/37837088720151"
+      - "https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people"
+      - "https://help.clickup.com/hc/en-us/articles/15428419095831"
   - date: "2026-12-03"
     change: "Jud verified; AI shown as on by default."
     sources: []

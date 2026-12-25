@@ -1,6 +1,7 @@
 ---
 // "In the room": a phone-first page for talks. People tick the tools their company runs and read their own
 // result. Everything happens in the browser; nothing a visitor ticks is sent anywhere.
+import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { getVendors, label, showAccess, SHOW_DRAFTS } from '../../lib/vendors';
 
@@ -9,8 +10,10 @@ const today = new Date().toISOString().slice(0, 10);
 // Tools most rooms run come first; the rest follow alphabetically.
 const first = ['microsoft-365', 'google-workspace', 'slack', 'zoom', 'salesforce', 'atlassian'];
 const rank = (slug: string) => (first.includes(slug) ? first.indexOf(slug) : first.length);
-// Change-log entries that record a vendor's change (they carry a source), not our own review notes.
-const SINCE = '2026-07-01';
+// The year's dated changes: the signed-off 2026 timeline (January to November) plus change-log entries that carry a
+// source (December on). The timeline shows only where drafts show until a person has signed it off.
+const tl = (await getCollection('timeline')).map((e) => e.data).find((t) => t.year === 2026);
+const yearEvents = tl && (SHOW_DRAFTS || tl.verification.jud) ? tl.events.filter((e) => e.checked) : [];
 const data = vendors
   .slice()
   .sort((a, b) => rank(a.slug) - rank(b.slug) || a.vendor.localeCompare(b.vendor))
@@ -45,10 +48,10 @@ const data = vendors
         off: f.how_to_turn_off,
         acts: Boolean(pub && f.access && f.access.actions.level === 'acts'),
       })),
-      changes: v.changelog
-        .filter((c) => c.date >= SINCE && c.sources.length > 0)
-        .sort((a, b) => b.date.localeCompare(a.date))
-        .map((c) => ({ date: c.date, change: c.change })),
+      changes: [
+        ...v.changelog.filter((c) => c.date >= '2026-12-01' && c.sources.length > 0).map((c) => ({ date: c.date, change: c.change })),
+        ...yearEvents.filter((e) => e.vendor === v.slug).map((e) => ({ date: e.date, change: e.change })),
+      ].sort((a, b) => b.date.localeCompare(a.date)),
       upcoming: v.upcoming_changes
         .filter((c) => c.date >= today)
         .sort((a, b) => a.date.localeCompare(b.date))
@@ -64,7 +67,7 @@ const json = JSON.stringify(data).replace(/</g, '\\u003c');
   <p class="eyebrow"><a href="/vendor-ai-watch" style="text-decoration:none">Vendor AI Watch</a> · In the room</p>
   <h1>What turned on in your stack</h1>
   <p class="lede">
-    Tick the tools your company runs. You'll see which AI features are on by default, what changed since July, and
+    Tick the tools your company runs. You'll see which AI features are on by default, what changed in 2026, and
     where the off switch is.
   </p>
   <p class="room-private"><strong>Nothing you tick leaves your phone.</strong> No account, no tracking of your choices.</p>
@@ -197,7 +200,7 @@ const json = JSON.stringify(data).replace(/</g, '\\u003c');
       const dated = (c: { date: string; change: string }) => `<li><span class="room-date">${esc(day(c.date))}</span>${esc(c.change)}</li>`;
       const facts = [
         on.length ? `${on.length} on by default` : 'none on by default',
-        t.changes.length ? `${t.changes.length} change${t.changes.length > 1 ? 's' : ''} since July` : '',
+        t.changes.length ? `${t.changes.length} change${t.changes.length > 1 ? 's' : ''} in 2026` : '',
         t.features.some((f) => f.acts) ? 'can take actions' : '',
       ].filter(Boolean).join(' · ');
       return `<details class="room-card"${open.has(t.slug) ? ' open' : ''} data-card="${esc(t.slug)}">
@@ -209,7 +212,7 @@ const json = JSON.stringify(data).replace(/</g, '\\u003c');
         <p class="room-meta">Trains on your data: ${esc(t.training)} · Record checked ${t.verified ? esc(day(t.verified)) : 'not yet'}</p>
         ${on.length ? `<p class="room-sec">On by default (${on.length})</p><ul>${on.map(item).join('')}</ul>` : ''}
         ${maybe.length ? `<p class="room-sec">Depends on your setup, or not stated (${maybe.length})</p><ul>${maybe.map(item).join('')}</ul>` : ''}
-        ${t.changes.length ? `<p class="room-sec">On record since July 2026</p><ul>${t.changes.map(dated).join('')}</ul>` : ''}
+        ${t.changes.length ? `<p class="room-sec">Changed in 2026 (${t.changes.length})</p><ul>${t.changes.map(dated).join('')}</ul>` : ''}
         ${t.upcoming.length ? `<p class="room-sec">Announced</p><ul>${t.upcoming.map(dated).join('')}</ul>` : ''}
         <p class="room-meta"><a href="/vendor-ai-watch/${esc(t.slug)}">Full record and sources →</a></p>
       </details>`;
@@ -227,7 +230,7 @@ const json = JSON.stringify(data).replace(/</g, '\\u003c');
       $('room-summary').innerHTML = [
         [c.tools, c.tools === 1 ? 'tool' : 'tools'],
         [c.on, 'AI on by default'],
-        [c.changed, 'changed since July'],
+        [c.changed, 'changed in 2026'],
         [c.acts, 'can take actions'],
       ].map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('');
       $('room-note').textContent =
@@ -242,7 +245,7 @@ const json = JSON.stringify(data).replace(/</g, '\\u003c');
       const c = counts(sel);
       const lines = [
         'AI in the tools we already run (source: Vendor AI Watch, gadvalleydigital.com/vendor-ai-watch)',
-        `${c.tools} tools checked. ${c.on} have at least one AI feature on by default. ${c.changed} have a dated change since July 2026. ${c.acts} of the ${c.assessed} assessed have a feature that can take actions.`,
+        `${c.tools} tools checked. ${c.on} have at least one AI feature on by default. ${c.changed} have a dated change in 2026. ${c.acts} of the ${c.assessed} assessed have a feature that can take actions.`,
         '',
       ];
       for (const t of sel) {

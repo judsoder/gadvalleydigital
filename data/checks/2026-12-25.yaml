@@ -1,0 +1,26 @@
+# One file per quote check. Counts are quotes (source + exact wording), not facts.
+# stale = the exact wording was no longer on the cited page when opened in a browser.
+# Each stale quote goes in exactly one of the three buckets below.
+date: "2026-12-25"
+verified_from: "2026-12-03"
+verified_to: "2026-12-03"
+note: "Third check, covering the 18 vendors not yet re-opened, three weeks after their records were verified. With this check every sourced quote for all 25 vendors has been re-opened once. One Adobe quote is left out because its page could not be opened that day; a quote whose old address forwards to a page with the same words is not counted as stale."
+vendors:
+  - { slug: "adobe-acrobat", tested: 7, stale: 6, fact_changed: 0, source_gone: 0, reworded_or_moved: 6 }
+  - { slug: "asana", tested: 10, stale: 0, fact_changed: 0, source_gone: 0, reworded_or_moved: 0 }
+  - { slug: "atlassian", tested: 16, stale: 5, fact_changed: 1, source_gone: 0, reworded_or_moved: 4 }
+  - { slug: "box", tested: 7, stale: 2, fact_changed: 0, source_gone: 0, reworded_or_moved: 2 }
+  - { slug: "canva", tested: 6, stale: 0, fact_changed: 0, source_gone: 0, reworded_or_moved: 0 }
+  - { slug: "clickup", tested: 9, stale: 5, fact_changed: 2, source_gone: 1, reworded_or_moved: 2 }
+  - { slug: "docusign", tested: 9, stale: 5, fact_changed: 1, source_gone: 0, reworded_or_moved: 4 }
+  - { slug: "dropbox", tested: 7, stale: 6, fact_changed: 1, source_gone: 0, reworded_or_moved: 5 }
+  - { slug: "figma", tested: 11, stale: 8, fact_changed: 1, source_gone: 0, reworded_or_moved: 7 }
+  - { slug: "github-copilot", tested: 12, stale: 3, fact_changed: 0, source_gone: 0, reworded_or_moved: 3 }
+  - { slug: "gong", tested: 10, stale: 1, fact_changed: 0, source_gone: 0, reworded_or_moved: 1 }
+  - { slug: "hubspot", tested: 13, stale: 0, fact_changed: 0, source_gone: 0, reworded_or_moved: 0 }
+  - { slug: "intercom", tested: 11, stale: 6, fact_changed: 1, source_gone: 0, reworded_or_moved: 5 }
+  - { slug: "loom", tested: 10, stale: 1, fact_changed: 0, source_gone: 1, reworded_or_moved: 0 }
+  - { slug: "miro", tested: 9, stale: 3, fact_changed: 0, source_gone: 0, reworded_or_moved: 3 }
+  - { slug: "monday", tested: 12, stale: 2, fact_changed: 1, source_gone: 0, reworded_or_moved: 1 }
+  - { slug: "otter", tested: 9, stale: 5, fact_changed: 0, source_gone: 0, reworded_or_moved: 5 }
+  - { slug: "salesforce", tested: 16, stale: 3, fact_changed: 1, source_gone: 0, reworded_or_moved: 2 }

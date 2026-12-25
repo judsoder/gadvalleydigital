@@ -135,4 +135,34 @@ const checks = defineCollection({
   }),
 });
 
-export const collections = { vendors, checks };
+// A year of dated vendor changes, each with a source quote. Shown publicly only after a person signs off.
+const timeline = defineCollection({
+  loader: glob({ pattern: '**/*.yaml', base: './data/timeline' }),
+  schema: z.object({
+    year: z.number().int(),
+    verification: z.object({ claude: date.nullable(), jud: date.nullable() }),
+    note: z.string().default(''),
+    events: z.array(
+      z.object({
+        date,
+        precision: z.enum(['day', 'week', 'month']).default('day'),
+        vendor: z.string(),
+        kind: z.enum(['default_changed', 'feature_added', 'terms_changed', 'provider_changed', 'can_act', 'control_changed', 'renamed', 'pricing_changed']),
+        change: z.string().min(1),
+        url: z.string().url(),
+        quote: z
+          .string()
+          .min(1)
+          .refine((q) => q.trim().split(/\s+/).length <= 30, 'Evidence quotes must be short (≈25 words max)')
+          .refine((q) => !q.includes('...') && !q.includes('…'), 'Quotes must be verbatim (no ellipses)'),
+        where: z.string().default(''),
+        date_evidence: z.string().default(''),
+        date_url: z.string().url().optional(),
+        // The quote and the date text were both found on the cited page in a browser.
+        checked: z.boolean().default(false),
+      }),
+    ),
+  }),
+});
+
+export const collections = { vendors, checks, timeline };

@@ -365,6 +365,60 @@ quote differed only by a full stop the page doesn't have; it was fixed and not c
 on Dec 22 were re-opened the next day (155 of 156 matched; the one miss is the Teams page already counted on Dec 22)
 and are left out of this file, so the public sentence "about 3 weeks after their records were verified" stays true.
 
+**Dec 25, 2026: 61 of 184** (50 reworded or moved, 9 fact changed, 2 source gone). The 18 vendors not yet
+re-opened, all last verified Dec 3. With this check all 25 vendors have been re-opened once: 104 of 351 across the
+three checks. How each stale quote was counted:
+- **Adobe Acrobat (6 of 7).** Reworded or moved 6: the Windows lockdown reference (the entry is now only on the Mac
+  page), three quotes from the retired "data usage and handling" page (enterprise licence, chat history, training),
+  the security white paper (now a "security fact sheet" PDF at a new address), the 12-hour cache sentence (new page).
+  Not counted: the "enabled by default" sentence, whose old address forwards to a page with the same words; and the
+  business blog quote, whose site could not be opened that day (so 7 tested, not 8).
+- **Asana (0 of 10), Canva (0 of 6), HubSpot (0 of 13).** All matched. One Canva quote and one HubSpot quote were
+  shortened to the words that sit together on the page; not counted.
+- **Atlassian (5 of 16).** Fact changed 1: the admin path (now AI and Rovo > Access; it was Apps > AI settings >
+  AI-enabled apps). Reworded or moved 4: "automatically activated" (now in Rovo terms), the Trello activation page
+  (new address), dynamic routing (now on the AI Trust Center), Rovo Chat storage (new address).
+- **Box (2 of 7).** Reworded or moved 2: the ChatGPT and Claude announcement (retitled, marked launched), the AI Home
+  session history page (docs.box.com restructured).
+- **ClickUp (5 of 9).** Fact changed 2: the trial sentence ("in all Workspaces" is now "on existing paid plans"); the
+  model list (adds DeepSeek, Moonshot AI and NVIDIA). Source gone 1: "you will still be billed for ClickUp AI."
+  Reworded or moved 2: the workspace toggle article and the model FAQ (new addresses).
+- **Docusign (5 of 9).** Fact changed 1: the no-storage statement (was about Azure OpenAI, now about third-party model
+  providers in general). Reworded or moved 4: "turned on by default" (new topic), summarization availability (now on
+  Docusign Learn), the consent sentence (now in the Iris guide), the standalone eSignature carve-out (now a footnote).
+- **Dropbox (6 of 7).** Fact changed 1: the admin opt-out path ("Preferences" is now "Products and features").
+  Reworded or moved 5: the admin toggle step, two privacy FAQ sentences, the sub-processor row, the stacks note (all
+  at new addresses).
+- **Figma (8 of 11).** Fact changed 1: who can turn AI off (the article naming Organization and Enterprise is gone;
+  the current page names Enterprise only). Reworded or moved 7: the July 24, 2025 sentence, two hosting-control
+  sentences (article re-issued), two training sentences (small rewording), the provider sentence (approach page
+  rewritten), the provider deletion sentence (new address).
+- **GitHub Copilot (3 of 12).** Reworded or moved 3: the default-policy sentences (page rewritten after Oct 22), the
+  retention line (trust center moved), the data residency sentence (moved).
+- **Gong (1 of 10).** Reworded or moved 1: the automatic review setting (article rewritten).
+- **Intercom (6 of 11).** Fact changed 1: the list of customers excluded from training (rewritten; now includes trial
+  accounts). Reworded or moved 5: Fin pricing, two Copilot articles and the EU/AU article (new addresses), the OpenAI
+  sub-processor line (now one line per region).
+- **Loom (1 of 10).** Source gone 1: Loom AI turning on automatically when Loom is enabled in Confluence.
+- **Miro (3 of 9).** Reworded or moved 3: the no-training sentence and the provider sentence (trust pages now forward
+  to a new trust center), the hosting sentence (new address).
+- **monday.com (2 of 12).** Fact changed 1: where the account-wide switch lives and what the Enterprise-only tab
+  covers. Reworded or moved 1: the sprint summary default (new address).
+- **Otter.ai (5 of 9).** Reworded or moved 5: all five help articles were re-issued under new addresses on Dec 22,
+  2026 with the same wording.
+- **Salesforce (3 of 16).** Fact changed 1: the Agentforce release note ("we plan to" is now reported as done).
+  Reworded or moved 2: two Trust Layer sentences (not on the cited overview article; word for word on a sibling
+  page).
+
+Judgment calls for Dec 25: GitHub's default-policy quote is counted as "reworded or moved" although the page no
+longer says the policy starts as enabled; the record's default did not change, the note now says the starting value
+is not stated, and it is an item on the sign-off page. Adobe's enterprise licence sentence has no word-for-word
+successor ("paid or trial license" is gone); it is counted as "reworded or moved" because Adobe's current page still
+says admins must assign the licence. Salesforce's help center and Adobe's help pages cannot be read by the stock
+checker (framework files answer 400 in headless Chrome; Adobe answers 403 to a browser user agent). They were read
+with a second renderer and by direct fetch, and every "still there" verdict on those pages was re-run by Claude: 12
+Salesforce quotes are still on their cited pages and are not counted as stale.
+
 ## 12. Weekly review, Dec 23, 2026 (monitor and queue). Jud signed off Dec 23.
 
 > **Signed off, not yet merged.** Jud signed off all six vendors on Dec 23, 2026 (24 of 24 quotes found, all twelve
@@ -552,3 +606,88 @@ to query the documentation with `?ask=` and `&goal=` parameters.
 **Queued for the next sign-off:** items 2 to 7 of section 12's list, plus one from here: trim the Zoom record's
 148 quotes if they prove heavy to keep current.
 
+## 14. The year so far and the last 18 vendors, Dec 25, 2026 (awaiting Jud's sign-off)
+
+Branch `vaw/year-2026`, stacked on the talk-page branch. Two pieces of work, both done by research agents working
+from written briefs, with every quote re-opened by Claude afterwards. Nothing here sets `verification.jud`,
+`access_verification.jud` or `last_verified`.
+
+### 14.1 What came in
+
+**A. Timeline backfill.** Five agents searched each vendor's own release notes, changelogs, admin help and terms for
+dated AI changes in 2026 (five vendors each). They returned 169 events, each with a quote for what changed, a quote
+or location for the date, and a kind (default changed, feature added, can now act, terms changed, provider changed,
+control changed, pricing changed, renamed).
+
+**B. Quote check of the last 18 vendors.** The stock checker opened all 185 quotes for the 18 vendors last verified
+Dec 3. 82 were not found on the first run. Three agents then classified each of the 82 and proposed a replacement
+where the vendor still says the same thing.
+
+### 14.2 What was confirmed
+
+- **Timeline.** Claude re-opened all 336 quote and date pairs fresh. 326 were found. The 10 misses were all on Figma
+  release-note pages that load unreliably; retries recovered some. **164 of 169 events are marked `checked: true`.**
+  Five are kept in the file with `checked: false` and do not show anywhere: Figma Feb 23, Mar 11 and Mar 24 (page
+  would not load), monday.com Mar 30 and May 17 (date not confirmed on the vendor's page).
+- **Quote check.** Of the 82 not found: 61 stale (section 11 has the bucket for each), 19 still on their page (a
+  checker limitation: 12 Salesforce, 2 Canva, 2 Figma, 2 Gong, 1 HubSpot), 1 forwards to a page with the same words
+  (Adobe), 1 unreadable (Adobe's business blog). After the repairs every quote in the 18 records was re-opened:
+  182 found, 1 unreadable (the Adobe blog post, left as it was), and the 2 "source gone" quotes were removed.
+- **Record changes beyond swapping a quote** (each is an item on the sign-off page):
+  1. **Figma.** Turning AI off is now described as Enterprise only; the default note, turn-off steps and summary say
+     so. Was: Organization and Enterprise.
+  2. **Salesforce.** Agentforce is reported as enabled by default for all orgs with access; the separate setting was
+     removed the week of Nov 16, 2026, except in Government Cloud. Was: "plans to."
+  3. **ClickUp.** Trial activation is "on existing paid plans"; providers add DeepSeek, Moonshot AI (Kimi), NVIDIA
+     (Nemotron), with Vercel AI Gateway and Amazon Bedrock named as hosting for some models; the "billing continues"
+     statement is removed.
+  4. **GitHub Copilot.** The default note no longer says the default policy is "enabled by default," because GitHub's
+     page no longer says it.
+  5. **Docusign.** The retention summary follows the new statement about third-party model providers.
+  6. **Atlassian, monday.com, Dropbox.** Turn-off steps follow the vendors' new admin paths.
+  7. **Intercom.** Trial accounts added to the customers excluded from training.
+  8. **Loom.** The Confluence auto-enable sentence is removed.
+  9. **Adobe Acrobat.** The note on organizations uses Adobe's current wording.
+- **Monitored pages.** Where a repaired quote moved to a new address, the matching entry in `pages_to_monitor` (and
+  Dropbox's sub-processor link) now points to the new address.
+
+### 14.3 What was discarded or not acted on
+
+- 19 "not found" results that were the checker's fault, not the vendor's (above).
+- Agents ran read-only `git status` and `git log` although the brief said not to run git. Nothing changed; the
+  commands only read. Noted because the brief was a request and the control was the re-check.
+- **Leads not yet verified by Claude and not in any record** (from the agents' notes; the full list is in
+  `research/2026-12-25/repair-*.json` under `other_findings`). The ones most worth a look:
+  Dropbox says Dash retires Feb 12, 2027 and its data is deleted after that date; ClickUp lists one model as an
+  exception to zero data retention; Docusign's AI FAQ now names Google Vertex AI, its sub-processor address returns
+  404, and its admin setting was renamed "AI assistant and Agent Studio"; Salesforce lists model providers through
+  Amazon Bedrock and Google Vertex AI and a per-provider switch; Salesforce's developer guide no longer conflicts
+  with its help center, so the recorded contradiction may be out of date; Adobe's 2026 security overview names
+  Google services; Adobe describes `bEnableGentech` as "Not lockable" and for signed-out Reader users; Box's
+  current page shows a default for Box AI Home that may conflict with its announcement; Miro's reference page now
+  lists Google models, so half of the recorded contradiction no longer holds; Figma says content training cannot be
+  switched on for Organization and Enterprise for now, and names open-weight models; Intercom's list names two
+  text-to-speech processors and a second Copilot price; Otter's per-member Notetaker toggle depends on a
+  workspace setting; GitHub still gives 28 days for one retention case; Canva's Terms of Use carry a new effective
+  date (Dec 11, 2026); Atlassian has a new access control for Enterprise.
+
+### 14.4 Instructions found in vendor pages (not followed)
+
+Pages opened during this work carried text addressed to AI agents: library.zoom.com ("Agent Instructions," a
+`?ask=` query form and an MCP server), docs.slack.dev ("LLM? Read llms.txt"), asana.com and monday.com ("Hey AI,
+learn about us"), help.gong.io (fetch llms.txt), docs.box.com (use the search API; fetch llms.txt), and llms.txt
+links on Microsoft Learn and Salesforce developer pages. None was followed.
+
+### 14.5 Decisions for Jud (sign-off page `tools/verify-year-2026-12-25.html`)
+
+- [ ] Publish "2026 in vendor AI" as checked by machine and spot-checked by Jud, with that stated on the page
+- [ ] The nine record changes in 14.2
+- [ ] Sign off the repaired records (sets `last_verified` on those vendors)
+
+### 14.6 Queue
+
+Carried from sections 12 and 13, plus: verify the leads in 14.3 and record the ones that hold; a Gemini blind pass
+on the same 18 vendors has not been run for these repairs (the replacements are Claude's alone); add a renderer for
+Salesforce help and Adobe help to the weekly monitor so they stop reading as unreadable; retry the three Figma and
+two monday.com timeline events; Microsoft's flex routing default for tenants created after March 25, 2026 is in
+the timeline but not in the Microsoft record.

@@ -1,0 +1,1628 @@
+# Dated changes to AI features during 2026, from each vendor's own pages.
+# checked: true means the quote and the date text were both found on the cited page in a browser on the claude date below.
+# Events are public only after verification.jud is set; preview builds show them as drafts.
+year: 2026
+verification:
+  claude: "2026-12-25"
+  jud: null
+note: Backfill of 1 January to 30 November 2026 for the 25 tracked vendors. Later changes come from each vendor record's change log.
+events:
+  - date: "2026-01-07"
+    precision: day
+    vendor: microsoft-365
+    kind: provider_changed
+    change: Microsoft's EU Data Boundary change log records that on this date it added Claude models from Anthropic to its list of continuing data transfers out of the EU Data Boundary. This is a documentation change; the log itself doesn't describe an admin setting.
+    url: https://learn.microsoft.com/en-us/privacy/eudb/change-log
+    quote: Added information about “Claude models from Anthropic with Microsoft Generative AI Services” to Continuing data transfers that apply to all EU Data Boundary Services.
+    date_evidence: January 7, 2026
+    checked: true
+  - date: "2026-01-13"
+    precision: day
+    vendor: docusign
+    kind: feature_added
+    change: "Docusign's January release added AI to eSignature: AI-generated summaries of key terms and a question-and-answer tool for signers during signing, plus AI field placement and AI-written messages for senders."
+    url: https://www.docusign.com/releases/january-2026
+    quote: Let your signers ask specific questions about the agreement and get instant, helpful answers right as they’re signing.
+    date_evidence: January 13, 2026
+    checked: true
+  - date: "2026-01-21"
+    precision: day
+    vendor: adobe-acrobat
+    kind: can_act
+    change: Adobe announced chat-based AI in Acrobat that edits PDFs on request (removing pages, text, comments and images, adding e-signatures and passwords), along with AI-generated presentations and podcasts from documents. Adobe says the features are in Acrobat Studio.
+    url: https://news.adobe.com/news/2026/01/adobe-acrobat-studio-transforms
+    quote: Remove pages, text, comments and images, add e-signatures and passwords, and more by simply asking AI.
+    where: Adobe press release; it does not state admin controls or defaults.
+    date_evidence: Wednesday, January 21, 2026 4:00 PM
+    checked: true
+  - date: "2026-01-26"
+    precision: day
+    vendor: google-workspace
+    kind: feature_added
+    change: Google began extending Ask Gemini in Meet from Enterprise editions to Business Standard. Google says it is on by default for organizations that have Ask Gemini in Meet enabled.
+    url: https://workspaceupdates.googleblog.com/2026/01/ask-gemini-google-meet-expansion-business-standard.html
+    quote: starting in late January, the experience will become available to Business Standard domains as well.
+    date_evidence: "Expansion to Business Standard: Gradual rollout (up to 15 days for feature visibility) starting on January 26, 2026"
+    checked: true
+  - date: "2026-01-28"
+    precision: day
+    vendor: microsoft-365
+    kind: control_changed
+    change: Microsoft says Copilot Chat can no longer be unpinned from the navigation in any tenant, and that the pinning setting no longer applies to the Microsoft Copilot app. The same page gives January 20, 2026 for this in a second place.
+    url: https://learn.microsoft.com/en-us/copilot/implement/pin-copilot-chat-navbar
+    quote: Copilot Chat cannot be unpinned from the navigation for all tenants worldwide as of January 28, 2026.
+    date_evidence: Copilot Chat cannot be unpinned from the navigation for all tenants worldwide as of January 28, 2026.
+    checked: true
+  - date: "2026-01-29"
+    precision: day
+    vendor: clickup
+    kind: feature_added
+    change: ClickUp's changelog announced Super Agents (AI agents that can be @mentioned, assigned tasks and messaged, and that act on their own) for any ClickUp 4.0 workspace that has AI enabled.
+    url: https://feedback.clickup.com/announcements/super-agents-release-notes-takeover
+    quote: Available on ClickUp 4.0 for any Workspace with AI enabled.
+    date_evidence: January 29, 2026
+    checked: true
+  - date: "2026-01-31"
+    precision: month
+    vendor: dropbox
+    kind: feature_added
+    change: Dropbox Dash added web search inside the product, plus a picker of up to five AI models for chat and writing. Dropbox says users are told when a web search happens and can opt out.
+    url: https://dash.dropbox.com/release-notes
+    quote: Users are notified when web search occurs and can opt out at any time, ensuring transparency and control.
+    where: The date is the month heading above this item on the page; the vendor gives no day.
+    date_evidence: Dash Release Notes - January 2026
+    checked: true
+  - date: "2026-01-31"
+    precision: month
+    vendor: slack
+    kind: feature_added
+    change: Slack relaunched Slackbot as an AI assistant that draws on the content of the workspace or Enterprise organization. Slack's updates page lists this under January 2026 without a day.
+    url: https://slack.com/help/articles/115004846068-Slack-updates-and-changes
+    quote: Meet the new Slackbot, your productivity partner in Slack that understands how you work.
+    date_evidence: January 2026
+    checked: true
+  - date: "2026-02-09"
+    precision: week
+    vendor: atlassian
+    kind: can_act
+    change: "Rovo Agents gained web search: agent creators can let an agent search public websites, in place of or alongside the organization's own knowledge. Atlassian's weekly cloud release notes first list it as new in the week of February 2 to 9, 2026."
+    url: https://confluence.atlassian.com/cloud/blog/2026/02/atlassian-cloud-changes-feb-2-to-feb-9-2026
+    quote: Agent creators can now configure web search at the scenario level, allowing Rovo Agents to search public websites for information.
+    where: Rovo section of a very long page; the item is labelled ROLLING OUT / NEW THIS WEEK. The date is the page title (a week range), not a date on the item.
+    date_evidence: Atlassian Cloud changes Feb 2 to Feb 9, 2026
+    checked: true
+  - date: "2026-02-09"
+    precision: day
+    vendor: zoom
+    kind: default_changed
+    change: Zoom's web release notes say meeting summaries are, by default, automatically shared with hosts and invitees in the same organization. Zoom says this applies to Business and Pro accounts that hadn't changed their sharing preferences, and not to Enterprise accounts.
+    url: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060437
+    quote: By default, summaries are automatically shared with meeting hosts and invitees within the same organization.
+    date_evidence: February 9, 2026
+    checked: true
+  - date: "2026-02-10"
+    precision: day
+    vendor: zoom
+    kind: feature_added
+    change: Zoom replaced its Notes feature with My Notes, which transcribes Zoom meetings, in-person meetings and meetings on other platforms and adds AI-written takeaways to the user's own notes. Zoom's release note is headed February 9 and says the release was delayed to February 10.
+    url: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080363
+    quote: My notes is a new feature that replaces the previous Notes functionality with AI-powered capabilities.
+    date_evidence: "Note: This release has been delayed by 1 day and will be available on February 10, 2026."
+    checked: true
+  - date: "2026-02-12"
+    precision: day
+    vendor: miro
+    kind: pricing_changed
+    change: Miro announced that AI Workflows (Sidekicks and Flows) would move from public beta to a paid add-on 'starting in February', and that AI actions on Free, Starter and Business plans would begin consuming credits.
+    url: https://help.miro.com/hc/en-us/articles/33279977286674-AI-Workflows
+    quote: The public beta for customers on Free, Starter, and Business plans is ending, and AI actions will begin consuming credits.
+    date_evidence: '"created_at":"2026-02-12T12:49:52Z"'
+    date_url: https://help.miro.com/api/v2/help_center/en-us/articles/33279977286674.json
+    checked: true
+  - date: "2026-02-12"
+    precision: day
+    vendor: miro
+    kind: feature_added
+    change: Miro announced a gradual rollout, on all plans, of a new creation toolbar and blank-canvas prompt box with a general-purpose AI Sidekick that can chat, summarise board content and create content on the canvas.
+    url: https://help.miro.com/hc/en-us/articles/33280102913682-General-Sidekick-Formats-menu-and-Canvas-prompt-box
+    quote: an updated creation toolbar + blank canvas experience that gives you quick access to Miro's formats and a general Sidekick—available on all plans.
+    date_evidence: '"created_at":"2026-02-12T12:53:19Z"'
+    date_url: https://help.miro.com/api/v2/help_center/en-us/articles/33280102913682.json
+    checked: true
+  - date: "2026-02-16"
+    precision: day
+    vendor: zendesk
+    kind: default_changed
+    change: Zendesk added its Copilot generative AI writing tools to Suite, Support and Employee Service Professional plans and above at no extra cost, with a capped monthly allowance, and turned them on by default. Admins can turn them off in Admin Center. Rollout ran February 16 to March 2, 2026.
+    url: https://support.zendesk.com/hc/en-us/articles/10054784331674-Introducing-Copilot-AI-writing-tools-for-Professional-plans-and-above
+    quote: Enhanced writing tools are turned on by default.
+    where: The date is the table cell under 'Rollout starts' at the top of the announcement.
+    date_evidence: February 16, 2026
+    checked: true
+  - date: "2026-02-20"
+    precision: day
+    vendor: intercom
+    kind: feature_added
+    change: Intercom began giving every Messenger conversation an AI-generated title, shown to customers in the Messenger and to teammates in the Inbox. The announcement doesn't mention a setting to turn it off.
+    url: https://www.intercom.com/changes/en/130029-ai-generated-titles-in-the-messenger
+    quote: Each conversation in the Messenger now has an AI-generated title!
+    date_evidence: February 20, 2026
+    checked: true
+  - date: "2026-02-23"
+    precision: day
+    vendor: figma
+    kind: control_changed
+    change: "Figma added 'AI hosting controls' for organizations with the Governance+ add-on: an admin setting that keeps AI requests inside Figma's own AWS environment."
+    url: https://www.figma.com/release-notes/archive/?title=ai-hosting-controls-governance
+    quote: Governance+ org admins can now turn on AI hosting controls so AI traffic stays within Figma’s AWS environment.
+    date_evidence: FEB 23, 2026
+    checked: false
+  - date: "2026-02-23"
+    precision: day
+    vendor: grammarly
+    kind: can_act
+    change: Superhuman (Grammarly's parent) added partner agents from Box, Gamma and Wayground to Superhuman Go, the assistant that runs inside Grammarly's Chrome and Edge extensions. The Box agent can create Box documents and pull information from existing Box files.
+    url: https://www.grammarly.com/blog/company/superhuman-go-new-partner-agents/
+    quote: Partner agents from Box, Gamma, and Wayground are available now in the Superhuman Agent Store.
+    date_evidence: Updated on February 23, 2026
+    checked: true
+  - date: "2026-02-24"
+    precision: day
+    vendor: notion
+    kind: can_act
+    change: "Notion launched Custom Agents: agents that run on a trigger or schedule without being prompted, and can work across Notion, Slack, Notion Mail, Notion Calendar and tools connected by MCP. They were free to try through May 3, 2026."
+    url: https://www.notion.com/releases/2026-02-24
+    quote: Just give them a job, set a trigger or schedule, and they’ll get it done, 24/7.
+    where: The date is the heading above the release note and is also in the page URL.
+    date_evidence: February 24, 2026
+    checked: true
+  - date: "2026-02-28"
+    precision: month
+    vendor: salesforce
+    kind: default_changed
+    change: With the Spring '26 release, the Agentforce panel in Flow Builder no longer needs an admin to enable it. Salesforce's admin blog says users with the right base licences can switch to it themselves. Salesforce gives the release window as January through February 2026, not a single day.
+    url: https://admin.salesforce.com/blog/2026/jens-top-spring-26-features-for-admins
+    quote: Enabling the Agentforce panel in Flow Builder now requires zero admin configuration.
+    date_evidence: The Spring ’26 release is rolling out to your sandbox and production environments starting this month and continuing through February 2026.
+    date_url: https://developer.salesforce.com/blogs/2026/01/developers-guide-to-the-spring-26-release
+    checked: true
+  - date: "2026-02-28"
+    precision: month
+    vendor: slack
+    kind: can_act
+    change: Slack released an MCP server that lets outside AI assistants such as Claude and Cursor read Slack data, search conversations, send messages and create canvases. Listed under February 2026 without a day.
+    url: https://slack.com/help/articles/115004846068-Slack-updates-and-changes
+    quote: AI assistants (like Claude and Cursor) securely access your Slack data, helping you search conversations, send messages, and create canvases with natural language prompts.
+    date_evidence: February 2026
+    checked: true
+  - date: "2026-03-02"
+    precision: day
+    vendor: miro
+    kind: pricing_changed
+    change: For Enterprise subscriptions, Miro changed the monthly AI credit allowance to a tiered amount based on the number of licences. The credit table on Miro's help page is dated March 2, 2026; the announcement was created on February 27, 2026.
+    url: https://help.miro.com/hc/en-us/articles/33652839650194-AI-credits-Introducing-tier-based-allocation
+    quote: For Enterprise subscriptions, your AI credit allocation is now based on the number of licenses, or seats, in your organization.
+    date_evidence: The following table shows AI credit allocation per license tier as of March 2, 2026.
+    date_url: https://help.miro.com/hc/en-us/articles/19973211245586-Miro-AI-Credits-for-Enterprise-Plans
+    checked: true
+  - date: "2026-03-03"
+    precision: day
+    vendor: miro
+    kind: renamed
+    change: Miro folded its separate AI agents for Formats (Docs, Slides, Data Tables) into Sidekicks, which became the main way to generate that content with AI. Miro says the standalone Formats AI agents are sunset and that admins can toggle access to Sidekicks.
+    url: https://help.miro.com/hc/en-us/articles/33731239092498-Sidekicks-2-0-consolidation
+    quote: The standalone Formats AI agents are sunset.
+    date_evidence: '"created_at":"2026-03-03T08:26:26Z"'
+    date_url: https://help.miro.com/api/v2/help_center/en-us/articles/33731239092498.json
+    checked: true
+  - date: "2026-03-04"
+    precision: day
+    vendor: github-copilot
+    kind: default_changed
+    change: Copilot Memory, which stores facts Copilot learns about a repository for reuse, went from opt-in to on by default for individual Copilot Pro and Pro+ users while still in public preview. Organization and enterprise admins kept their own policy.
+    url: https://blog.github.com/changelog/2026-03-04-copilot-memory-now-on-by-default-for-pro-and-pro-users-in-public-preview/
+    quote: Copilot Memory is now enabled by default for all GitHub Copilot Pro and Copilot Pro+ users.
+    date_evidence: March 4, 2026
+    checked: true
+  - date: "2026-03-10"
+    precision: day
+    vendor: grammarly
+    kind: default_changed
+    change: Grammarly Authorship, which records which parts of a document were typed, AI-generated or AI-edited, became available in Grammarly docs and is switched on by default there; previously a writer had to turn it on.
+    url: https://www.grammarly.com/blog/company/superhuman-authorship-docs/
+    quote: Authorship now is available in docs and is on by default.
+    date_evidence: SAN FRANCISCO—March 10, 2026—Superhuman
+    checked: true
+  - date: "2026-03-11"
+    precision: day
+    vendor: figma
+    kind: pricing_changed
+    change: "Figma began selling extra AI credits: admins can buy a monthly credit subscription or switch on pay-as-you-go billing. A new version of Figma's AI Terms, adding a section on AI credits, is dated the same day."
+    url: https://www.figma.com/release-notes/archive/?title=purchase-manage-additional-ai-credits
+    quote: Rolling out this week, admins can now purchase additional AI credits to use in Figma.
+    date_evidence: MAR 11, 2026
+    checked: false
+  - date: "2026-03-16"
+    precision: day
+    vendor: canva
+    kind: pricing_changed
+    change: Canva's AI Product Terms effective 16 March 2026 introduced 'AI Usage Limits' (usage, rate and fair-use limits on AI features) and say Canva may change them; the earlier version only said limits may apply and that users would be notified. The same version added that users do not own audio generated by Canva's AI audio tools.
+    url: https://www.canva.com/policies/ai-product-terms-2026-06-26/
+    quote: AI Usage Limits are operational controls and not fixed entitlements.
+    where: Archived copy of the version effective 16 March 2026 (Canva's archive URL carries the date the version was retired). Compared by text diff with https://www.canva.com/policies/ai-product-terms-2026-03-16/ (the version effective November 28, 2025).
+    date_evidence: These AI Product Terms are effective as of 16 March 2026.
+    checked: true
+  - date: "2026-03-18"
+    precision: day
+    vendor: intercom
+    kind: terms_changed
+    change: Intercom's AI terms (Additional Product Terms) took effect in a new version. The definition of Output now includes actions an AI product takes, and Input now includes training content such as guidance and procedures. The prior version Intercom links to (effective August 28, 2025) has neither.
+    url: https://www.intercom.com/legal/terms-and-policies/additional-product-terms
+    quote: "Output: the results in any format, including actions taken by an AI Product, generated by an AI Product based on the Input."
+    where: AI Products section. What changed was worked out by comparing this page with https://www.intercom.com/legal/terms-and-policies/additional-product-terms/old; Intercom doesn't publish a summary of changes.
+    date_evidence: Effective March 18, 2026
+    checked: true
+  - date: "2026-03-18"
+    precision: day
+    vendor: loom
+    kind: feature_added
+    change: Loom's bug report mode began capturing technical details along with the recording and turning them into an AI-written report that can be filed as a Jira work item; available in the Chrome extension on Business + AI and Enterprise plans.
+    url: https://www.atlassian.com/blog/loom/turn-meetings-and-bugs-into-action
+    quote: Loom automatically captures the browser, device, network and console log details.
+    where: List item under "How it works".
+    date_evidence: March 18, 2026
+    checked: true
+  - date: "2026-03-24"
+    precision: day
+    vendor: figma
+    kind: can_act
+    change: Figma opened a beta that lets outside AI agents (Claude Code, Codex, Cursor and others) write to Figma files through the Figma MCP server, not only read them.
+    url: https://www.figma.com/release-notes/archive/?title=design-with-agents-on-the-figma-canvas-now-in-beta
+    quote: AI agents can now write directly to your Figma files — creating and modifying real design assets using your components, variables, and tokens.
+    date_evidence: MAR 24, 2026
+    checked: false
+  - date: "2026-03-25"
+    precision: day
+    vendor: microsoft-365
+    kind: default_changed
+    change: Microsoft says flex routing, which lets Copilot prompts be processed outside the EU Data Boundary during peak demand, is on by default for eligible EU and EFTA tenants created after this date. For tenants that already existed, Microsoft only says admins are encouraged to check their setting. Its EU Data Boundary change log added the related entry on April 3, 2026.
+    url: https://learn.microsoft.com/en-us/copilot/manage/copilot-flex-routing
+    quote: Flex routing is on by default for eligible tenants that were created after March 25, 2026.
+    date_evidence: Flex routing is on by default for eligible tenants that were created after March 25, 2026.
+    checked: true
+  - date: "2026-03-30"
+    precision: day
+    vendor: monday
+    kind: control_changed
+    change: monday.com's 'What's new' page lists per-user AI credit limits that admins can set in the admin panel.
+    url: https://monday.com/whats-new
+    quote: Set per-user AI credit limits in the admin panel to control budgets, monitor usage with threshold warnings, and maintain workflows with soft enforcement.
+    date_evidence: March 30
+    checked: false
+  - date: "2026-03-31"
+    precision: month
+    vendor: asana
+    kind: feature_added
+    change: Asana's release notes for March 2026 list AI Teammates (AI agents that are assigned work inside projects) with the plan label '(Starter)'. Asana gives only the month.
+    url: https://help.asana.com/s/article/release-notes
+    quote: "(Starter) AI Teammates: Delegate work to collaborative AI agents embedded in your projects built directly in Asana that help move your team’s work forward."
+    where: Listed under the 'March 2026' heading of the release notes.
+    date_evidence: March 2026
+    checked: true
+  - date: "2026-03-31"
+    precision: month
+    vendor: dropbox
+    kind: default_changed
+    change: Dropbox Dash changed its main screen to default to a chat-first experience that answers from company content and the web; file search moved to the left navigation.
+    url: https://dash.dropbox.com/release-notes
+    quote: generating answers by pulling from company content and the web while still allowing users to search files from the left navigation.
+    where: The date is the month heading above this item on the page; the vendor gives no day. The quoted sentence begins "Dash now defaults to a more chat-first experience," (the full sentence is over 25 words).
+    date_evidence: Dash Release Notes - March 2026
+    checked: true
+  - date: "2026-04-02"
+    precision: day
+    vendor: box
+    kind: feature_added
+    change: Box released the new Box Agent and Box AI Home (a full-screen chat workspace with saved sessions) to Enterprise Plus and Enterprise Advanced customers. Box AI Studio custom agents, with a choice of Gemini, ChatGPT or Claude models, went to Enterprise Advanced.
+    url: https://support.box.com/hc/en-us/articles/50484310851347-Introducing-the-New-Box-Agent-Apr-2026
+    quote: The Box Agent and Box AI Home are available now for Enterprise Plus and Enterprise Advanced customers.
+    where: Release note labelled "Feature GA".
+    date_evidence: Posted Apr 2, 2026
+    checked: true
+  - date: "2026-04-03"
+    precision: day
+    vendor: asana
+    kind: provider_changed
+    change: Asana's subprocessor change log records Anthropic, OpenAI and Amplitude being added as subprocessors, and Snowflake being removed.
+    url: https://asana.com/terms/subprocessors
+    quote: Add Amplitude, Inc., Anthropic, Inc. and OpenAI, Inc. as subprocessors.
+    where: "'Updates' table at the bottom of the page."
+    date_evidence: April 3, 2026
+    checked: true
+  - date: "2026-04-06"
+    precision: week
+    vendor: atlassian
+    kind: control_changed
+    change: "Atlassian replaced the allowlist on the AI-enabled apps admin page with a blocklist: organization admins now pick the apps that should not have Rovo features, on a new Rovo access page. First listed as new in the week of March 30 to April 6, 2026."
+    url: https://confluence.atlassian.com/cloud/blog/2026/04/atlassian-cloud-changes-mar-30-to-apr-6-2026
+    quote: Organization admins can choose which apps shouldn’t have access to Rovo features, using the new Rovo access page in Atlassian Administration.
+    where: Atlassian Administration section; item 'Manage app access to Rovo with blocklists'. The date is the page title (a week range).
+    date_evidence: Atlassian Cloud changes Mar 30 to Apr 6, 2026
+    checked: true
+  - date: "2026-04-07"
+    precision: day
+    vendor: google-workspace
+    kind: pricing_changed
+    change: Google let users in eligible Business Standard and Plus organizations in the US and Canada buy the AI Expanded Access add-on themselves, with their own payment method, for use with their work account.
+    url: https://workspaceupdates.googleblog.com/2026/04/enabling-user-initiated-purchases.html
+    quote: With this update, eligible users can purchase the AI Expanded Access add-on themselves using their own form of payment and an individual billing account.
+    date_evidence: when they reach certain AI feature usage limits starting no sooner than April 7, 2026.
+    checked: true
+  - date: "2026-04-09"
+    precision: day
+    vendor: google-workspace
+    kind: control_changed
+    change: Gemini's side panel in Workspace apps began keeping conversation history for general Workspace users (early-access groups from March 3; admin controls from February 25). Google says conversations are kept indefinitely unless an admin turns on auto-deletion.
+    url: https://workspaceupdates.googleblog.com/2026/02/gemini-conversation-history-is-coming-to-side-panel-in-google-workspace.html
+    quote: Conversations are stored indefinitely by default, unless admins enable auto-deletion.
+    date_evidence: "All other users in Rapid Release and Scheduled Release domains: Extended rollout (potentially longer than 15 days for feature visibility) starting on April 9, 2026"
+    checked: true
+  - date: "2026-04-14"
+    precision: day
+    vendor: hubspot
+    kind: terms_changed
+    change: "HubSpot updated its customer terms: the 'Machine Learning and AI' section now refers to a setting in the account for managing whether customer data contributes to HubSpot's AI model training."
+    url: https://community.hubspot.com/t/april-14-2026-legal-stuff-update/148231
+    quote: The ‘Machine Learning and AI’ section now reflects your ability to manage your preferences for contributing to HubSpot’s AI model training directly from your account.
+    where: HubSpot's summary post in the HubSpot Legal Updates board of its community site, written by a HubSpot employee; the heading inside the post carries the date.
+    date_evidence: April 14, 2026, Legal Update
+    checked: true
+  - date: "2026-04-14"
+    precision: day
+    vendor: hubspot
+    kind: provider_changed
+    change: HubSpot added Hyperdoc, Inc. to its sub-processor list for meeting recordings and transcripts in HubSpot AI services.
+    url: https://community.hubspot.com/t/april-14-2026-legal-stuff-update/148231
+    quote: We’ve added Hyperdoc, Inc. to our Sub-Processors Page providing meeting recordings and transcripts in HubSpot AI services.
+    where: Same post, under 'Sub-Processors Page'.
+    date_evidence: April 14, 2026, Legal Update
+    checked: true
+  - date: "2026-04-15"
+    precision: day
+    vendor: canva
+    kind: terms_changed
+    change: Canva's Privacy Policy updated 15 April 2026 added that Canva may generate and store data from a user's activity, content and uploads as 'Memories' (used to personalize Canva AI), with a setting to manage them. The sentence sits in the same clause that covers training Canva's AI.
+    url: https://www.canva.com/policies/privacy-policy-2026-08-25/
+    quote: You can manage your Memories in your AI personalization settings
+    where: Archived copy of the version last updated April 15, 2026. On the page the quoted words are link text and the sentence's full stop follows the link. The added clause reads "including generating and storing that data as Memories" inside a longer sentence. Compared by text diff with https://www.canva.c
+    date_evidence: This Privacy Policy was last updated on April 15, 2026.
+    checked: true
+  - date: "2026-04-16"
+    precision: day
+    vendor: canva
+    kind: can_act
+    change: "Canva announced Canva AI 2.0 as a research preview, with general availability 'over the coming weeks': an agent-style assistant with persistent memory, scheduled tasks that run in the background, web research, and connectors to Slack, Gmail, Google Drive, Google Calendar, Notion, Zoom, HubSpot, Microsoft, Atlassian and Linear."
+    url: https://www.canva.com/newsroom/news/canva-create-2026-ai/
+    quote: Connectors plug Canva AI directly into the tools and workflows your team already uses.
+    where: Canva newsroom post. It is an announcement of a research preview; I did not find a dated notice of general availability or of plan and admin defaults for connectors.
+    date_evidence: April 16, 2026
+    checked: true
+  - date: "2026-04-22"
+    precision: day
+    vendor: google-workspace
+    kind: default_changed
+    change: Google introduced Workspace Intelligence, which grounds Gemini features in a user's Gmail, Chat, Calendar and Drive content, on by default. Admins can switch off individual data sources.
+    url: https://workspaceupdates.googleblog.com/2026/04/introducing-workspace-intelligence-with-admin-controls.html
+    quote: "Admins: Workspace Intelligence is ON by default; admins can disable access to certain data sources at the domain, OU, or group level."
+    date_evidence: "Rapid Release and Scheduled Release domains: Full rollout (1–3 days for feature visibility) starting on April 22, 2026"
+    checked: true
+  - date: "2026-04-24"
+    precision: day
+    vendor: github-copilot
+    kind: terms_changed
+    change: GitHub began using interaction data (inputs, outputs, code snippets and context) from Copilot Free, Pro and Pro+ users to train its AI models unless the user opts out, under an updated privacy statement and terms of service. Copilot Business and Enterprise were not affected.
+    url: https://blog.github.com/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/
+    quote: from Copilot Free, Pro, and Pro+ users will be used to train and improve our AI models unless they opt out.
+    where: The quote is the end of the post's opening sentence, which begins "From April 24 onward".
+    date_evidence: These changes take effect on April 24.
+    date_url: https://blog.github.com/changelog/2026-03-25-updates-to-our-privacy-statement-and-terms-of-service-how-we-use-your-data/
+    checked: true
+  - date: "2026-04-27"
+    precision: week
+    vendor: atlassian
+    kind: control_changed
+    change: Atlassian began rolling out data contribution settings in Atlassian Administration, the controls for how it uses an organization's metadata and in-app data to improve its apps and AI for all customers. It said the rollout would run until May 19, 2026.
+    url: https://confluence.atlassian.com/cloud/blog/2026/04/atlassian-cloud-changes-apr-20-to-apr-27-2026
+    quote: Between today and May 19, 2026, we’ll gradually roll out data contribution settings in Atlassian Administration.
+    where: Atlassian Administration section; item 'Data contribution settings will be available soon'. The date is the page title (a week range); 'today' in the quote is not dated on the page.
+    date_evidence: Atlassian Cloud changes Apr 20 to Apr 27, 2026
+    checked: true
+  - date: "2026-04-28"
+    precision: day
+    vendor: otter
+    kind: can_act
+    change: Otter launched AI Chat Connectors and an expanded MCP server. Otter AI Chat can pull data from and push meeting output to Gmail, Google Drive, Notion, Jira and Salesforce, and outside AI tools such as ChatGPT and Claude can read a customer's meeting history. Otter said all the new features were available that day.
+    url: https://otter.ai/blog/otter-ai-evolves-from-ai-notetaker-to-create-100b-enterprise-conversational-knowledge-engine-market
+    quote: And because Otter also acts as an MCP server, external AI tools like ChatGPT and Claude can tap into your meeting history as live context.
+    date_evidence: Apr 28, 2026
+    checked: true
+  - date: "2026-04-28"
+    precision: day
+    vendor: otter
+    kind: default_changed
+    change: "Otter rebuilt AI Chat as a single interface and described it as now private by default: users explore answers privately and choose whether to share them with their team."
+    url: https://otter.ai/blog/otter-ai-evolves-from-ai-notetaker-to-create-100b-enterprise-conversational-knowledge-engine-market
+    quote: AI Chat is private, contextual, and always available.
+    where: The sentence that follows on the page opens "Now private by default, Otter's AI Chat has been rebuilt"; it is longer than 25 words, so the short lead-in sentence is quoted instead.
+    date_evidence: Apr 28, 2026
+    checked: true
+  - date: "2026-04-30"
+    precision: month
+    vendor: slack
+    kind: can_act
+    change: Slackbot gained the ability to send email and create calendar events on a person's behalf once they connect Gmail, Google Calendar or Outlook. Slack says this was for customers with Slackbot and enterprise search. Listed under April 2026 without a day.
+    url: https://slack.com/help/articles/115004846068-Slack-updates-and-changes
+    quote: Connect your Gmail, Google Calendar, or Microsoft Outlook account to Slack so Slackbot can send emails and create events on your behalf.
+    date_evidence: April 2026
+    checked: true
+  - date: "2026-05-04"
+    precision: week
+    vendor: atlassian
+    kind: can_act
+    change: "Agents in Jira became generally available: AI agents can be assigned work items, called by @mention in comments and triggered from workflow transitions. Atlassian says Rovo must be enabled on the site first. First listed as new in the week of April 27 to May 4, 2026."
+    url: https://confluence.atlassian.com/cloud/blog/2026/05/atlassian-cloud-changes-apr-27-to-may-4-2026
+    quote: Agents in Jira introduces the ability to work alongside AI agents directly within Jira.
+    where: Jira section; item 'Agents in Jira are now Generally Available'. The date is the page title (a week range).
+    date_evidence: Atlassian Cloud changes Apr 27 to May 4, 2026
+    checked: true
+  - date: "2026-05-04"
+    precision: day
+    vendor: notion
+    kind: pricing_changed
+    change: Notion Custom Agents stopped being free and began using Notion credits, sold as an add-on for Business and Enterprise plans.
+    url: https://www.notion.com/releases/2026-02-24
+    quote: Starting May 4, 2026, they’ll use Notion credits, available as an add-on for Business and Enterprise plans.
+    where: Stated in advance in the February 24, 2026 release note; no separate page dated May 4 was found confirming it happened on that day.
+    date_evidence: Starting May 4, 2026, they’ll use Notion credits, available as an add-on for Business and Enterprise plans.
+    checked: true
+  - date: "2026-05-05"
+    precision: day
+    vendor: clickup
+    kind: can_act
+    change: ClickUp's connection to ChatGPT (ClickUp tasks and updates readable and updatable from inside ChatGPT) became available on all plans.
+    url: https://feedback.clickup.com/announcements/release-notes-404
+    quote: Install ClickUp from ChatGPT's App Store and your tasks, updates, and priorities are right in the conversation.
+    where: Under 'Connect ClickUp Inside ChatGPT (Now available for all plans)'.
+    date_evidence: May 5, 2026
+    checked: true
+  - date: "2026-05-05"
+    precision: day
+    vendor: clickup
+    kind: control_changed
+    change: ClickUp added settings to AI Notetaker that let a user choose whether to keep a meeting's recording, its transcript, or only the summary.
+    url: https://feedback.clickup.com/announcements/release-notes-404
+    quote: New toggles in AI Notetaker settings let you keep the recording, transcript, or just the summary.
+    date_evidence: May 5, 2026
+    checked: true
+  - date: "2026-05-05"
+    precision: day
+    vendor: monday
+    kind: terms_changed
+    change: monday.com's AI Terms and Conditions page shows this as its last-updated date. The page does not say what changed and no earlier version is linked.
+    url: https://monday.com/l/legal/ai/
+    quote: "Last Updated: May 05, 2026"
+    date_evidence: "Last Updated: May 05, 2026"
+    checked: true
+  - date: "2026-05-05"
+    precision: day
+    vendor: zendesk
+    kind: feature_added
+    change: Zendesk added AI ticket summaries to Professional plans and above at no extra cost, sharing the capped Copilot allowance. Zendesk said no setup was needed and that turning the feature off means submitting a request form.
+    url: https://support.zendesk.com/hc/en-us/articles/10497898168090-Announcing-Copilot-AI-ticket-summaries-for-Professional-plans-and-above
+    quote: While we recommend experiencing the time-savings firsthand, you can request to turn off the feature for your account by submitting this form.
+    where: "The date is the table cell under 'Rollout starts'. The same page says: 'Ticket summaries are designed to be frictionless and will be ready for your team as it rolls out between May 05 through May 06.'"
+    date_evidence: May 05, 2026
+    checked: true
+  - date: "2026-05-06"
+    precision: day
+    vendor: adobe-acrobat
+    kind: feature_added
+    change: "Adobe introduced its 'productivity agent' in Acrobat AI plans (Acrobat Studio and the new Acrobat Express) and new sharing for PDF Spaces: a sender can publish a set of documents with a customized AI assistant that answers recipients' questions, and recipients need no account to view it."
+    url: https://news.adobe.com/news/2026/05/adobes-new-productivity-agent
+    quote: PDF Spaces can be viewed by anyone; no account required.
+    where: Adobe press release, 'Pricing and Availability' paragraph.
+    date_evidence: Wednesday, May 6, 2026 6:00 AM
+    checked: true
+  - date: "2026-05-06"
+    precision: day
+    vendor: monday
+    kind: pricing_changed
+    change: For customers who sign up to the monday AI work platform from this date, AI credits have to be bought together with seats (a minimum monthly quantity per tier). monday says this does not apply to monday CRM, dev or service.
+    url: https://support.monday.com/hc/en-us/articles/35277848309394-The-pricing-model-for-monday-AI-portfolio
+    quote: This means that when you purchase a monday AI work platform plan, AI credits must be purchased as part of your setup.
+    date_evidence: For customers who sign up to monday starting May 6, 2026, AI credits are included in the purchase flow from the start.
+    checked: true
+  - date: "2026-05-11"
+    precision: day
+    vendor: zendesk
+    kind: pricing_changed
+    change: Zendesk began removing the split between Essential and Advanced AI agents. Features that had needed the AI agents - Advanced add-on (agentic reasoning, multi-step procedures, outside API integrations) became part of Suite and Support plans. Announced March 30, 2026; Zendesk said the new experience would reach existing customers without the Advanced add-on between May 25 and June 12, 2026.
+    url: https://support.zendesk.com/hc/en-us/articles/10487730059034-Announcing-expanded-access-to-AI-agent-capabilities-for-all-Zendesk-customers
+    quote: The distinction between "Essential" and "Advanced" AI agent plans is being removed.
+    date_evidence: Beginning May 11, 2026, Zendesk will initiate a phased rollout of our new AI agent packaging model.
+    checked: true
+  - date: "2026-05-17"
+    precision: day
+    vendor: monday
+    kind: can_act
+    change: "monday.com's 'What's new' page lists 'Sidekick expanded actions': the Sidekick assistant can create sub-items, connect and mirror columns, manage folders and carry out any monday action from a chat."
+    url: https://monday.com/whats-new
+    quote: create sub-items, connect and mirror columns, manage folders, and execute any monday action through natural conversation.
+    date_evidence: May 17
+    checked: false
+  - date: "2026-05-21"
+    precision: day
+    vendor: docusign
+    kind: can_act
+    change: Docusign added an 'AI Connectors' section to its App Center, with listings for Claude Cowork and Google Gemini, so agreement data and actions can be reached from outside AI tools. The same release note records the renaming of Navigator to Agreement Manager and Maestro to Workflow Builder.
+    url: https://support.docusign.com/s/document-item?language=en_US&bundleId=meh1626122393871&topicId=cut1626724527550.html
+    quote: Docusign AI Connectors integrate Docusign IAM products with third-party AI and business platforms, such as Claude, Copilot, ChatGPT, Slack, and Teams.
+    where: 'Admin Release Notes 2026, under the heading for May 21, 2026. The rename sentence on the same page: "Navigator is now Agreement Manager, and Maestro is now Workflow Builder."'
+    date_evidence: Docusign Admin Release Notes | May 21, 2026
+    checked: true
+  - date: "2026-05-26"
+    precision: day
+    vendor: zendesk
+    kind: default_changed
+    change: Zendesk made admin copilot (AI insights, recommendations and a chat assistant for admins) available on Suite Professional and above at no extra cost. A new setting for the chat assistant was turned on by default for all admins. Rollout ran May 26 to June 2, 2026.
+    url: https://support.zendesk.com/hc/en-us/articles/10756096986394-Announcing-admin-copilot-for-Suite-Professional-and-above-accounts
+    quote: This setting is turned on by default, allowing all admins to use conversational assistance.
+    where: The date is the table cell under 'Rollout starts'.
+    date_evidence: May 26, 2026
+    checked: true
+  - date: "2026-05-31"
+    precision: month
+    vendor: slack
+    kind: can_act
+    change: Slackbot gained the ability to create and update Salesforce records. Slack says it can only reach Salesforce data the person has permission for and that admins and owners decide which record actions it can take. Listed under May 2026 without a day.
+    url: https://slack.com/help/articles/115004846068-Slack-updates-and-changes
+    quote: Let Slackbot take care of creating or updating Salesforce records for you.
+    date_evidence: May 2026
+    checked: true
+  - date: "2026-06-01"
+    precision: day
+    vendor: zoom
+    kind: can_act
+    change: Zoom made ZoomMate generally available, a separately priced assistant that Zoom says can carry out tasks in outside apps such as Salesforce, Jira, Slack and ServiceNow. Zoom's announcement says it started in North America with a gradual rollout.
+    url: https://news.zoom.com/zoom-launches-zoommate/
+    quote: Generally available today, ZoomMate combines agentic search, AI-generated presentations and deliverables, and automated execution in Salesforce, Jira, Slack, ServiceNow, and more
+    date_evidence: Published June 1, 2026
+    checked: true
+  - date: "2026-06-02"
+    precision: day
+    vendor: microsoft-365
+    kind: default_changed
+    change: Copilot in Word (web) began editing the document directly by default, without the user first switching editing on. Microsoft says users can turn this off and that changes stay trackable and reversible.
+    url: https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes
+    quote: Copilot is now able to edit documents by default in Word.
+    date_evidence: Updates released between May 19, 2026, June 2, 2026
+    checked: true
+  - date: "2026-06-09"
+    precision: day
+    vendor: github-copilot
+    kind: provider_changed
+    change: GitHub added Anthropic's Claude Fable 5 to Copilot as the first Claude model there that requires data retention (the post says Anthropic keeps prompts and outputs for up to 30 days). The policy is off by default for Business and Enterprise. Editor's notes on the page say access was suspended on June 12 and restored on July 1, 2026.
+    url: https://blog.github.com/changelog/2026-06-09-claude-fable-5-is-generally-available-for-github-copilot/
+    quote: Unlike other Claude models in GitHub Copilot, Claude Fable 5 requires data retention to operate Anthropic’s safety classifiers.
+    date_evidence: June 9, 2026
+    checked: true
+  - date: "2026-06-13"
+    precision: day
+    vendor: salesforce
+    kind: can_act
+    change: With the Summer '26 release, Salesforce made its hosted MCP servers generally available, which let outside AI clients such as Claude, ChatGPT and Cursor connect to a Salesforce org and its data over OAuth. Production rollouts ran from May 15 to June 13, 2026 depending on the instance.
+    url: https://developer.salesforce.com/blogs/2026/06/the-salesforce-developers-guide-to-the-summer-26-release
+    quote: Salesforce Hosted Standard MCP Servers are now generally available.
+    date_evidence: May 15, June 5, June 12, and June 13, 2026 (production rollouts), depending on your instance.
+    checked: true
+  - date: "2026-06-15"
+    precision: day
+    vendor: miro
+    kind: control_changed
+    change: Miro announced a 'Block MCP Access' guardrail in the Enterprise Guard add-on, which lets admins stop outside AI agents from reading or writing boards that carry chosen classification labels. The announcement says existing guardrails did not cover MCP connections. It is labelled 'Launched' but its text calls the feature 'upcoming'.
+    url: https://help.miro.com/hc/en-us/articles/36426868296338-Block-MCP-access-to-boards-with-sensitive-content-Intelligent-Guardrail
+    quote: existing Enterprise Guard guardrails don't apply to Miro MCP connections, meaning classified board content can flow to external AI systems without restriction.
+    date_evidence: '"created_at":"2026-06-15T13:59:05Z"'
+    date_url: https://help.miro.com/api/v2/help_center/en-us/articles/36426868296338.json
+    checked: true
+  - date: "2026-06-18"
+    precision: day
+    vendor: figma
+    kind: default_changed
+    change: Web search was added to the Figma design agent (then in beta). Figma says it is enabled by default at the organization level on Organization and Enterprise plans, where admins can manage it; each user still has to switch it on in chat.
+    url: https://www.figma.com/release-notes/archive/?title=search-the-web-in-the-figma-design-agent
+    quote: Web search is enabled by default in the organization, but individual users must toggle it on in chat.
+    date_evidence: JUN 18, 2026
+    checked: true
+  - date: "2026-06-22"
+    precision: day
+    vendor: asana
+    kind: provider_changed
+    change: Asana's subprocessor change log records Google (Google Cloud and Google Vertex) and Hyperdoc Inc. (Recall.ai) being added.
+    url: https://asana.com/terms/subprocessors
+    quote: Added Google, LLC (Google Cloud), Google, LLC (Google Vertex) and Hyperdoc Inc. (Recall.ai)
+    where: "'Updates' table at the bottom of the page."
+    date_evidence: June 22, 2026
+    checked: true
+  - date: "2026-06-22"
+    precision: day
+    vendor: zoom
+    kind: renamed
+    change: Zoom retired the 'AI Companion' name; the settings page formerly called AI Companion is now called AI. Zoom says the features themselves remain available.
+    url: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080363
+    quote: As a part of this change, the AI Companion settings page has been renamed to AI.
+    date_evidence: As of June 22, 2026, the name "AI Companion" has been retired.
+    date_url: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0074868
+    checked: true
+  - date: "2026-06-22"
+    precision: day
+    vendor: zoom
+    kind: feature_added
+    change: People who join a Zoom meeting late are automatically shown a pop-up offering an AI summary of what they missed. Zoom says the prompt appears when the Meeting Questions setting allows that participant to ask questions.
+    url: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080363
+    quote: Participants who join a meeting late are automatically shown a pop-up offering to use AI to summarize what they missed.
+    date_evidence: June 22, 2026
+    checked: true
+  - date: "2026-06-22"
+    precision: day
+    vendor: zoom
+    kind: feature_added
+    change: Zoom's mobile app began prompting users who have meeting summaries switched off (and not locked by an admin) to switch them on; one tap turns on both summaries and auto-start for all of that user's meetings. A similar desktop prompt is listed under May 18, 2026.
+    url: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080363
+    quote: Tapping Enable on either prompt activates both the meeting summary and auto-start summary settings across all of the user's meetings.
+    date_evidence: June 22, 2026
+    checked: true
+  - date: "2026-06-22"
+    precision: day
+    vendor: zoom
+    kind: control_changed
+    change: Zoom added an admin control that stops AI features in a meeting when a designated restricted user joins. Zoom says Meeting Summary, Meeting Questions and My Notes stop automatically and can't be started.
+    url: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080363
+    quote: Account owners and admins can restrict AI features in meetings when certain restricted users join.
+    date_evidence: June 22, 2026
+    checked: true
+  - date: "2026-06-23"
+    precision: day
+    vendor: clickup
+    kind: renamed
+    change: ClickUp launched Brain², its rebuilt successor to ClickUp Brain. ClickUp says it chooses among third-party models (Claude, ChatGPT, Gemini and others) for each job.
+    url: https://feedback.clickup.com/announcements/the-best-ai-isyourai-brain-is-here
+    quote: Brain² picks the best AI (Claude, ChatGPT, Gemini, etc.) for the job.
+    date_evidence: June 23, 2026
+    checked: true
+  - date: "2026-06-23"
+    precision: day
+    vendor: microsoft-365
+    kind: provider_changed
+    change: Microsoft added OpenAI to its Online Services subprocessor list, so some OpenAI models can be run by OpenAI itself and no longer only by Microsoft (Azure OpenAI). Microsoft says this option became available for use on July 9, 2026.
+    url: https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor
+    quote: OpenAI was added to the Microsoft Online Services Subprocessors List on June 23, 2026.
+    date_evidence: OpenAI was added to the Microsoft Online Services Subprocessors List on June 23, 2026.
+    checked: true
+  - date: "2026-06-25"
+    precision: day
+    vendor: intercom
+    kind: provider_changed
+    change: Intercom's subprocessor list took effect in a new version that names Eleven Labs and Cartesia AI for text-to-speech AI processing, in its US, EU and Australia data hosting lists. The prior version Intercom links to (effective April 9, 2025) names neither.
+    url: https://www.intercom.com/legal/subprocessors-list
+    quote: Eleven Labs, Inc. - AI processing (text to speech) (USA)
+    where: What changed was worked out by comparing this page with https://www.intercom.com/legal/subprocessors-list/old. 'Cartesia AI, Inc. - AI processing (text to speech) (USA)' is a separate line on the same page.
+    date_evidence: Effective June 25, 2026
+    checked: true
+  - date: "2026-06-26"
+    precision: day
+    vendor: canva
+    kind: pricing_changed
+    change: Canva's AI Product Terms effective 26 June 2026 added that users who reach an AI usage limit may be able to buy more (an 'AI Top-Up Add-On'). The same version dropped the separate audio-output ownership carve-out added in March.
+    url: https://www.canva.com/policies/ai-product-terms-2026-11-30/
+    quote: you may be able to purchase additional AI Usage Limits (for example, an AI Top-Up Add-On) to create further Outputs (without slowdowns or pauses).
+    where: Archived copy of the version effective 26 June 2026. The quoted sentence begins "Once you reach your limit,". Compared by text diff with the 16 March 2026 version.
+    date_evidence: These AI Product Terms are effective as of 26 June 2026.
+    checked: true
+  - date: "2026-06-29"
+    precision: week
+    vendor: atlassian
+    kind: default_changed
+    change: Trello gained a connection for outside AI assistants (MCP) with read and write settings added to Atlassian Administration. Atlassian says the settings exist only on the Enterprise plan and that MCP access is enabled by default. First listed as new in the week of June 22 to 29, 2026.
+    url: https://confluence.atlassian.com/cloud/blog/2026/06/atlassian-cloud-changes-jun-22-to-jun-29-2026
+    quote: These settings are only available with Enterprise plan and MCP access is enabled by default.
+    where: Trello section; item 'Manage Trello MCP permissions in Atlassian Administration'. The date is the page title (a week range). The same sentence is also on https://community.atlassian.com/release-notes/2Qtfth2B5hdgSraCJqoXK8, which shows a rollout schedule of 'December 2026'.
+    date_evidence: Atlassian Cloud changes Jun 22 to Jun 29, 2026
+    checked: true
+  - date: "2026-06-30"
+    precision: month
+    vendor: gong
+    kind: feature_added
+    change: Gong Assistant, Gong's conversational AI, was opened to everyone with a Gong seat, with file uploads and document creation from Gong data.
+    url: https://help.gong.io/docs/our-monthly-updates
+    quote: Gong Assistant is now available to everyone with a Gong seat, with more ways to create from your Gong data.
+    where: Collapsed section "June" under "Previous releases", item "More ways to create with Gong Assistant".
+    date_evidence: June
+    checked: true
+  - date: "2026-06-30"
+    precision: month
+    vendor: gong
+    kind: default_changed
+    change: Gong added permissions that let people build assets and create documents with Gong Assistant, and switched them on for all existing permission profiles.
+    url: https://help.gong.io/docs/release-notes
+    quote: By default, these settings are enabled for all existing permission profiles.
+    where: Collapsed section "2026" under "Previous technical release notes", heading "June", item "New Gong Assistant permissions".
+    date_evidence: June
+    checked: true
+  - date: "2026-06-30"
+    precision: month
+    vendor: slack
+    kind: feature_added
+    change: Slackbot began saving context from a person's Slack activity as 'memory' to use in later responses and drafts. Listed under June 2026 without a day.
+    url: https://slack.com/help/articles/115004846068-Slack-updates-and-changes
+    quote: Slackbot will now save relevant context from your Slack activity to use in responses and drafted content.
+    date_evidence: June 2026
+    checked: true
+  - date: "2026-06-30"
+    precision: month
+    vendor: slack
+    kind: can_act
+    change: Slackbot can be connected to other apps through MCP servers so that it can take actions in them from Slack. Slack says admins, owners and members with permission can install such apps. Listed under June 2026 without a day.
+    url: https://slack.com/help/articles/115004846068-Slack-updates-and-changes
+    quote: Install an app that includes a Model Context Protocol (MCP) server to connect Slackbot with that app so it can take actions right from Slack.
+    date_evidence: June 2026
+    checked: true
+  - date: "2026-07-01"
+    precision: day
+    vendor: microsoft-365
+    kind: feature_added
+    change: Copilot Chat in Outlook widened what it reads from a limited message context to the user's whole inbox, calendar and other enterprise data.
+    url: https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes
+    quote: Copilot Chat expands its data scope from limited message context to include full inbox, calendar, and enterprise data.
+    date_evidence: Updates released between June 17, 2026, and July 01, 2026.
+    checked: true
+  - date: "2026-07-01"
+    precision: day
+    vendor: notion
+    kind: can_act
+    change: Notion Agents gained the ability to work in Outlook mail and calendar once connected (triage email, draft replies, send messages, schedule meetings), and to read and create Word, Excel and PowerPoint files. The same release added Claude and Cursor as outside agents that can be assigned work inside Notion.
+    url: https://www.notion.com/releases/2026-07-01
+    quote: Connect Outlook Mail and Calendar and your Notion Agents can run your inbox and your schedule for you.
+    where: Under 'Your agent can use Outlook for you'. The date is the heading above the release note and is also in the page URL.
+    date_evidence: July 1, 2026
+    checked: true
+  - date: "2026-07-02"
+    precision: day
+    vendor: clickup
+    kind: can_act
+    change: ClickUp's Brain² release notes say Brain² can connect to any MCP-compatible service and read, write and act in those apps, and connect to Gmail, Outlook and Google Calendar.
+    url: https://feedback.clickup.com/announcements/brain-release-notes-takeover
+    quote: Any MCP-compatible service can be connected, so Brain² can read, write, and take action across your apps.
+    date_evidence: July 2, 2026
+    checked: true
+  - date: "2026-07-05"
+    precision: day
+    vendor: hubspot
+    kind: terms_changed
+    change: HubSpot withdrew terms it had announced as effective July 1, 2026. Those terms covered using business contact data and email engagement data for a shared enrichment dataset, and added AI agent provisions. Four days later HubSpot said it would not go ahead with them.
+    url: https://community.hubspot.com/t/we-got-this-wrong-and-we-are-fixing-it/152063
+    quote: We will not move forward with the terms of service changes we communicated on July 1, 2026.
+    where: "The withdrawal post (Announcements board, by a HubSpot employee) shows only 'Jul 5' with no year; the year comes from the notice HubSpot added at the top of its July 1 legal update post, which also says: 'This update and related terms are no longer in effect.'"
+    date_evidence: Please see the Community Blog post from July 5, 2026 for new details related to these terms.
+    date_url: https://community.hubspot.com/t/july-1-2026-contact-discovery-is-coming-soon-legal-update/151430
+    checked: true
+  - date: "2026-07-08"
+    precision: day
+    vendor: docusign
+    kind: default_changed
+    change: From 8 July 2026, customers who buy a paid eSignature plan on Docusign's website get the 'AI data controls' setting (use of anonymized data to improve AI) switched on by default; admins can turn it off. Docusign says this does not apply to web purchases before that date or to eSignature-only plans bought through a sales representative.
+    url: https://support.docusign.com/s/document-item?language=en_US&bundleId=meh1626122393871&topicId=cut1626724527550.html
+    quote: The AI data controls setting will be turned on by default for these accounts.
+    where: "Admin Release Notes 2026, under the heading for July 8, 2026. Docusign's AI Attachment carries the same date (\"Service Attachment Version Date: July 8, 2026\" at https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services). The record's summary already mentions the July 8 term"
+    date_evidence: Docusign Admin Release Notes | July 8, 2026
+    checked: true
+  - date: "2026-07-09"
+    precision: day
+    vendor: intercom
+    kind: can_act
+    change: "Intercom's Fin gained a Zapier connector: an admin connects a Zapier account and chooses which actions Fin may run during a conversation, such as creating a ticket, updating a CRM record or sending a Slack message."
+    url: https://www.intercom.com/changes/en/150988-zapier-mcp-connector
+    quote: Now you connect your Zapier account once, choose which actions Fin can use, and Fin runs them during the conversation — no custom code.
+    date_evidence: July 09, 2026
+    checked: true
+  - date: "2026-07-09"
+    precision: day
+    vendor: monday
+    kind: can_act
+    change: monday.com's 'What's new' page lists that automations can be created, read, deleted and disabled by Sidekick or by any outside agent connected through MCP.
+    url: https://monday.com/whats-new
+    quote: Create, read, delete, and disable automations from any agent — no UI required.
+    where: The page shows 'July 9'; the full date with the year is in the page markup.
+    date_evidence: July 9, 2026
+    checked: true
+  - date: "2026-07-16"
+    precision: day
+    vendor: monday
+    kind: can_act
+    change: monday.com's 'What's new' page lists an MCP Block for AI Workflows, which lets a workflow run actions in any outside app that has a public MCP server.
+    url: https://monday.com/whats-new
+    quote: Use the MCP Block for workflows to run actions on any 3rd party app that has a public MCP server.
+    where: The page shows 'July 16'; the full date with the year is in the page markup.
+    date_evidence: July 16, 2026
+    checked: true
+  - date: "2026-07-21"
+    precision: day
+    vendor: otter
+    kind: feature_added
+    change: Otter launched Live Assist, a real-time coaching agent that shows private tips during a call, for Otter Enterprise customers.
+    url: https://otter.ai/blog/otter-ai-introduces-live-assist-the-first-live-coaching-agent-for-every-call
+    quote: Live Assist is available today to Otter Enterprise customers.
+    date_evidence: Jul 21, 2026
+    checked: true
+  - date: "2026-07-22"
+    precision: day
+    vendor: loom
+    kind: feature_added
+    change: "Loom began rolling out video prompts in beta to Business + AI and Enterprise customers: a screen recording is turned into a structured action plan for AI agents or into Jira work items."
+    url: https://www.atlassian.com/blog/loom/introducing-loom-video-prompts
+    quote: Video prompts are now rolling out in beta via the Loom Chrome extension for Loom customers on Business + AI or Enterprise plans.
+    date_evidence: July 22, 2026
+    checked: true
+  - date: "2026-07-24"
+    precision: day
+    vendor: microsoft-365
+    kind: default_changed
+    change: "Microsoft says OpenAI-operated models are enabled for all users at eligible commercial customers from this date unless an admin selects 'No users' for the setting. (Microsoft's sentence is 41 words, so it is split here: the first part is in date_evidence, the rest in quote.)"
+    url: https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor
+    quote: unless you specifically disable the use of OpenAI operated models by selecting No users for the setting in the Microsoft 365 admin center.
+    date_evidence: As of July 24, 2026, OpenAI operated models are enabled for all users for eligible commercial customers
+    checked: true
+  - date: "2026-07-31"
+    precision: month
+    vendor: dropbox
+    kind: can_act
+    change: "The Dropbox app for ChatGPT (and Codex) went from reading, saving and sharing to taking actions: organizing files and folders, creating file requests and running multi-step workflows. Dropbox lists it as available for all Dropbox accounts."
+    url: https://www.dropbox.com/release-notes
+    quote: you can now organize files and folders, generate file requests, and execute multi-step workflows with Dropbox-created skills.
+    where: 'The date is the month heading above this item on the page; the vendor gives no day. Item title: "Expanded Dropbox capabilities in ChatGPT, ChatGPT Work and Codex".'
+    date_evidence: July 2026
+    checked: true
+  - date: "2026-08-05"
+    precision: day
+    vendor: docusign
+    kind: provider_changed
+    change: Docusign's sub-processor notice added Sierra Technologies (United States) as an in-product chatbot for customer support, and relabelled its AI suppliers (Microsoft Azure AI Services, Lexion, Google Vertex AI) from 'Navigator' to 'Agreement Manager'.
+    url: https://www.docusign.com/trust/alerts/update-subprocessor-list-for-docusign-services-august-5-2026
+    quote: "Added: Sierra Technologies, Inc. in the U.S., an in-product chatbot for customer support services."
+    date_evidence: 08/05/2026
+    checked: true
+  - date: "2026-08-06"
+    precision: day
+    vendor: otter
+    kind: feature_added
+    change: "Otter's desktop app gained Automatic Recording: it detects a meeting by watching for the device microphone turning on. The post lists three options per meeting platform and marks \"Remind me to record\" as the default selected option."
+    url: https://otter.ai/blog/never-miss-the-conversation-introducing-automatic-recording-in-otter-desktop
+    quote: With Automatic Recording, Otter can detect when a meeting starts, by monitoring when your on device microphone becomes active, then automatically begin capturing the conversation.
+    date_evidence: Aug 6, 2026
+    checked: true
+  - date: "2026-08-10"
+    precision: day
+    vendor: asana
+    kind: terms_changed
+    change: A new version of Asana's Product-Specific Terms took effect with a section on AI agents (AI Teammates and Asana Dash). Their use is metered in 'AI Requests', and features that need them stop once the allowance runs out unless more are bought or on-demand charges are authorised. The version dated June 22, 2026 has no such section.
+    url: https://asana.com/terms/asana-product-specific-terms-08312026
+    quote: features requiring AI Requests will not be available until additional AI Requests are purchased or Customer authorizes on-demand charges for AI Requests.
+    where: Archived version linked as 'August 31, 2026' under 'Previous Asana Product Specific Terms' on the current terms page.
+    date_evidence: "Last Updated: July 10, 2026 | Effective Date: August 10, 2026"
+    checked: true
+  - date: "2026-08-10"
+    precision: day
+    vendor: miro
+    kind: feature_added
+    change: Miro announced that boards now show, in each item's info box, when Miro AI created or changed that content, and that the same activity is recorded in audit and content logs for admins.
+    url: https://help.miro.com/hc/en-us/articles/37960192328722-Miro-AI-attribution-and-transparency
+    quote: shows when AI has created or modified content on your board directly in the widget infobox, so you always know what AI touched and when.
+    date_evidence: '"created_at":"2026-08-10T16:00:07Z"'
+    date_url: https://help.miro.com/api/v2/help_center/en-us/articles/37960192328722.json
+    checked: true
+  - date: "2026-08-11"
+    precision: day
+    vendor: docusign
+    kind: provider_changed
+    change: Docusign added Microsoft Azure AI Services (United States) as a sub-processor for an in-product chatbot AI agent that carries out account admin actions such as password resets.
+    url: https://www.docusign.com/trust/alerts/update-subprocessor-list-for-docusign-services-august-11-2026
+    quote: Microsoft Corporation (Azure AI Services) in the U.S. as an in-product chatbot AI agent for account admin actions (e.g., password reset) for customer support services.
+    where: The list item begins with the word "Added:".
+    date_evidence: 08/11/2026
+    checked: true
+  - date: "2026-08-11"
+    precision: day
+    vendor: loom
+    kind: can_act
+    change: Loom tools were added to the preview of Atlassian's Rovo MCP v2 server for all customers. The post says an MCP-connected agent can read transcripts and comments, comment and share, move, rename or change visibility of videos, and upload new ones, within the user's Loom permissions.
+    url: https://community.atlassian.com/forums/discussion/3274301/loom-tools-are-live-on-rovo-mcp-v2-preview-your-recordings-now-agent-ready
+    quote: Loom tools are now part of the Atlassian Rovo MCP v2 Preview, available to all customers.
+    where: Atlassian Community post by a Loom product manager (labelled "Atlassian Team").
+    date_evidence: Aug 11, 2026
+    checked: true
+  - date: "2026-08-12"
+    precision: day
+    vendor: grammarly
+    kind: can_act
+    change: Superhuman launched Go 1.0. People can build their own agents that run on a schedule, on an event or as they type, and pull data from connected apps; the post says connecting work apps and creating custom agents needs a paid plan (Pro, Business or Enterprise).
+    url: https://blog.superhuman.com/go-1-0/
+    quote: Anyone can build custom agents that show up everywhere.
+    date_evidence: Aug 12, 2026
+    checked: true
+  - date: "2026-08-13"
+    precision: day
+    vendor: intercom
+    kind: default_changed
+    change: Intercom launched Fin memory, which keeps context from a contact's past conversations (recent messages and summaries for 45 days, personal details for 180 days). Its help page says the feature is on by default for every Fin for Service workspace and can be turned off in workspace security settings.
+    url: https://www.intercom.com/help/en/articles/16001516-fin-memory
+    quote: Fin Memory is on by default for all Fin for Service workspaces.
+    where: "The quote is under 'Availability and behavior' on the help article, which carries no fixed date. The date is from Intercom's changelog entry 'Fin now remembers past conversations', which says: 'Fin remembers what's already been covered, so returning customers continue from the next step instead of t"
+    date_evidence: August 13, 2026
+    date_url: https://www.intercom.com/changes/en/154444-fin-now-remembers-past-conversations
+    checked: true
+  - date: "2026-08-17"
+    precision: day
+    vendor: atlassian
+    kind: terms_changed
+    change: "Atlassian's data contribution change took effect: it now uses customers' metadata and in-app data, according to each organization's settings, to improve its apps and AI for all customers. Its customer agreement, AI terms, data processing addendum and privacy policy were updated the same day."
+    url: https://www.atlassian.com/trust/ai/data-contribution/faqs
+    quote: Changes to how Atlassian will use metadata and in-app data to improve apps and experiences for all customers went into effect on August 17, 2026.
+    where: "Both quotes are inside collapsed FAQ answers: 'When did this change go into effect for my organization?' and 'Is this change reflected in Atlassian's terms of service?'. The page's visible intro also says: 'These changes are reflected in our customer terms and went into effect on August 17, 2026.'"
+    date_evidence: Our updated Atlassian Customer Agreement, AI Terms, Data Processing Addendum, and Privacy Policy went into effect on August 17, 2026.
+    checked: true
+  - date: "2026-08-17"
+    precision: day
+    vendor: loom
+    kind: terms_changed
+    change: Atlassian's change to how it uses customer metadata and in-app data to improve its apps and AI took effect, with new data contribution settings. Loom has no such settings yet, and Atlassian says it does not use that data from Loom until they exist.
+    url: https://support.atlassian.com/security-and-access-policies/docs/data-contribution-settings-availability/
+    quote: Atlassian doesn’t use metadata or in-app data from apps that do not yet have data contribution settings available, such as Loom or Bitbucket.
+    date_evidence: These changes are reflected in our customer terms and went into effect on August 17, 2026.
+    date_url: https://www.atlassian.com/trust/ai/data-contribution/faqs
+    checked: true
+  - date: "2026-08-17"
+    precision: day
+    vendor: miro
+    kind: pricing_changed
+    change: Miro renamed its Enterprise licences (Standard became Collaborate, Advanced became Accelerate) and added entitlements at no extra cost. The Accelerate licence now includes Prototypes and AI Workflows.
+    url: https://help.miro.com/hc/en-us/articles/37758446099602-Miro-Enterprise-Licensing-New-Names-More-Entitlements
+    quote: Engage, Nesting in tables, Prototypes, AI Workflows
+    where: "'Now Includes' cell in the Advanced / Accelerate row of the table."
+    date_evidence: Starting August 17, we're evolving our Enterprise license structure with new names and more entitlements included in your licenses at no additional cost.
+    checked: true
+  - date: "2026-08-18"
+    precision: day
+    vendor: clickup
+    kind: can_act
+    change: ClickUp's Super Agents gained the ability to use tools from any external MCP server a user or workspace connects.
+    url: https://feedback.clickup.com/announcements/release-notes-407
+    quote: "Super Agents can now use tools from any external MCP server: your CRM, support desk, data warehouse, whatever you connect."
+    date_evidence: August 18, 2026
+    checked: true
+  - date: "2026-08-18"
+    precision: day
+    vendor: clickup
+    kind: feature_added
+    change: ClickUp's AI Notetaker began capturing the in-meeting chat from Zoom, Google Meet and Microsoft Teams and adding it to the generated notes with the sender's name.
+    url: https://feedback.clickup.com/announcements/release-notes-407
+    quote: Your video call's chat history is now captured in AI Notetaker.
+    date_evidence: August 18, 2026
+    checked: true
+  - date: "2026-08-18"
+    precision: day
+    vendor: docusign
+    kind: default_changed
+    change: Docusign told IAM customers in North America that AI agents and chat would appear in their accounts on 18 August 2026 unless an admin chose 'Keep It Off' on the AI Control Settings page. The opt-out buttons appeared in accounts between 16 and 22 July 2026.
+    url: https://support.docusign.com/s/document-item?language=en_US&bundleId=meh1626122393871&topicId=cut1626724527550.html
+    quote: On August 18, 2026, IAM customers that do not opt out will see agents in their account.
+    where: Admin Release Notes 2026, under the heading "Docusign Admin Release Notes | July 15, 2026". The date is the announced switch-on date; I did not find a later note confirming it happened on that day.
+    date_evidence: On August 18, 2026, IAM customers that do not opt out will see agents in their account.
+    checked: true
+  - date: "2026-08-24"
+    precision: day
+    vendor: box
+    kind: control_changed
+    change: "Box began rolling out an Admin Console Models page: admins can turn individual AI models on or off for the Box Agent and hide models that do not meet FedRAMP, DoD or ISMAP requirements. Box says the rollout started 24 August and ran into early September; AI Home stays off by default for those who had not enabled it."
+    url: https://support.box.com/hc/en-us/articles/54760227120787-Admin-model-controls-for-the-Box-Agent
+    quote: including the ability to disable or enable specific models based on compliance, tier, provider, or preferences.
+    where: 'The page also says: "This feature started roll out to customers on August 24 and continues through early September." (no year in that sentence; the year comes from the Posted date).'
+    date_evidence: Posted Aug 24, 2026
+    checked: true
+  - date: "2026-08-26"
+    precision: day
+    vendor: github-copilot
+    kind: default_changed
+    change: GitHub began enforcing a default policy for generally available Copilot models on Business and Enterprise (rollout through September 1). Models an admin had never configured now follow the policy, which is enabled unless the admin changed it; open-weight models and models needing data retention are excluded.
+    url: https://blog.github.com/changelog/2026-08-26-global-model-policy-generally-available/
+    quote: If your policy is enabled — which is the default — those models will become available to your users.
+    date_evidence: August 26, 2026
+    checked: true
+  - date: "2026-08-31"
+    precision: day
+    vendor: asana
+    kind: provider_changed
+    change: Asana's subprocessor change log records Fireworks AI being added as a cloud service provider.
+    url: https://asana.com/terms/subprocessors
+    quote: Added Fireworks AI, Inc. as a Cloud Service Provider
+    where: "'Updates' table at the bottom of the page."
+    date_evidence: August 31, 2026
+    checked: true
+  - date: "2026-08-31"
+    precision: day
+    vendor: atlassian
+    kind: pricing_changed
+    change: Atlassian's Rovo credits page says its current table of Rovo credits charged per billable event (free, basic and premium tiers) applies to all usage and forecasts from August 31, 2026, and that earlier usage uses the previous pricing. (Pay-as-you-go billing for Rovo credits started later, on December 3, 2026, which is outside this window.)
+    url: https://support.atlassian.com/rovo/docs/rovo-usage-limits/
+    quote: The pricing in the table below applies to all usage and forecasts starting August 31, 2026.
+    date_evidence: The pricing in the table below applies to all usage and forecasts starting August 31, 2026.
+    checked: true
+  - date: "2026-08-31"
+    precision: month
+    vendor: gong
+    kind: can_act
+    change: Gong added an admin area for connecting and managing outside AI clients (Claude, ChatGPT, Copilot) that reach Gong data through MCP; the same month's notes say Gong became available in the ChatGPT Apps directory.
+    url: https://help.gong.io/docs/our-monthly-updates
+    quote: Connect and manage MCP clients including Claude, ChatGPT, and Copilot from the Gong admin area.
+    where: Collapsed section "August" under "Previous releases", item "Manage your MCP integrations inside Gong".
+    date_evidence: August
+    checked: true
+  - date: "2026-08-31"
+    precision: month
+    vendor: slack
+    kind: control_changed
+    change: Slack added a setting that lets the primary owner decide whether newly released Slack AI features are switched on automatically. Listed under August 2026 without a day.
+    url: https://slack.com/help/articles/115004846068-Slack-updates-and-changes
+    quote: Org Primary Owners (Enterprise Grid and Enterprise+ plans) can decide whether newly-released Slack AI features are automatically turned on.
+    date_evidence: August 2026
+    checked: true
+  - date: "2026-09-01"
+    precision: day
+    vendor: asana
+    kind: terms_changed
+    change: A new Asana Privacy Statement took effect. Compared with the version effective January 1, 2026, it adds that Asana uses LLMs to analyse aggregated or de-identified usage data (usage patterns, quality of AI responses), with an opt-out in the Admin Console, and that it may analyse prompts and metadata for consumption billing.
+    url: https://asana.com/terms/privacy-statement
+    quote: use LLMsto analyze and identify usage patterns or judge the accuracy, usefulness, or quality of Asana features including AI responses.
+    where: In the list of purposes under how Asana uses information. The page renders 'LLMsto' with no space, so the quote keeps it.
+    date_evidence: "UPDATED: AUGUST 2026 | EFFECTIVE: SEPTEMBER 1, 2026"
+    checked: true
+  - date: "2026-09-01"
+    precision: day
+    vendor: dropbox
+    kind: terms_changed
+    change: Dropbox posted a revised Privacy Policy that takes effect on 1 January 2027. The new text adds a sentence pointing to its FAQ for how customer content ("Your Stuff") may be used to improve the services; the current policy has no such sentence.
+    url: https://www.dropbox.com/privacy2026
+    quote: Please see our FAQ for more detail regarding how Your Stuff may be used to improve the Services.
+    where: 'Comparison with the current policy at https://www.dropbox.com/privacy was done by text diff today; the page shows "Effective: January 1, 2027".'
+    date_evidence: "Posted: September 1, 2026"
+    checked: true
+  - date: "2026-09-08"
+    precision: day
+    vendor: box
+    kind: default_changed
+    change: Box moved its ChatGPT and Claude integrations from 'Available' to 'Added by Default' and switched on the 'Ask ChatGPT' and 'Ask Claude' actions in file previews. Admins who had disabled or blocked the integrations kept that setting; others had to opt out by disabling the integration.
+    url: https://support.box.com/hc/en-us/articles/54344125154067-ChatGPT-and-Claude-moving-to-Added-by-Default
+    quote: If Claude and/or ChatGPT are currently set to Available, they will move to Added by Default.
+    where: Announcement posted Aug 12, 2026. Already described in the record's summary, but its changelog entry is dated 2026-12-03, so it is listed here with the vendor date.
+    date_evidence: This change goes live on September 8, 2026.
+    checked: true
+  - date: "2026-09-09"
+    precision: day
+    vendor: adobe-acrobat
+    kind: can_act
+    change: "Adobe added enterprise features to Acrobat Studio: 'Knowledge Base', which answers questions from document collections kept in sync from SharePoint or Google Drive, and 'Analyzer', which extracts structured data from large document sets."
+    url: https://news.adobe.com/news/2026/09/adobe-productivity-agent-in-acrobat-now-transforms-complex-documents
+    quote: Files sync from SharePoint or Google Drive, keeping information current.
+    where: 'Adobe press release. Availability sentence on the same page: "Knowledge Base, Analyzer, as well as all audio and visual capabilities, are available in Acrobat Studio for enterprise."'
+    date_evidence: Wednesday, September 9, 2026 6:00 AM
+    checked: true
+  - date: "2026-09-09"
+    precision: day
+    vendor: notion
+    kind: control_changed
+    change: "Notion added model controls: workspace owners on Business and Enterprise plans can choose which AI models are available in Notion Agent and in Custom Agents, and set a default model for Custom Agents."
+    url: https://www.notion.com/releases/2026-09-09
+    quote: workspace owners can choose which AI models are available in Notion Agent and Custom Agents separately, and set a default model for Custom Agents.
+    where: The quote starts mid-sentence (after 'With model controls,'). The date is the heading above the release note and is also in the page URL.
+    date_evidence: September 9, 2026
+    checked: true
+  - date: "2026-09-15"
+    precision: day
+    vendor: google-workspace
+    kind: can_act
+    change: Gemini in Workspace gained connections to outside apps (Asana, Atlassian Rovo, HubSpot, Mailchimp, QuickBooks, Monday and Salesforce) through MCP.
+    url: https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in-Google-Workspace.html
+    quote: directly interact with Asana, Atlassian Rovo, HubSpot, Intuit Mailchimp, Intuit QuickBooks, Monday, and Salesforce through Model Context Protocol (MCP) integrations.
+    date_evidence: September 15, 2026
+    checked: true
+  - date: "2026-09-16"
+    precision: day
+    vendor: asana
+    kind: default_changed
+    change: "Asana began 'data contributions': de-identified 'usage pattern' labels derived from customers' activity, produced by sending interactions to a third-party model. On by default for Starter and Advanced (admins can turn it off) and fixed on for Personal. For Enterprise, the default depends on region, and customers on negotiated terms start at their next renewal after this date. Asana says the data is not used to train AI models."
+    url: https://help.asana.com/s/article/data-contributions
+    quote: For Starter and Advanced, sharing usage patterns is on by default, and admins can turn it off.
+    date_evidence: For our Advanced, Personal, or Starter domains, data contributions will start on September 16th, 2026.
+    checked: true
+  - date: "2026-09-16"
+    precision: day
+    vendor: hubspot
+    kind: pricing_changed
+    change: HubSpot changed its terms so that pay-as-you-go is the default when an account goes over its HubSpot Credits limit. HubSpot's terms tie credits to its AI features (the April 2026 update describes action-based and resolution-based AI features using credits).
+    url: https://community.hubspot.com/t/september-16-2026-legal-update/158698
+    quote: We’ve updated the definition of “Overages” to reflect Pay-as-You-Go as the new default for when you exceed your HubSpot Credits Limit.
+    where: "HubSpot's summary post, under 'General Terms'. HubSpot's legal pages also show 'Last Modified: September 16, 2026'."
+    date_evidence: September 16, 2026, Legal Update
+    checked: true
+  - date: "2026-09-16"
+    precision: day
+    vendor: hubspot
+    kind: terms_changed
+    change: "HubSpot added AI agent provisions to its terms: a new 'AI Agents' section in the Product Specific Terms on the customer's responsibilities for agents, and prohibited acts for AI agents in the Acceptable Use Policy."
+    url: https://community.hubspot.com/t/september-16-2026-legal-update/158698
+    quote: The ‘Prohibited Acts’ section of the Acceptable Use Policy now includes prohibited acts for AI Agents.
+    where: Same post, under 'Acceptable Use Policy'. The sentence about the new 'AI Agents' section (under 'Product Specific Terms') is longer than 25 words, so it isn't quoted.
+    date_evidence: September 16, 2026, Legal Update
+    checked: true
+  - date: "2026-09-23"
+    precision: day
+    vendor: microsoft-365
+    kind: can_act
+    change: Microsoft's release notes introduced Copilot Cowork, which takes a described outcome, gathers context from the user's email, meetings, chats, files and business data, and works across tools to return finished results. The note doesn't state which licence it needs or whether it is on by default.
+    url: https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes
+    quote: Cowork gathers context from your emails, meetings, chats, files, and business data, works across tools and systems, and returns completed results.
+    date_evidence: Updates released between August 26, 2026, and September 22, 2026.
+    checked: true
+  - date: "2026-09-24"
+    precision: day
+    vendor: adobe-acrobat
+    kind: can_act
+    change: Adobe added Acrobat tools to its plugin for Claude, so PDFs can be organized, redacted, converted and exported from inside a Claude conversation.
+    url: https://blog.adobe.com/en/publish/2026/09/24/adobe-comes-to-gemini-expands-what-you-can-do-in-claude
+    quote: For the first time, Adobe for Claude brings popular Acrobat tools into the conversation, so you can work with PDFs without breaking your flow.
+    where: Adobe blog post; the date appears under the author's name in the form 09-24-2026.
+    date_evidence: 09-24-2026
+    checked: true
+  - date: "2026-09-29"
+    precision: day
+    vendor: google-workspace
+    kind: default_changed
+    change: A new Google Meet admin setting that automatically takes AI notes in meetings with three or more people took effect, on by default for Business Standard and Business Plus. Google says it is off by default for Enterprise Standard, Enterprise Plus, Frontline Plus and the AI Pro for Education add-on.
+    url: https://workspaceupdates.googleblog.com/2026/09/new-google-meet-take-notes-for-me-settings-for-admins-and-end-users-take-effect-September-29th.html
+    quote: "Admins for Business Standard and Business Plus organizations: This new setting is ON by default and will begin impacting users on September 29th."
+    date_evidence: These settings will begin impacting end users on September 29th 2026.
+    checked: true
+  - date: "2026-09-30"
+    precision: month
+    vendor: dropbox
+    kind: can_act
+    change: "Dropbox added connections that let outside AI assistants reach Dropbox content: Google Gemini and Meta's assistant (listed as available for all users), browsing Dropbox files inside ChatGPT, and reading, creating and editing Paper docs through the Dropbox MCP server."
+    url: https://www.dropbox.com/release-notes
+    quote: You can now connect your Dropbox account to Google Gemini, bringing your Dropbox content into your AI conversations.
+    where: 'The date is the month heading above this item on the page; the vendor gives no day. Item title: "Connect Dropbox to Google Gemini".'
+    date_evidence: September 2026
+    checked: true
+  - date: "2026-09-30"
+    precision: month
+    vendor: gong
+    kind: renamed
+    change: Gong renamed Smart Trackers to AI Trackers across the product.
+    url: https://help.gong.io/docs/our-monthly-updates
+    quote: Smart Trackers are now called AI Trackers across Gong.
+    where: Collapsed section "September" under "Previous releases", item "Smart Trackers are now AI Trackers".
+    date_evidence: September
+    checked: true
+  - date: "2026-10-06"
+    precision: day
+    vendor: figma
+    kind: feature_added
+    change: Figma's release note titled 'The Figma agent is generally available' says the agent is exiting beta, and that its use counts against AI credits from this date.
+    url: https://www.figma.com/release-notes/?title=the-figma-agent-is-generally-available
+    quote: The Figma agent uses AI credits as of Oct 6.
+    date_evidence: OCT 6, 2026
+    checked: true
+  - date: "2026-10-08"
+    precision: day
+    vendor: box
+    kind: pricing_changed
+    change: "Box added a Usage page in Box AI admin settings: admins can raise daily Box AI quotas for one user or the whole enterprise, paid for from the organization's AI Units, and can enable overage with a monthly limit once the monthly entitlement runs out."
+    url: https://support.box.com/hc/en-us/articles/56232548484627-Box-is-adding-new-visibility-into-AI-usage-and-entitlements-Oct-2026
+    quote: Daily quota increases are assigned and charged in AI Units, drawing from your organization's AI Unit pool, and unused daily allocations do not roll over.
+    where: Release note labelled "Phased GA".
+    date_evidence: Posted Oct 8, 2026
+    checked: true
+  - date: "2026-10-09"
+    precision: day
+    vendor: salesforce
+    kind: default_changed
+    change: With the Winter '27 release, the Agentforce platform is turned on by default. Salesforce's developer blog (dated October 5) says the release had reached most instances, with the final rollout on October 9, 2026.
+    url: https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release
+    quote: "Also new: Compare and merge agent versions in Agentforce Builder, and the Agentforce platform is now turned on by default."
+    date_evidence: The Winter ’27 release has deployed across most instances, with the final rollout set for October 9, 2026.
+    checked: true
+  - date: "2026-10-12"
+    precision: day
+    vendor: google-workspace
+    kind: feature_added
+    change: Google began rolling out Gmail's AI Inbox, which pulls to-dos and topic summaries out of email, to paid Workspace editions (US, English only at first). The post is dated October 15 and says rollout started October 12 for Rapid Release domains and October 26 for Scheduled Release.
+    url: https://workspaceupdates.googleblog.com/2026/10/gmails-ai-inbox-is-rolling-out-to-paid-Workspace-users.html
+    quote: Starting today, we’re expanding AI Inbox to paid Google Workspace users.
+    date_evidence: "Rapid Release domains: Gradual rollout (up to 15 days for visibility) started on October 12, 2026"
+    checked: true
+  - date: "2026-10-13"
+    precision: day
+    vendor: notion
+    kind: can_act
+    change: Notion 3.8 let Notion Agent and Custom Agents connect to more than 150 outside tools through MCP and take action in them, and added admin controls showing who connected each outside AI tool to the workspace, with the option to revoke access.
+    url: https://www.notion.com/releases/2026-10-13
+    quote: MCP connections let Notion Agent and Custom Agents draw on context from those tools and take action across them.
+    where: Under 'Connect your Notion Agents to 150+ tools with MCP'. The date is the heading above the release note and is also in the page URL.
+    date_evidence: October 13, 2026
+    checked: true
+  - date: "2026-10-16"
+    precision: day
+    vendor: grammarly
+    kind: feature_added
+    change: "File Upload was added to Superhuman Go for Free and Pro users: files can be attached to a Go chat to be summarized, queried or used to build an agent."
+    url: https://support.grammarly.com/hc/en-us/articles/19810879382285-Grammarly-and-Superhuman-Go-bug-resolution-updates-and-release-notes
+    quote: We’ve introduced File Upload in Superhuman Go.
+    where: 'Release-notes table, section "Superhuman Go", row dated October 16, 2026 (Plan column: "Free and Pro users").'
+    date_evidence: October 16, 2026
+    checked: true
+  - date: "2026-10-16"
+    precision: day
+    vendor: hubspot
+    kind: provider_changed
+    change: "Three new HubSpot AI sub-processors took effect: Baseten Labs (AI service provider) and Bright Data and Exa Labs (web search results). HubSpot announced them on September 16, 2026."
+    url: https://legal.hubspot.com/sub-processors-page
+    quote: Bright Data Ltd. (Effective October 16, 2026)
+    where: "Table cells in the 'Feature Specific Sub-Processors' table; 'Baseten Labs, Inc. (Effective October 16, 2026)' is a third cell. The September 16 post says: 'We’ve added three new Sub-Processors to the Sub-Processors Page list: Baseten Labs, Inc., Bright Data Ltd., and Exa Labs, Inc.'"
+    date_evidence: Exa Labs, Inc. (Effective October 16, 2026)
+    checked: true
+  - date: "2026-10-20"
+    precision: day
+    vendor: salesforce
+    kind: provider_changed
+    change: Salesforce rerouted requests for Google's Gemini 2.5 Pro, Flash and Flash-Lite models to Gemini 3.5 models. Salesforce's admin blog told customers that responses could change and to test prompts beforehand.
+    url: https://admin.salesforce.com/blog/2026/jens-top-winter-27-release-features-for-admins
+    quote: On October 20, 2026, Gemini 2.5 Pro, Flash, and Flash-Lite model requests will automatically reroute to Gemini 3.5 Pro, Flash, and Flash-Lite.
+    date_evidence: On October 20, 2026, Gemini 2.5 Pro, Flash, and Flash-Lite model requests will automatically reroute to Gemini 3.5 Pro, Flash, and Flash-Lite.
+    checked: true
+  - date: "2026-10-21"
+    precision: day
+    vendor: box
+    kind: control_changed
+    change: Box made Agent Guardrails generally available for custom agents built in AI Studio. Admins can set enterprise-wide default limits on where an agent may upload a file, upload a file version or create a Box Note; the defaults apply to new agents only.
+    url: https://support.box.com/hc/en-us/articles/56644240722579-Announcing-Agent-Guardrails-for-Box-custom-agents-Oct-2026
+    quote: Admins can now set default guardrails for all custom agents from Admin Console > Box AI > Security.
+    where: Release note labelled "Update GA". An earlier announcement of the same feature is "Posted Sep 9, 2026" at https://support.box.com/hc/en-us/articles/55257847126931-Announcing-Agent-Guardrails-for-Box-custom-agents
+    date_evidence: Posted Oct 21, 2026
+    checked: true
+  - date: "2026-10-22"
+    precision: day
+    vendor: github-copilot
+    kind: default_changed
+    change: GitHub began enforcing a global default policy for generally available Copilot features and client capabilities on Business and Enterprise (rollout through October 26). Features an admin had left unconfigured were set once according to that policy; explicit choices were kept.
+    url: https://blog.github.com/changelog/2026-10-22-global-default-for-copilot-features-generally-available/
+    quote: Eligible features left unconfigured will be set according to the global policy.
+    date_evidence: October 22, 2026
+    checked: true
+  - date: "2026-10-26"
+    precision: day
+    vendor: atlassian
+    kind: control_changed
+    change: Atlassian moved the controls for built-in third-party actions and MCP tools from each site to one organization-level setting called Included tools, and is retiring the site-level switches. It ran a one-time migration on October 26, 2026; the new organization setting starts as Enabled, and Atlassian says earlier site restrictions carry over as product-level overrides.
+    url: https://community.atlassian.com/release-notes/5mjepqpWmNtRpQRToyHCTs
+    quote: The organization-level setting starts as Enabled, but this will not silently re-enable previously restricted tools.
+    where: Release note 'Organization-level controls for default tools'. The date evidence is the opening label of a 28-word sentence that is too long to quote whole, so it stops at the colon. The page header shows 'Rollout schedule December 2026'.
+    date_evidence: "One-time migration on October 26, 2026:"
+    checked: true
+  - date: "2026-10-27"
+    precision: day
+    vendor: otter
+    kind: feature_added
+    change: Otter made Work Mode available to all paid users. Work Mode uses conversation history and connected apps to produce pre-meeting briefs, documents, follow-up emails and CRM updates for review.
+    url: https://otter.ai/blog/otter-rethinks-the-meeting-new-ai-preps-you-coaches-you-and-follows-through
+    quote: Work Mode is available today for all paid users.
+    date_evidence: Oct 27, 2026
+    checked: true
+  - date: "2026-10-28"
+    precision: day
+    vendor: github-copilot
+    kind: default_changed
+    change: GitHub merged Copilot Chat on github.com, Copilot Chat in GitHub Mobile and the Copilot cloud agent into one experience governed by a single policy, which GitHub had announced would be enabled by default after launch. The rollout started October 28.
+    url: https://blog.github.com/changelog/2026-08-28-upcoming-changes-to-github-copilot-policies-and-billing/
+    quote: This unified Copilot experience will be enabled by default after launch.
+    where: Quote is from the August 28, 2026 advance notice, under the heading about the three experiences converging.
+    date_evidence: The new Copilot cloud experience is available on paid Copilot plans only and is rolling out to users starting October 28th.
+    date_url: https://blog.github.com/changelog/2026-10-28-work-from-anywhere-with-a-new-connected-copilot-cloud-experience/
+    checked: true
+  - date: "2026-10-28"
+    precision: day
+    vendor: github-copilot
+    kind: control_changed
+    change: With the same launch, Copilot chat on github.com moved to the agent sessions model, which GitHub had announced would change chat data retention from 28 days to the life of the account.
+    url: https://blog.github.com/changelog/2026-08-28-upcoming-changes-to-github-copilot-policies-and-billing/
+    quote: chat data will be retained for the life of the account instead of 28 days, aligning with our existing Copilot cloud agent experience.
+    where: Quote is from the August 28, 2026 advance notice; the sentence begins "As a result,".
+    date_evidence: The new Copilot cloud experience is available on paid Copilot plans only and is rolling out to users starting October 28th.
+    date_url: https://blog.github.com/changelog/2026-10-28-work-from-anywhere-with-a-new-connected-copilot-cloud-experience/
+    checked: true
+  - date: "2026-10-28"
+    precision: day
+    vendor: github-copilot
+    kind: can_act
+    change: Copilot code review's ability to approve pull requests became generally available on paid plans. When an admin turns it on, Copilot's approval counts toward a repository's required approvals; it is off by default.
+    url: https://blog.github.com/changelog/2026-10-28-copilot-code-review-merge-with-confidence-with-max-and-approvals/
+    quote: When approvals are turned on, Copilot can approve the pull request, and that approval counts toward your repository's required approvals.
+    date_evidence: October 28, 2026
+    checked: true
+  - date: "2026-10-30"
+    precision: day
+    vendor: figma
+    kind: terms_changed
+    change: "A new version of Figma's AI Terms took effect with an added 'Agentic Tasks' section: by using AI features that act on the customer's behalf, the customer authorises Figma to act as its agent, and such actions are deemed the customer's own. The version in force from June 24 to October 30, 2026 has no such section."
+    url: https://www.figma.com/legal/ai-terms/
+    quote: By using Figma AI features that enable Agentic Tasks, Customer authorizes Figma to act as Customer’s agent for the purpose of carrying out Agentic Tasks.
+    date_evidence: October 30, 2026
+    checked: true
+  - date: "2026-10-30"
+    precision: day
+    vendor: figma
+    kind: feature_added
+    change: Figma made connectors (links from the Figma agent and Figma Make to outside tools) available on every plan, including the free Starter plan, and added a Google Drive connector that can read Drive files and create new ones.
+    url: https://www.figma.com/release-notes/?title=connect-google-drive-to-the-figma-agent-available-on-all-plans
+    quote: Connectors are now available on all Figma plans, including Starter.
+    date_evidence: OCT 30, 2026
+    checked: true
+  - date: "2026-10-31"
+    precision: month
+    vendor: dropbox
+    kind: can_act
+    change: "Dropbox's ChatGPT and Claude integrations (and its MCP server) gained the ability to manage Dropbox Sign requests: send documents for signature, remind, cancel and download completed agreements. The same month added Microsoft Copilot and Google Antigravity connections."
+    url: https://www.dropbox.com/release-notes
+    quote: Using the Dropbox integrations in ChatGPT and Claude, you can now use natural language to manage Dropbox Sign signature requests.
+    where: 'The date is the month heading above this item on the page; the vendor gives no day. Item title: "Manage eSignature requests from your AI tools".'
+    date_evidence: October 2026
+    checked: true
+  - date: "2026-10-31"
+    precision: month
+    vendor: gong
+    kind: default_changed
+    change: Gong added a "Connect via MCP" permission that controls which team members can connect outside AI tools such as ChatGPT to Gong, and enabled it by default for existing permission profiles.
+    url: https://help.gong.io/docs/release-notes
+    quote: This permission is enabled by default for existing permission profiles.
+    where: 'Collapsed section "2026" under "Previous technical release notes", heading "October", item "New permissions" > "Connect via MCP permission"; the quoted sentence directly follows "A new Connect via MCP permission controls which team members can connect external AI tools to Gong, such as ChatGPT." in '
+    date_evidence: October
+    checked: true
+  - date: "2026-10-31"
+    precision: month
+    vendor: loom
+    kind: control_changed
+    change: Atlassian said Loom AI settings would begin moving from Loom's workspace settings to Atlassian Administration (AI and Rovo > Access) for workspaces linked to an Atlassian organization.
+    url: https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/
+    quote: As of October 2026, Loom AI settings will begin moving to Atlassian Administration.
+    date_evidence: As of October 2026, Loom AI settings will begin moving to Atlassian Administration.
+    checked: true
+  - date: "2026-11-02"
+    precision: day
+    vendor: notion
+    kind: pricing_changed
+    change: "Notion moved existing customers to a new AI credit system announced October 19, 2026: Business and Enterprise seats include monthly Standard and Select credits, Custom Agents can run on included credits, and admins can buy more."
+    url: https://www.notion.com/blog/notion-ai-more-for-less
+    quote: Existing customers move over on November 2, and admins will get an email with the details.
+    where: The sentence gives 'November 2' with no year; the year comes from the post's publication line. Stated in advance; no page dated November 2 was found confirming the move happened that day.
+    date_evidence: Published October 19, 2026 in Notion HQ
+    checked: true
+  - date: "2026-11-02"
+    precision: day
+    vendor: zendesk
+    kind: default_changed
+    change: Zendesk's auto assist began reading the internal notes on a ticket and may use them when it suggests replies. Zendesk said customers did not need to do anything; the announcement gives no way to turn this off.
+    url: https://support.zendesk.com/hc/en-us/articles/11444270972442-Announcing-internal-notes-access-for-Copilot-auto-assist
+    quote: Auto assist is now always aware of internal notes in tickets.
+    where: The date is the table cell under 'Rollout on'.
+    date_evidence: November 02, 2026
+    checked: true
+  - date: "2026-11-03"
+    precision: day
+    vendor: intercom
+    kind: can_act
+    change: Intercom added ready-made connectors that let Fin handle billing requests in Stripe, Chargebee, Paddle and Recurly, including pausing, resuming or cancelling a subscription after the customer confirms, and in Stripe changing plans and issuing refunds. A same-day entry added store connectors for Shopify, WooCommerce and BigCommerce.
+    url: https://www.intercom.com/changes/en/162301-let-fin-manage-subscriptions-in-stripe-chargebee-paddle-and-recurly
+    quote: Now Fin can handle them directly, using ready-made connectors for Stripe, Chargebee, Paddle, and Recurly from the template catalog.
+    date_evidence: November 03, 2026
+    checked: true
+  - date: "2026-11-05"
+    precision: day
+    vendor: clickup
+    kind: terms_changed
+    change: ClickUp's AI Supplementary Terms page shows this as its publish date. The page does not say what changed and no earlier version is linked.
+    url: https://clickup.com/terms/ai
+    quote: published November 05, 2026
+    where: At the end of the terms text.
+    date_evidence: published November 05, 2026
+    checked: true
+  - date: "2026-11-09"
+    precision: day
+    vendor: asana
+    kind: terms_changed
+    change: Asana's Product-Specific Terms were updated with a new section, 'Model Context Protocol (MCP) and External Agents'. It treats outside AI clients, MCP servers and agents that a customer connects as third-party services that are not Asana subprocessors, and makes the customer responsible for what they do. The version effective October 5, 2026 has no such section.
+    url: https://asana.com/terms/asana-product-specific-terms
+    quote: MCP Clients, External MCP Servers, and External Agents are Third Party Services under the Agreement.
+    date_evidence: "Last Updated: November 9, 2026"
+    checked: true
+  - date: "2026-11-09"
+    precision: day
+    vendor: notion
+    kind: provider_changed
+    change: Notion disclosed a security incident at Fireworks AI, a vendor it used for its Insights feature and to serve open-weight models. Notion said it had cut the connection by November 3, 2026, disabled Insights and stopped serving open-weight models through Fireworks.
+    url: https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor-nov9
+    quote: The Insights feature has been disabled as we investigate this incident, and we are no longer serving open-weight models through Fireworks.
+    where: Already in the record under incidents (not in its changelog). The date is the advisory's publication date; the sentence about disconnecting by November 3 is longer than 25 words.
+    date_evidence: Originally published November 9, 2026
+    checked: true
+  - date: "2026-11-10"
+    precision: day
+    vendor: google-workspace
+    kind: default_changed
+    change: Google began giving AI Overview thread summaries and Help me write in Gmail to all Workspace users aged 18 and over, on by default; the user can turn them off.
+    url: https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html
+    quote: "End users: These features will be ON by default and can be disabled by the user."
+    date_evidence: "Rapid Release and Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) starting on November 10, 2026"
+    checked: true
+  - date: "2026-11-10"
+    precision: day
+    vendor: zendesk
+    kind: default_changed
+    change: Zendesk began rolling out quality score, which automatically scores solved tickets handled by human agents (empathy, tone, churn risk and more), to Suite Professional and above. It arrives without sign-up and admins can opt out in Admin Center. Zendesk says all eligible customers should have it by the end of February 2027.
+    url: https://support.zendesk.com/hc/en-us/articles/11317771219994-Announcing-quality-score-for-human-agent-conversations
+    quote: If you don't want to receive quality scores, you can opt out from Admin Center > Quality Assurance > Quality score.
+    date_evidence: Quality score begins rolling out on Nov 10, 2026.
+    checked: true
+  - date: "2026-11-10"
+    precision: day
+    vendor: zendesk
+    kind: default_changed
+    change: Zendesk made agentic analytics generally available and turned it on automatically for accounts that have Explore. Rollout ran November 10 to December 7, 2026.
+    url: https://support.zendesk.com/hc/en-us/articles/11468447439898-Announcing-the-general-availability-of-agentic-analytics
+    quote: If you have access to Explore, agentic analytics is automatically turned on and you'll see it when you navigate to Analytics.
+    where: The date is the table cell under 'Rollout starts'.
+    date_evidence: November 10, 2026
+    checked: true
+  - date: "2026-11-11"
+    precision: day
+    vendor: zendesk
+    kind: can_act
+    change: Zendesk made custom agents generally available and rolled the builder out to all eligible accounts automatically. Custom agents are AI agents an admin builds to work on tickets and act in connected systems from inside action flows. Rollout ran November 11 to 19, 2026.
+    url: https://support.zendesk.com/hc/en-us/articles/11492973053466-Announcing-the-general-availability-of-custom-agents-in-Zendesk
+    quote: Custom agents are being rolled out to all eligible accounts automatically.
+    where: The date is the table cell under 'Rollout starts'.
+    date_evidence: November 11, 2026
+    checked: true
+  - date: "2026-11-13"
+    precision: day
+    vendor: docusign
+    kind: provider_changed
+    change: Docusign removed Lexion (DocuSmart Inc.) as a sub-processor for AI extractions in Agreement Manager and for AI-Assisted Review in CLM.
+    url: https://www.docusign.com/trust/alerts/update-subprocessor-list-for-docusign-services-november-13-2026
+    quote: "DocuSmart Inc. dba Lexion: Removed as a subprocessor for AI extractions in Agreement Manager."
+    where: The record's 2026-12-03 changelog entry mentions this removal in passing.
+    date_evidence: 11/13/2026
+    checked: true
+  - date: "2026-11-16"
+    precision: day
+    vendor: grammarly
+    kind: terms_changed
+    change: A new Superhuman privacy policy took effect, covering Grammarly, Docs (formerly Coda), Superhuman Go, Superhuman Mail and GPTZero; its "View previous version" link points to Grammarly's policy of March 28, 2025. It states that Superhuman uses the information it collects to train its AI models, with a training control in account settings.
+    url: https://superhuman.com/legal/privacy-policy
+    quote: We also use information we collect to train our AI models.
+    date_evidence: Effective as of November 16, 2026
+    checked: true
+  - date: "2026-11-16"
+    precision: day
+    vendor: notion
+    kind: control_changed
+    change: "Notion changed its model provider control: providers used to be switched on or off separately for Notion AI and for Custom Agents, and are now one workspace-wide setting. Notion says earlier choices still apply."
+    url: https://www.notion.com/help/manage-ai-models-and-member-credit-spend
+    quote: The new experience functions as a master switch for all model providers.
+    where: Under 'Check your provider choices'.
+    date_evidence: On November 16, 2026, we changed where you turn model providers on and off.
+    checked: true
+  - date: "2026-11-17"
+    precision: day
+    vendor: box
+    kind: can_act
+    change: Box made the Box Agents API generally available on the open Agent2Agent (A2A) protocol, so outside agent platforms can call Box AI agents as a signed-in user or from a backend system. Calling custom agents by API is limited to Enterprise Advanced.
+    url: https://support.box.com/hc/en-us/articles/57663589978643-Box-Agents-API-over-A2A-Nov-2026
+    quote: Because Box uses the open A2A standard, any A2A-compatible agent platform can call Box agents without a custom integration.
+    where: Release note labelled "Feature GA"; the page also shows "Updated Nov 18, 2026".
+    date_evidence: Posted Nov 17, 2026
+    checked: true
+  - date: "2026-11-19"
+    precision: day
+    vendor: canva
+    kind: control_changed
+    change: "Canva gave Free and Pro users two new settings: a switch that turns generative AI features off (they are hidden across Canva) and an option to see less AI-generated content in the library. Canva says Background Remover and Magic Grab stay available when generative AI is off."
+    url: https://www.canva.com/newsroom/news/ai-controls-canva/
+    quote: Both of these features are available to everyone on Canva Free and Canva Pro from today, at no extra cost.
+    where: Canva newsroom post. The record already describes this control as 'rolling out from November 2026' without the day.
+    date_evidence: November 19, 2026
+    checked: true
+  - date: "2026-11-19"
+    precision: day
+    vendor: docusign
+    kind: default_changed
+    change: Docusign announced a new admin setting, 'Share aggregated content metadata', that lets Docusign use AI to learn what types of agreements an account handles, for feature recommendations and product development. It is on by default for most accounts; the release note says production rollout begins 10 December 2026 and completes 11 January 2027.
+    url: https://support.docusign.com/s/document-item?language=en_US&bundleId=meh1626122393871&topicId=cut1626724527550.html
+    quote: The Share aggregated content metadata setting is turned on by default for most accounts.
+    where: 'Admin Release Notes 2026, under the heading for November 19, 2026. The date is the release-note date; the same entry says "Production environments: Rollout begins on December 10, 2026, and completes on January 11, 2027.", which is after the window.'
+    date_evidence: Docusign Admin Release Notes | November 19, 2026
+    checked: true
+  - date: "2026-11-23"
+    precision: day
+    vendor: canva
+    kind: can_act
+    change: Canva made its MCP server generally available with no waitlist, so outside AI agents and assistants (Canva names ChatGPT, Claude, Gemini and Muse) can generate, edit, resize and export Canva designs; it also opened new REST APIs and service accounts.
+    url: https://www.canva.com/newsroom/news/canva-mcp-update/
+    quote: Canva MCP is now generally available, with a range of updates that expand how you and your agents can build and create with Canva.
+    where: Canva newsroom post, 'TL;DR' list.
+    date_evidence: November 23, 2026
+    checked: true
+  - date: "2026-11-23"
+    precision: day
+    vendor: dropbox
+    kind: control_changed
+    change: Dropbox announced that the separate Dash product retires on 12 February 2027, with AI features moving into Dropbox itself for eligible teams. Dash-specific data, including chat history and Stacks, is to be deleted at retirement; users can ask for a chat-history export before that date.
+    url: https://community.dropbox.com/en/discussion/862272/an-update-on-dropbox-dash-and-what-s-next
+    quote: If you’d like to keep your Dash chat history, you can request an export before February 12, 2027.
+    where: Dropbox Community post by a Dropbox community manager. The help article https://help.dropbox.com/installs/dash-deprecation ("Updated Dec 04, 2026") repeats the retirement date.
+    date_evidence: Nov 23, 2026
+    checked: true
+  - date: "2026-11-23"
+    precision: day
+    vendor: figma
+    kind: feature_added
+    change: Figma's agent became generally available in FigJam and Figma Slides on all paid plans, with connectors and attachments.
+    url: https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-figjam-and-slides
+    quote: Figma’s agent is now generally available in FigJam and Figma Slides on all paid plans, with connectors and attachments supported in both.
+    date_evidence: NOV 23, 2026
+    checked: true
+  - date: "2026-11-30"
+    precision: month
+    vendor: gong
+    kind: can_act
+    change: Gong Assistant and Gong agents gained MCP connections to outside tools such as Salesforce, Jira and Zendesk, able to update records there as well as read them.
+    url: https://help.gong.io/docs/our-monthly-updates
+    quote: Connect Gong Assistant and agents to tools like Salesforce, Jira, and Zendesk through MCP to retrieve information and update records without switching tools.
+    where: Collapsed section "November" under "Previous releases", item "Access and update data across tools with MCP".
+    date_evidence: November
+    checked: true
+  - date: "2026-11-30"
+    precision: month
+    vendor: gong
+    kind: renamed
+    change: Gong Assistant replaced the Ask Anything feature in account, deal and call panels.
+    url: https://help.gong.io/docs/our-monthly-updates
+    quote: Gong Assistant is now available in account, deal, and call panels, where it replaces Ask Anything.
+    where: Collapsed section "November" under "Previous releases", item "Ask about accounts, deals, and calls where you’re working".
+    date_evidence: November
+    checked: true
+  - date: "2026-11-30"
+    precision: month
+    vendor: slack
+    kind: control_changed
+    change: Slack began offering regional AI inference, which routes LLM prompts and responses to a chosen region, on the latest Business+ and Enterprise+ plans, starting with Japan. Listed under November 2026 without a day.
+    url: https://slack.com/help/articles/115004846068-Slack-updates-and-changes
+    quote: the latest version of Business+ and Enterprise+ plans can set up regional AI inference to route LLM prompts and responses to a specific region.
+    date_evidence: November 2026
+    checked: true

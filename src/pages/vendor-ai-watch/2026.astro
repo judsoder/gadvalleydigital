@@ -1,0 +1,127 @@
+---
+// The year in one page: every dated change to an AI feature that we could source to the vendor's own page.
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { getVendors, SHOW_DRAFTS } from '../../lib/vendors';
+
+const vendors = await getVendors();
+const nameOf = new Map(vendors.map((v) => [v.slug, v.vendor]));
+const tl = (await getCollection('timeline')).map((e) => e.data).find((t) => t.year === 2026);
+const signedOff = Boolean(tl?.verification.jud);
+const show = Boolean(tl) && (SHOW_DRAFTS || signedOff);
+
+const kindLabel: Record<string, string> = {
+  default_changed: 'Default changed',
+  feature_added: 'Feature added',
+  can_act: 'Can now act',
+  terms_changed: 'Terms changed',
+  provider_changed: 'Provider changed',
+  control_changed: 'Control changed',
+  pricing_changed: 'Pricing changed',
+  renamed: 'Renamed',
+  recorded: 'From the vendor record',
+};
+// Backfilled events (January to November), plus dated entries from each vendor record's change log after that.
+const backfill = show
+  ? tl!.events
+      .filter((e) => e.checked && nameOf.has(e.vendor))
+      .map((e) => ({ date: e.date, precision: e.precision, slug: e.vendor, kind: e.kind as string, change: e.change, url: e.url }))
+  : [];
+const recorded = vendors.flatMap((v) =>
+  v.changelog
+    .filter((c) => c.date >= '2026-12-01' && c.date <= '2026-12-31' && c.sources.length > 0)
+    .map((c) => ({ date: c.date, precision: 'day', slug: v.slug, kind: 'recorded', change: c.change, url: c.sources[0] })),
+);
+const events = [...backfill, ...recorded].sort((a, b) => a.date.localeCompare(b.date) || a.slug.localeCompare(b.slug));
+const months = [...new Set(events.map((e) => e.date.slice(0, 7)))];
+const monthName = (m: string) => new Date(m + '-15T12:00:00Z').toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const day = (e: { date: string; precision: string }) =>
+  e.precision === 'day'
+    ? new Date(e.date + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
+    : e.precision === 'week'
+      ? 'Week to ' + new Date(e.date + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
+      : 'During the month';
+const kinds = Object.keys(kindLabel).filter((k) => events.some((e) => e.kind === k));
+const count = (k: string) => events.filter((e) => e.kind === k).length;
+const vendorCount = new Set(events.map((e) => e.slug)).size;
+---
+<Base
+  title="2026 in vendor AI — Vendor AI Watch"
+  description="A dated list of the AI changes that arrived during 2026 inside tools companies already ran: defaults that moved, features that began to act, terms and providers that changed. Each entry links to the vendor's own page."
+>
+  <p class="eyebrow"><a href="/vendor-ai-watch" style="text-decoration:none">Vendor AI Watch</a> · The year</p>
+  <h1>2026 in vendor AI</h1>
+  <p class="lede">
+    What arrived during 2026 inside tools companies already ran. None of it needed a new contract. Each entry is dated
+    by the vendor and links to the vendor's own page.
+  </p>
+
+  {!show && (
+    <div class="panel"><p style="margin:0">This page is being verified and will be published once a person has signed it off. The dated changes we have already approved are on <a href="/vendor-ai-watch/changes">Latest changes</a>.</p></div>
+  )}
+
+  {show && !signedOff && (
+    <div class="draft-banner">Preview: these entries were checked by machine against the vendors' pages and are waiting for a person's sign-off. Not yet public.</div>
+  )}
+
+  {show && (
+    <>
+      <p class="yr-count"><strong>{events.length}</strong> dated changes across <strong>{vendorCount}</strong> vendors. <strong>{count('default_changed')}</strong> moved a default or switched something on; <strong>{count('can_act')}</strong> gave a feature the ability to act or connect.</p>
+      <div class="yr-filter" role="group" aria-label="Show one kind of change">
+        <button type="button" class="yr-chip" data-kind="" aria-pressed="true">All ({events.length})</button>
+        {kinds.map((k) => <button type="button" class="yr-chip" data-kind={k} aria-pressed="false">{kindLabel[k]} ({count(k)})</button>)}
+      </div>
+      {months.map((m) => (
+        <section class="yr-month" data-month={m}>
+          <h2>{monthName(m)}</h2>
+          <ul>
+            {events.filter((e) => e.date.startsWith(m)).map((e) => (
+              <li data-kind={e.kind}>
+                <span class="yr-when">{day(e)}</span>
+                <span class="yr-body">
+                  <a class="yr-vendor" href={`/vendor-ai-watch/${e.slug}`}>{nameOf.get(e.slug)}</a>
+                  <span class={`pill ${e.kind === 'default_changed' ? 'on' : e.kind === 'can_act' ? 'mixed' : ''}`}>{kindLabel[e.kind]}</span>
+                  <span class="yr-text">{e.change}</span>
+                  <a class="yr-src" href={e.url} rel="noopener">Vendor's page →</a>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+      <p class="small muted">
+        Dates are the vendor's own: an effective date, a rollout start or a release-note date. Where a vendor gives only
+        a month or a week, the entry says so. This page describes what each vendor published. It is informational and
+        is not legal advice.
+      </p>
+    </>
+  )}
+
+  <style is:global>
+    .yr-count { font-size: 1.05rem; max-width: 70ch }
+    .yr-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 6px }
+    .research .yr-chip { background: #fff; color: var(--ink); border: 1px solid var(--line-strong); padding: 9px 14px; font-size: .86rem }
+    .research .yr-chip:hover { background: var(--surface-subtle); color: var(--ink); border-color: var(--accent) }
+    .research .yr-chip[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent) }
+    .yr-month h2 { margin: 1.5em 0 .4em; font-size: 1.35rem }
+    .yr-month ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line) }
+    .yr-month li { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 4px 14px; padding: 12px 0; border-bottom: 1px solid var(--line) }
+    .yr-when { font-size: .84rem; color: var(--subtle); font-variant-numeric: tabular-nums; padding-top: 2px }
+    .yr-vendor { font-weight: 600; margin-right: 8px }
+    .yr-text { display: block; margin: 5px 0 4px; max-width: 78ch; line-height: 1.45 }
+    .yr-src { font-size: .84rem }
+    @media (max-width: 545px) { .yr-month li { grid-template-columns: 1fr } }
+  </style>
+
+  <script>
+    const chips = [...document.querySelectorAll<HTMLButtonElement>('.yr-chip')];
+    for (const chip of chips) {
+      chip.addEventListener('click', () => {
+        const kind = chip.dataset.kind || '';
+        chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+        document.querySelectorAll<HTMLElement>('.yr-month li').forEach((li) => (li.hidden = Boolean(kind) && li.dataset.kind !== kind));
+        document.querySelectorAll<HTMLElement>('.yr-month').forEach((s) => (s.hidden = !s.querySelector('li:not([hidden])')));
+      });
+    }
+  </script>
+</Base>

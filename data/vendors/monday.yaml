@@ -22,13 +22,13 @@ ai_features:
     default_state: "on"
     default_notes: "monday says AI capabilities are automatically enabled in all accounts; its AI terms say some features may be on by default."
     controlled_by: "admin"
-    how_to_turn_off: "Profile picture > Administration > AI governance > AI permissions: toggle 'Enable AI features' off (all plans). Role- and workspace-level controls are Enterprise-only."
+    how_to_turn_off: "Profile picture > Administration > AI Governance > Settings: switch 'Enable monday AI' off (whole account). The AI permissions tab, with role-, workspace- and feature-level controls, is Enterprise-only."
     evidence:
       - url: "https://monday.com/w/faqs"
         quote: "AI capabilities are automatically enabled in all monday.com accounts."
         confirmed: true
       - url: "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions"
-        quote: "All other settings within the AI permissions tab are available on the Enterprise plan only."
+        quote: "Note: This tab is only available on the Enterprise plan."
         confirmed: true
   - name: "Executive Sprint Summary with AI (monday dev)"
     what_it_does: "Automatically generates AI summaries of sprint progress."
@@ -38,7 +38,7 @@ ai_features:
     controlled_by: "both"
     how_to_turn_off: "Turn off account-wide with the AI toggle, or per board."
     evidence:
-      - url: "https://support.monday.com/hc/articles/26110522716434-Executive-Sprint-Summary-with-AI"
+      - url: "https://support.monday.com/hc/en-us/articles/26084731985042-Executive-Sprint-Summary-with-AI"
         quote: "The sprint summary feature is turned on by default."
         found_by: "gemini"
         confirmed: true
@@ -130,6 +130,11 @@ open_questions:
   - "Which AI features cost credits vs. are included, and does turning AI off stop billing?"
   - "Confirm the AI terms URL (two versions appeared: /l/legal/ai/ and a beta-terms page)."
 changelog:
+  - date: "2026-12-25"
+    change: "Quote check. monday.com renamed its AI permissions article and moved the account-wide switch to Administration > AI Governance > Settings, where it is called 'Enable monday AI'; the AI permissions tab is Enterprise-only. Turn-off steps updated. One other source moved to a new address."
+    sources:
+      - "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions"
+      - "https://support.monday.com/hc/en-us/articles/26084731985042-Executive-Sprint-Summary-with-AI"
   - date: "2026-12-03"
     change: "Jud verified; training shown as no, with the email-only opt-out from improvement review noted."
     sources: []
