@@ -2,7 +2,7 @@ vendor: "Slack"
 slug: "slack"
 category: "Communication"
 website: "https://slack.com"
-last_verified: "2026-12-22"
+last_verified: "2026-12-23"
 verification:
   claude: "2026-11-30"
   gemini: "2026-11-30"
@@ -20,12 +20,15 @@ summary: >-
 ai_features:
   - name: "Core AI features (conversation summaries, huddle notes, search answers, message explanations)"
     what_it_does: "Summarizes channels, threads and huddles, answers questions from workspace content, and explains messages."
-    plans: "All paid plans (Pro, Business+, Enterprise+): Slack's plan table lists conversation summaries, huddle notes and automatic search filters. The standalone Slack AI add-on is no longer sold."
+    plans: "All paid plans (Pro, Business+, Enterprise+): Slack's plan table lists conversation summaries, huddle notes, automatic search filters and image alt text generation. The same table lists search answers for Business+ and Enterprise+ only. The standalone Slack AI add-on is no longer sold."
     default_state: "varies"
     default_notes: "Slack's help center says members can use huddle notes by default. The Primary Owner decides whether newly released AI features turn on automatically ('Always allow access to new AI features'). Slack says that setting does not apply to future Slackbot releases."
     controlled_by: "admin"
     how_to_turn_off: "Admin > Workspace settings > Roles & permissions > Feature access > AI. Click Edit next to each feature and choose No one. To block future features, uncheck 'Always allow access to new AI features.' (Enterprise: Organization settings > Roles & permissions > Feature access > AI.)"
     evidence:
+      - url: "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
+        quote: "Image alt text generation"
+        confirmed: true
       - url: "https://slack.com/trust/ai-principles"
         quote: "AI features are included in Slack paid plans"
         confirmed: true
@@ -75,13 +78,21 @@ ai_features:
             quote: "Org Owners and Org Admins can enable or disable enterprise search."
             confirmed: true
   - name: "Advanced AI (recaps, file summaries, translations, AI workflows, canvas generation, Slackbot)"
-    what_it_does: "Daily channel recaps, file summaries, translations, AI workflow steps, canvas drafts and the Slackbot assistant. Slack's admin settings also cover whether Slackbot can search the internet, manage calendar events, and draft and send email, and Slackbot can create or update records in connected Salesforce orgs."
+    what_it_does: "Daily channel recaps, file summaries, translations, AI workflow steps, canvas drafts and the Slackbot assistant. Slack's admin settings also cover whether Slackbot can search the internet, manage calendar events, and draft and send email, and Slackbot can create or update records in connected Salesforce orgs. Members can set Slackbot tasks that run on a schedule; Slackbot asks permission before certain actions each time a task runs unless the member chooses 'Always for this task.'"
     plans: "Business+ and Enterprise+. Slack's plan table adds that Slackbot may be available in a limited preview capacity on other plans."
     default_state: "unknown"
     default_notes: "Not stated on the pages reviewed, with one exception: Slack says that by default Slackbot can create or update records in connected Salesforce orgs."
     controlled_by: "admin"
     how_to_turn_off: "Same Feature access > AI settings page. Extra settings cover file use and whether Slackbot can search the internet, manage calendar events, or draft and send email. Owners and admins manage Salesforce record actions separately."
     evidence:
+      - url: "https://slack.com/help/articles/56644676445715-Automate-recurring-tasks-with-Slackbot"
+        quote: "Slackbot will request your permission before taking those actions when your task runs."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://slack.com/help/articles/56644676445715-Automate-recurring-tasks-with-Slackbot"
+        quote: "Always for this task to also approve it for future runs, or No to prevent Slackbot from taking the action."
+        found_by: "dot"
+        confirmed: true
       - url: "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
         quote: "May be available in a limited preview capacity"
         found_by: "muse"
@@ -136,6 +147,50 @@ ai_features:
           - url: "https://slack.com/help/articles/52414744085139-Connect-Slackbot-to-other-apps-with-MCP"
             quote: "Org Owners and Org Admins in Enterprise organizations can manage access to MCP servers and individual tools."
             confirmed: true
+  - name: "Slack MCP server (connections from outside AI apps)"
+    what_it_does: "Lets AI apps outside Slack, such as Claude or ChatGPT, connect to a workspace through Slack's MCP server and work with its data for the member who connected. Slack says using these apps means giving them access to your Slack data."
+    plans: "Not stated for the MCP server itself on the pages reviewed. Automatic authorization ('app auto-auth') is listed for Enterprise plans."
+    default_state: "unknown"
+    default_notes: "Slack doesn't state an on/off default for the MCP server. An outside AI app connects through a Slack app: Slack says members can install apps without owner approval by default, and where app approval is required an admin must approve the app first. Each member then authorizes the app. Automatic authorization, which removes that individual step for Claude or ChatGPT, applies only after an owner adds it for a named app; Slack says to use it only for apps you trust to verify members' email addresses."
+    controlled_by: "both"
+    how_to_turn_off: "No single off switch is documented. Slack's developer docs say admins can uninstall the app an MCP client uses, which cuts off that app's access to the whole Slack MCP server, and that where app approval is required members can't install it again until an admin approves it. Slack's auto-auth article gives steps for adding an automatic authorization and none for removing one."
+    evidence:
+      - url: "https://slack.com/help/articles/48855576908307-Guide-to-MCP-in-Slack"
+        quote: "The Slack MCP server provides AI agents with secure access to your Slack workspace or Enterprise organization, allowing them to interact with your organization's data."
+        confirmed: true
+      - url: "https://docs.slack.dev/ai/slack-mcp-server/"
+        quote: "Using these clients means giving them access to your Slack data so you can use it as context while interacting with those apps."
+        confirmed: true
+      - url: "https://slack.com/help/articles/58774316908691-Automatically-authorize-apps-to-access-the-Slack-MCP-server"
+        quote: "Use app auto-auth to give members access to the Slack MCP server in Claude or ChatGPT without needing to authorize access individually."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://slack.com/help/articles/58774316908691-Automatically-authorize-apps-to-access-the-Slack-MCP-server"
+        quote: "Available on Enterprise plans"
+        found_by: "dot"
+        confirmed: true
+      - url: "https://slack.com/help/articles/58774316908691-Automatically-authorize-apps-to-access-the-Slack-MCP-server"
+        quote: "so only use app auto-auth for apps you trust to verify members' email addresses."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://slack.com/help/articles/222386767-Manage-app-approval-for-your-workspace"
+        quote: "Apps connect third-party services to Slack, and by default, members can install them without approval from a Workspace Owner."
+        confirmed: true
+      - url: "https://docs.slack.dev/ai/slack-mcp-server/connect-to-harnesses/"
+        quote: "If your workspace requires app approval, a workspace admin has to approve your app before you can authorize it."
+        confirmed: true
+      - url: "https://docs.slack.dev/ai/slack-mcp-server/"
+        quote: "Users go through OAuth consent and authorize the app."
+        confirmed: true
+      - url: "https://docs.slack.dev/ai/slack-mcp-server/"
+        quote: "Admins can uninstall the app the MCP client uses."
+        confirmed: true
+      - url: "https://docs.slack.dev/ai/slack-mcp-server/"
+        quote: "This cuts off that app's access to the whole Slack MCP server, not only the Salesforce tools."
+        confirmed: true
+      - url: "https://docs.slack.dev/ai/slack-mcp-server/"
+        quote: "If the workspace requires app approval, users can't install the app again until an admin approves it."
+        confirmed: true
   - name: "Enterprise search"
     what_it_does: "AI search across Slack and connected third-party apps."
     plans: "Enterprise+ only."
@@ -226,8 +281,23 @@ training_on_customer_data:
       confirmed: true
 model_providers:
   disclosed: "partial"
-  providers: ["Third-party LLMs hosted in Slack's cloud infrastructure", "Anthropic via Amazon Bedrock (per Slack engineering blog)", "Google Vertex AI (per Slack engineering blog)"]
+  providers: ["Third-party LLMs hosted in Slack's cloud infrastructure", "OpenAI (per Salesforce's sub-processor list for Slack)", "Microsoft Azure (per Salesforce's sub-processor list for Slack)", "Google (per Salesforce's sub-processor list for Slack; Vertex AI per Slack engineering blog)", "Anthropic via Amazon Bedrock (per Slack engineering blog; not named in the sub-processor list)", "You.com (web search results for Slackbot, per the sub-processor list)"]
   evidence:
+    - url: "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf"
+      quote: "Applicable to the services branded as (a) Slack, including Slack AI and (b) GovSlack."
+      confirmed: true
+    - url: "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf"
+      quote: "Provider of generative artificial intelligence services."
+      confirmed: true
+    - url: "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf"
+      quote: "OpenAI, L.L.C."
+      confirmed: true
+    - url: "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf"
+      quote: "Microsoft Corporation (Microsoft Azure)"
+      confirmed: true
+    - url: "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf"
+      quote: "Provider of web search results for Slackbot."
+      confirmed: true
     - url: "https://slack.com/help/articles/28310650165907-Security-for-Slack-AI"
       quote: "Slack uses third-party large language models (LLMs) hosted within our secure cloud infrastructure"
       found_by: "muse"
@@ -240,7 +310,31 @@ ai_data_retention:
   summary: >-
     Slack says the LLMs don't retain data after a request. Summaries and search answers are ephemeral and not stored.
     Recaps are stored for 90 days. Summaries saved into a message or canvas follow your normal Slack retention settings.
+    Where processing happens: customers in the EU and Japan on the new Business+ and Enterprise+ plans can ask Slack
+    support for regional AI inference, which routes LLM calls for Slack's native AI features to that region. Slack
+    says there is no cross-region fallback and that this is separate from data residency. It doesn't say on that page
+    which region is used otherwise.
   evidence:
+    - url: "https://slack.com/help/articles/56414332905363-Set-up-regional-AI-inference-for-Slack"
+      quote: "allows Slack customers to have large language model (LLM) calls for native Slack AI features routed to a supported region of their choosing."
+      found_by: "dot"
+      confirmed: true
+    - url: "https://slack.com/help/articles/56414332905363-Set-up-regional-AI-inference-for-Slack"
+      quote: "Customers in the EU and Japan can contact Slack support to request regional AI inference."
+      found_by: "dot"
+      confirmed: true
+    - url: "https://slack.com/help/articles/56414332905363-Set-up-regional-AI-inference-for-Slack"
+      quote: "Available on the new version of Business+ and Enterprise+ plans"
+      found_by: "dot"
+      confirmed: true
+    - url: "https://slack.com/help/articles/56414332905363-Set-up-regional-AI-inference-for-Slack"
+      quote: "We don't support cross-region fallback, so requests will fail if they can't be processed in your designated region."
+      found_by: "dot"
+      confirmed: true
+    - url: "https://slack.com/help/articles/56414332905363-Set-up-regional-AI-inference-for-Slack"
+      quote: "Data residency for Slack is separate from regional AI inference."
+      found_by: "dot"
+      confirmed: true
     - url: "https://slack.com/intl/en-sg/help/articles/28310650165907-Security-for-Slack-AI"
       quote: "Summaries and search answers produce ephemeral AI responses"
       confirmed: true
@@ -263,6 +357,12 @@ pages_to_monitor:
   - "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search"
   - "https://slack.com/help/articles/31377193680019-Use-AI-to-take-huddle-notes-in-Slack"
   - "https://slack.com/help/articles/47554511515283-Manage-Slackbot-access-to-connected-Salesforce-organizations"
+  - "https://slack.com/help/articles/48855576908307-Guide-to-MCP-in-Slack"
+  - "https://slack.com/help/articles/58774316908691-Automatically-authorize-apps-to-access-the-Slack-MCP-server"
+  - "https://docs.slack.dev/ai/slack-mcp-server/"
+  - "https://slack.com/help/articles/56644676445715-Automate-recurring-tasks-with-Slackbot"
+  - "https://slack.com/help/articles/56414332905363-Set-up-regional-AI-inference-for-Slack"
+  - "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf"
 contradictions:
   - >-
     "Never" vs. "unless you opt in": the AI principles page says customer data is never used to train LLMs; the privacy
@@ -276,8 +376,23 @@ incidents: []
 upcoming_changes: []
 open_questions:
   - "Are core AI features on by default for new paid workspaces? (A legacy help article said Slack AI was on by default once purchased.)"
-  - "Muse reports that the subprocessor list (a Salesforce PDF) names AWS, Google, Cloudfront and Zendesk for Slack and no LLM provider. Claude and Dot couldn't read the PDF's text; confirm by eye."
+  - "The sub-processor list published December 15, 2026 names OpenAI, Microsoft Azure and Google as generative AI providers for Slack and doesn't name Anthropic. Which Slack AI features use which provider, and were the OpenAI and Microsoft rows new in that version?"
+  - "Does the sub-processor list conflict with Slack's statement that customer data never leaves Slack-controlled infrastructure, or are those models hosted in accounts Slack controls? Slack doesn't say."
+  - "Which plans include the Slack MCP server itself, and how is an automatic authorization removed once added?"
+  - "What does image alt text generation do, and is it on by default? Slack lists it in its AI feature table without describing it."
 changelog:
+  - date: "2026-12-23"
+    change: "Weekly review. Added the Slack MCP server (outside AI apps such as Claude or ChatGPT connecting to a workspace, with automatic authorization on Enterprise plans), recurring Slackbot tasks, regional AI inference for the EU and Japan, and image alt text generation in Slack's AI feature table."
+    sources:
+      - "https://slack.com/help/articles/48855576908307-Guide-to-MCP-in-Slack"
+      - "https://slack.com/help/articles/58774316908691-Automatically-authorize-apps-to-access-the-Slack-MCP-server"
+      - "https://slack.com/help/articles/56644676445715-Automate-recurring-tasks-with-Slackbot"
+      - "https://slack.com/help/articles/56414332905363-Set-up-regional-AI-inference-for-Slack"
+      - "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack"
+  - date: "2026-12-15"
+    change: "Salesforce's sub-processor list for Slack, published December 15, 2026, names OpenAI, Microsoft Azure and Google as providers of generative AI services, and You.com as the provider of web search results for Slackbot. Anthropic isn't named."
+    sources:
+      - "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf"
   - date: "2026-12-22"
     change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
     sources: []
