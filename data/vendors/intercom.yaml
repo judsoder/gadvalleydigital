@@ -61,6 +61,10 @@ training_on_customer_data:
       quote: "Customer using an EU/AU regionally hosted workspace."
       found_by: "claude"
       confirmed: true
+    - url: "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning"
+      quote: "Customers on a trial account."
+      found_by: "claude"
+      confirmed: true
     - url: "https://fin.ai/trust-reliability"
       quote: "Fin uses anonymized customer data for fine-tuning. Opt out anytime—data is deleted within 30 days."
       found_by: "gemini"

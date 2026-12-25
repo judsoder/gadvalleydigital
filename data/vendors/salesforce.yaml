@@ -36,6 +36,14 @@ ai_features:
         quote: "In Winter ’27, the Agentforce platform is enabled by default for all orgs with Agentforce access, as granted by SKUs, licensing, and editions."
         found_by: "claude"
         confirmed: true
+      - url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm&release=264&type=5"
+        quote: "Agentforce has been enabled in all existing orgs and the Agentforce setting has been removed as of the week of November 16, 2026."
+        found_by: "claude"
+        confirmed: true
+      - url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm&release=264&type=5"
+        quote: "This change doesn't apply to Government Cloud."
+        found_by: "claude"
+        confirmed: true
       - url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm"
         quote: "This change applies to Lightning Experience in Enterprise, Performance, Unlimited, and Developer Editions with Foundations or Agentforce 1 Editions."
         found_by: "gemini"

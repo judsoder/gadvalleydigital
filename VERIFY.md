@@ -633,6 +633,8 @@ where the vendor still says the same thing.
   checker limitation: 12 Salesforce, 2 Canva, 2 Figma, 2 Gong, 1 HubSpot), 1 forwards to a page with the same words
   (Adobe), 1 unreadable (Adobe's business blog). After the repairs every quote in the 18 records was re-opened:
   182 found, 1 unreadable (the Adobe blog post, left as it was), and the 2 "source gone" quotes were removed.
+  Three sentences were then added as evidence for the changed text (two from Salesforce's release note, one from
+  Intercom's training article), each found on its page, so the 18 records now hold 186 quotes.
 - **Record changes beyond swapping a quote** (each is an item on the sign-off page):
   1. **Figma.** Turning AI off is now described as Enterprise only; the default note, turn-off steps and summary say
      so. Was: Organization and Enterprise.
@@ -679,6 +681,9 @@ learn about us"), help.gong.io (fetch llms.txt), docs.box.com (use the search AP
 links on Microsoft Learn and Salesforce developer pages. None was followed.
 
 ### 14.5 Decisions for Jud (sign-off page `tools/verify-year-2026-12-25.html`)
+
+Private page: https://claude.ai/artifact/RmgMiqSjXnD6ZqwpSCmYQu (six decisions, 18 quotes, seven sign-offs; answers
+at `verify/year-2026-12-25`; hand-back phrase "year answers are in").
 
 - [ ] Publish "2026 in vendor AI" as checked by machine and spot-checked by Jud, with that stated on the page
 - [ ] The nine record changes in 14.2
