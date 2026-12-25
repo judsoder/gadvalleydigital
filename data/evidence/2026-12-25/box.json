@@ -1,0 +1,172 @@
+{
+ "vendor": "box",
+ "date": "2026-12-25",
+ "tool": "pipeline/evidence.mjs",
+ "counts": {
+  "visible": 7
+ },
+ "quotes": [
+  {
+   "where": "ai_features[0].evidence[0]",
+   "url": "https://support.box.com/hc/en-us/articles/22166647877011",
+   "quote": "Enable for all managed users (Default)",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "r your organization by reaching out to our account team or support.box.com. Configuring Box AI for users and groups Box AI Home Defines who can use Box AI. Select configure and then select: Disable for all managed users ",
+   "after": " Enable for select users and groups, and then enter one or more user names, email addresses, or groups Enable for everyone except select users and groups, and then enter one or more user names, email addresses, or groups",
+   "landed_on": "https://docs.box.com/en/box-ai/admins/configuring-box-ai",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Configuring Box AI",
+   "page_chars": 14936,
+   "page_sha256": "73a6dd6255d54fd71f050db19e8dc4e722aa456b6bef09040f0bac1781ffdee1",
+   "page_dates": {
+    "help_center_created": "2023-10-24T23:15:55Z",
+    "help_center_edited": "2026-06-08T11:00:52Z"
+   },
+   "checked_at": "2026-12-25T06:06:29.777Z"
+  },
+  {
+   "where": "ai_features[1].evidence[0]",
+   "url": "https://support.box.com/hc/en-us/articles/54760227120787-Admin-model-controls-for-the-Box-Agent",
+   "quote": "Box AI Home remains off by default for everyone who has not previously enabled it",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " to take additional action. Impact on Custom Agents & Pro Mode: If a model powering a custom agent in AI Studio is disabled, that agent is deactivated until reconfigured with an approved model. Default Activation State: ",
+   "after": ". Compliance requirements are also off by default and do not affect model availability until an admin enables one. Why This Matters For Enterprise IT & AI Administrators: Delivers centralized, granular governance without",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Admin model controls for the Box Agent – Box Support",
+   "page_chars": 7957,
+   "page_sha256": "3039b80051bf4f9a5ec3300969241038d1bd3a8e9c456d0ea8444199cb893b53",
+   "page_dates": {
+    "help_center_created": "2026-08-24T21:19:49Z",
+    "help_center_edited": "2026-11-10T23:37:03Z"
+   },
+   "checked_at": "2026-12-25T06:06:33.507Z"
+  },
+  {
+   "where": "ai_features[2].evidence[0]",
+   "url": "https://support.box.com/hc/en-us/articles/54344125154067-ChatGPT-and-Claude-moving-to-Added-by-Default",
+   "quote": "ChatGPT and Claude integrations will move from “Available” to “Added by Default” in the Admin Console.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "unity Account & Billing Box.com Box Status Sign in Box Support Product Guides Announcements Conduct a search Submit Print ChatGPT and Claude moving to \"Added by Default\" Posted Aug 12, 2026 Updated Sep 11, 2026 Launched ",
+   "after": " This is the same status used today for integrations like Box for Slack, Microsoft Office, Google Workspace, and Zoom, removing the extra step of manually adding the integration before it can be used. Concurrently, the s",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "ChatGPT and Claude moving to “Added by Default” – Box Support",
+   "page_chars": 5318,
+   "page_sha256": "458bb402e47b1c4aa184507ab9a2277e0beb83d895ef45a3410236e36b1563a0",
+   "page_dates": {
+    "help_center_created": "2026-08-12T15:18:38Z",
+    "help_center_edited": "2026-09-11T15:50:41Z"
+   },
+   "checked_at": "2026-12-25T06:06:35.617Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[0]",
+   "url": "https://support.box.com/hc/en-us/articles/45720614801171",
+   "quote": "Box’s model providers do not train on any data that they receive from Box. Box also does not train AI models based on customer data.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ontent and sends the query together with the relevant text to an AI model (typically one that is hosted in a location like Azur or GCP) and then returns the response. Do model providers train on user data? Does Box? No. ",
+   "after": " This is a critical pillar to our AI principles and for our customers to know that it is safe to use AI without worrying their data will be leaked into a model and released. Note that in the future, customers may wish to",
+   "landed_on": "https://support.box.com/hc/en-us/articles/45720614801171-Box-AI-Frequently-Asked-Questions",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Box AI Frequently Asked Questions – Box Support",
+   "page_chars": 6605,
+   "page_sha256": "9dff39c83edec0e7ef67bb87fa06bb42a45f499d9066c095c17e1cafd66b04c1",
+   "page_dates": {
+    "help_center_created": "2025-10-18T00:32:49Z",
+    "help_center_edited": "2026-08-05T22:36:45Z"
+   },
+   "checked_at": "2026-12-25T06:06:36.355Z"
+  },
+  {
+   "where": "model_providers.evidence[0]",
+   "url": "https://support.box.com/hc/en-us/articles/45720053287315-How-to-leverage-Box-AI-for-intelligent-content-management",
+   "quote": "one of Box supported AI providers (GCP, Azure, based on which AI model is being used).",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "his purpose. Let's peek behind the curtain on this step, and see what all is done as part of Computing embeddings: a. Secure data transfer: The embeddings computation involves an end-to-end encrypted network API call to ",
+   "after": " b. In-memory processing: The AI provider processes the data in memory without storing any data in logs or writing it to disk, preventing any permanent record of the document. We take precautions to ensure our providers ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "How to leverage Box AI for intelligent content management – Box Support",
+   "page_chars": 10809,
+   "page_sha256": "85cd9066ab0e12ab469da0b20922a6289e435cdde11ec3d40dff4dfdcf86c292",
+   "page_dates": {
+    "help_center_created": "2025-10-17T23:57:24Z",
+    "help_center_edited": "2026-08-05T22:36:06Z"
+   },
+   "checked_at": "2026-12-25T06:06:39.423Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[0]",
+   "url": "https://support.box.com/hc/en-us/articles/45720614801171",
+   "quote": "Box model providers do not log or store any information that a customer submits.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "cases regularly to ensure all models meet our high standards of quality and safety. Is data cached or saved by model providers for any reason? If so, what data and for how long (e.g., request text, text representation)? ",
+   "after": " The model provider processes the query and keeps the information in memory only for the time needed to return the response. Box does not train on any data, nor do any vendors train on any data that is sent from Box. Box",
+   "landed_on": "https://support.box.com/hc/en-us/articles/45720614801171-Box-AI-Frequently-Asked-Questions",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Box AI Frequently Asked Questions – Box Support",
+   "page_chars": 6605,
+   "page_sha256": "9dff39c83edec0e7ef67bb87fa06bb42a45f499d9066c095c17e1cafd66b04c1",
+   "page_dates": {
+    "help_center_created": "2025-10-18T00:32:49Z",
+    "help_center_edited": "2026-08-05T22:36:45Z"
+   },
+   "checked_at": "2026-12-25T06:06:36.355Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[1]",
+   "url": "https://docs.box.com/en/box-ai/using-box-ai",
+   "quote": "View and resume previous sessions from session history",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ection to the 5 most relevant Hubs, or run separate queries. Box AI Home and across platforms AI Home provides a full-page workspace accessible from the left navigation. This option offers the most complete feature set: ",
+   "after": " Add sources from Box or from your device Select from available agents, including custom agents from Box AI Studio Choose where uploaded and generated files are saved Access the prompt library and agent gallery This AI a",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Accessing Box AI",
+   "page_chars": 20628,
+   "page_sha256": "9896e2ad51719c3a5fb471ef5dc1b598729058c7dfa0f40c76e07f6b23321666",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 19:50:08 GMT"
+   },
+   "checked_at": "2026-12-25T06:06:41.416Z"
+  }
+ ]
+}

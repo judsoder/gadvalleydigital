@@ -1,0 +1,298 @@
+{
+ "vendor": "hubspot",
+ "date": "2026-12-25",
+ "tool": "pipeline/evidence.mjs",
+ "counts": {
+  "visible": 13
+ },
+ "quotes": [
+  {
+   "where": "ai_features[0].evidence[0]",
+   "url": "https://knowledge.hubspot.com/account-management/manage-your-ai-settings",
+   "quote": "By default, this setting is toggled on.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " features, such as generating text and media content using prompts, toggle the Give users access to generative AI tools and features switch on. Toggle the Give users access to generative AI tools and features switch on. ",
+   "after": " This setting must be turned on to use any generative AI features, including Breeze Assistant. To help AI generate outputs that reflect your business, you can also turn on additional data access: CRM data: allows AI acce",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage AI settings",
+   "page_chars": 8605,
+   "page_sha256": "3284084372bbb90e5cbd5533ffb7eaa482811e3eecddf4370f9f31a9bcd3ea9d",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 03:30:56 GMT"
+   },
+   "checked_at": "2026-12-25T06:10:12.073Z"
+  },
+  {
+   "where": "ai_features[0].evidence[1]",
+   "url": "https://knowledge.hubspot.com/account-management/manage-your-ai-settings",
+   "quote": "Super Admin permissions are required to manage AI settings.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "AI feature access in your AI settings and configure what data is shared. Review HubSpot's AI Trust FAQs and AI Model Cards for detailed information on AI security controls, data use, and compliance. Permissions required ",
+   "after": " Manage AI features settings To use generative AI features in your HubSpot tools, turn on your AI settings in the Access tab. Turn off generative AI features and data access in your HubSpot account at any time by togglin",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage AI settings",
+   "page_chars": 8605,
+   "page_sha256": "3284084372bbb90e5cbd5533ffb7eaa482811e3eecddf4370f9f31a9bcd3ea9d",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 03:30:56 GMT"
+   },
+   "checked_at": "2026-12-25T06:10:12.073Z"
+  },
+  {
+   "where": "ai_features[1].evidence[0]",
+   "url": "https://knowledge.hubspot.com/account-management/manage-your-ai-settings",
+   "quote": "By default, this setting will be toggled on.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "sistant. To help AI generate outputs that reflect your business, you can also turn on additional data access: CRM data: allows AI access to metadata and user-generated content such as CRM records and default properties. ",
+   "after": " Customer conversation data: allows AI to summarize and respond to customer conversations such as call transcripts, emails, and more. By default, this setting will be toggled on. Files data: allows AI to use file data fr",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage AI settings",
+   "page_chars": 8605,
+   "page_sha256": "3284084372bbb90e5cbd5533ffb7eaa482811e3eecddf4370f9f31a9bcd3ea9d",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 03:30:56 GMT"
+   },
+   "checked_at": "2026-12-25T06:10:12.073Z"
+  },
+  {
+   "where": "ai_features[2].evidence[0]",
+   "url": "https://knowledge.hubspot.com/account-management/manage-your-ai-settings",
+   "quote": "By default, this setting will be toggled off.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "tomer conversations such as call transcripts, emails, and more. By default, this setting will be toggled on. Files data: allows AI to use file data from public files or files stored in your HubSpot account's files tool. ",
+   "after": " Please note: for accounts created from January 2026, the Files data setting will be toggled on by default. Settting for existing accounts will not be affected. Manage Breeze Assistant settings To let the users in your a",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage AI settings",
+   "page_chars": 8605,
+   "page_sha256": "3284084372bbb90e5cbd5533ffb7eaa482811e3eecddf4370f9f31a9bcd3ea9d",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 03:30:56 GMT"
+   },
+   "checked_at": "2026-12-25T06:10:12.073Z"
+  },
+  {
+   "where": "ai_features[3].evidence[0]",
+   "url": "https://knowledge.hubspot.com/account-management/manage-your-ai-settings",
+   "quote": "By default, this setting will be toggled on.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "sistant. To help AI generate outputs that reflect your business, you can also turn on additional data access: CRM data: allows AI access to metadata and user-generated content such as CRM records and default properties. ",
+   "after": " Customer conversation data: allows AI to summarize and respond to customer conversations such as call transcripts, emails, and more. By default, this setting will be toggled on. Files data: allows AI to use file data fr",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage AI settings",
+   "page_chars": 8605,
+   "page_sha256": "3284084372bbb90e5cbd5533ffb7eaa482811e3eecddf4370f9f31a9bcd3ea9d",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 03:30:56 GMT"
+   },
+   "checked_at": "2026-12-25T06:10:12.073Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[0]",
+   "url": "https://knowledge.hubspot.com/account-management/manage-your-ai-settings",
+   "quote": "Toggle the AI Model Training switch on or off. By default, this setting will be toggled on.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "urned off, you can still use AI features in your account. Accounts with Sensitive Data turned on are opted out of AI model training by default and can't opt in. Learn more about opting out of HubSpot's AI model training ",
+   "after": " Manage Breeze context Configure Breeze context to ensure that the content generated aligns with your company. The context is used for Breeze Assistant responses and when generating content with other assistants and agen",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage AI settings",
+   "page_chars": 8605,
+   "page_sha256": "3284084372bbb90e5cbd5533ffb7eaa482811e3eecddf4370f9f31a9bcd3ea9d",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 03:30:56 GMT"
+   },
+   "checked_at": "2026-12-25T06:10:12.073Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[1]",
+   "url": "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training",
+   "quote": "Super Admins can opt out of AI model training at any time by configuring the AI model training option in your AI settings.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "s power features such as CRM deduplication, search, and the mobile business card scanner. HubSpot may use customer data, as defined in the HubSpot Customer Terms of Service, to train and improve HubSpot's own AI models. ",
+   "after": " Please note: HubSpot does not permit third party AI service providers to use customer data for model training, and HubSpot enforces zero data retention with third party AI service providers wherever possible. Learn more",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Understand HubSpot’s AI model training",
+   "page_chars": 7732,
+   "page_sha256": "8ac87bf8d5734327b9d572534bda9647cab82b8b3683c3fc720480adee10289e",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 03:39:48 GMT"
+   },
+   "checked_at": "2026-12-25T06:10:18.770Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[2]",
+   "url": "https://knowledge.hubspot.com/account-management/hubspot-machine-learning-data",
+   "quote": "It is not possible to delete previously used data from trained models. Opt-outs will only apply moving forward.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "train HubSpot's AI models. Opting out of AI model training does not limit your access to AI features. Accounts with Sensitive Data turned on are automatically opted out of AI model training by default and cannot opt in. ",
+   "after": " Model outputs are predictions and scores, not customer records. Your business data is not stored in or retrievable from the trained model. AI model training and enrichment are managed separately. Turning off AI model tr",
+   "landed_on": "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Understand HubSpot’s AI model training",
+   "page_chars": 7732,
+   "page_sha256": "8ac87bf8d5734327b9d572534bda9647cab82b8b3683c3fc720480adee10289e",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 03:39:48 GMT"
+   },
+   "checked_at": "2026-12-25T06:10:22.023Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[3]",
+   "url": "https://knowledge.hubspot.com/account-management/hubspot-machine-learning-data",
+   "quote": "Accounts with Sensitive Data turned on are automatically opted out of AI model training by default and cannot opt in.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": " eligible customer data. When you opt out of AI model training, the account's customer data will no longer be used to train HubSpot's AI models. Opting out of AI model training does not limit your access to AI features. ",
+   "after": " It is not possible to delete previously used data from trained models. Opt-outs will only apply moving forward. Model outputs are predictions and scores, not customer records. Your business data is not stored in or retr",
+   "landed_on": "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Understand HubSpot’s AI model training",
+   "page_chars": 7732,
+   "page_sha256": "8ac87bf8d5734327b9d572534bda9647cab82b8b3683c3fc720480adee10289e",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 03:39:48 GMT"
+   },
+   "checked_at": "2026-12-25T06:10:22.023Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[4]",
+   "url": "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training",
+   "quote": "HubSpot does not permit third party AI service providers to use customer data for model training",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "he HubSpot Customer Terms of Service, to train and improve HubSpot's own AI models. Super Admins can opt out of AI model training at any time by configuring the AI model training option in your AI settings. Please note: ",
+   "after": ", and HubSpot enforces zero data retention with third party AI service providers wherever possible. Learn more about the HubSpot AI Cloud Infrastructure. How HubSpot uses customer data to train AI models HubSpot may use ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Understand HubSpot’s AI model training",
+   "page_chars": 7732,
+   "page_sha256": "8ac87bf8d5734327b9d572534bda9647cab82b8b3683c3fc720480adee10289e",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 03:39:48 GMT"
+   },
+   "checked_at": "2026-12-25T06:10:18.770Z"
+  },
+  {
+   "where": "model_providers.evidence[0]",
+   "url": "https://knowledge.hubspot.com/account-security/hubspot-ai-cloud-infrastructure-frequently-asked-questions",
+   "quote": "AI service providers are third parties, such as OpenAI, that HubSpot engages to help deliver its AI-powered features and functionality.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ve in place to comply with global privacy regulations like GDPR. It also provides links to key resources such as the HubSpot's Trust Center, HubSpot Model Cards, and AI Trust FAQs. What are HubSpot AI service providers? ",
+   "after": " They process data on HubSpot's behalf in order to provide some AI capabilities as part of the Subscription Service. They are listed on the HubSpot Sub-Processors Page, under the Purpose column. Do HubSpot AI service pro",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "HubSpot AI Cloud Infrastructure | Frequently Asked Questions",
+   "page_chars": 9448,
+   "page_sha256": "6fc0551f617c205b901390aade8c2c9a777e29e93ebc828d7dee83bc1118c4d2",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 03:33:41 GMT"
+   },
+   "checked_at": "2026-12-25T06:10:26.697Z"
+  },
+  {
+   "where": "model_providers.evidence[1]",
+   "url": "https://legal.hubspot.com/sub-processors-page",
+   "quote": "Bright Data Ltd. (Effective October 16, 2026)",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "d States European Economic Area regions United States United States Baseten Labs, Inc. (Effective October 16, 2026) AI Service Provider HubSpot AI United States European Economic Area regions United States United States ",
+   "after": " Web Search Results HubSpot AI United States United States United States United States ConvertAPI, UAB File Functionality Files and documents conversion for websites and web/desktop applications United States The Netherl",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "HubSpot Sub-Processors Page",
+   "page_chars": 18226,
+   "page_sha256": "ccf7d71fe5a193c685853b456b6628d0157b3681143e0ab3ca521ccdcf7b102a",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:10:29.769Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[0]",
+   "url": "https://knowledge.hubspot.com/account-security/hubspot-ai-cloud-infrastructure-frequently-asked-questions",
+   "quote": "we also have commitments to minimize data retention, including zero-day data retention where possible.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ders use my data for model training? No. We do not permit HubSpot AI service providers that we engage to provide the Subscription Service to use your data for model training. In our agreements with AI service providers, ",
+   "after": " For more information, see the HubSpot Model Cards and AI Trust FAQs. Where is my data processed by HubSpot AI service providers? When you review the HubSpot Sub-Processors Page, you'll see your data center location (Uni",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "HubSpot AI Cloud Infrastructure | Frequently Asked Questions",
+   "page_chars": 9448,
+   "page_sha256": "6fc0551f617c205b901390aade8c2c9a777e29e93ebc828d7dee83bc1118c4d2",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 03:33:41 GMT"
+   },
+   "checked_at": "2026-12-25T06:10:26.697Z"
+  }
+ ]
+}

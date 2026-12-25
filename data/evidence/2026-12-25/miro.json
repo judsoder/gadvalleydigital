@@ -1,0 +1,219 @@
+{
+ "vendor": "miro",
+ "date": "2026-12-25",
+ "tool": "pipeline/evidence.mjs",
+ "counts": {
+  "visible": 7,
+  "collapsed": 2
+ },
+ "quotes": [
+  {
+   "where": "ai_features[0].evidence[0]",
+   "url": "https://help.miro.com/hc/articles/35932375411346",
+   "quote": "By default, everyone in your organization is allowed to use all groups of Miro AI features and capabilities.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ple, you can enable only specific teams to use beta features, while everyone in your organization can use Miro AI to create diagrams. The Miro AI section of Admin Console also enables you to specify moderation settings. ",
+   "after": " You can manage access to groups of features and capabilities. TIP: With Enterprise Guard, you can manage access to individual features and capabilities. NOTE: In Admin Console, for Data usage you see a message that says",
+   "landed_on": "https://help.miro.com/hc/en-us/articles/35932375411346-5-1-Configuring-Miro-AI",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "5.1 Configuring Miro AI – Miro Help Center",
+   "page_chars": 15735,
+   "page_sha256": "cd2636d884405b05dcac50a8db91aff892d958762ce26ad9ea3adfbbcc513c91",
+   "page_dates": {
+    "help_center_created": "2026-05-28T07:24:34Z",
+    "help_center_edited": "2026-12-23T08:26:32Z"
+   },
+   "checked_at": "2026-12-25T06:12:08.054Z"
+  },
+  {
+   "where": "ai_features[0].evidence[1]",
+   "url": "https://help.miro.com/hc/articles/11277533556626",
+   "quote": "Available for: Enterprise, Education Plans",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "o rights to the content that is created by Miro AI. To learn more, see the FAQ at the end of this article. Miro AI is available for Members only. Guests and visitors can't use Miro AI. How to enable and disable Miro AI# ",
+   "after": " Follow these steps: Go to Admin Console. From the Home dashboard, in the top-right select your avatar. Then click Admin Console. Or from any board, click your avatar and select Profile settings. Go to Miro AI > Capabili",
+   "landed_on": "https://help.miro.com/hc/en-us/articles/11277533556626-Miro-AI-Admin-security",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Miro AI Admin security – Miro Help Center",
+   "page_chars": 14451,
+   "page_sha256": "7e3ae19332f784a044c7eb41c34a072b1d1b636779907192723e0f4e00e1d0bd",
+   "page_dates": {
+    "help_center_created": "2023-05-02T11:08:21Z",
+    "help_center_edited": "2026-09-15T19:02:44Z"
+   },
+   "checked_at": "2026-12-25T06:12:08.705Z"
+  },
+  {
+   "where": "ai_features[1].evidence[0]",
+   "url": "https://help.miro.com/hc/en-us/articles/30943405198994",
+   "quote": "Select the Block Miro AI usage check box and Done.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "collapsed",
+   "note": null,
+   "flags": [
+    "in_closed_section"
+   ],
+   "before": "Setup and configuration How do I turn on \"Block Miro AI usage\" for a classification? Go to Enterprise Guard → Data Classification → Guardrails. Click the Edit icon for a classification level (for example, CONFIDENTIAL). ",
+   "after": " Click Next and review the impact, then Publish to apply. Should I use Default or Strict mode? In Default mode, guardrails won't override existing sharing settings. In Strict mode, guardrails override active sharing and ",
+   "landed_on": "https://help.miro.com/hc/en-us/articles/30943405198994-AI-Trust-Capabilities-and-FAQ",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI Trust Capabilities and FAQ – Miro Help Center",
+   "page_chars": 31553,
+   "page_sha256": "6c45e25183b02d3b7ff11b80bc8c7a8e549023ee24db2b299adb7f9b4ea46b4f",
+   "page_dates": {
+    "help_center_created": "2025-11-10T14:17:30Z",
+    "help_center_edited": "2026-09-15T19:02:11Z"
+   },
+   "checked_at": "2026-12-25T06:12:09.376Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[0]",
+   "url": "https://miro.com/legal/ai-features-addendum/",
+   "quote": "If your use of Miro’s Service is not through a subscription to a Miro enterprise plan",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "will obtain your consent prior to using your Input and Output for improving its AI Features, including for training or fine tuning underlying models. You may withdraw your consent at any time during your Agreement term. ",
+   "after": " (e.g. if you are on a free, starter, business, or equivalent plan), and Miro seeks to use your Input and Output for improving its AI Features, including for training or fine tuning underlying models, Miro will provide y",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI Terms",
+   "page_chars": 9598,
+   "page_sha256": "df6e3c48e5a0251312939445f93c0d017cf3983dcc5532330784aa1520205267",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:12:11.966Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[1]",
+   "url": "https://help.miro.com/hc/articles/22874000865554",
+   "quote": "Only interaction data from users in the Free Plan are used to improve Miro AI.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ata to improve Miro AI. Company admins can disable AI data collection for their organization. Doing so won't affect how you use or experience Miro AI. Which Miro Plans contribute AI interaction data to improve Miro AI?# ",
+   "after": " Admins on a free Plan can disable data collection any time. Free users like Guests and Visitors on paid and Education plans are excluded from data collection for improving Miro AI. Purpose of AI data collection# Your da",
+   "landed_on": "https://help.miro.com/hc/en-us/articles/22874000865554-Miro-AI-quality-improvements",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Miro AI quality improvements – Miro Help Center",
+   "page_chars": 11112,
+   "page_sha256": "5492bf7c9ff8ffc9f8e95eadcb5f38d2199c7b41eb805e1d25a991868af28211",
+   "page_dates": {
+    "help_center_created": "2024-11-26T10:04:13Z",
+    "help_center_edited": "2026-09-15T19:09:14Z"
+   },
+   "checked_at": "2026-12-25T06:12:13.918Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[2]",
+   "url": "https://help.miro.com/hc/articles/22874000865554",
+   "quote": "Miro doesn't share AI interactions with third-party model providers or developers for their model training.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "iques to de-identify your AI interactions before analyzing data sets for feature improvements. The data sets are kept separate from Miro production systems. Miro doesn't use AI interactions to train or fine-tune models. ",
+   "after": " We protect your intellectual property with industry best practices and ISO-certified security controls. AI data collected always undergoes: Pseudonymization We alter data so it can't be linked back to you personally. We",
+   "landed_on": "https://help.miro.com/hc/en-us/articles/22874000865554-Miro-AI-quality-improvements",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Miro AI quality improvements – Miro Help Center",
+   "page_chars": 11112,
+   "page_sha256": "5492bf7c9ff8ffc9f8e95eadcb5f38d2199c7b41eb805e1d25a991868af28211",
+   "page_dates": {
+    "help_center_created": "2024-11-26T10:04:13Z",
+    "help_center_edited": "2026-09-15T19:09:14Z"
+   },
+   "checked_at": "2026-12-25T06:12:13.918Z"
+  },
+  {
+   "where": "model_providers.evidence[0]",
+   "url": "https://help.miro.com/hc/en-us/articles/11277533556626-Miro-AI-Admin-security",
+   "quote": "Depending on the AI feature used, the AI model might be hosted in Miro or in Microsoft Azure AI.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "collapsed",
+   "note": null,
+   "flags": [
+    "in_closed_section"
+   ],
+   "before": "r disabled Miro AI. FAQ# Miro AI models & model training# How will my data be used? The data submitted through Miro AI are used solely to generate a response from the AI model and provide that response back to the user. ",
+   "after": " In both cases, the input data submitted aren't used for model training, and content and usage data will be used according to Miro's Privacy Policy. Where is my data processed? Generally, your Miro data is stored at rest",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Miro AI Admin security – Miro Help Center",
+   "page_chars": 14451,
+   "page_sha256": "7e3ae19332f784a044c7eb41c34a072b1d1b636779907192723e0f4e00e1d0bd",
+   "page_dates": {
+    "help_center_created": "2023-05-02T11:08:21Z",
+    "help_center_edited": "2026-09-15T19:02:44Z"
+   },
+   "checked_at": "2026-12-25T06:12:14.597Z"
+  },
+  {
+   "where": "model_providers.evidence[1]",
+   "url": "https://help.miro.com/hc/en-us/articles/20970362792210-Miro-AI-reference",
+   "quote": "Models are generally hosted on provider infrastructure, or Microsoft's Azure AI service or AWS Bedrock.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "5 min read Copy page Who can do it: All users Which plans: Free, Starter, Business, Enterprise, Education Which platforms: Browser, Desktop, Mobile This reference article describes Miro AI functionality. Miro AI models# ",
+   "after": " For customers who procure Miro through AWS Marketplace, all models are hosted on AWS Bedrock. AI powered creation & iteration# Miro AI feature Description Model Conversation summaries Generates a summary of lengthy comm",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Miro AI reference – Miro Help Center",
+   "page_chars": 15758,
+   "page_sha256": "2854ea07502f954a80e514d86aad1777a21fc33e3df1547bf2693f46337ed693",
+   "page_dates": {
+    "help_center_created": "2024-08-26T09:34:26Z",
+    "help_center_edited": "2026-12-15T09:33:09Z"
+   },
+   "checked_at": "2026-12-25T06:12:14.887Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[0]",
+   "url": "https://help.miro.com/hc/en-us/articles/11277533556626-Miro-AI-Admin-security",
+   "quote": "your interactions with Miro AI may be processed outside your selected region, depending on model availability in-region.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "es and regulatory requirements Protect and manage your intellectual property Who can access Miro AI Generally, your Miro data is stored at rest on servers in the EU, US, and AU depending on your data residency. However, ",
+   "after": " For more information, see Data Residency at Miro. Data isn't retained and isn't used to train AI models. To learn about participation and usage provisions, see AI Features Addendum. To learn more about how Miro AI proce",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Miro AI Admin security – Miro Help Center",
+   "page_chars": 14451,
+   "page_sha256": "7e3ae19332f784a044c7eb41c34a072b1d1b636779907192723e0f4e00e1d0bd",
+   "page_dates": {
+    "help_center_created": "2023-05-02T11:08:21Z",
+    "help_center_edited": "2026-09-15T19:02:44Z"
+   },
+   "checked_at": "2026-12-25T06:12:14.597Z"
+  }
+ ]
+}

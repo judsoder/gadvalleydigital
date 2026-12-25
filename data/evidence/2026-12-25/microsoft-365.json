@@ -1,0 +1,1451 @@
+{
+ "vendor": "microsoft-365",
+ "date": "2026-12-25",
+ "tool": "pipeline/evidence.mjs",
+ "counts": {
+  "visible": 58
+ },
+ "quotes": [
+  {
+   "where": "ai_features[0].evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/pin-copilot",
+   "quote": "Copilot Chat is pinned by default to the navigation bar of the Microsoft 365 apps.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "t settings page, or: Sign in to the Microsoft 365 admin center. Go to Copilot > Settings. Select Pin Microsoft Copilot Chat. Continue to the next section for a description of each option in this setting. Pinning options ",
+   "after": " This behavior applies for most users eligible for Copilot Chat across web, mobile, and desktop. The Pin Copilot Chat in Microsoft 365 apps setting no longer applies to the Microsoft Copilot app, and Copilot Chat cannot ",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/implement/pin-copilot-chat-navbar",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Pin Microsoft Copilot Chat in the Microsoft 365 apps | Microsoft Learn",
+   "page_chars": 11693,
+   "page_sha256": "15c9d75bfcbde99db7e5eea11d295343b7250bf265f040e528891b4dcd876c5f",
+   "page_dates": {
+    "http_last_modified": "Tue, 08 Dec 2026 03:33:17 GMT",
+    "updated_at": "2026-12-08T03:32:00Z",
+    "ms.date": "2026-10-20T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:31.205Z"
+  },
+  {
+   "where": "ai_features[0].evidence[1]",
+   "url": "https://learn.microsoft.com/copilot/manage",
+   "quote": "Users can still access Copilot Chat from m365.cloud.microsoft/chat even if Do not pin Copilot Chat in Microsoft 365 apps is selected.",
+   "found_by": "muse",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "ilot Chat. Remove access to Copilot Chat If you want to prevent access to Copilot Chat for your users, use the following steps: Step 1: Unpin Copilot Chat and block web access To unpin Copilot Chat, see Pinning options. ",
+   "after": " You can manage access to the Copilot app through the Integrated Apps portal in the Microsoft 365 admin center (MAC) as described in Step 2. Step 2: Manage Copilot Chat in Copilot app and Outlook The Copilot app provides",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/manage/manage-copilot-chat",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage Copilot Chat | Microsoft Learn",
+   "page_chars": 15242,
+   "page_sha256": "d34115fdfd696898ddedd452ece19856e7ea343d20b31f3f8718efbe29834464",
+   "page_dates": {
+    "http_last_modified": "Tue, 03 Nov 2026 21:59:01 GMT",
+    "updated_at": "2026-11-03T21:58:00Z",
+    "ms.date": "2026-10-28T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:33.549Z"
+  },
+  {
+   "where": "ai_features[0].evidence[2]",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+   "quote": "Copilot Chat (Basic) is the standalone baseline experience included with eligible Microsoft 365 licenses.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "5 and Microsoft Copilot. Microsoft Copilot Chat (Basic) license and experience Microsoft 365 Copilot (Basic) license and experience Microsoft 365 Copilot (Premium) license and experience Usage-based billing capabilities ",
+   "after": " It provides a secure, enterprise-ready AI chat that primarily uses web data and has limited use of organizational content. Copilot Chat can use organizational content, but you must explicitly provide that content with y",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview?tabs=microsoft-copilot-chat-basic%2Cmicrosoft-copilot-chat-basic-training",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "What is Microsoft Copilot? | Microsoft Learn",
+   "page_chars": 29930,
+   "page_sha256": "5e6dda5e3c86ea2d14dbacaf916d7a8d0480851eff26e981ea0f466df09e2872",
+   "page_dates": {
+    "http_last_modified": "Mon, 21 Dec 2026 18:33:25 GMT",
+    "updated_at": "2026-12-21T18:33:00Z",
+    "ms.date": "2026-12-21T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:35.658Z"
+  },
+  {
+   "where": "ai_features[0].access.reach.evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections",
+   "quote": "Copilot Chat is not grounded in organizational content like files, emails, or chats as part of the chat experience",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "nant identifiers. Additional contractual protections apply to these queries when sent to Bing. For more information on web search queries, see Privacy and security for generated search queries. Unlike Microsoft Copilot, ",
+   "after": "—it is grounded in data from the web only. If Copilot Chat users would like to use organizational content in their chat, they can do so in four ways: As part of their prompt (such as copying and pasting in content, uploa",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Microsoft Copilot Chat Privacy and Protections | Microsoft Learn",
+   "page_chars": 20550,
+   "page_sha256": "8d351b8d4fe6a2f122051f1ca405c30b32437e55e2c24eef6684430c84732ed3",
+   "page_dates": {
+    "http_last_modified": "Thu, 19 Nov 2026 17:27:53 GMT",
+    "updated_at": "2026-11-19T17:27:00Z",
+    "ms.date": "2026-08-18T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:36.996Z"
+  },
+  {
+   "where": "ai_features[0].access.reach.evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections",
+   "quote": "Unlike Microsoft Copilot, Copilot Chat can only access organizational content in select circumstances.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " The specific controls and policies will vary depending on the underlying subscription plan. Organizational data Copilot Chat is a generative AI service grounded in data from the public web from the Bing search service. ",
+   "after": " Users have four options to access content from their organization for Copilot Chat to use: Option 1 – Provide content as part of their prompt: Users can provide organizational content as part of their prompt in Copilot ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Microsoft Copilot Chat Privacy and Protections | Microsoft Learn",
+   "page_chars": 20550,
+   "page_sha256": "8d351b8d4fe6a2f122051f1ca405c30b32437e55e2c24eef6684430c84732ed3",
+   "page_dates": {
+    "http_last_modified": "Thu, 19 Nov 2026 17:27:53 GMT",
+    "updated_at": "2026-11-19T17:27:00Z",
+    "ms.date": "2026-08-18T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:36.996Z"
+  },
+  {
+   "where": "ai_features[0].access.reach.evidence[2]",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections",
+   "quote": "Copilot Chat in Outlook can access user data to provide relevant responses.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "PDF' setting is enabled by the user or admin and an intranet page is open in the browser. In this scenario, Copilot Chat can use the content of this page to help answer questions. Option 3 - Use Copilot Chat in Outlook: ",
+   "after": " The accessible user data includes their emails, calendar, meetings, chats, and files limited to the following boundaries: Files in a user's OneDrive and other OneDrive files they have access to Files from their frequent",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Microsoft Copilot Chat Privacy and Protections | Microsoft Learn",
+   "page_chars": 20550,
+   "page_sha256": "8d351b8d4fe6a2f122051f1ca405c30b32437e55e2c24eef6684430c84732ed3",
+   "page_dates": {
+    "http_last_modified": "Thu, 19 Nov 2026 17:27:53 GMT",
+    "updated_at": "2026-11-19T17:27:00Z",
+    "ms.date": "2026-08-18T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:36.996Z"
+  },
+  {
+   "where": "ai_features[0].access.outside_inputs.evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections",
+   "quote": "Copilot Chat is a generative AI service grounded in data from the public web from the Bing search service.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ike allowing users to return to a previous chat. Learn more about retention policies or audit logging. Note The specific controls and policies will vary depending on the underlying subscription plan. Organizational data ",
+   "after": " Unlike Microsoft Copilot, Copilot Chat can only access organizational content in select circumstances. Users have four options to access content from their organization for Copilot Chat to use: Option 1 – Provide conten",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Microsoft Copilot Chat Privacy and Protections | Microsoft Learn",
+   "page_chars": 20550,
+   "page_sha256": "8d351b8d4fe6a2f122051f1ca405c30b32437e55e2c24eef6684430c84732ed3",
+   "page_dates": {
+    "http_last_modified": "Thu, 19 Nov 2026 17:27:53 GMT",
+    "updated_at": "2026-11-19T17:27:00Z",
+    "ms.date": "2026-08-18T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:36.996Z"
+  },
+  {
+   "where": "ai_features[0].access.actions.evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections",
+   "quote": "Copilot Chat allows users to generate files from prompts within the Word, Excel, and PowerPoint agents.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " models. Note Chat experiences in Word, Excel, and PowerPoint vary depending on your tenant configuration and license. Learn more in the Microsoft Copilot overview. Generating files in Word, Excel, and PowerPoint agents ",
+   "after": " PowerPoint presentations generated by Copilot Chat are stored in the user's OneDrive if storage is available. Copilot-generated Word documents and Excel workbooks are available for download by the user. PowerPoint prese",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Microsoft Copilot Chat Privacy and Protections | Microsoft Learn",
+   "page_chars": 20550,
+   "page_sha256": "8d351b8d4fe6a2f122051f1ca405c30b32437e55e2c24eef6684430c84732ed3",
+   "page_dates": {
+    "http_last_modified": "Thu, 19 Nov 2026 17:27:53 GMT",
+    "updated_at": "2026-11-19T17:27:00Z",
+    "ms.date": "2026-08-18T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:36.996Z"
+  },
+  {
+   "where": "ai_features[0].access.actions.evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agents-overview",
+   "quote": "Agents can retrieve information, summarize data, or even take actions like sending emails or updating records.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": " Copilot by acting as specialized AI assistants tailored to specific domains. These agents apply organizational knowledge and automation to streamline business processes, enhance decision making, and improve efficiency. ",
+   "after": " You can use one of two approaches to build agents for Copilot: the declarative approach, which utilizes your instructions, knowledge, and actions along with Copilot's orchestrator and models, or the custom engine approa",
+   "landed_on": "https://learn.microsoft.com/en-us/plugins/agents-overview",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Compare declarative and custom engine agents | Microsoft Learn",
+   "page_chars": 17746,
+   "page_sha256": "77256b0de874979e16026f1eaf2ab5580dd97e6aea32db7e7f4d56c4ab74bcd6",
+   "page_dates": {
+    "http_last_modified": "Mon, 16 Nov 2026 22:57:40 GMT",
+    "updated_at": "2026-11-16T22:57:00Z",
+    "ms.date": "2026-11-16T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:38.345Z"
+  },
+  {
+   "where": "ai_features[0].access.actions.evidence[2]",
+   "url": "https://learn.microsoft.com/en-us/copilot/agents",
+   "quote": "Pay-as-you-go agents are turned off by default for Copilot Chat (Basic) and Microsoft 365 Copilot (Basic) users",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "Summarize this article for me Important Agents that use public data are available for Copilot Chat (Basic) and Microsoft 365 Copilot (Basic) licenses. Access to agents that use shared tenant data are pay-as-you-go only. ",
+   "after": " No action is needed to enable agents for Microsoft 365 Copilot (Premium). The use of agents comes with Microsoft 365 Copilot (Premium) license. For more information, see License options. Agents use AI to automate and ex",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/manage/manage-agents-copilot-chat",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Purchase and manage agents in Copilot Chat | Microsoft Learn",
+   "page_chars": 8000,
+   "page_sha256": "ad6ebbf99c90c6cf82f542e7de9767893797065da1b5b9fe28407cdf1cd57e9f",
+   "page_dates": {
+    "http_last_modified": "Tue, 10 Nov 2026 00:45:00 GMT",
+    "updated_at": "2026-11-10T00:44:00Z",
+    "ms.date": "2026-11-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:39.118Z"
+  },
+  {
+   "where": "ai_features[0].access.connections.evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/copilot/agents",
+   "quote": "Copilot Chat users can discover and use agents from the chat UX.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "-as-you-go billing for Power Platform admin center. Purchase message capacity packs. For information on development environments, see Set up your development environment in Microsoft Copilot. Configure and manage agents ",
+   "after": " Control and configure access to agents within the Microsoft 365 admin center. For more information, see manage Copilot agents in integrated apps. Admins can also manage Copilot Studio capacity for agents in the Power Pl",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/manage/manage-agents-copilot-chat",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Purchase and manage agents in Copilot Chat | Microsoft Learn",
+   "page_chars": 8000,
+   "page_sha256": "ad6ebbf99c90c6cf82f542e7de9767893797065da1b5b9fe28407cdf1cd57e9f",
+   "page_dates": {
+    "http_last_modified": "Tue, 10 Nov 2026 00:45:00 GMT",
+    "updated_at": "2026-11-10T00:44:00Z",
+    "ms.date": "2026-11-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:39.118Z"
+  },
+  {
+   "where": "ai_features[0].access.connections.evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/copilot/agents",
+   "quote": "Control and configure access to agents within the Microsoft 365 admin center.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "age capacity packs. For information on development environments, see Set up your development environment in Microsoft Copilot. Configure and manage agents Copilot Chat users can discover and use agents from the chat UX. ",
+   "after": " For more information, see manage Copilot agents in integrated apps. Admins can also manage Copilot Studio capacity for agents in the Power Platform admin center. Build agents Copilot Chat users can build agents from the",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/manage/manage-agents-copilot-chat",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Purchase and manage agents in Copilot Chat | Microsoft Learn",
+   "page_chars": 8000,
+   "page_sha256": "ad6ebbf99c90c6cf82f542e7de9767893797065da1b5b9fe28407cdf1cd57e9f",
+   "page_dates": {
+    "http_last_modified": "Tue, 10 Nov 2026 00:45:00 GMT",
+    "updated_at": "2026-11-10T00:44:00Z",
+    "ms.date": "2026-11-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:39.118Z"
+  },
+  {
+   "where": "ai_features[0].access.connections.evidence[2]",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections",
+   "quote": "By using a pay-as-you-go agent that has access to organizational content.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "prompt which contains a file). By using Copilot Chat in Outlook. In this scenario, Copilot Chat can access user data including their emails, calendar, meetings, chats, and limited file content (OneDrive and SharePoint). ",
+   "after": " Learn more about organizational data and Copilot Chat (within this article). Large Language Model (LLM): Copilot sends the grounded prompt to the LLM to generate a relevant response. Copilot Chat may use multiple models",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Microsoft Copilot Chat Privacy and Protections | Microsoft Learn",
+   "page_chars": 20550,
+   "page_sha256": "8d351b8d4fe6a2f122051f1ca405c30b32437e55e2c24eef6684430c84732ed3",
+   "page_dates": {
+    "http_last_modified": "Thu, 19 Nov 2026 17:27:53 GMT",
+    "updated_at": "2026-11-19T17:27:00Z",
+    "ms.date": "2026-08-18T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:36.996Z"
+  },
+  {
+   "where": "ai_features[1].evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+   "quote": "You don't have the Microsoft 365 Copilot add-on license but can use Copilot in Word, Excel, PowerPoint, and OneNote.",
+   "found_by": "dot",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "t 365 Copilot add-on license and don't have access to Copilot in Word, Excel, PowerPoint, and OneNote. Some features are subject to fair use limits. For more information, see Copilot Chat (Basic) license and experience. ",
+   "after": " Some features are subject to fair use limits. For more information, see Microsoft 365 Copilot (Basic) license and experience. You have the Microsoft 365 Copilot add-on license with access to the full experience of Copil",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview?tabs=microsoft-copilot-chat-basic%2Cmicrosoft-copilot-chat-basic-training",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "What is Microsoft Copilot? | Microsoft Learn",
+   "page_chars": 29930,
+   "page_sha256": "5e6dda5e3c86ea2d14dbacaf916d7a8d0480851eff26e981ea0f466df09e2872",
+   "page_dates": {
+    "http_last_modified": "Mon, 21 Dec 2026 18:33:25 GMT",
+    "updated_at": "2026-12-21T18:33:00Z",
+    "ms.date": "2026-12-21T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:35.658Z"
+  },
+  {
+   "where": "ai_features[1].evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+   "quote": "However, Copilot Chat (Basic) and Microsoft 365 Copilot (Basic) users don't have access to Microsoft Graph.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "asic) and Microsoft 365 Copilot (Basic) users can provide organizational content as part of their prompt by manually uploading a file directly or by using a pay-as-you-go agent that has access to organizational content. ",
+   "after": " For more information, see organizational data and Copilot Chat. Microsoft 365 Copilot (Premium) uses both web and organizational data via Microsoft Graph and pulls information automatically. You can specify the files to",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview?tabs=microsoft-copilot-chat-basic%2Cmicrosoft-copilot-chat-basic-training",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "What is Microsoft Copilot? | Microsoft Learn",
+   "page_chars": 29930,
+   "page_sha256": "5e6dda5e3c86ea2d14dbacaf916d7a8d0480851eff26e981ea0f466df09e2872",
+   "page_dates": {
+    "http_last_modified": "Mon, 21 Dec 2026 18:33:25 GMT",
+    "updated_at": "2026-12-21T18:33:00Z",
+    "ms.date": "2026-12-21T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:35.658Z"
+  },
+  {
+   "where": "ai_features[1].evidence[2]",
+   "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot",
+   "quote": "Copilot Chat in Word, Excel, PowerPoint, and OneNote: Available for M365 Copilot (Basic) and M365 Copilot (Premium) users.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "e Microsoft Copilot app isn't available as a Mac desktop app for GCC/GCCH/DoD cloud environments. 4 Copilot in Outlook: Schedule with Copilot and Themes by Copilot scenarios are not yet available in GCC, GCCH, or DOD. 5 ",
+   "after": " Copilot Chat is currently not available in Web apps for M365 Copilot (Basic) users in GCC, GCC-High and DoD. Copilot's ability to analyze structured Excel data is impacted until Edit with Copilot in Excel is released in",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Microsoft Copilot - Service Descriptions | Microsoft Learn",
+   "page_chars": 11797,
+   "page_sha256": "03de5a4c17917d56efecbd401e14eeabebfb784308b8aaef8ce2014a47b8ad1e",
+   "page_dates": {
+    "http_last_modified": "Mon, 14 Dec 2026 18:37:46 GMT",
+    "updated_at": "2026-12-14T18:37:00Z",
+    "ms.date": "2026-12-11T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:43.401Z"
+  },
+  {
+   "where": "ai_features[1].evidence[3]",
+   "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/what-copilot-license-do-i-have",
+   "quote": "depends on the type of Microsoft 365 subscription you have and what your license or organization allows.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "r Copilot Video Tutorials Copilot app and Microsoft Edge What Copilot license do I have Last updated: April 2026 What you can do in Copilot and whether you can access Copilot Chat in Word, Excel, PowerPoint, and OneNote ",
+   "after": " All subscribers have access to Copilot in Outlook. How to tell what you're licensed for depends on if the account you're using with Microsoft 365 is a: Work or school account, or Microsoft account Tip Not sure about you",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "What Copilot license do I have | Microsoft Support",
+   "page_chars": 7484,
+   "page_sha256": "0f54517a4465eeb73dd05498a7ae0d9e2376c83a818c1f30a31d14a1aa23420d",
+   "page_dates": {
+    "updated_at": "2026-12-19 12:40 AM",
+    "ms.date": "04/15/2026"
+   },
+   "checked_at": "2026-12-25T06:11:43.483Z"
+  },
+  {
+   "where": "ai_features[1].evidence[4]",
+   "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/limits-for-features-copilot-chat",
+   "quote": "Because service limits can vary, Microsoft does not publish or share specific numeric limits.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "e over time and can vary based on service conditions. Limits may change over time as the product evolves and new features are introduced to help ensure a reliable experience for all users and to protect service quality. ",
+   "after": " Note You may be unable to use a feature because you've reached a limit. This isn't an error or product malfunction. If a feature is unavailable because of a limit, Copilot notifies you in the product. Tasks already in p",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Limits for features in Microsoft Copilot Chat | Microsoft Support",
+   "page_chars": 6049,
+   "page_sha256": "de77f259a41afbff491214e595143c807fa37130fc08c97adf2b0036dc728ad8",
+   "page_dates": {
+    "updated_at": "2026-12-19 12:40 AM",
+    "ms.date": "10/31/2026"
+   },
+   "checked_at": "2026-12-25T06:11:43.677Z"
+  },
+  {
+   "where": "ai_features[1].evidence[5]",
+   "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot",
+   "quote": "Copilot Chat is currently not available in Web apps for M365 Copilot (Basic) users in GCC, GCC-High and DoD.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "edule with Copilot and Themes by Copilot scenarios are not yet available in GCC, GCCH, or DOD. 5 Copilot Chat in Word, Excel, PowerPoint, and OneNote: Available for M365 Copilot (Basic) and M365 Copilot (Premium) users. ",
+   "after": " Copilot's ability to analyze structured Excel data is impacted until Edit with Copilot in Excel is released in GCC, GCC-High and DoD. 6 Agents & extensibility: For more information, see Known Issues in Microsoft Copilot",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Microsoft Copilot - Service Descriptions | Microsoft Learn",
+   "page_chars": 11797,
+   "page_sha256": "03de5a4c17917d56efecbd401e14eeabebfb784308b8aaef8ce2014a47b8ad1e",
+   "page_dates": {
+    "http_last_modified": "Mon, 14 Dec 2026 18:37:46 GMT",
+    "updated_at": "2026-12-14T18:37:00Z",
+    "ms.date": "2026-12-11T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:43.401Z"
+  },
+  {
+   "where": "ai_features[1].evidence[6]",
+   "url": "https://support.microsoft.com/en-us/office/foundations-experiences/how-to-find-and-enable-missing-copilot-button-in-microsoft-365-apps",
+   "quote": "If your Microsoft 365 is managed by your organization, you'll need to check with your IT admin as your privacy settings are controlled by them.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "PowerPoint. Select File > Account. Look for the Product Information section. If you see Semi-Annual Enterprise Channel mentioned, your organization is using this update channel. Step 4 - Check your privacy settings Note ",
+   "after": " Open any Microsoft 365 application (such as Word, Excel, or PowerPoint). Select File > Account. Under Account Privacy select Manage Settings. There are two settings here that can cause Copilot to not appear in your Micr",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "How to find and enable missing Copilot button in Microsoft 365 apps | Microsoft Support",
+   "page_chars": 7307,
+   "page_sha256": "63a541d313150503c649bc43c5e8138fe7680c74c573b14a86faa5232d2269dc",
+   "page_dates": {
+    "updated_at": "2026-11-19 12:46 AM",
+    "ms.date": "07/16/2026"
+   },
+   "checked_at": "2026-12-25T06:11:44.786Z"
+  },
+  {
+   "where": "ai_features[1].evidence[7]",
+   "url": "https://support.microsoft.com/en-us/privacy/turn-off-copilot-in-microsoft-365-apps",
+   "quote": "The settings described in this article aren't available if you're signed in with a work or school account.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ount. Turn off Copilot in Microsoft 365 apps Applies To Note The information in this article applies only when you're signed in to your Microsoft 365 apps with a Microsoft account. For example, a personal email address. ",
+   "after": " Copilot is built with the principles of fairness, reliability and safety, privacy and security, inclusiveness, transparency, and accountability at its core. Learn more about our approach to responsible AI. If you want t",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Turn off Copilot in Microsoft 365 apps | Microsoft Support",
+   "page_chars": 9093,
+   "page_sha256": "a3342656e4feb1572699ff2e5c1604c155d12ae6696a26828bd37a521b6f5f8a",
+   "page_dates": {
+    "updated_at": "2026-11-18 09:31 PM",
+    "ms.date": "03/20/2026"
+   },
+   "checked_at": "2026-12-25T06:11:48.681Z"
+  },
+  {
+   "where": "ai_features[1].evidence[8]",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365-apps/privacy/manage-privacy-controls",
+   "quote": "disable the Allow the use of connected experiences in Office policy setting, Microsoft Copilot features won’t be available to your users in certain apps.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ces will be available to your users. Note that if you disable the Allow the use of connected experiences in Office policy setting, connected experiences that analyze content won't be available to your users. Note If you ",
+   "after": " For more information, see Microsoft Copilot and privacy controls for connected experiences. Policy setting for connected experiences that download online content These are experiences that allow you to search and downlo",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Use policy settings to manage privacy controls for Microsoft 365 Apps for enterprise - Microsoft 365 Apps | Microsoft Learn",
+   "page_chars": 25480,
+   "page_sha256": "4f3fcd6381a70c9283ff7c94039768bbe06feb0e425ee6e1d5ce8de346297503",
+   "page_dates": {
+    "http_last_modified": "Thu, 17 Dec 2026 18:30:38 GMT",
+    "updated_at": "2026-12-17T18:30:00Z",
+    "ms.date": "2026-04-30T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:49.312Z"
+  },
+  {
+   "where": "ai_features[1].evidence[9]",
+   "url": "https://learn.microsoft.com/en-us/copilot/implement/pin-copilot-chat-navbar",
+   "quote": "If you choose this option, Copilot Chat won't be available by default for users in Teams and Outlook.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "lowing options: Pin Copilot Chat in Microsoft 365 apps (recommended): Copilot Chat is automatically pinned for all users. Users aren't prompted. This option is the default. Do not pin Copilot Chat in Microsoft 365 apps: ",
+   "after": " Users can still visit their app store and add Copilot themselves. If you previously selected Do not pin Copilot to the navigation bar in the Microsoft 365 admin center and unchecked Allow users to be asked whether they ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Pin Microsoft Copilot Chat in the Microsoft 365 apps | Microsoft Learn",
+   "page_chars": 11671,
+   "page_sha256": "30e2f07a76078915fb98d16d4858f4095a6d812bb88eb67ffa725c5e968e241b",
+   "page_dates": {
+    "http_last_modified": "Tue, 08 Dec 2026 03:33:17 GMT",
+    "updated_at": "2026-12-08T03:32:00Z",
+    "ms.date": "2026-10-20T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:49.657Z"
+  },
+  {
+   "where": "ai_features[2].evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+   "quote": "You have the Microsoft 365 Copilot add-on license with access to the full experience of Copilot in Word, Excel, PowerPoint, and OneNote.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "osoft 365 Copilot add-on license but can use Copilot in Word, Excel, PowerPoint, and OneNote. Some features are subject to fair use limits. For more information, see Microsoft 365 Copilot (Basic) license and experience. ",
+   "after": " Some features are subject to fair use limits. For more information, see Microsoft 365 Copilot (Premium) license and experience. If you have the Microsoft 365 Copilot add-on license, you have access to the full experienc",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview?tabs=microsoft-copilot-chat-basic%2Cmicrosoft-copilot-chat-basic-training",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "What is Microsoft Copilot? | Microsoft Learn",
+   "page_chars": 29930,
+   "page_sha256": "5e6dda5e3c86ea2d14dbacaf916d7a8d0480851eff26e981ea0f466df09e2872",
+   "page_dates": {
+    "http_last_modified": "Mon, 21 Dec 2026 18:33:25 GMT",
+    "updated_at": "2026-12-21T18:33:00Z",
+    "ms.date": "2026-12-21T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:35.658Z"
+  },
+  {
+   "where": "ai_features[2].evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
+   "quote": "Microsoft Copilot is available with Microsoft 365 E7 or as an add-on for eligible commercial, US Government, and education Microsoft 365 subscription plans.",
+   "found_by": "dot",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ent Adopt Manage Improve Download PDF Documentation index: https://learn.microsoft.com/llms.txt LearnCopilot Ask Learn What you need to use Microsoft Copilot Applies to: ✅ Microsoft Copilot Summarize this article for me ",
+   "after": " You can also purchase Microsoft 365 Copilot without a qualifying Microsoft 365 subscription. The Copilot experiences available to each user depend on the Microsoft 365 apps and services license. Make sure users have lic",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "What you need to use Microsoft Copilot | Microsoft Learn",
+   "page_chars": 5319,
+   "page_sha256": "40136e310e3e19e35a20c679a9b3fd12a1978183513422d1cc86c0ff35f71942",
+   "page_dates": {
+    "http_last_modified": "Fri, 04 Dec 2026 18:34:22 GMT",
+    "updated_at": "2026-12-04T18:34:00Z",
+    "ms.date": "2026-12-04T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:49.934Z"
+  },
+  {
+   "where": "ai_features[2].access.reach.evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+   "quote": "Microsoft Copilot only surfaces organizational data to which individual users have at least view permissions.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "text to help provide accurate, relevant, and contextual responses. Important Prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation LLMs, including those used by Microsoft Copilot. ",
+   "after": " It's important that you're using the permission models available in Microsoft 365 services, such as SharePoint, to help ensure the right users or groups have the right access to the right content within your organizatio",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data, Privacy, and Security for Microsoft Copilot | Microsoft Learn",
+   "page_chars": 29359,
+   "page_sha256": "165f07af6571529434695411ef009f181c272871fd1991c186157147fae47c04",
+   "page_dates": {
+    "http_last_modified": "Wed, 09 Dec 2026 06:07:49 GMT",
+    "updated_at": "2026-12-09T06:07:00Z",
+    "ms.date": "2026-12-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:54.166Z"
+  },
+  {
+   "where": "ai_features[2].access.reach.evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+   "quote": "Data from Graph connectors can be returned in Microsoft Copilot responses if the user has permission to access that information.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "nal tools and services for work management and collaboration. Microsoft Copilot experiences can reference third-party tools and services when responding to a user's request by using Microsoft Graph connectors or agents. ",
+   "after": " When agents are enabled, Microsoft Copilot determines whether it needs to use a specific agent to help provide a relevant response to the user. If an agent is needed, Microsoft Copilot generates a search query to send t",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data, Privacy, and Security for Microsoft Copilot | Microsoft Learn",
+   "page_chars": 29359,
+   "page_sha256": "165f07af6571529434695411ef009f181c272871fd1991c186157147fae47c04",
+   "page_dates": {
+    "http_last_modified": "Wed, 09 Dec 2026 06:07:49 GMT",
+    "updated_at": "2026-12-09T06:07:00Z",
+    "ms.date": "2026-12-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:54.166Z"
+  },
+  {
+   "where": "ai_features[2].access.outside_inputs.evidence[0]",
+   "url": "https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection",
+   "quote": "Allowing Copilot to reference web content via these queries improves the quality of Copilot responses",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "Copilot Chat Privacy and security of web queries Ground responses in latest data In addition to prompts and responses, web search queries (different from Microsoft Graph queries) are also a part of Copilot interactions. ",
+   "after": " by grounding them in the latest information from the web via the Bing search service. Web queries have their own data handling practices Web queries sent to the Bing search service are handled identically by both Copilo",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat | Microsoft Learn",
+   "page_chars": 10456,
+   "page_sha256": "3f9377f818c76267579349ee0e397367ce58f0daae4dda4c9e56f9ef0bac70de",
+   "page_dates": {
+    "http_last_modified": "Wed, 09 Dec 2026 06:07:49 GMT",
+    "updated_at": "2026-12-09T06:07:00Z",
+    "ms.date": "2026-12-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:54.535Z"
+  },
+  {
+   "where": "ai_features[2].access.outside_inputs.evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+   "quote": "Content in Microsoft Graph, such as emails, chats, and documents that you have permission to access.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "rize this article for me Microsoft Copilot is a sophisticated processing and orchestration engine that provides AI-powered productivity capabilities by coordinating the following components: Large language models (LLMs) ",
+   "after": " The Microsoft 365 productivity apps that you use every day, such as Word and PowerPoint. For an overview of how these three components work together, see Microsoft Copilot overview. For links to other content related to",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data, Privacy, and Security for Microsoft Copilot | Microsoft Learn",
+   "page_chars": 29359,
+   "page_sha256": "165f07af6571529434695411ef009f181c272871fd1991c186157147fae47c04",
+   "page_dates": {
+    "http_last_modified": "Wed, 09 Dec 2026 06:07:49 GMT",
+    "updated_at": "2026-12-09T06:07:00Z",
+    "ms.date": "2026-12-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:54.166Z"
+  },
+  {
+   "where": "ai_features[2].access.outside_inputs.evidence[2]",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+   "quote": "Microsoft Copilot helps mitigate these attacks by using proprietary techniques, such as jailbreak and cross-prompt injection attack (XPIA) classifiers.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "gations are relevant for all Microsoft Copilot scenarios. Does Copilot block prompt injections (jailbreak attacks)? Jailbreak attacks are prompts designed to bypass Copilot's safeguards or induce non-compliant behavior. ",
+   "after": " These classifiers analyze inputs to the Copilot service and help block high-risk prompts prior to model execution. These classifiers may not be available in all Microsoft Copilot scenarios. What happens when foundation ",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data, Privacy, and Security for Microsoft Copilot | Microsoft Learn",
+   "page_chars": 29359,
+   "page_sha256": "165f07af6571529434695411ef009f181c272871fd1991c186157147fae47c04",
+   "page_dates": {
+    "http_last_modified": "Wed, 09 Dec 2026 06:07:49 GMT",
+    "updated_at": "2026-12-09T06:07:00Z",
+    "ms.date": "2026-12-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:54.166Z"
+  },
+  {
+   "where": "ai_features[2].access.actions.evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agents-overview",
+   "quote": "Agents can retrieve information, summarize data, or even take actions like sending emails or updating records.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": " Copilot by acting as specialized AI assistants tailored to specific domains. These agents apply organizational knowledge and automation to streamline business processes, enhance decision making, and improve efficiency. ",
+   "after": " You can use one of two approaches to build agents for Copilot: the declarative approach, which utilizes your instructions, knowledge, and actions along with Copilot's orchestrator and models, or the custom engine approa",
+   "landed_on": "https://learn.microsoft.com/en-us/plugins/agents-overview",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Compare declarative and custom engine agents | Microsoft Learn",
+   "page_chars": 17746,
+   "page_sha256": "77256b0de874979e16026f1eaf2ab5580dd97e6aea32db7e7f4d56c4ab74bcd6",
+   "page_dates": {
+    "http_last_modified": "Mon, 16 Nov 2026 22:57:40 GMT",
+    "updated_at": "2026-11-16T22:57:00Z",
+    "ms.date": "2026-11-16T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:38.345Z"
+  },
+  {
+   "where": "ai_features[2].access.actions.evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+   "quote": "Where a connector provides the tools, Copilot can also create, update, or delete data in the connected system on the user's behalf.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "cess data in real time, so Copilot can retrieve up-to-date information directly from external systems. This approach makes it easy to integrate live, dynamic data sources while keeping the data in its original location. ",
+   "after": " Federated connectors can be Microsoft-published or submitted by partners to Microsoft for approval and publication in the Connectors Gallery. By using federated connectors, organizations can extend Copilot to work seaml",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Federated connectors overview - Microsoft 365 Copilot connectors | Microsoft Learn",
+   "page_chars": 27629,
+   "page_sha256": "f9ac1ab91ad88e28511f3ede14228998dcd4de7412043c6c66b2738de0aa788f",
+   "page_dates": {
+    "http_last_modified": "Fri, 04 Dec 2026 15:04:18 GMT",
+    "updated_at": "2026-12-04T15:04:00Z",
+    "ms.date": "2026-12-03T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:55.780Z"
+  },
+  {
+   "where": "ai_features[2].access.actions.evidence[2]",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+   "quote": "Tools that create, update, or delete data initially require the user's explicit approval.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " what the user is already permitted to change in the source system. No data is indexed into Microsoft 365. Copilot sends the connector the information it needs to complete the action and returns the outcome to the user. ",
+   "after": " Users can choose whether Copilot asks again for that tool, as described in Confirm an action. Actions that the user declines aren't performed. The actions available through a connector depend on the tools exposed by the",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Federated connectors overview - Microsoft 365 Copilot connectors | Microsoft Learn",
+   "page_chars": 27629,
+   "page_sha256": "f9ac1ab91ad88e28511f3ede14228998dcd4de7412043c6c66b2738de0aa788f",
+   "page_dates": {
+    "http_last_modified": "Fri, 04 Dec 2026 15:04:18 GMT",
+    "updated_at": "2026-12-04T15:04:00Z",
+    "ms.date": "2026-12-03T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:55.780Z"
+  },
+  {
+   "where": "ai_features[2].access.connections.evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+   "quote": "Microsoft Copilot experiences can reference third-party tools and services when responding to a user's request by using Microsoft Graph connectors or agents.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": " Copilot While Microsoft Copilot is already able to use the apps and data within the Microsoft 365 ecosystem, many organizations still depend on various external tools and services for work management and collaboration. ",
+   "after": " Data from Graph connectors can be returned in Microsoft Copilot responses if the user has permission to access that information. When agents are enabled, Microsoft Copilot determines whether it needs to use a specific a",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data, Privacy, and Security for Microsoft Copilot | Microsoft Learn",
+   "page_chars": 29359,
+   "page_sha256": "165f07af6571529434695411ef009f181c272871fd1991c186157147fae47c04",
+   "page_dates": {
+    "http_last_modified": "Wed, 09 Dec 2026 06:07:49 GMT",
+    "updated_at": "2026-12-09T06:07:00Z",
+    "ms.date": "2026-12-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:54.166Z"
+  },
+  {
+   "where": "ai_features[2].access.connections.evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+   "quote": "Admins have full control to select which agents are allowed in their organization.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "cess to in Microsoft 365. In the Integrated apps section of the Microsoft 365 admin center, admins can view the permissions and data access required by an agent as well as the agent's terms of use and privacy statement. ",
+   "after": " A user can only access the agents that their admin allows and that the user installed or is assigned. Microsoft Copilot only uses agents that are turned on by the user. For more information, see the following articles: ",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data, Privacy, and Security for Microsoft Copilot | Microsoft Learn",
+   "page_chars": 29359,
+   "page_sha256": "165f07af6571529434695411ef009f181c272871fd1991c186157147fae47c04",
+   "page_dates": {
+    "http_last_modified": "Wed, 09 Dec 2026 06:07:49 GMT",
+    "updated_at": "2026-12-09T06:07:00Z",
+    "ms.date": "2026-12-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:54.166Z"
+  },
+  {
+   "where": "ai_features[2].access.connections.evidence[2]",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+   "quote": "Microsoft Copilot only uses agents that are turned on by the user.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "erms of use and privacy statement. Admins have full control to select which agents are allowed in their organization. A user can only access the agents that their admin allows and that the user installed or is assigned. ",
+   "after": " For more information, see the following articles: Manage agents for Microsoft Copilot in the Microsoft 365 admin center Microsoft Copilot extensibility overview How Microsoft Copilot can work with your external data How",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data, Privacy, and Security for Microsoft Copilot | Microsoft Learn",
+   "page_chars": 29359,
+   "page_sha256": "165f07af6571529434695411ef009f181c272871fd1991c186157147fae47c04",
+   "page_dates": {
+    "http_last_modified": "Wed, 09 Dec 2026 06:07:49 GMT",
+    "updated_at": "2026-12-09T06:07:00Z",
+    "ms.date": "2026-12-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:54.166Z"
+  },
+  {
+   "where": "ai_features[3].evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor",
+   "quote": "Microsoft enables Claude models on by default for most customers in commercial cloud.",
+   "found_by": "muse",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "se safeguards, see Anthropic's CSAM Detection and Reporting. For more information about subprocessor data access, see Microsoft Data Access Management. To see a list of Microsoft subprocessors, see Service Trust Portal. ",
+   "after": " This gives users in your organization the ability to use multiple AI models in their Microsoft offerings, such as in Microsoft Copilot, Researcher, Copilot Studio, Power Platform, and Copilot in Microsoft 365 apps. This",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Claude models from Anthropic in Microsoft Online Services | Microsoft Learn",
+   "page_chars": 18660,
+   "page_sha256": "88694f55d2c15670440da9f9ca3dc7cbdc99ce3ff527c1cb83c54ba9c817a527",
+   "page_dates": {
+    "http_last_modified": "Wed, 23 Dec 2026 23:41:26 GMT",
+    "updated_at": "2026-12-23T23:40:00Z",
+    "ms.date": "2026-12-23T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:55.958Z"
+  },
+  {
+   "where": "ai_features[3].evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor",
+   "quote": "eligible EU Data Boundary customers can use Claude Opus 5.5 and Claude Sonnet 5.5 models from Anthropic with processing within the EU Data Boundary",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ion index: https://learn.microsoft.com/llms.txt LearnCopilot Ask Learn Claude models from Anthropic in Microsoft Online Services Applies to: ✅ Microsoft Copilot Summarize this article for me Note As of December 9, 2026, ",
+   "after": ". Microsoft offers Claude models from Anthropic as part of Microsoft Online Services, delivering enterprise-grade commitments and safeguards to ensure secure and responsible use of Claude models within your organization.",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Claude models from Anthropic in Microsoft Online Services | Microsoft Learn",
+   "page_chars": 18660,
+   "page_sha256": "88694f55d2c15670440da9f9ca3dc7cbdc99ce3ff527c1cb83c54ba9c817a527",
+   "page_dates": {
+    "http_last_modified": "Wed, 23 Dec 2026 23:41:26 GMT",
+    "updated_at": "2026-12-23T23:40:00Z",
+    "ms.date": "2026-12-23T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:59.305Z"
+  },
+  {
+   "where": "ai_features[3].evidence[2]",
+   "url": "https://mc.merill.net/message/MC1546438",
+   "quote": "If you haven't made a selection: Claude models are enabled for all users, with Models hosted within the EU selected.",
+   "found_by": "claude",
+   "confirmed_in_record": false,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "side_door_host"
+   ],
+   "before": "e EU. With Models hosted within the EU selected, processing by Claude models occurs within the EU Data Boundary and users can access only supported models. Setting changes roll out to tenants beginning December 9, 2026: ",
+   "after": " If you've enabled Claude models: Access stays the same, with Models hosted within and outside the EU selected, so users keep the models they use today. You can select Models hosted within the EU at any time. If you've a",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "MC1546438 - Action may be required: Claude models in Copilot are coming into the EU Data Boundary and will be enabled by default | Microsoft 365 Message Center Archive",
+   "page_chars": 8953,
+   "page_sha256": "3082fd10fd6a7fd2f4eaa79b85d8b6017afc2bfa2f7e8f3c5f21bcc46f025df9",
+   "page_dates": {
+    "http_last_modified": "Fri, 25 Dec 2026 04:39:13 GMT",
+    "article:modified_time": "2026-12-09T17:16:59.037Z"
+   },
+   "checked_at": "2026-12-25T06:11:59.708Z"
+  },
+  {
+   "where": "ai_features[3].evidence[3]",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor",
+   "quote": "As of July 24, 2026, OpenAI operated models are enabled for all users for eligible commercial customers",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": ", DoD) or sovereign clouds. OpenAI operated models are included in the EU Data Boundary, except as otherwise noted in the EU Data Boundary documentation. Manage OpenAI as a subprocessor in the Microsoft 365 admin center ",
+   "after": ", unless you specifically disable the use of OpenAI operated models by selecting No users for the setting in the Microsoft 365 admin center. Enable the use of OpenAI operated models You can choose to enable OpenAI operat",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/implement/openai-subprocessor",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "OpenAI as a subprocessor in Microsoft Online Services | Microsoft Learn",
+   "page_chars": 12246,
+   "page_sha256": "b422a58940857eb6224f5ae965b10714878b20b1fe3b9e748329eeaa055aaf69",
+   "page_dates": {
+    "http_last_modified": "Thu, 19 Nov 2026 17:27:53 GMT",
+    "updated_at": "2026-11-19T17:27:00Z",
+    "ms.date": "2026-10-23T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:01.740Z"
+  },
+  {
+   "where": "ai_features[3].evidence[4]",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor",
+   "quote": "OpenAI models operated by Microsoft (Azure OpenAI) aren't affected and remain available in Copilot regardless of this setting.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "Copilot Summarize this article for me Important This setting doesn't turn OpenAI models on or off in Copilot. It controls only whether OpenAI models operated by OpenAI (provided by OpenAI as a subprocessor) can be used. ",
+   "after": " Disabling the setting only affects select features or specific models that are only available when OpenAI operated models are enabled. Microsoft is expanding options for how OpenAI models can be delivered within Microso",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/implement/openai-subprocessor",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "OpenAI as a subprocessor in Microsoft Online Services | Microsoft Learn",
+   "page_chars": 12246,
+   "page_sha256": "b422a58940857eb6224f5ae965b10714878b20b1fe3b9e748329eeaa055aaf69",
+   "page_dates": {
+    "http_last_modified": "Thu, 19 Nov 2026 17:27:53 GMT",
+    "updated_at": "2026-11-19T17:27:00Z",
+    "ms.date": "2026-10-23T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:01.740Z"
+  },
+  {
+   "where": "ai_features[3].evidence[5]",
+   "url": "https://learn.microsoft.com/en-gb/copilot/implement/copilot-anthropic-apps",
+   "quote": "If you hadn't previously made any selection, the option is now set to All users.",
+   "found_by": "dot",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "n December 9, 2026: The All users for Microsoft 365 apps only option is no longer available. If the All users for Microsoft 365 apps only option was previously selected, the selection is now set to the All users option. ",
+   "after": " If you had selected any other option, including No users, your selection hasn't changed. The names of the remaining options changed to All users, No users, and Specific users and groups. The following table summarizes t",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "The \"All users for Microsoft 365 apps only\" option for Claude models is now retired. | Microsoft Learn",
+   "page_chars": 5896,
+   "page_sha256": "f057e6dc9d52d3242ddb60873d1dd940b9e6ab485d90b50c701d82eb3fa6757f",
+   "page_dates": {
+    "http_last_modified": "Sat, 12 Dec 2026 00:46:12 GMT",
+    "updated_at": "2026-12-12T00:45:00Z",
+    "ms.date": "2026-12-11T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:03.254Z"
+  },
+  {
+   "where": "ai_features[3].evidence[6]",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor",
+   "quote": "Anthropic models with Data Retention, and these models must always be separately enabled even where other Claude models are on by default.",
+   "found_by": "muse",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "e made available with separate controls that allow Microsoft tenant admins to opt in to use certain models under Anthropic's separate commercial terms and data processing agreement. For example, different terms apply to ",
+   "after": " Manage Claude model settings in the Microsoft 365 admin center We recommend that all tenant admins check their tenant's Anthropic subprocessor setting to make sure it aligns with their organization's requirements. In Mi",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Claude models from Anthropic in Microsoft Online Services | Microsoft Learn",
+   "page_chars": 18660,
+   "page_sha256": "88694f55d2c15670440da9f9ca3dc7cbdc99ce3ff527c1cb83c54ba9c817a527",
+   "page_dates": {
+    "http_last_modified": "Wed, 23 Dec 2026 23:41:26 GMT",
+    "updated_at": "2026-12-23T23:40:00Z",
+    "ms.date": "2026-12-23T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:55.958Z"
+  },
+  {
+   "where": "ai_features[4].evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access",
+   "quote": "unless the IT admin has set the Allow the use of additional optional connected experiences in Office policy to Disabled.",
+   "found_by": "dot",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "her and Cowork in Microsoft Copilot will be disabled. If the IT admin doesn't configure the Allow web search in Copilot policy, web search will be available to users in both Microsoft Copilot and Microsoft Copilot Chat, ",
+   "after": " But turning off optional connected experiences restricts Microsoft Copilot Chat, Microsoft Copilot, and multiple experiences across Microsoft 365. Note For United States government customers using Microsoft 365 (or Offi",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/manage-public-web-access",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data, privacy, and security for web search in Microsoft Copilot and Microsoft Copilot Chat | Microsoft Learn",
+   "page_chars": 19038,
+   "page_sha256": "e02109fca3f1ffb352536532fac6b89aab621dee8d56e74757a2e59f435edf32",
+   "page_dates": {
+    "http_last_modified": "Tue, 15 Dec 2026 21:33:30 GMT",
+    "updated_at": "2026-12-15T21:32:00Z",
+    "ms.date": "2026-12-15T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:03.979Z"
+  },
+  {
+   "where": "ai_features[4].evidence[1]",
+   "url": "https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection",
+   "quote": "The Bing search service operates separately from Microsoft 365 and has different data-handling practices covered by the Microsoft Services Agreement",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": " from the prompt into a few words. They're sent via a secure connection with user and tenant identifiers removed. They aren't shared with advertisers and aren't used to train our foundation large language models (LLMs). ",
+   "after": " between each user and Microsoft, together with the Microsoft Privacy Statement. This means that Microsoft acts as an independent data controller responsible for complying with all applicable laws and controller obligati",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat | Microsoft Learn",
+   "page_chars": 10456,
+   "page_sha256": "3f9377f818c76267579349ee0e397367ce58f0daae4dda4c9e56f9ef0bac70de",
+   "page_dates": {
+    "http_last_modified": "Wed, 09 Dec 2026 06:07:49 GMT",
+    "updated_at": "2026-12-09T06:07:00Z",
+    "ms.date": "2026-12-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:54.535Z"
+  },
+  {
+   "where": "ai_features[4].evidence[2]",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access",
+   "quote": "Web search is available, but is turned off by default.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "icrosoft Copilot Chat, Microsoft Copilot, and multiple experiences across Microsoft 365. Note For United States government customers using Microsoft 365 (or Office 365) Government Community Cloud (GCC) or DoD offerings: ",
+   "after": " To enable web search, use the Allow web search in Copilot policy in Cloud Policy service for Microsoft 365. For information about this policy, refer to the information earlier in this section. If you don't configure the",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/manage-public-web-access",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data, privacy, and security for web search in Microsoft Copilot and Microsoft Copilot Chat | Microsoft Learn",
+   "page_chars": 19038,
+   "page_sha256": "e02109fca3f1ffb352536532fac6b89aab621dee8d56e74757a2e59f435edf32",
+   "page_dates": {
+    "http_last_modified": "Tue, 15 Dec 2026 21:33:30 GMT",
+    "updated_at": "2026-12-15T21:32:00Z",
+    "ms.date": "2026-12-15T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:03.979Z"
+  },
+  {
+   "where": "ai_features[5].evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription",
+   "quote": "In the dropdown list, choose On, On with saved transcript required, On with transcript saved by default, or Off.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " admin center In the left navigation of the Teams admin center, go to Meetings > Meeting policies. Select an existing policy or create a new one. Go to the Recording & transcription section and find the Copilot setting. ",
+   "after": " Select Save. You can apply your Copilot meeting policies to groups or individual users. You can also add Copilot to your meeting templates. To learn how to apply Copilot to meeting templates, see IT admins - Create a cu",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage Microsoft Copilot in Teams meetings and events - Microsoft Teams | Microsoft Learn",
+   "page_chars": 12674,
+   "page_sha256": "c29f9e6886f4ef053a92b0c9ebeedc171eb9813a049a952f0db31260ceaef9d6",
+   "page_dates": {
+    "http_last_modified": "Wed, 25 Nov 2026 18:32:13 GMT",
+    "updated_at": "2026-11-25T18:31:00Z",
+    "ms.date": "2026-08-11T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:05.078Z"
+  },
+  {
+   "where": "ai_features[5].evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription",
+   "quote": "Go to the Recording & transcription section and find the Copilot setting.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ter the meeting. Manage Copilot for Teams meetings and events in the Teams admin center In the left navigation of the Teams admin center, go to Meetings > Meeting policies. Select an existing policy or create a new one. ",
+   "after": " In the dropdown list, choose On, On with saved transcript required, On with transcript saved by default, or Off. Select Save. You can apply your Copilot meeting policies to groups or individual users. You can also add C",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage Microsoft Copilot in Teams meetings and events - Microsoft Teams | Microsoft Learn",
+   "page_chars": 12674,
+   "page_sha256": "c29f9e6886f4ef053a92b0c9ebeedc171eb9813a049a952f0db31260ceaef9d6",
+   "page_dates": {
+    "http_last_modified": "Wed, 25 Nov 2026 18:32:13 GMT",
+    "updated_at": "2026-11-25T18:31:00Z",
+    "ms.date": "2026-08-11T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:05.078Z"
+  },
+  {
+   "where": "ai_features[5].evidence[2]",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription",
+   "quote": "This is the default value.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "and events, Copilot's default value in their meeting options is Only during the meeting. Organizers can change this value to During and after the meeting, and Off. On with saved transcript required EnabledWithTranscript ",
+   "after": " When organizers with this policy create meetings and events, Copilot's default value in their meeting options is During and after the meeting. This option is enforced; organizers can't change this value. On with transcr",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage Microsoft Copilot in Teams meetings and events - Microsoft Teams | Microsoft Learn",
+   "page_chars": 12674,
+   "page_sha256": "c29f9e6886f4ef053a92b0c9ebeedc171eb9813a049a952f0db31260ceaef9d6",
+   "page_dates": {
+    "http_last_modified": "Wed, 25 Nov 2026 18:32:13 GMT",
+    "updated_at": "2026-11-25T18:31:00Z",
+    "ms.date": "2026-08-11T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:05.078Z"
+  },
+  {
+   "where": "ai_features[5].evidence[3]",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription",
+   "quote": "This option is enforced; organizers can't change this value.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "h saved transcript required EnabledWithTranscript This is the default value. When organizers with this policy create meetings and events, Copilot's default value in their meeting options is During and after the meeting. ",
+   "after": " On with transcript saved by default EnabledWithTranscriptDefaultOn When organizers with this policy create meetings and events, Copilot's default value in their meeting options is During and after the meeting. Organizer",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage Microsoft Copilot in Teams meetings and events - Microsoft Teams | Microsoft Learn",
+   "page_chars": 12674,
+   "page_sha256": "c29f9e6886f4ef053a92b0c9ebeedc171eb9813a049a952f0db31260ceaef9d6",
+   "page_dates": {
+    "http_last_modified": "Wed, 25 Nov 2026 18:32:13 GMT",
+    "updated_at": "2026-11-25T18:31:00Z",
+    "ms.date": "2026-08-11T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:05.078Z"
+  },
+  {
+   "where": "ai_features[5].evidence[4]",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription",
+   "quote": "You have a policy to set the default to Off, but your organizers can manage this setting on a per-meeting basis.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "s without recording a Teams meeting. Meeting or event organizers can also set Copilot's value to Off to prevent anyone in the meeting from using Copilot. This option disables recording and transcription for the meeting. ",
+   "after": " For information about using Copilot only during Teams calls, see Manage Microsoft Copilot in Teams calls. Important Microsoft Copilot in Teams meetings and events isn't available in end-to-end encrypted meetings. For mo",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage Microsoft Copilot in Teams meetings and events - Microsoft Teams | Microsoft Learn",
+   "page_chars": 12674,
+   "page_sha256": "c29f9e6886f4ef053a92b0c9ebeedc171eb9813a049a952f0db31260ceaef9d6",
+   "page_dates": {
+    "http_last_modified": "Wed, 25 Nov 2026 18:32:13 GMT",
+    "updated_at": "2026-11-25T18:31:00Z",
+    "ms.date": "2026-08-11T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:05.078Z"
+  },
+  {
+   "where": "ai_features[5].evidence[5]",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription",
+   "quote": "An add-on Microsoft Copilot license for intended users.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "eams meetings and events isn't available in end-to-end encrypted meetings. For more information on end-to-end encryption, see Manage end-to-end encryption for Microsoft Teams meetings and one-to-one calls. Prerequisites ",
+   "after": " To learn more about the Microsoft Copilot license, see Microsoft Copilot documentation. Transcription You can use the Recording & Transcription section in the Teams admin center or the -AllowTranscription parameter in t",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage Microsoft Copilot in Teams meetings and events - Microsoft Teams | Microsoft Learn",
+   "page_chars": 12674,
+   "page_sha256": "c29f9e6886f4ef053a92b0c9ebeedc171eb9813a049a952f0db31260ceaef9d6",
+   "page_dates": {
+    "http_last_modified": "Wed, 25 Nov 2026 18:32:13 GMT",
+    "updated_at": "2026-11-25T18:31:00Z",
+    "ms.date": "2026-08-11T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:05.078Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+   "quote": "Prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation LLMs",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": " Search, is compliant with our existing privacy, security, and compliance commitments to Microsoft 365 commercial customers, including the General Data Protection Regulation (GDPR) and European Union (EU) Data Boundary. ",
+   "after": ", including those used by Microsoft Copilot. Microsoft Copilot operates with multiple protections, which include, but aren't limited to, blocking harmful content, detecting protected material, and blocking prompt injecti",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data, Privacy, and Security for Microsoft Copilot | Microsoft Learn",
+   "page_chars": 29359,
+   "page_sha256": "165f07af6571529434695411ef009f181c272871fd1991c186157147fae47c04",
+   "page_dates": {
+    "http_last_modified": "Wed, 09 Dec 2026 06:07:49 GMT",
+    "updated_at": "2026-12-09T06:07:00Z",
+    "ms.date": "2026-12-09T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:54.166Z"
+  },
+  {
+   "where": "model_providers.evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor",
+   "quote": "It controls only whether OpenAI models operated by OpenAI (provided by OpenAI as a subprocessor) can be used.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "llms.txt LearnCopilot Ask Learn OpenAI as a subprocessor in Microsoft Online Services Applies to: ✅ Microsoft Copilot Summarize this article for me Important This setting doesn't turn OpenAI models on or off in Copilot. ",
+   "after": " OpenAI models operated by Microsoft (Azure OpenAI) aren't affected and remain available in Copilot regardless of this setting. Disabling the setting only affects select features or specific models that are only availabl",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/implement/openai-subprocessor",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "OpenAI as a subprocessor in Microsoft Online Services | Microsoft Learn",
+   "page_chars": 12246,
+   "page_sha256": "b422a58940857eb6224f5ae965b10714878b20b1fe3b9e748329eeaa055aaf69",
+   "page_dates": {
+    "http_last_modified": "Thu, 19 Nov 2026 17:27:53 GMT",
+    "updated_at": "2026-11-19T17:27:00Z",
+    "ms.date": "2026-10-23T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:01.740Z"
+  },
+  {
+   "where": "model_providers.evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor",
+   "quote": "Other Claude models aren't yet covered by the EU Data Boundary processing commitment.",
+   "found_by": "dot",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "esearcher, users can select Claude. Exclusions As of December 9, 2026, eligible EU Data Boundary customers can use Claude Opus 5.5 and Claude Sonnet 5.5 models from Anthropic with processing within the EU Data Boundary. ",
+   "after": " For processing within the EU Data Boundary, select Models hosted within the EU as described in the Choose which Claude models are available (for eligible EU Data Boundary customers) section later in this article. Claude",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Claude models from Anthropic in Microsoft Online Services | Microsoft Learn",
+   "page_chars": 18660,
+   "page_sha256": "88694f55d2c15670440da9f9ca3dc7cbdc99ce3ff527c1cb83c54ba9c817a527",
+   "page_dates": {
+    "http_last_modified": "Wed, 23 Dec 2026 23:41:26 GMT",
+    "updated_at": "2026-12-23T23:40:00Z",
+    "ms.date": "2026-12-23T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:55.958Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[0]",
+   "url": "https://learn.microsoft.com/en-us/purview/retention-policies-copilot",
+   "quote": "Data from generative AI messages is stored in a hidden folder in the mailbox of the user who runs the AI app.",
+   "found_by": "muse",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "h as Copilot. You can use a retention policy to retain data from messages in Copilot or another AI app, and delete those messages. Behind the scenes, Exchange mailboxes are used to store data copied from these messages. ",
+   "after": " This hidden folder isn't designed to be directly accessible to users or administrators, but instead, store data that compliance administrators can search with eDiscovery tools. The Exchange mailbox for retaining these m",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Learn about retention for Copilot and AI apps | Microsoft Learn",
+   "page_chars": 16070,
+   "page_sha256": "7d36425fe673abb3a2a04269858f333b8c3815a81acf680f0bca7e9def1b6793",
+   "page_dates": {
+    "http_last_modified": "Tue, 08 Dec 2026 23:33:28 GMT",
+    "updated_at": "2026-12-08T23:32:00Z",
+    "ms.date": "2025-09-23T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:07.452Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[1]",
+   "url": "https://learn.microsoft.com/en-us/purview/retention-policies-copilot",
+   "quote": "In most scenarios, these messages aren't removed.",
+   "found_by": "jud",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " the content takes depend on whether the retention policy is to retain and then delete, to retain only, or delete only. When the retention policy is to retain and then delete, using Microsoft 365 Copilot as the example: ",
+   "after": " For example, they remain but are hidden when users close a chat window or close the app. However, Copilot messages are removed in the following scenarios: Users delete (when this option is available) the associated chat",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Learn about retention for Copilot and AI apps | Microsoft Learn",
+   "page_chars": 16070,
+   "page_sha256": "7d36425fe673abb3a2a04269858f333b8c3815a81acf680f0bca7e9def1b6793",
+   "page_dates": {
+    "http_last_modified": "Tue, 08 Dec 2026 23:33:28 GMT",
+    "updated_at": "2026-12-08T23:32:00Z",
+    "ms.date": "2025-09-23T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:12:07.452Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[2]",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor",
+   "quote": "This means that Anthropic (not Microsoft) stores most inputs and outputs for up to 30 days before deleting them.",
+   "found_by": "muse",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": " data retention by Anthropic. When you enable use of Anthropic models with Data Retention, Anthropic retains data as explained in Anthropic's commercial data retention policy: Data retention practices for Covered Models ",
+   "after": " If Anthropic's trust and safety classifiers identify potential violations of Anthropic's Usage Policy, Anthropic may retain content (inputs and outputs) for up to two years and trust and safety classification scores for",
+   "landed_on": "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Claude models from Anthropic in Microsoft Online Services | Microsoft Learn",
+   "page_chars": 18660,
+   "page_sha256": "88694f55d2c15670440da9f9ca3dc7cbdc99ce3ff527c1cb83c54ba9c817a527",
+   "page_dates": {
+    "http_last_modified": "Wed, 23 Dec 2026 23:41:26 GMT",
+    "updated_at": "2026-12-23T23:40:00Z",
+    "ms.date": "2026-12-23T00:00:00Z"
+   },
+   "checked_at": "2026-12-25T06:11:55.958Z"
+  }
+ ]
+}
