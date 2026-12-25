@@ -861,6 +861,10 @@ ledger and 20 quotes drawn at random from the ones the tool says it found. Stamp
 hand-back phrase "ledger stamps are in". The stamps separate "found at this address" from "the words are there, at
 a different address." The page is rebuilt with `node tools/make-ledger-page.mjs data/evidence/2026-12-25`.
 
+**Result of Jud's check, Dec 25.** Jud stamped all 20 sampled quotes "Found, word for word, at this address"
+(18 the tool called visible, 2 inside a closed section). 20 of 20 agree with the tool. Twenty clean samples rule out
+a badly wrong tool; they cannot rule out a small error rate (by the usual rule of thumb, up to about one in seven).
+
 **Decisions for Jud**
 - [ ] The tool presents as an ordinary browser, obeys robots.txt, and falls back to a named bot and then curl. Keep,
       or restrict it to the named bot (which a third of pages refuse)?
