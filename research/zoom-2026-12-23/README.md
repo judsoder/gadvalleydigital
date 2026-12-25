@@ -1,13 +1,16 @@
 # Zoom: fresh full research pass (Dec 23, 2026)
 
 Jud asked on Dec 22 for the Zoom record to be re-researched from scratch. This folder holds the working files. Nothing
-here is built into the site: `data/vendors/zoom.yaml` is unchanged until both passes are compared and Jud signs off.
+in this folder is built into the site.
 
 - `claude-pass.yaml`: Claude's pass. A complete replacement for `data/vendors/zoom.yaml`: six feature entries instead
   of three and 139 quotes, each found word for word on the cited Zoom page in a browser on Dec 23, 2026.
 - `gemini-prompt.md`: the prompt for Gemini's blind pass. Its output goes in `gemini-pass.yaml`.
 
-Next: Gemini's pass, then Claude compares the two field by field, then Jud's sign-off (SPEC section 5).
+- `gemini-pass.yaml`: Gemini's blind pass (41 quotes; Claude found 40 word for word on the cited page).
+
+Status: both passes are in. The merged record is `data/vendors/zoom.yaml` on branch `vaw/zoom-2026-12-23`, and the
+comparison is in VERIFY section 13. Jud signed off on Dec 23, 2026.
 
 Points to know before reading Claude's pass:
 

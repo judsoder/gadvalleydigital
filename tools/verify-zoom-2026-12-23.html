@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zoom sign-off, Dec 23</title>
+<meta name="claude:search" content="A sign-off worksheet for the re-researched Zoom record in Vendor AI Watch. The reader settles seven differences between two research passes, checks 14 quotes against Zoom's pages, and ticks one sign-off. Answers save as they go. A checklist page with a progress bar, also called a review or verification sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm, exact worksheet for one person signing off research.
+   IDEA: an inspector's sign-off sheet: each item gets a stamp.
+   PICTURE: the live checklist itself, with a progress strip across the top band.
+   COLOUR and TYPE: oxford blue band, white panels, magenta only for "still to do"; Red Hat Display + Text.
+   LAYOUT: one centred column, four steps, sticky progress on wide screens. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6fb,#070f26);--panel:light-dark(#ffffff,#0e1a3a);--ink:light-dark(#0b1f4b,#e8ecf7);
+--soft:light-dark(#4a5a80,#a8b3d1);--line:light-dark(#d9dfec,#22305a);--band:#0b1f4b;--hot:#e0115f;
+--ok:light-dark(#0b7a4b,#4fd39a);--okbg:light-dark(#e6f6ee,#0f2e22);--warnbg:light-dark(#fde8ef,#3a0f20);--chip:light-dark(#eef1f8,#16244a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+a{color:inherit}
+.top{background:var(--band);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px) 22px}
+.top h1{font-size:clamp(30px,5vw,44px)}
+.top p{max-width:62ch;margin:10px 0 0;color:#cdd6ef}
+.prog{position:sticky;top:0;z-index:5;background:var(--band);color:#fff;padding:10px max(5vw,16px);display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-top:1px solid #1d3570}
+.bar{flex:1 1 220px;height:10px;background:#1d3570;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#fff;transition:width .3s}
+.prog b{font-family:"Red Hat Display";font-size:18px}
+.save{font-size:13px;color:#cdd6ef}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+section{margin-top:36px}
+.step{display:flex;gap:14px;align-items:baseline;margin-bottom:6px}
+.step span{font-family:"Red Hat Display";font-weight:700;color:var(--hot)}
+h2{font-size:26px}
+.lead{color:var(--soft);margin:4px 0 16px;max-width:66ch}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:12px 0}
+.card.done{border-color:var(--ok)}
+.card h3{font-size:18px;margin-bottom:6px}
+.meta{font-size:14px;color:var(--soft)}
+.ctx{margin:8px 0 12px;font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.links a,.btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--chip);text-decoration:none;font:600 14px "Red Hat Text";color:var(--ink);cursor:pointer}
+.links a:hover,.btn:hover{border-color:var(--ink)}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.opt input{margin-top:4px;width:18px;height:18px;flex:none}
+.opt:has(input:checked){border-color:var(--ink);background:var(--chip)}
+.rec{font-size:12px;font-weight:600;color:var(--ok);margin-left:6px}
+blockquote{margin:10px 0;padding:12px 14px;border-left:4px solid var(--band);background:var(--chip);border-radius:0 8px 8px 0;font-size:15px}
+:root[data-theme=dark] blockquote{border-left-color:#8ea2e0}
+.stamps{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.stamp{min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:transparent;font:600 14px "Red Hat Text";color:var(--ink);cursor:pointer}
+.stamp[aria-pressed=true].found{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.stamp[aria-pressed=true].miss,.stamp[aria-pressed=true].noload{background:var(--warnbg);border-color:var(--hot);color:var(--hot)}
+textarea{width:100%;margin-top:10px;min-height:44px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:16px "Red Hat Text";resize:vertical}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.sign{display:flex;gap:12px;align-items:flex-start}
+.sign input{width:22px;height:22px;margin-top:2px;flex:none}
+.todo{font-size:13px;color:var(--hot);font-weight:600}
+.okt{font-size:13px;color:var(--ok);font-weight:600}
+.finish{background:var(--band);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.finish p{color:#cdd6ef;margin:6px 0 12px}
+.finish .btn{background:#fff;color:#0b1f4b;border-color:#fff}
+pre{white-space:pre-wrap;background:#0a1838;color:#e8ecf7;padding:12px;border-radius:8px;font-size:13px;max-height:220px;overflow:auto}
+.tip{font-size:14px;color:var(--soft)}
+@media(max-width:600px){.prog{position:static}h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Zoom sign-off: two passes compared</h1>
+  <p>Seven decisions, 14 quotes to eyeball, then one sign-off. Your answers save as you go, and Claude can read them directly when you're done. About 20 minutes.</p>
+</header>
+<div class="prog" role="status"><b id="pct">0 of 0</b><div class="bar"><i id="barfill"></i></div><span class="save" id="save">Loading saved answers…</span></div>
+<main>
+  <section>
+    <div class="step"><span>Step 1</span><h2>Settle seven differences</h2></div>
+    <p class="lead">Claude and Gemini each researched Zoom from scratch without seeing the other's work. They agree on the headline facts: no current Zoom page gives a default for any main AI setting; training is "no, unless you opt in," and only for Contact Center and Virtual Agent; Zoom dates the end of the "AI Companion" name to June 22, 2026; ZoomMate costs $16.67 a user a month billed annually. Claude re-opened all 41 of Gemini's quotes: 40 were word for word on the cited page. These seven are where the passes differ or where the record changes most.</p>
+    <div id="decisions"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 2</span><h2>Spot-check 14 quotes</h2></div>
+    <p class="lead">All 148 quotes in the merged record were found on Zoom's pages in a browser today. These 14 carry the facts a reader would act on. support.zoom.com pages take a few seconds to load before the jump link lands.</p>
+    <p class="tip">"Close enough" counts as <b>not found</b>. Quotes on the site must be word for word, so Claude will fix the wording or drop the quote.</p>
+    <div id="quotes"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 3</span><h2>Sign off Zoom</h2></div>
+    <p class="lead">Your sign-off means you're comfortable with the new Zoom record going live when you merge its pull request. Claude then sets "last verified" and your sign-off date on the Zoom file.</p>
+    <div id="vendors"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 4</span><h2>Hand it back</h2></div>
+    <div class="finish">
+      <h3>When you're done, tell Claude "zoom answers are in."</h3>
+      <p>Claude reads your answers from this page, applies your decisions to the vendor files and updates the pull request for you to merge. If saving isn't working, copy your answers and paste them into the chat instead.</p>
+      <button class="btn" id="copy" type="button">Copy my answers</button>
+      <span class="save" id="copied"></span>
+      <pre id="summary"></pre>
+    </div>
+  </section>
+</main>
+<script>
+{
+const GH = "https://github.com/judsoder/gadvalleydigital/blob/vaw/zoom-2026-12-23/data/vendors/";
+const DECISIONS = [
+ {
+  "id": "structure",
+  "vendor": "zoom",
+  "title": "How should the Zoom features be grouped?",
+  "ctx": "Both passes landed on six entries but cut them differently. Claude: meeting AI; AI chat panel and writing help; My Notes; ZoomMate; AI agents and workflows; deployment option. Gemini: meeting AI with the account-wide switch; ZoomMate including agents; My Notes; Team Chat AI; the AI Productivity Suite with Mail and Whiteboard; Custom AI Companion. The branch keeps Claude's six and folds Gemini's findings into them, because agents (which can act without approval in \"Always allow\" mode) and the deployment option carry different controls.",
+  "links": [
+   [
+    "Preview: Zoom",
+    "https://vaw-zoom-2026-12-23-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/zoom/"
+   ],
+   [
+    "Gemini's pass",
+    "https://github.com/judsoder/gadvalleydigital/blob/vaw/zoom-2026-12-23/research/zoom-2026-12-23/gemini-pass.yaml"
+   ],
+   [
+    "Claude's pass",
+    "https://github.com/judsoder/gadvalleydigital/blob/vaw/zoom-2026-12-23/research/zoom-2026-12-23/claude-pass.yaml"
+   ]
+  ],
+  "opts": [
+   [
+    "claude",
+    "Keep the branch's six entries",
+    true
+   ],
+   [
+    "gemini",
+    "Regroup the way Gemini did"
+   ],
+   [
+    "split",
+    "Keep the six and add a seventh for Team Chat, Mail and Canvas AI"
+   ]
+  ]
+ },
+ {
+  "id": "master",
+  "vendor": "zoom",
+  "title": "Lead the off-switch text with the account-wide switch?",
+  "ctx": "Gemini found it and Claude missed it: Zoom documents a \"universal toggle,\" \"Allow Zoom AI on this account,\" under Admin Center > Settings > Zoom AI. Zoom says it covers \"several\" AI features on \"select\" Pro and Business accounts, is set at the account level only, and doesn't apply to some account types. The branch puts it first in the meeting AI entry and in the summary, with those limits, and adds an open question about which features it covers.",
+  "links": [
+   [
+    "Zoom's article",
+    "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0076668"
+   ]
+  ],
+  "opts": [
+   [
+    "lead",
+    "Yes, lead with it and state the limits",
+    true
+   ],
+   [
+    "mention",
+    "Mention it after the per-feature switches"
+   ]
+  ]
+ },
+ {
+  "id": "zmdefault",
+  "vendor": "zoom",
+  "title": "ZoomMate default: \"Not stated\" instead of \"Off\"?",
+  "ctx": "The live record says ZoomMate is off because it must be bought. Both passes found a free limited tier with Workplace Basic and a \"Show ZoomMate\" setting whose starting state Zoom doesn't give. Both set it to unknown. Neither pass found a stated default for any main Zoom AI setting.",
+  "links": [
+   [
+    "Zoom's ZoomMate page",
+    "https://www.zoom.com/en/products/ai-assistant/?usecase=you"
+   ]
+  ],
+  "opts": [
+   [
+    "unknown",
+    "\"Not stated\" (both passes)",
+    true
+   ],
+   [
+    "off",
+    "Keep \"Off\": the paid plan has to be bought"
+   ]
+  ]
+ },
+ {
+  "id": "customaic",
+  "vendor": "zoom",
+  "title": "Custom AI Companion: a note, or its own entry?",
+  "ctx": "Claude's pass said the $12 add-on had gone from Zoom's pricing, comparison and product pages. Gemini found a support article, updated December 17, 2026, that still describes it as a paid add-on sold through sales, with its own settings section. Both are true. The branch notes it under ZoomMate, lists the clash with the retired \"AI Companion\" name as a contradiction, and asks whether it is still sold. Gemini made it its own entry.",
+  "links": [
+   [
+    "The support article",
+    "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0079498"
+   ]
+  ],
+  "opts": [
+   [
+    "note",
+    "A note, a contradiction and an open question",
+    true
+   ],
+   [
+    "entry",
+    "Its own entry, default \"Not stated\""
+   ]
+  ]
+ },
+ {
+  "id": "subs",
+  "vendor": "zoom",
+  "title": "List Suki AI and Sumit-AI as providers?",
+  "ctx": "Zoom's subprocessor list names Suki AI (for its AI Clinical Notes feature) and Sumit-AI (speech-to-text). The AI whitepaper mentions neither. Gemini listed both as providers; Claude had them only as an open question. The branch lists both, marked \"per the subprocessor list,\" and keeps the question about which Workplace features use them. Oracle is on the same list without an AI label and stays a question.",
+  "links": [
+   [
+    "Zoom's subprocessor list",
+    "https://www.zoom.com/en/trust/subprocessors/"
+   ]
+  ],
+  "opts": [
+   [
+    "list",
+    "List both, marked \"per the subprocessor list\"",
+    true
+   ],
+   [
+    "question",
+    "Leave them as an open question only"
+   ]
+  ]
+ },
+ {
+  "id": "pricing",
+  "vendor": "zoom",
+  "title": "Cite zoom.us/pricing?",
+  "ctx": "Gemini took plan details from zoom.us/pricing, including \"unlimited\" My Notes on paid plans and that Basic users on paid accounts get no AI features. Claude avoided the page: it served two different versions of its plan cards minutes apart, and one of Gemini's quotes from it (inside the expandable comparison table) couldn't be found again. The branch cites Zoom's comparison and ZoomMate pages instead and leaves those two details out.",
+  "links": [
+   [
+    "zoom.us/pricing",
+    "https://zoom.us/pricing"
+   ]
+  ],
+  "opts": [
+   [
+    "skip",
+    "Don't cite it; leave those two details out",
+    true
+   ],
+   [
+    "cite",
+    "Add them, citing the pricing page"
+   ]
+  ]
+ },
+ {
+  "id": "size",
+  "vendor": "zoom",
+  "title": "148 quotes: publish as is, or trim first?",
+  "ctx": "The merged record has six entries and 148 quotes on 37 pages. The other 24 vendors run from 6 to 73 quotes. Every one was found in a browser today, but each is a quote that can go stale, and this week's tally was 39% stale after three weeks for two vendors.",
+  "links": [
+   [
+    "The merged record",
+    "https://github.com/judsoder/gadvalleydigital/blob/vaw/zoom-2026-12-23/data/vendors/zoom.yaml"
+   ]
+  ],
+  "opts": [
+   [
+    "keep",
+    "Publish as is; trim at the next review if it proves heavy",
+    true
+   ],
+   [
+    "trim",
+    "Trim to roughly 60 quotes before it goes live"
+   ]
+  ]
+ }
+];
+const QUOTES = [
+ {
+  "id": "z1",
+  "vendor": "zoom",
+  "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0076668",
+  "q": "Click the Allow Zoom AI on this account toggle to enable or disable it.",
+  "what": "The account-wide switch (found by Gemini)"
+ },
+ {
+  "id": "z2",
+  "vendor": "zoom",
+  "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085675",
+  "q": "Transcripts are not enabled by default–a host or admin must explicitly turn them on.",
+  "what": "Meeting transcripts: off by default (both passes)"
+ },
+ {
+  "id": "z3",
+  "vendor": "zoom",
+  "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057620",
+  "q": "By default, the Summarize with AI feature is enabled for you when the admin enables it for your account.",
+  "what": "Team Chat summaries: on for users once an admin enables them (found by Gemini)"
+ },
+ {
+  "id": "z4",
+  "vendor": "zoom",
+  "url": "https://library.zoom.com/ai/ai-whitepaper/my-notes",
+  "q": "Third-party meeting hosts do not have a Zoom-native mechanism to prevent an attendee from using My Notes.",
+  "what": "My Notes on other platforms can't be blocked by the host"
+ },
+ {
+  "id": "z5",
+  "vendor": "zoom",
+  "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083850",
+  "q": "Other meetings: Allows users in the account to use My Notes transcriptions for non-Zoom or third-party meetings.",
+  "what": "The admin setting that limits My Notes to Zoom meetings"
+ },
+ {
+  "id": "z6",
+  "vendor": "zoom",
+  "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464",
+  "q": "Click the Show ZoomMate toggle to enable or disable ZoomMate in the web browser and Zoom desktop app.",
+  "what": "ZoomMate's off switch (both passes)"
+ },
+ {
+  "id": "z7",
+  "vendor": "zoom",
+  "url": "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1",
+  "q": "ZoomMate is available starting at $20/user/month with included AI credits.",
+  "what": "ZoomMate price"
+ },
+ {
+  "id": "z8",
+  "vendor": "zoom",
+  "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085693",
+  "q": "By default, AI agent read operations do not require approval.",
+  "what": "AI agents: reads need no approval by default"
+ },
+ {
+  "id": "z9",
+  "vendor": "zoom",
+  "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085167",
+  "q": "This option lets the AI agent perform actions such as editing files, sharing recordings, and sending messages without requiring approval.",
+  "what": "AI agents: what \"Always allow\" mode permits"
+ },
+ {
+  "id": "z10",
+  "vendor": "zoom",
+  "url": "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage",
+  "q": "For customers hosted in the EU or AU, Zoom uses ZM+ (or customers can choose ZMO) to support account data residency preferences for available features.",
+  "what": "Deployment default for EU and Australia (both passes)"
+ },
+ {
+  "id": "z11",
+  "vendor": "zoom",
+  "url": "https://www.zoom.com/en/trust/terms/",
+  "q": "to train Zoom or third-party artificial intelligence models, unless authorized through your account settings.",
+  "what": "Training: the Terms of Service wording (both passes)",
+  "where": "Section 10.2 of the Terms of Service."
+ },
+ {
+  "id": "z12",
+  "vendor": "zoom",
+  "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0089183",
+  "q": "Zoom is not training AI models on Zoom Workplace (including Meetings) data or data from Zoom for Government (ZfG) and Zoom for Defense (ZfD) Platforms.",
+  "what": "Training: Workplace data is not used"
+ },
+ {
+  "id": "z13",
+  "vendor": "zoom",
+  "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0079498",
+  "q": "Custom AI Companion is a paid add-on that requires a Zoom Workplace Pro or higher account.",
+  "what": "Custom AI Companion still documented (found by Gemini)",
+  "where": "Under \"Requirements for Custom AI Companion.\" You may need to click \"Show more.\""
+ },
+ {
+  "id": "z14",
+  "vendor": "zoom",
+  "url": "https://www.zoom.com/en/trust/subprocessors/",
+  "q": "Suki may process the following data if the AI Clinical Notes feature is enabled:",
+  "what": "Suki AI on the subprocessor list (found by Gemini)",
+  "where": "In the subprocessor table, the Suki AI row."
+ }
+];
+const VENDORS = [
+ {
+  "id": "zoom",
+  "name": "Zoom",
+  "gist": "A full replacement of the Zoom record from two independent passes. Six entries instead of three. Every main default is \"Not stated\" (ZoomMate was \"Off\"). New: the account-wide switch, My Notes on other platforms, AI agents and \"Always allow\" mode, deployment defaults by region, four more named providers, three contradictions, one upcoming change. Training stays \"No, unless you opt in.\""
+ }
+];
+const vname = id => (VENDORS.find(v=>v.id===id)||{name:"All vendors"}).name;
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const enc = s => encodeURIComponent(s).replace(/-/g,"%2D");
+const frag = q => { const w=q.replace(/[.]$/,"").split(/\s+/); return w.length<=8 ? enc(w.join(" ")) : enc(w.slice(0,4).join(" "))+","+enc(w.slice(-3).join(" ")); };
+
+let state = {decisions:{},quotes:{},signoff:{},notes:{}};
+let ref = null, timer = null, ready = false;
+
+function render(){
+  document.getElementById("decisions").innerHTML = DECISIONS.map(d=>`
+    <div class="card${state.decisions[d.id]?" done":""}" id="d-${d.id}">
+      <div class="meta">${esc(vname(d.vendor))}</div><h3>${esc(d.title)}</h3>
+      <p class="ctx">${esc(d.ctx)}</p>
+      <div class="links">${d.links.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join("")}</div>
+      <div class="opts" role="radiogroup">${d.opts.map(([v,t,rec])=>`<label class="opt"><input type="radio" name="${d.id}" value="${v}" ${state.decisions[d.id]===v?"checked":""} data-dec="${d.id}"><span>${esc(t)}${rec?'<span class="rec">Claude suggests</span>':""}</span></label>`).join("")}</div>
+      <textarea placeholder="Note for Claude (optional)" data-note="${d.id}">${esc(state.notes[d.id]||"")}</textarea>
+    </div>`).join("");
+  document.getElementById("quotes").innerHTML = QUOTES.map((q,i)=>`
+    <div class="card${state.quotes[q.id]?" done":""}">
+      <div class="meta">${i+1} of ${QUOTES.length} · ${esc(vname(q.vendor))}</div><h3>${esc(q.what)}</h3>
+      <blockquote>${esc(q.q)}</blockquote>
+      ${q.where?`<p class="tip">Where to look: ${esc(q.where)}</p>`:""}
+      <div class="links"><a href="${esc(q.url)}#:~:text=${frag(q.q)}" target="_blank" rel="noopener">Jump to quote ↗</a><button class="btn" type="button" data-cq="${q.id}">Copy quote</button></div>
+      <div class="stamps">${[["found","Found, word for word"],["miss","Not found / different wording"],["noload","Page won't load"]].map(([v,t])=>`<button class="stamp ${v}" type="button" aria-pressed="${state.quotes[q.id]===v}" data-q="${q.id}" data-v="${v}">${t}</button>`).join("")}</div>
+      ${state.quotes[q.id]&&state.quotes[q.id]!=="found"?`<textarea placeholder="What did the page say instead? (optional)" data-note="${q.id}">${esc(state.notes[q.id]||"")}</textarea>`:""}
+    </div>`).join("");
+  document.getElementById("vendors").innerHTML = VENDORS.map(v=>{
+    const open = openItems(v.id);
+    return `<div class="card${state.signoff[v.id]?" done":""}">
+      <h3>${esc(v.name)}</h3><p class="ctx">${esc(v.gist)}</p>
+      <div class="links"><a href="${GH}${v.id}.yaml" target="_blank" rel="noopener">Open the draft file ↗</a></div>
+      <label class="sign"><input type="checkbox" data-sign="${v.id}" ${state.signoff[v.id]?"checked":""}><span>I've skimmed it and I'm comfortable publishing this week's changes for ${esc(v.name)}.<br>${open?`<span class="todo">${open} item${open>1?"s":""} above still open for this vendor</span>`:`<span class="okt">Steps 1 and 2 done for this vendor</span>`}</span></label>
+    </div>`}).join("");
+  progress();
+}
+function openItems(vid){
+  return DECISIONS.filter(d=>d.vendor===vid&&!state.decisions[d.id]).length + QUOTES.filter(q=>q.vendor===vid&&!state.quotes[q.id]).length;
+}
+function progress(){
+  const total = DECISIONS.length+QUOTES.length+VENDORS.length;
+  const done = Object.keys(state.decisions).length+Object.keys(state.quotes).length+Object.values(state.signoff).filter(Boolean).length;
+  document.getElementById("pct").textContent = `${done} of ${total} done`;
+  document.getElementById("barfill").style.width = (100*done/total)+"%";
+  document.getElementById("summary").textContent = summary();
+}
+function summary(){
+  const L=["VERIFY ANSWERS (Zoom, Dec 23)"];
+  DECISIONS.forEach(d=>{const o=d.opts.find(x=>x[0]===state.decisions[d.id]); L.push(`- ${d.title} ${o?o[1]:"(not answered)"}${state.notes[d.id]?" | note: "+state.notes[d.id]:""}`)});
+  QUOTES.forEach((q,i)=>{const v={found:"found",miss:"NOT found",noload:"page won't load"}[state.quotes[q.id]]||"(not checked)"; L.push(`- Quote ${i+1} (${vname(q.vendor)}, ${q.what}): ${v}${state.notes[q.id]?" | "+state.notes[q.id]:""}`)});
+  VENDORS.forEach(v=>L.push(`- Sign off ${v.name}: ${state.signoff[v.id]?"YES":"no"}`));
+  return L.join("\n");
+}
+function setSave(t){document.getElementById("save").textContent=t}
+function persist(){
+  try{localStorage.setItem("vaw-verify-zoom-2026-12-23",JSON.stringify(state))}catch(e){}
+  if(!ready) return;
+  clearTimeout(timer);
+  timer=setTimeout(async()=>{
+    if(!ref){setSave("Saved in this browser only. Use Copy my answers at the end.");return}
+    try{ state.updated=new Date().toString(); await ref.set(state); setSave("Saved. Claude can read these answers."); }
+    catch(e){ setSave("Couldn't save online. Use Copy my answers at the end."); }
+  },500);
+}
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.dataset.dec){state.decisions[t.dataset.dec]=t.value;render();persist()}
+  if(t.dataset.sign){state.signoff[t.dataset.sign]=t.checked;render();persist()}
+});
+document.addEventListener("input",e=>{
+  const t=e.target; if(t.dataset.note){state.notes[t.dataset.note]=t.value;progress();persist()}
+});
+document.addEventListener("click",async e=>{
+  const t=e.target.closest("button"); if(!t) return;
+  if(t.dataset.q){const cur=state.quotes[t.dataset.q]; if(cur===t.dataset.v) delete state.quotes[t.dataset.q]; else state.quotes[t.dataset.q]=t.dataset.v; render();persist()}
+  if(t.dataset.cq){const q=QUOTES.find(x=>x.id===t.dataset.cq); try{await navigator.clipboard.writeText(q.q);t.textContent="Copied"}catch(err){t.textContent="Select the quote and copy it"}}
+  if(t.id==="copy"){try{await navigator.clipboard.writeText(summary());document.getElementById("copied").textContent=" Copied. Paste it into the chat."}catch(err){document.getElementById("copied").textContent=" Copy blocked: select the text below instead."}}
+});
+try{const s=JSON.parse(localStorage.getItem("vaw-verify-zoom-2026-12-23")||"null"); if(s) state=Object.assign(state,s)}catch(e){}
+render();
+(async()=>{
+  const fail=setTimeout(()=>{ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.")},10000);
+  try{
+    const c=window.claude; const db=c&&c.use?await c.use("db"):null;
+    if(!db){clearTimeout(fail);ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.");return}
+    ref=db.doc("verify/zoom-2026-12-23");
+    const snap=await ref.get();
+    const data=snap&&(typeof snap.data==="function"?snap.data():(snap.data!==undefined?snap.data:snap));
+    if(data&&typeof data==="object"&&data.decisions){state=Object.assign({decisions:{},quotes:{},signoff:{},notes:{}},data);render()}
+    clearTimeout(fail);ready=true;setSave("Answers save automatically. Claude can read them.");
+  }catch(e){clearTimeout(fail);ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.")}
+})();
+}
+</script>
+</body>
+</html>
