@@ -1,0 +1,230 @@
+{
+ "vendor": "asana",
+ "date": "2026-12-25",
+ "tool": "pipeline/evidence.mjs",
+ "counts": {
+  "visible": 10
+ },
+ "quotes": [
+  {
+   "where": "ai_features[0].evidence[0]",
+   "url": "https://help.asana.com/s/article/asana-ai-features-and-admin-controls",
+   "quote": "Customers can choose to enable Asana AI features for their domain (i.e., organization or workspace).",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "e.g., OpenAI, Anthropic, Google, Fireworks.ai, and Recall.ai). Models from Asana's AI partners may be hosted on third-party servers or AWS Bedrock, a service offered through Asana's long-standing cloud service provider. ",
+   "after": " If Asana AI features are not enabled: Users in the organization/workspace will not have access to the AI features. Organization/workspace's data will not be processed to power these features. Data and Safeguards Asana A",
+   "landed_on": "https://help.asana.com/s/article/asana-ai-features-and-admin-controls?language=en_US",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Asana AI features & admin controls | Help Center",
+   "page_chars": 28800,
+   "page_sha256": "3d48af4f25c66a85028e52a36ff1d4bd275c2d885d2d8e5bf37ac139a673da56",
+   "page_dates": {
+    "http_last_modified": "Thu, 25 Dec 2025 06:05:22 GMT"
+   },
+   "checked_at": "2026-12-25T06:05:22.077Z"
+  },
+  {
+   "where": "ai_features[0].evidence[1]",
+   "url": "https://help.asana.com/s/article/asana-ai-features-and-admin-controls",
+   "quote": "After disabling, Asana AI experiences will no longer appear or process data from your organization.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "Click Providers and APIs Enable or disable specific providers by clicking the relevant check boxes. Click Save changes. From this page, designated admins can choose to enable or disable Asana AI for their entire domain. ",
+   "after": " To enable these features, you will need to complete the super admin verification process or contact the Support team. This behavior also applies to divisions in Asana, as divisions do not have super admins. Please note ",
+   "landed_on": "https://help.asana.com/s/article/asana-ai-features-and-admin-controls?language=en_US",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Asana AI features & admin controls | Help Center",
+   "page_chars": 28800,
+   "page_sha256": "3d48af4f25c66a85028e52a36ff1d4bd275c2d885d2d8e5bf37ac139a673da56",
+   "page_dates": {
+    "http_last_modified": "Thu, 25 Dec 2025 06:05:22 GMT"
+   },
+   "checked_at": "2026-12-25T06:05:22.077Z"
+  },
+  {
+   "where": "ai_features[1].evidence[0]",
+   "url": "https://help.asana.com/s/article/ai-studio-admin",
+   "quote": "AI Studio is available to all members by default",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "tudio basic credits. For details on accepted license type attributes, see the SCIM developer documentation. For detailed instructions on setting up SCIM provisioning, see Provisioning and deprovisioning users with SCIM. ",
+   "after": "; any users who have not been designated with an AI Studio Pro license will draw from a limited AI Studio Basic credit pool included in your organization's product tier. This Basic credit pool refreshes monthly (see link",
+   "landed_on": "https://help.asana.com/s/article/ai-studio-admin?language=en_US",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Asana AI Studio admin guide: setup, access & usage | Help Center",
+   "page_chars": 33774,
+   "page_sha256": "6f7455b6e3070c74d6f580cc490d2c6e0e78a77e7ea858584194a843a0974374",
+   "page_dates": {
+    "http_last_modified": "Thu, 25 Dec 2025 06:05:31 GMT"
+   },
+   "checked_at": "2026-12-25T06:05:31.356Z"
+  },
+  {
+   "where": "ai_features[2].evidence[0]",
+   "url": "https://help.asana.com/s/article/Asana-AI-customization",
+   "quote": "It's important to note that Asana AI features require at least one AI provider toggle (e.g., OpenAI, Anthropic, Google, or Fireworks.ai) to be enabled.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ng Asana through AWS Marketplace have all AI traffic routed through AWS Bedrock. As a result, providers like Fireworks.ai and Google cannot be enabled for these domains. Important considerations AI provider requirements ",
+   "after": " AI features will be unavailable to your organization if you do not enable at least one AI partner. In most cases, if a specific provider is disabled, eligible requests will be routed to another enabled provider rather t",
+   "landed_on": "https://help.asana.com/s/article/Asana-AI-customization?language=en_US",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Asana AI customization: manage admin AI settings | Help Center",
+   "page_chars": 32994,
+   "page_sha256": "6656031db5abf4168d46c89e06b1e93259f23b79d4ca910230f18ae6114c4140",
+   "page_dates": {
+    "http_last_modified": "Thu, 25 Dec 2025 06:05:40 GMT"
+   },
+   "checked_at": "2026-12-25T06:05:40.011Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[0]",
+   "url": "https://help.asana.com/hc/en-us/articles/17035682875291-Asana-AI-features-and-admin-controls",
+   "quote": "Neither Asana nor Asana’s AI partners use customer data to train AI models of any kind.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "user generated content from your organization/workspace (e.g., content you enter into Asana like task titles and task descriptions, which may include user names) to help users in your domain optimize their work with AI. ",
+   "after": " Moreover, Asana's AI partners configure their services to promptly delete input and output data following completion of the relevant query and/or response. To learn more about how Asana processes your information, pleas",
+   "landed_on": "https://help.asana.com/s/article/asana-ai-features-and-admin-controls?language=en_US",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Asana AI features & admin controls | Help Center",
+   "page_chars": 28800,
+   "page_sha256": "3d48af4f25c66a85028e52a36ff1d4bd275c2d885d2d8e5bf37ac139a673da56",
+   "page_dates": {
+    "http_last_modified": "Thu, 25 Dec 2025 06:05:43 GMT"
+   },
+   "checked_at": "2026-12-25T06:05:42.591Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[1]",
+   "url": "https://asana.com/terms/asana-product-specific-terms",
+   "quote": "Asana does not use or permit third-party AI partners to use Customer Data to train generative artificial intelligence models used to provide Asana AI.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "a AI. Customer's use of Asana AI does not grant Asana any right or license to use or share Customer Data in a manner that is inconsistent with the Agreement, unless otherwise agreed by Customer. For purposes of clarity, ",
+   "after": " AI Agents The following terms apply to Customer's use of AI agents provided by Asana, such as AI Teammates and Asana Dash (\"AI Agent(s)\"), including AI Requests that are included in Asana plans, those purchased separate",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Asana Product-Specific Terms • Asana",
+   "page_chars": 39210,
+   "page_sha256": "253fcf900075903aa78328ca39c70a3b6f59b32234553ad9cd4300ed697b428b",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:05:42.819Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[2]",
+   "url": "https://asana.com/terms/privacy-statement",
+   "quote": "we use metadata related to your domain’s use of Asana to train machine learning models.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "tificial intelligence (AI) and machine learning. Admins and Super Admins can adjust AI preferences for your domain at any time by visiting the admin console. When features powered by Asana AI are enabled in your domain, ",
+   "after": " Depending on the model and the feature, these machine learning models power features, both in your domain and other Asana domains. When features powered by AI Partners are enabled in your domain, we leverage third-party",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Asana Privacy Statement • Asana",
+   "page_chars": 45080,
+   "page_sha256": "01244c1b871084de5540e245ddd3231612571131f5c4698c1017532b1efc787c",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:05:51.197Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[3]",
+   "url": "https://help.asana.com/s/article/ai-add-on-beta-services",
+   "quote": "Asana may review and analyze customer data, including input and output data, associated with interactions with the AI Add-On Beta Services",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "omers may elect to participate, as described in Asana's Product Specific Terms. Participation in AI Add-On Beta Services is voluntary and requires the customer's explicit consent. In connection with these Beta Services, ",
+   "after": " to evaluate, support, and improve Asana's products and services. Asana does not use customer data for any other purposes, including to train AI models. Customers may opt out of Asana's AI Add-On Beta Services program by",
+   "landed_on": "https://help.asana.com/s/article/ai-add-on-beta-services?language=en_US",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Asana AI add-on beta programs: Terms and participation | Asana Help Center",
+   "page_chars": 24449,
+   "page_sha256": "488c78ac7aa635ac71133fb93d81b369a1403a1593d6a06838546818d21b874f",
+   "page_dates": {
+    "http_last_modified": "Thu, 25 Dec 2025 06:05:55 GMT"
+   },
+   "checked_at": "2026-12-25T06:05:54.816Z"
+  },
+  {
+   "where": "model_providers.evidence[0]",
+   "url": "https://help.asana.com/s/article/Asana-AI-customization",
+   "quote": "Unlike AWS Bedrock, models provided by OpenAI, Anthropic, Google, and Fireworks.ai are hosted on third-party servers outside our AWS network.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "network, enhancing security and privacy. As AWS Bedrock is a core component of Asana AI, it cannot be separately disabled. Customers who do not want to use AWS Bedrock can disable Asana AI entirely in the Admin Console. ",
+   "after": " Feature break-down by third-party AI partner Feature Provider Smart chat Anthropic Smart rule creator OpenAI and Anthropic Smart fields OpenAI, Anthropic, or Google* Smart editor OpenAI, Anthropic, or Google* Smart stat",
+   "landed_on": "https://help.asana.com/s/article/Asana-AI-customization?language=en_US",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Asana AI customization: manage admin AI settings | Help Center",
+   "page_chars": 32994,
+   "page_sha256": "6656031db5abf4168d46c89e06b1e93259f23b79d4ca910230f18ae6114c4140",
+   "page_dates": {
+    "http_last_modified": "Thu, 25 Dec 2025 06:05:40 GMT"
+   },
+   "checked_at": "2026-12-25T06:05:40.011Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[0]",
+   "url": "https://help.asana.com/hc/en-us/articles/17035682875291-Asana-AI-features-and-admin-controls",
+   "quote": "Asana’s AI partners configure their services to promptly delete input and output data following completion of the relevant query and/or response.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "ask titles and task descriptions, which may include user names) to help users in your domain optimize their work with AI. Neither Asana nor Asana's AI partners use customer data to train AI models of any kind. Moreover, ",
+   "after": " To learn more about how Asana processes your information, please see Asana's Privacy Statement. For further details and answers to other frequently asked questions, please visit the Asana AI FAQ and Asana Trust Center. ",
+   "landed_on": "https://help.asana.com/s/article/asana-ai-features-and-admin-controls?language=en_US",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Asana AI features & admin controls | Help Center",
+   "page_chars": 28800,
+   "page_sha256": "3d48af4f25c66a85028e52a36ff1d4bd275c2d885d2d8e5bf37ac139a673da56",
+   "page_dates": {
+    "http_last_modified": "Thu, 25 Dec 2025 06:05:43 GMT"
+   },
+   "checked_at": "2026-12-25T06:05:42.591Z"
+  }
+ ]
+}

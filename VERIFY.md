@@ -804,6 +804,7 @@ times show the batch 5 sign-off page went up 18 minutes before its sign-off was 
 ### 15.6 Changes to how we work (proposed; none is in place yet)
 
 - [ ] Save a dated copy of every cited page at sign-off, so the next check can tell a vendor change from our error.
+      (Started Dec 25: the evidence ledger in section 16 saves an excerpt and a fingerprint for every quote.)
 - [ ] Cite the vendor's main English address only: no locale copies, mirrors or preview sites.
 - [ ] Quotes must be continuous text from the page: no stitching table cells together.
 - [ ] `confirmed: true` only from the word-for-word browser check, with the date it ran.
@@ -811,3 +812,59 @@ times show the batch 5 sign-off page went up 18 minutes before its sign-off was 
       changed something only with a date to show for it.
 - [ ] The Dec 22 and Dec 23 change-log entries (already signed) have the same wording problem in places, for example
       Notion's and Slack's. Left as signed; reword with Jud's OK.
+
+## 16. Evidence ledger, Dec 25, 2026
+
+Built the night of the cause audit, as the first of the process changes in 15.6. Branch `vaw/evidence-ledger`,
+stacked on `vaw/year-2026`.
+
+**What it is.** `pipeline/evidence.mjs` opens every page a record cites, in a browser, and writes one record per
+quote to `data/evidence/<date>/<vendor>.json`: whether the exact words were there, about 220 characters either
+side of them, a fingerprint of the page text, any date the page states about itself, where the browser landed, and
+citation flags. `pipeline/README.md` has the details, including how the tool identifies itself to vendor sites.
+`npm run evidence:test` is an offline self-test.
+
+**First run, Dec 25 (06:04 to 06:21 UTC).** 636 quotes on 294 pages across the 25 records as they stand on this
+branch.
+
+| Result | Quotes |
+|---|---|
+| Visible on the page | 586 |
+| On the page inside a closed section | 32 |
+| Found without a browser (browser refused, or a PDF) | 17 |
+| Not exact, or missing | 0 |
+| Page could not be read | 1 |
+
+The unreadable one is Adobe's business blog post (the site answers with an error from this workspace), the same
+quote left as it was in section 14.
+
+**A second source for 123 of them.** For quotes on help centers that publish article data, the article body from the
+vendor's own interface was checked for the same words: 122 of 123 are in it. The other is a notice on Zendesk's
+sub-processor page that sits outside the article body.
+
+**What the flags found** (nothing was changed in any record):
+- 52 quotes, on 29 pages, cite an address that forwards to another one. The words are at the landing address today.
+  These are the next ones to break if the vendor drops the forward. Microsoft accounts for half (its Copilot pages
+  moved from `/copilot/microsoft-365/` to `/copilot/plan/`, `/implement/` and `/manage/`); also Google's admin help
+  (now on knowledge.workspace.google.com), Asana's help center, Gong, HubSpot and others. The list is in
+  `data/evidence/2026-12-25/SUMMARY.md`.
+- 1 translated copy still cited (Atlassian, a Hungarian address that forwards to the English page). 2 side-door
+  hosts (Slack's `api.slack.com` mirror, kept in the Dec 22 repair; and the third-party Message Center mirror for
+  Microsoft, already marked unconfirmed). 2 Zoom pricing quotes that contain a middle dot between items.
+- No cited help-center article is unknown to its help center.
+
+**What it is not.** It is Claude's tool reading pages; it is not a person, and it is not a sign-off. It records that
+the words were at that address on that day. It cannot say a quote supports the fact it is attached to.
+
+**Jud's check of the tool.** A private page (https://claude.ai/artifact/5CmFhtqZaXPmiTS1VBWT9f) lists the whole
+ledger and 20 quotes drawn at random from the ones the tool says it found. Stamps save to `ledger/2026-12-25`;
+hand-back phrase "ledger stamps are in". The stamps separate "found at this address" from "the words are there, at
+a different address." The page is rebuilt with `node tools/make-ledger-page.mjs data/evidence/2026-12-25`.
+
+**Decisions for Jud**
+- [ ] The tool presents as an ordinary browser, obeys robots.txt, and falls back to a named bot and then curl. Keep,
+      or restrict it to the named bot (which a third of pages refuse)?
+- [ ] Update the 52 forwarding addresses to where they land? Each is in the ledger with the words found there.
+- [ ] Keep only excerpts and fingerprints (now), or also keep the full page text at sign-off?
+- [ ] Run the ledger as part of every sign-off from now on, and weekly in Actions?
+

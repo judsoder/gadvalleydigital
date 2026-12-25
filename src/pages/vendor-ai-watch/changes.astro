@@ -75,12 +75,16 @@ const parts = (r: any) =>
           <span class="drift-n"><strong>{latest.stale}</strong> of {latest.tested}</span>
         </li>
       </ul>
-      {traced && (
+      {traced ? (
         <p>
           <strong>A mismatch is not proof the vendor changed anything.</strong> We traced all {all.stale} mismatches from our {checks.length} checks against dated records.{' '}
           <strong>{cause('changed_after')}</strong> changed after we verified them: a saved copy of the page, or the vendor's own edit date, shows it.{' '}
           <strong>{cause('ours_from_start')}</strong> were our own errors: a dated record shows the vendor's page already said something else when we verified, or within a day of it.{' '}
           For the other <strong>{cause('opened_unproven') + cause('unknown')}</strong> we have no dated record either way; {cause('opened_unproven')} of those are links a person opened and found on the day of sign-off.
+        </p>
+      ) : (
+        <p>
+          <strong>A mismatch is not proof the vendor changed anything.</strong> A quote can stop matching because the vendor changed its page, or because the address or wording we recorded was wrong. This count does not separate the two.
         </p>
       )}
       <p class="small muted">

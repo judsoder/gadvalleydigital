@@ -8,7 +8,7 @@ const MIN_TEXT_CHARS = 400;
 
 const robotsCache = new Map();
 
-async function robotsAllows(url) {
+export async function robotsAllows(url) {
   const u = new URL(url);
   if (!robotsCache.has(u.origin)) {
     let rules = [];
