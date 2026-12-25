@@ -1,0 +1,283 @@
+---
+// "In the room": a phone-first page for talks. People tick the tools their company runs and read their own
+// result. Everything happens in the browser; nothing a visitor ticks is sent anywhere.
+import Base from '../../layouts/Base.astro';
+import { getVendors, label, showAccess, SHOW_DRAFTS } from '../../lib/vendors';
+
+const vendors = await getVendors();
+const today = new Date().toISOString().slice(0, 10);
+// Tools most rooms run come first; the rest follow alphabetically.
+const first = ['microsoft-365', 'google-workspace', 'slack', 'zoom', 'salesforce', 'atlassian'];
+const rank = (slug: string) => (first.includes(slug) ? first.indexOf(slug) : first.length);
+// Change-log entries that record a vendor's change (they carry a source), not our own review notes.
+const SINCE = '2026-07-01';
+const data = vendors
+  .slice()
+  .sort((a, b) => rank(a.slug) - rank(b.slug) || a.vendor.localeCompare(b.vendor))
+  .map((v) => {
+    const pub = showAccess(v);
+    const assessed = pub && v.ai_features.some((f) => f.access);
+    // A plain-words headline for the card. "Some on" only when a feature is actually on by default.
+    const states = v.ai_features.map((f) => f.default_state);
+    const head = states.every((s) => s === 'on')
+      ? { cls: 'on', text: 'On by default' }
+      : states.includes('on')
+        ? { cls: 'mixed', text: 'Some on by default' }
+        : states.every((s) => s === 'off')
+          ? { cls: 'off', text: 'Off by default' }
+          : states.includes('varies')
+            ? { cls: 'mixed', text: 'Depends on setup' }
+            : { cls: 'mixed', text: 'Not stated' };
+    return {
+      slug: v.slug,
+      vendor: v.vendor,
+      verified: v.last_verified,
+      def: head.cls,
+      defLabel: head.text,
+      training: label.training[v.training_on_customer_data.status],
+      assessed,
+      features: v.ai_features.map((f) => ({
+        name: f.name,
+        def: f.default_state,
+        defLabel: label.state[f.default_state],
+        note: f.default_notes,
+        control: label.control[f.controlled_by],
+        off: f.how_to_turn_off,
+        acts: Boolean(pub && f.access && f.access.actions.level === 'acts'),
+      })),
+      changes: v.changelog
+        .filter((c) => c.date >= SINCE && c.sources.length > 0)
+        .sort((a, b) => b.date.localeCompare(a.date))
+        .map((c) => ({ date: c.date, change: c.change })),
+      upcoming: v.upcoming_changes
+        .filter((c) => c.date >= today)
+        .sort((a, b) => a.date.localeCompare(b.date))
+        .map((c) => ({ date: c.date, change: c.change })),
+    };
+  });
+const json = JSON.stringify(data).replace(/</g, '\\u003c');
+---
+<Base
+  title="What turned on in your stack — Vendor AI Watch"
+  description="Tick the tools your company runs and see which AI features are on by default, what changed this year, and where the off switch is. Nothing you tick leaves your device."
+>
+  <p class="eyebrow"><a href="/vendor-ai-watch" style="text-decoration:none">Vendor AI Watch</a> · In the room</p>
+  <h1>What turned on in your stack</h1>
+  <p class="lede">
+    Tick the tools your company runs. You'll see which AI features are on by default, what changed since July, and
+    where the off switch is.
+  </p>
+  <p class="room-private"><strong>Nothing you tick leaves your phone.</strong> No account, no tracking of your choices.</p>
+
+  {SHOW_DRAFTS && <div class="draft-banner">Preview mode: draft records are shown.</div>}
+
+  <h2 class="room-h">1. Your tools</h2>
+  <div id="room-chips" class="room-chips" role="group" aria-label="Tools your company runs"></div>
+
+  <div id="room-result" hidden>
+    <h2 class="room-h">2. Your result</h2>
+    <div id="room-summary" class="room-summary" aria-live="polite"></div>
+    <p id="room-note" class="small muted" style="margin:0 0 10px">Tap a tool to open it.</p>
+    <div id="room-cards"></div>
+
+    <h2 class="room-h">3. Take it with you</h2>
+    <div class="room-actions">
+      <button type="button" id="room-copy">Copy my summary</button>
+      <a class="button room-ghost" href="/vendor-ai-watch/register">Build my full register</a>
+    </div>
+    <p id="room-status" class="small muted" role="status"></p>
+    <p class="small muted">
+      The address of this page now holds your selection, so a bookmark or a link to yourself reopens the same list.
+    </p>
+  </div>
+
+  <div id="room-empty" class="panel"><p style="margin:0">Tick a tool above and your result appears here.</p></div>
+
+  <p class="small muted room-foot">
+    This page describes what each vendor publicly says, as of the date shown on each card. Your own contract, plan and
+    settings may differ. "Not stated" means the vendor's pages don't say. It is informational and is not legal advice.
+  </p>
+
+  <script type="application/json" id="room-data" set:html={json}></script>
+
+  <style is:global>
+    .room-private { font-size: .95rem; color: var(--muted); margin: -.2em 0 1.2em }
+    .room-h { margin-top: 1.6em }
+    .room-chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px }
+    .research .room-chip {
+      background: #fff; color: var(--ink); border: 1px solid var(--line-strong); border-radius: var(--radius);
+      padding: 14px 12px; min-height: 52px; font-size: .95rem; justify-content: flex-start; text-align: left; width: 100%;
+    }
+    .research .room-chip:hover { background: var(--surface-subtle); color: var(--ink); border-color: var(--accent) }
+    .research .room-chip[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent) }
+    .research .room-chip[aria-pressed="true"]::before { content: "✓"; font-weight: 700 }
+    .room-summary {
+      position: sticky; top: calc(var(--header) + 6px); z-index: 2; background: var(--night); color: #fff;
+      border-radius: var(--radius); padding: 11px 12px; margin: 0 0 12px; display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; text-align: center;
+    }
+    .room-summary b { display: block; font-family: var(--sans); font-size: 1.7rem; line-height: 1; font-weight: 600; letter-spacing: -.03em }
+    .room-summary span { display: block; font-size: .72rem; line-height: 1.25; opacity: .85; margin-top: 4px }
+    .room-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 0 16px; margin-bottom: 10px }
+    .room-card[open] { padding-bottom: 14px }
+    .room-top { list-style: none; cursor: pointer; padding: 14px 22px 14px 0; display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: center; position: relative }
+    .room-top::-webkit-details-marker { display: none }
+    .room-top::after { content: "+"; position: absolute; right: 0; top: 12px; font-size: 1.3rem; color: var(--accent) }
+    .room-card[open] > .room-top::after { content: "–" }
+    .room-name { font-family: var(--sans); font-size: 1.12rem; font-weight: 600; letter-spacing: -.02em; color: var(--ink) }
+    .room-facts { grid-column: 1 / -1; font-size: .84rem; color: var(--muted) }
+    .room-meta { font-size: .82rem; color: var(--subtle); margin: 6px 0 0 }
+    .room-sec { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--subtle); margin: 16px 0 6px; font-weight: 600 }
+    .room-card ul { list-style: none; margin: 0; padding: 0 }
+    .room-card li { padding: 9px 0; border-top: 1px solid var(--line); font-size: .93rem; line-height: 1.4 }
+    .room-card li:first-child { border-top: 0; padding-top: 2px }
+    .room-card li strong { display: block }
+    .room-card li details { margin-top: 5px; font-size: .88rem; color: var(--muted) }
+    .room-card li summary { cursor: pointer; color: var(--accent); min-height: 32px; display: flex; align-items: center }
+    .room-date { font-variant-numeric: tabular-nums; color: var(--subtle); font-size: .82rem; display: block }
+    .room-acts { color: var(--warn); font-size: .82rem; font-weight: 600 }
+    .room-actions { display: flex; flex-wrap: wrap; gap: 10px }
+    .research .room-ghost { background: #fff; color: var(--accent) }
+    .room-foot { margin-top: 2.2em }
+    @media (max-width: 545px) {
+      .room-chips { grid-template-columns: 1fr 1fr }
+      .room-summary b { font-size: 1.45rem }
+      .room-actions > * { width: 100% }
+    }
+  </style>
+
+  <script>
+    type Feature = { name: string; def: string; defLabel: string; note: string; control: string; off: string; acts: boolean };
+    type Tool = {
+      slug: string; vendor: string; verified: string | null; def: string; defLabel: string; training: string;
+      assessed: boolean; features: Feature[]; changes: { date: string; change: string }[];
+      upcoming: { date: string; change: string }[];
+    };
+    const TOOLS: Tool[] = JSON.parse(document.getElementById('room-data')!.textContent || '[]');
+    const KEY = 'vaw-room-v1';
+    const $ = (id: string) => document.getElementById(id)!;
+    const esc = (s: string) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
+    const day = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+    const known = new Set(TOOLS.map((t) => t.slug));
+
+    // Selection lives in the page address first (so a link reopens it), then in this browser.
+    let picked = new Set<string>();
+    const open = new Set<string>(); // cards the visitor has opened; kept across re-renders
+    const fromHash = new URLSearchParams(location.hash.slice(1)).get('t');
+    try {
+      const saved = fromHash ?? JSON.parse(localStorage.getItem(KEY) || '[]').join(',');
+      picked = new Set(String(saved).split(',').filter((s) => known.has(s)));
+    } catch {
+      picked = new Set((fromHash || '').split(',').filter((s) => known.has(s)));
+    }
+
+    function save() {
+      const list = TOOLS.filter((t) => picked.has(t.slug)).map((t) => t.slug);
+      try { localStorage.setItem(KEY, JSON.stringify(list)); } catch { /* private mode: the address still holds it */ }
+      history.replaceState(null, '', list.length ? '#t=' + list.join(',') : location.pathname);
+    }
+
+    function counts(sel: Tool[]) {
+      return {
+        tools: sel.length,
+        on: sel.filter((t) => t.features.some((f) => f.def === 'on')).length,
+        changed: sel.filter((t) => t.changes.length > 0).length,
+        acts: sel.filter((t) => t.features.some((f) => f.acts)).length,
+        assessed: sel.filter((t) => t.assessed).length,
+      };
+    }
+
+    function card(t: Tool) {
+      const on = t.features.filter((f) => f.def === 'on');
+      const maybe = t.features.filter((f) => f.def === 'varies' || f.def === 'unknown');
+      const item = (f: Feature) => `<li><strong>${esc(f.name)}</strong>
+        <span>${esc(f.defLabel)} · controlled by: ${esc(f.control.toLowerCase())}</span>
+        ${f.acts ? '<span class="room-acts"> · can take actions</span>' : ''}
+        <details><summary>Where is the off switch?</summary>${esc(f.off)}</details></li>`;
+      const dated = (c: { date: string; change: string }) => `<li><span class="room-date">${esc(day(c.date))}</span>${esc(c.change)}</li>`;
+      const facts = [
+        on.length ? `${on.length} on by default` : 'none on by default',
+        t.changes.length ? `${t.changes.length} change${t.changes.length > 1 ? 's' : ''} since July` : '',
+        t.features.some((f) => f.acts) ? 'can take actions' : '',
+      ].filter(Boolean).join(' · ');
+      return `<details class="room-card"${open.has(t.slug) ? ' open' : ''} data-card="${esc(t.slug)}">
+        <summary class="room-top">
+          <span class="room-name">${esc(t.vendor)}</span>
+          <span class="pill ${esc(t.def)}">${esc(t.defLabel)}</span>
+          <span class="room-facts">${esc(facts)}</span>
+        </summary>
+        <p class="room-meta">Trains on your data: ${esc(t.training)} · Record checked ${t.verified ? esc(day(t.verified)) : 'not yet'}</p>
+        ${on.length ? `<p class="room-sec">On by default (${on.length})</p><ul>${on.map(item).join('')}</ul>` : ''}
+        ${maybe.length ? `<p class="room-sec">Depends on your setup, or not stated (${maybe.length})</p><ul>${maybe.map(item).join('')}</ul>` : ''}
+        ${t.changes.length ? `<p class="room-sec">On record since July 2026</p><ul>${t.changes.map(dated).join('')}</ul>` : ''}
+        ${t.upcoming.length ? `<p class="room-sec">Announced</p><ul>${t.upcoming.map(dated).join('')}</ul>` : ''}
+        <p class="room-meta"><a href="/vendor-ai-watch/${esc(t.slug)}">Full record and sources →</a></p>
+      </details>`;
+    }
+
+    function render() {
+      $('room-chips').innerHTML = TOOLS.map(
+        (t) => `<button type="button" class="room-chip" data-pick="${esc(t.slug)}" aria-pressed="${picked.has(t.slug)}">${esc(t.vendor)}</button>`,
+      ).join('');
+      const sel = TOOLS.filter((t) => picked.has(t.slug));
+      $('room-result').hidden = sel.length === 0;
+      $('room-empty').hidden = sel.length > 0;
+      if (!sel.length) return;
+      const c = counts(sel);
+      $('room-summary').innerHTML = [
+        [c.tools, c.tools === 1 ? 'tool' : 'tools'],
+        [c.on, 'AI on by default'],
+        [c.changed, 'changed since July'],
+        [c.acts, 'can take actions'],
+      ].map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('');
+      $('room-note').textContent =
+        c.assessed < c.tools
+          ? `Tap a tool to open it. "Can take actions" is assessed for ${c.assessed} of your ${c.tools} tools so far.`
+          : 'Tap a tool to open it.';
+      $('room-cards').innerHTML = sel.map(card).join('');
+    }
+
+    function summaryText() {
+      const sel = TOOLS.filter((t) => picked.has(t.slug));
+      const c = counts(sel);
+      const lines = [
+        'AI in the tools we already run (source: Vendor AI Watch, gadvalleydigital.com/vendor-ai-watch)',
+        `${c.tools} tools checked. ${c.on} have at least one AI feature on by default. ${c.changed} have a dated change since July 2026. ${c.acts} of the ${c.assessed} assessed have a feature that can take actions.`,
+        '',
+      ];
+      for (const t of sel) {
+        const on = t.features.filter((f) => f.def === 'on').map((f) => f.name);
+        lines.push(`${t.vendor}: ${t.defLabel}. Trains on your data: ${t.training}.`);
+        if (on.length) lines.push(`  On by default: ${on.join('; ')}`);
+        for (const ch of t.changes) lines.push(`  ${day(ch.date)}: ${ch.change}`);
+      }
+      lines.push('', 'What each vendor publicly says as of the dates shown. Not legal advice.', location.href);
+      return lines.join('\n');
+    }
+
+    document.addEventListener('click', async (e) => {
+      const el = (e.target as HTMLElement).closest('button');
+      if (!el) return;
+      const slug = el.getAttribute('data-pick');
+      if (slug) {
+        picked.has(slug) ? picked.delete(slug) : picked.add(slug);
+        save();
+        render();
+        (document.querySelector(`[data-pick="${CSS.escape(slug)}"]`) as HTMLElement | null)?.focus({ preventScroll: true });
+      }
+      if (el.id === 'room-copy') {
+        try { await navigator.clipboard.writeText(summaryText()); $('room-status').textContent = 'Copied. Paste it into a note or an email to yourself.'; }
+        catch { $('room-status').textContent = 'Copy was blocked by this browser. Use the link in the address bar instead.'; }
+      }
+    });
+
+    // Remember which cards are open so ticking another tool doesn't close them.
+    document.addEventListener('toggle', (e) => {
+      const d = e.target as HTMLDetailsElement;
+      const slug = d.getAttribute && d.getAttribute('data-card');
+      if (slug) d.open ? open.add(slug) : open.delete(slug);
+    }, true);
+
+    render();
+  </script>
+</Base>
