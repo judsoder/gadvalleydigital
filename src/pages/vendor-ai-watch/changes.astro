@@ -29,6 +29,9 @@ const checks = (await getCollection('checks'))
 const latest = checks[0];
 const earlier = checks.slice(1);
 const all = { tested: sum(checks, 'tested'), stale: sum(checks, 'stale') };
+// Why the mismatches happened, where every check has been traced.
+const traced = checks.length > 0 && checks.every((c) => c.causes);
+const cause = (k: string) => checks.reduce((n, c) => n + ((c.causes as any)?.[k] ?? 0), 0);
 const weeks = (c: any) =>
   c.verified_from ? Math.round((Date.parse(c.date) - Date.parse(c.verified_from)) / (7 * 864e5)) : null;
 const pct = (a: number, b: number) => (b ? Math.round((100 * a) / b) : 0);
@@ -36,7 +39,7 @@ const day = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US'
 const parts = (r: any) =>
   [
     r.reworded_or_moved && `${r.reworded_or_moved} reworded or moved`,
-    r.fact_changed && `${r.fact_changed} fact changed`,
+    r.fact_changed && `${r.fact_changed} fact differs`,
     r.source_gone && `${r.source_gone} source gone`,
   ]
     .filter(Boolean)
@@ -49,14 +52,14 @@ const parts = (r: any) =>
 
   {latest && (
     <section class="drift" aria-labelledby="drift-h">
-      <h2 id="drift-h">How fast these records go out of date</h2>
+      <h2 id="drift-h">What re-opening every quote showed</h2>
       <p>
         On {day(latest.date)} we re-opened every source for {latest.rows.length} vendors{weeks(latest) ? `, about ${weeks(latest)} weeks after their records were verified` : ''}.{' '}
-        <strong>{latest.stale} of {latest.tested} quotes ({pct(latest.stale, latest.tested)}%) no longer matched the page they cited.</strong>
+        <strong>{latest.stale} of {latest.tested} quotes ({pct(latest.stale, latest.tested)}%) did not match the page they cited.</strong>
       </p>
       <ul class="drift-keys">
-        <li><strong>{latest.moved}</strong> reworded or moved: the vendor says the same thing in new words or on a new page.</li>
-        <li><strong>{latest.fact}</strong> fact changed: the vendor now says something different.</li>
+        <li><strong>{latest.moved}</strong> reworded or moved: the vendor's page says the same thing in other words or at another address.</li>
+        <li><strong>{latest.fact}</strong> fact differs: the vendor's page says something different from our record.</li>
         <li><strong>{latest.gone}</strong> source gone: no current vendor page says it.</li>
       </ul>
       <ul class="drift-rows">
@@ -72,15 +75,27 @@ const parts = (r: any) =>
           <span class="drift-n"><strong>{latest.stale}</strong> of {latest.tested}</span>
         </li>
       </ul>
+      {traced ? (
+        <p>
+          <strong>A mismatch is not proof the vendor changed anything.</strong> We traced all {all.stale} mismatches from our {checks.length} checks against dated records.{' '}
+          <strong>{cause('changed_after')}</strong> changed after we verified them: a saved copy of the page, or the vendor's own edit date, shows it.{' '}
+          <strong>{cause('ours_from_start')}</strong> were our own errors: a dated record shows the vendor's page already said something else when we verified, or within a day of it.{' '}
+          For the other <strong>{cause('opened_unproven') + cause('unknown')}</strong> we have no dated record either way; {cause('opened_unproven')} of those are links a person opened and found on the day of sign-off.
+        </p>
+      ) : (
+        <p>
+          <strong>A mismatch is not proof the vendor changed anything.</strong> A quote can stop matching because the vendor changed its page, or because the address or wording we recorded was wrong. This count does not separate the two.
+        </p>
+      )}
       <p class="small muted">
-        A quote is one source link plus the exact wording we cite from it. It counts as no longer matching when that wording isn't on the cited page when opened in a browser.
-        Every one was replaced with the vendor's current wording, or marked unconfirmed, the same day. Each entry below says what changed.
+        A quote is one source link plus the exact wording we cite from it. It counts as not matching when that wording isn't on the cited page when opened in a browser.
+        Every one was replaced with the vendor's current wording, removed, or marked unconfirmed, the same day. Each entry below says what changed.
         {earlier.length > 0 && ` Across all ${checks.length} checks so far: ${all.stale} of ${all.tested}.`}
       </p>
       {earlier.length > 0 && (
         <ul class="small">
           {earlier.map((c) => (
-            <li>{day(c.date)}: {c.stale} of {c.tested} across {c.rows.length} vendors ({c.moved} reworded or moved, {c.fact} fact changed, {c.gone} source gone).</li>
+            <li>{day(c.date)}: {c.stale} of {c.tested} across {c.rows.length} vendors ({c.moved} reworded or moved, {c.fact} fact differs, {c.gone} source gone).</li>
           ))}
         </ul>
       )}
