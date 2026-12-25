@@ -8,9 +8,9 @@ verification:
   gemini: "2026-12-03"
   jud: "2026-12-03"
 summary: >-
-  Figma AI (Figma Make, AI generation, agents, search) is on by default for every paid plan. Organization and
-  Enterprise admins can turn it off org-wide; on Professional, the old per-team AI switch was removed when AI became
-  generally available on July 24, 2025. Separately, Figma trains its own models on customer content by default for
+  Figma AI (Figma Make, AI generation, agents, search) is on by default for every paid plan. Figma's help page now says
+  only Enterprise organization admins can turn it off; on other plans the old AI switch was removed when AI became
+  generally available on July 24, 2025, and AI stays on once enabled. Separately, Figma trains its own models on customer content by default for
   Starter and Professional teams unless an admin turns off "Content training"; Organization and Enterprise default to
   off. Third-party providers such as OpenAI, Anthropic and Google aren't allowed to train on Figma customer data, and
   Enterprise admins can keep all AI processing inside Figma's own AWS environment.
@@ -19,15 +19,15 @@ ai_features:
     what_it_does: "Generates designs, prototypes and code, edits content and helps search across files."
     plans: "All paid plans; not enabled for Figma for Education or Figma for Government."
     default_state: "on"
-    default_notes: "On for all plans by default. Organization and Enterprise admins can turn it off; the team-level beta switch was removed on July 24, 2025."
+    default_notes: "On by default. Figma's help page says only Enterprise organization admins can turn AI features off (organization-wide or per workspace). On Starter, Professional and Organization plans, admins can only re-enable AI that was disabled during the beta; once on, Figma says it is permanently enabled. The beta switch was removed on July 24, 2025."
     controlled_by: "admin"
-    how_to_turn_off: "Organization/Enterprise: file browser > Admin > Settings > AI > toggle 'AI features' off (all-or-nothing, including Figma Make). Users can hide on-canvas agents via Preferences > 'Show Agents on canvas'."
+    how_to_turn_off: "Enterprise only, per Figma's current help page: organization admin settings > AI > turn 'AI features' off (all-or-nothing, including Figma Make). On Starter, Professional and Organization plans Figma documents no way to turn AI off once it is on. Users can hide on-canvas agents via Preferences > 'Show Agents on canvas'."
     evidence:
-      - url: "https://help.figma.com/hc/en-us/articles/30965302901527"
-        quote: "By default, Organization and Enterprise plans are automatically opted in to AI features, but are automatically opted out of content training settings."
+      - url: "https://help.figma.com/hc/en-us/articles/17725942479127"
+        quote: "On Enterprise plans, organization admins can enable or disable AI features in the organization’s admin settings."
         confirmed: true
-      - url: "https://www.figma.com/ai/our-approach/"
-        quote: "As of July 24, 2025, Figma AI features became generally available and this beta setting was removed."
+      - url: "https://help.figma.com/hc/en-us/articles/17725942479127"
+        quote: "As of July 24, 2025, this beta setting was removed."
         confirmed: true
   - name: "AI hosting controls (restrict AI traffic to Figma's AWS)"
     what_it_does: "Keeps AI requests on models in Figma's AWS environment (Bedrock, SageMaker) instead of outside APIs."
@@ -37,9 +37,9 @@ ai_features:
     controlled_by: "admin"
     how_to_turn_off: "N/A (opt-in): Admin > Settings > AI > AI controls > 'Restrict AI traffic to Figma's AWS environment'."
     evidence:
-      - url: "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls"
-        quote: "Turn on Restrict AI traffic to Figma's AWS environment in the AI features modal."
-        found_by: "gemini"
+      - url: "https://help.figma.com/hc/en-us/articles/45181724424215-Manage-AI-hosting-controls"
+        quote: "Turn on Restrict AI traffic to Figma’s AWS environment in the AI features modal."
+        found_by: "claude"
         confirmed: true
 training_on_customer_data:
   status: "varies"
@@ -51,13 +51,13 @@ training_on_customer_data:
     train on Figma customer data.
   evidence:
     - url: "https://www.figma.com/ai/our-approach/"
-      quote: "For Starter and Professional, content training is set to ‘on’ by default — admins can opt out"
+      quote: "For Starter and Professional plans, content training is set to ‘on’ by default. This is a team level setting and admins can opt-out."
       confirmed: true
     - url: "https://help.figma.com/hc/en-us/articles/17725942479127"
       quote: "By default, content training is turned off on Organization and Enterprise plans."
       confirmed: true
     - url: "https://www.figma.com/ai/our-approach/"
-      quote: "Do not permit 3rd party model providers to use data that customers upload or create on the Figma platform for training their own models"
+      quote: "Do not permit third-party model providers to use data that customers upload or create on the Figma platform for training their own models"
       confirmed: true
     - url: "https://www.figma.com/sub-processors/"
       quote: "All AI service providers are contractually prohibited from using Prompt Inputs and Outputs for training their own models."
@@ -68,11 +68,11 @@ model_providers:
   providers: ["OpenAI", "Anthropic", "Google Cloud", "AWS (Bedrock, SageMaker)"]
   evidence:
     - url: "https://www.figma.com/ai/our-approach/"
-      quote: "We work with multiple vendors, such as OpenAI"
+      quote: "models from frontier labs like OpenAI and Google, as well as open-weight models such as Qwen, Inkling, Muse Spark Open, and more."
       confirmed: true
-    - url: "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls"
-      quote: "This means AI data won't be sent to APIs outside of Figma's AWS environment e.g. OpenAI, Anthropic, or Google Cloud Platform etc."
-      found_by: "gemini"
+    - url: "https://help.figma.com/hc/en-us/articles/45181724424215-Manage-AI-hosting-controls"
+      quote: "This means AI data won't be sent to APIs outside of Figma’s AWS environment e.g. OpenAI, Anthropic, or Google Cloud Platform etc."
+      found_by: "claude"
       confirmed: true
 ai_data_retention:
   summary: >-
@@ -80,7 +80,7 @@ ai_data_retention:
     adds that when a request is routed to another location, data is handled only in volatile memory and the cache is
     cleared within two hours. No retention period for Make or agent chat history found.
   evidence:
-    - url: "https://help.figma.com/hc/en-us/articles/33686459159447-Manage-AI-settings-content-training-for-your-team-or-organization"
+    - url: "https://help.figma.com/hc/en-us/articles/17725942479127"
       quote: "We take steps to require our 3rd party model providers to delete inputs and outputs after processing."
       found_by: "gemini"
       confirmed: true
@@ -91,10 +91,10 @@ ai_data_retention:
 subprocessor_list_url: "https://www.figma.com/sub-processors/"
 ai_terms_url: "https://www.figma.com/legal/ai-terms/"
 pages_to_monitor:
-  - "https://help.figma.com/hc/en-us/articles/17725942479127"
   - "https://www.figma.com/ai/our-approach/"
+  - "https://help.figma.com/hc/en-us/articles/17725942479127"
   - "https://www.figma.com/legal/ai-terms/"
-  - "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls"
+  - "https://help.figma.com/hc/en-us/articles/45181724424215-Manage-AI-hosting-controls"
   - "https://www.figma.com/sub-processors/"
 contradictions: []
 incidents: []
@@ -105,6 +105,12 @@ open_questions:
   - "Does Figma have formal zero data retention with OpenAI, Anthropic or Google, and how long is it kept otherwise?"
   - "Figma's S-1 reportedly notes most new Organization/Enterprise customers include people from Professional plans, whose earlier content may already have trained models. Worth a note?"
 changelog:
+  - date: "2026-12-25"
+    change: "Quote check. The record said Organization and Enterprise admins could turn AI off, citing a help article that no longer exists. Figma's settings help page, last edited November 3, 2026, says Enterprise organization admins can enable or disable AI features and describes no way to turn AI off on other plans once it is on. The default note, turn-off steps and summary now follow that page. Seven other sources updated (addresses that no longer open, small wording differences)."
+    sources:
+      - "https://help.figma.com/hc/en-us/articles/17725942479127"
+      - "https://help.figma.com/hc/en-us/articles/45181724424215-Manage-AI-hosting-controls"
+      - "https://www.figma.com/ai/our-approach/"
   - date: "2026-12-03"
     change: "Jud verified. Dropped a Gemini retention quote the page doesn't contain (and the contradiction built on it); added Jud's sub-processor-page quotes on training and two-hour cache clearing."
     sources: []

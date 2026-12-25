@@ -131,8 +131,50 @@ const checks = defineCollection({
     verified_from: date.optional(),
     verified_to: date.optional(),
     note: z.string().default(''),
+    // Why the stale quotes did not match, traced after the check (VERIFY.md section 15). Must add up to the stale total.
+    causes: z
+      .object({
+        changed_after: z.number().int().nonnegative(), // a dated record shows the page changed after sign-off
+        ours_from_start: z.number().int().nonnegative(), // a dated record shows it did not match on sign-off day
+        opened_unproven: z.number().int().nonnegative(), // a person opened the address on sign-off day; no saved copy
+        unknown: z.number().int().nonnegative(), // no dated record either way
+      })
+      .optional(),
     vendors: z.array(checkRow).min(1),
+  }).refine(
+    (c) => !c.causes || c.causes.changed_after + c.causes.ours_from_start + c.causes.opened_unproven + c.causes.unknown === c.vendors.reduce((n, r) => n + r.stale, 0),
+    'causes must add up to the stale total',
+  ),
+});
+
+// A year of dated vendor changes, each with a source quote. Shown publicly only after a person signs off.
+const timeline = defineCollection({
+  loader: glob({ pattern: '**/*.yaml', base: './data/timeline' }),
+  schema: z.object({
+    year: z.number().int(),
+    verification: z.object({ claude: date.nullable(), jud: date.nullable() }),
+    note: z.string().default(''),
+    events: z.array(
+      z.object({
+        date,
+        precision: z.enum(['day', 'week', 'month']).default('day'),
+        vendor: z.string(),
+        kind: z.enum(['default_changed', 'feature_added', 'terms_changed', 'provider_changed', 'can_act', 'control_changed', 'renamed', 'pricing_changed']),
+        change: z.string().min(1),
+        url: z.string().url(),
+        quote: z
+          .string()
+          .min(1)
+          .refine((q) => q.trim().split(/\s+/).length <= 30, 'Evidence quotes must be short (≈25 words max)')
+          .refine((q) => !q.includes('...') && !q.includes('…'), 'Quotes must be verbatim (no ellipses)'),
+        where: z.string().default(''),
+        date_evidence: z.string().default(''),
+        date_url: z.string().url().optional(),
+        // The quote and the date text were both found on the cited page in a browser.
+        checked: z.boolean().default(false),
+      }),
+    ),
   }),
 });
 
-export const collections = { vendors, checks };
+export const collections = { vendors, checks, timeline };

@@ -9,8 +9,9 @@ verification:
   jud: "2026-12-03"
 summary: >-
   For companies, Copilot Business and Enterprise only reach people an organization licenses, and GitHub doesn't train on
-  their data. But inside a license, defaults are shifting toward on: a default-availability policy, itself on by
-  default, turned on unconfigured generally available features on October 22, 2026, and since GitHub merged its cloud
+  their data. But inside a license, defaults are shifting toward on: from October 22, 2026 a default policy for new features set any
+  generally available feature an admin had left unconfigured (GitHub's pages no longer say what that policy starts
+  as), and since GitHub merged its cloud
   policies on October 28 the cloud coding agent starts on for licensed members. Prompts and responses used outside
   the editor (github.com, mobile) are now kept for the life of the account. Models that need data retention, such as Anthropic's Claude Fable,
   are off by default; when enabled, Anthropic keeps prompts and outputs for safety checks. The bigger risk is personal
@@ -21,12 +22,12 @@ ai_features:
     what_it_does: "Code suggestions, chat, pull request review and command-line help across IDEs and github.com."
     plans: "Copilot Business ($19/user/month); Copilot Enterprise ($39/user/month, requires GitHub Enterprise Cloud)."
     default_state: "varies"
-    default_notes: "Users get Copilot only once an organization assigns a license. Within a license, a default-availability policy, enabled by default, switched unconfigured generally available features on from October 22, 2026, unless admins chose otherwise."
+    default_notes: "Users get Copilot only once an organization assigns a license. Within a license, a 'Default policy for new features' took effect from October 22, 2026 (rolled out through October 26): generally available features an admin had left unconfigured were set to that policy's value (Enabled, Disabled, or Let organizations decide). GitHub's pages no longer say what the policy is set to when an admin never chose; its docs said 'enabled by default' when last verified on December 3."
     controlled_by: "admin"
     how_to_turn_off: "Enterprise: Enterprises > [enterprise] > AI controls. Organization: Settings > Code, planning, and automation > Copilot > Policies; set 'Default policy for new features' to disabled; unassign licenses."
     evidence:
-      - url: "https://docs.github.com/en/copilot/concepts/enterprise/default-availability"
-        quote: "This policy is enabled by default. If you don't take action, unconfigured features will be enabled on October 22."
+      - url: "https://blog.github.com/changelog/2026-09-24-default-enablement-of-copilot-features-for-copilot-business-and-enterprise/"
+        quote: "Starting October 22, the policy takes effect."
         found_by: "claude"
         confirmed: true
       - url: "https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/enterprise/default-availability"
@@ -104,11 +105,11 @@ model_providers:
 ai_data_retention:
   summary: "For Business and Enterprise, inputs and outputs in the IDE, Copilot app and Copilot CLI aren't retained by default; other access (such as Copilot Chat on github.com and mobile) is retained for the life of the account, replacing the earlier 28-day rule in fall 2026. OpenAI and xAI run under zero data retention, as do generally available Anthropic models, except Claude Fable, where Anthropic keeps prompts and outputs by default for safety classifiers. GitHub Enterprise Cloud with data residency keeps inference in the customer's region."
   evidence:
-    - url: "https://resources.github.com/copilot-trust-center/"
+    - url: "https://copilot.github.trust.page/faq"
       quote: "Inputs and Outputs: Retained for the life of the account."
       found_by: "jud"
       confirmed: true
-    - url: "https://docs.github.com/en/copilot/managing-copilot/managing-copilot-for-your-enterprise/github-copilot-with-data-residency"
+    - url: "https://docs.github.com/en/enterprise-cloud@latest/admin/data-residency/github-copilot-with-data-residency"
       quote: "Your code, prompts, and Copilot responses never leave your region during inference processing."
       found_by: "gemini"
       confirmed: true
@@ -120,7 +121,7 @@ pages_to_monitor:
   - "https://docs.github.com/en/copilot/reference/ai-models/model-hosting"
   - "https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/enterprise/cloud-agent-access"
   - "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
-  - "https://resources.github.com/copilot-trust-center/"
+  - "https://copilot.github.trust.page/faq"
 contradictions:
   - >-
     GitHub says it maintains a zero data retention agreement with Anthropic, but Claude Fable models aren't covered by
@@ -137,6 +138,12 @@ open_questions:
   - "Exact defaults on a new Business/Enterprise organization for completions, chat, code review, third-party models and the public-code filter."
   - "Do Google's Gemini models in Copilot carry a formal zero-retention commitment?"
 changelog:
+  - date: "2026-12-25"
+    change: "Quote check. GitHub's default-availability page does not say the policy is 'enabled by default.' The default note now gives what GitHub's changelog and docs say today, and says the starting value is not stated. Two other sources now point to pages that open (trust center, data residency docs)."
+    sources:
+      - "https://blog.github.com/changelog/2026-09-24-default-enablement-of-copilot-features-for-copilot-business-and-enterprise/"
+      - "https://copilot.github.trust.page/faq"
+      - "https://docs.github.com/en/enterprise-cloud@latest/admin/data-residency/github-copilot-with-data-residency"
   - date: "2026-12-03"
     change: "Signed off by Jud. Cloud agent default set to on (Oct 28 policy merge); Copilot CLI advisories dropped (no data exposure); retention updated to life of account outside the editor. Claude and Gemini drafts merged. Confirmed the April 24, 2026 individual-plan training change (GitHub blog); added October 22 default-on policy, cloud agent contradiction, Fable retention, 28-day retention and two Copilot CLI advisories."
     sources: []

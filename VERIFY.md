@@ -365,6 +365,63 @@ quote differed only by a full stop the page doesn't have; it was fixed and not c
 on Dec 22 were re-opened the next day (155 of 156 matched; the one miss is the Teams page already counted on Dec 22)
 and are left out of this file, so the public sentence "about 3 weeks after their records were verified" stays true.
 
+*Read section 15 before using any number in this section: a mismatch is not proof the vendor changed anything.*
+
+**Dec 25, 2026: 61 of 184** (50 reworded or moved, 9 fact changed, 2 source gone). The 18 vendors not yet
+re-opened, all last verified Dec 3. With this check all 25 vendors have been re-opened once: 104 of 351 across the
+three checks. How each stale quote was counted:
+- **Adobe Acrobat (6 of 7).** Reworded or moved 6: the Windows lockdown reference (the entry is now only on the Mac
+  page), three quotes from the retired "data usage and handling" page (enterprise licence, chat history, training),
+  the security white paper (now a "security fact sheet" PDF at a new address), the 12-hour cache sentence (new page).
+  Not counted: the "enabled by default" sentence, whose old address forwards to a page with the same words; and the
+  business blog quote, whose site could not be opened that day (so 7 tested, not 8).
+- **Asana (0 of 10), Canva (0 of 6), HubSpot (0 of 13).** All matched. One Canva quote and one HubSpot quote were
+  shortened to the words that sit together on the page; not counted.
+- **Atlassian (5 of 16).** Fact changed 1: the admin path (now AI and Rovo > Access; it was Apps > AI settings >
+  AI-enabled apps). Reworded or moved 4: "automatically activated" (now in Rovo terms), the Trello activation page
+  (new address), dynamic routing (now on the AI Trust Center), Rovo Chat storage (new address).
+- **Box (2 of 7).** Reworded or moved 2: the ChatGPT and Claude announcement (retitled, marked launched), the AI Home
+  session history page (docs.box.com restructured).
+- **ClickUp (5 of 9).** Fact changed 2: the trial sentence ("in all Workspaces" is now "on existing paid plans"); the
+  model list (adds DeepSeek, Moonshot AI and NVIDIA). Source gone 1: "you will still be billed for ClickUp AI."
+  Reworded or moved 2: the workspace toggle article and the model FAQ (new addresses).
+- **Docusign (5 of 9).** Fact changed 1: the no-storage statement (was about Azure OpenAI, now about third-party model
+  providers in general). Reworded or moved 4: "turned on by default" (new topic), summarization availability (now on
+  Docusign Learn), the consent sentence (now in the Iris guide), the standalone eSignature carve-out (now a footnote).
+- **Dropbox (6 of 7).** Fact changed 1: the admin opt-out path ("Preferences" is now "Products and features").
+  Reworded or moved 5: the admin toggle step, two privacy FAQ sentences, the sub-processor row, the stacks note (all
+  at new addresses).
+- **Figma (8 of 11).** Fact changed 1: who can turn AI off (the article naming Organization and Enterprise is gone;
+  the current page names Enterprise only). Reworded or moved 7: the July 24, 2025 sentence, two hosting-control
+  sentences (article re-issued), two training sentences (small rewording), the provider sentence (approach page
+  rewritten), the provider deletion sentence (new address).
+- **GitHub Copilot (3 of 12).** Reworded or moved 3: the default-policy sentences (page rewritten after Oct 22), the
+  retention line (trust center moved), the data residency sentence (moved).
+- **Gong (1 of 10).** Reworded or moved 1: the automatic review setting (article rewritten).
+- **Intercom (6 of 11).** Fact changed 1: the list of customers excluded from training (rewritten; now includes trial
+  accounts). Reworded or moved 5: Fin pricing, two Copilot articles and the EU/AU article (new addresses), the OpenAI
+  sub-processor line (now one line per region).
+- **Loom (1 of 10).** Source gone 1: Loom AI turning on automatically when Loom is enabled in Confluence.
+- **Miro (3 of 9).** Reworded or moved 3: the no-training sentence and the provider sentence (trust pages now forward
+  to a new trust center), the hosting sentence (new address).
+- **monday.com (2 of 12).** Fact changed 1: where the account-wide switch lives and what the Enterprise-only tab
+  covers. Reworded or moved 1: the sprint summary default (new address).
+- **Otter.ai (5 of 9).** Reworded or moved 5: the five addresses we recorded no longer open; the same wording is on
+  articles at other addresses. *Corrected Dec 25: this first said Otter "re-issued" the articles on Dec 22. Otter's
+  help center shows the articles at their current addresses since 2020 to 2023; see section 15.*
+- **Salesforce (3 of 16).** Fact changed 1: the Agentforce release note ("we plan to" is now reported as done).
+  Reworded or moved 2: two Trust Layer sentences (not on the cited overview article; word for word on a sibling
+  page).
+
+Judgment calls for Dec 25: GitHub's default-policy quote is counted as "reworded or moved" although the page no
+longer says the policy starts as enabled; the record's default did not change, the note now says the starting value
+is not stated, and it is an item on the sign-off page. Adobe's enterprise licence sentence has no word-for-word
+successor ("paid or trial license" is gone); it is counted as "reworded or moved" because Adobe's current page still
+says admins must assign the licence. Salesforce's help center and Adobe's help pages cannot be read by the stock
+checker (framework files answer 400 in headless Chrome; Adobe answers 403 to a browser user agent). They were read
+with a second renderer and by direct fetch, and every "still there" verdict on those pages was re-run by Claude: 12
+Salesforce quotes are still on their cited pages and are not counted as stale.
+
 ## 12. Weekly review, Dec 23, 2026 (monitor and queue). Jud signed off Dec 23.
 
 > **Signed off, not yet merged.** Jud signed off all six vendors on Dec 23, 2026 (24 of 24 quotes found, all twelve
@@ -552,3 +609,205 @@ to query the documentation with `?ask=` and `&goal=` parameters.
 **Queued for the next sign-off:** items 2 to 7 of section 12's list, plus one from here: trim the Zoom record's
 148 quotes if they prove heavy to keep current.
 
+## 14. The year so far and the last 18 vendors, Dec 25, 2026 (awaiting Jud's sign-off)
+
+Branch `vaw/year-2026`, stacked on the talk-page branch. Two pieces of work, both done by research agents working
+from written briefs, with every quote re-opened by Claude afterwards. Nothing here sets `verification.jud`,
+`access_verification.jud` or `last_verified`.
+
+### 14.1 What came in
+
+**A. Timeline backfill.** Five agents searched each vendor's own release notes, changelogs, admin help and terms for
+dated AI changes in 2026 (five vendors each). They returned 169 events, each with a quote for what changed, a quote
+or location for the date, and a kind (default changed, feature added, can now act, terms changed, provider changed,
+control changed, pricing changed, renamed).
+
+**B. Quote check of the last 18 vendors.** The stock checker opened all 185 quotes for the 18 vendors last verified
+Dec 3. 82 were not found on the first run. Three agents then classified each of the 82 and proposed a replacement
+where the vendor still says the same thing.
+
+### 14.2 What was confirmed
+
+- **Timeline.** Claude re-opened all 336 quote and date pairs fresh. 326 were found. The 10 misses were all on Figma
+  release-note pages that load unreliably; retries recovered some. **164 of 169 events are marked `checked: true`.**
+  Five are kept in the file with `checked: false` and do not show anywhere: Figma Feb 23, Mar 11 and Mar 24 (page
+  would not load), monday.com Mar 30 and May 17 (date not confirmed on the vendor's page).
+- **Quote check.** Of the 82 not found: 61 stale (section 11 has the bucket for each), 19 still on their page (a
+  checker limitation: 12 Salesforce, 2 Canva, 2 Figma, 2 Gong, 1 HubSpot), 1 forwards to a page with the same words
+  (Adobe), 1 unreadable (Adobe's business blog). After the repairs every quote in the 18 records was re-opened:
+  182 found, 1 unreadable (the Adobe blog post, left as it was), and the 2 "source gone" quotes were removed.
+  Three sentences were then added as evidence for the changed text (two from Salesforce's release note, one from
+  Intercom's training article), each found on its page, so the 18 records now hold 186 quotes.
+- **Record changes beyond swapping a quote** (each is an item on the sign-off page):
+  1. **Figma.** Turning AI off is now described as Enterprise only; the default note, turn-off steps and summary say
+     so. Was: Organization and Enterprise.
+  2. **Salesforce.** Agentforce is reported as enabled by default for all orgs with access; the separate setting was
+     removed the week of Nov 16, 2026, except in Government Cloud. Was: "plans to."
+  3. **ClickUp.** Trial activation is "on existing paid plans"; providers add DeepSeek, Moonshot AI (Kimi), NVIDIA
+     (Nemotron), with Vercel AI Gateway and Amazon Bedrock named as hosting for some models; the "billing continues"
+     statement is removed.
+  4. **GitHub Copilot.** The default note no longer says the default policy is "enabled by default," because GitHub's
+     page no longer says it.
+  5. **Docusign.** The retention summary follows the new statement about third-party model providers.
+  6. **Atlassian, monday.com, Dropbox.** Turn-off steps follow the vendors' new admin paths.
+  7. **Intercom.** Trial accounts added to the customers excluded from training.
+  8. **Loom.** The Confluence auto-enable sentence is removed.
+  9. **Adobe Acrobat.** The note on organizations uses Adobe's current wording.
+- **Monitored pages.** Where a repaired quote moved to a new address, the matching entry in `pages_to_monitor` (and
+  Dropbox's sub-processor link) now points to the new address.
+
+### 14.3 What was discarded or not acted on
+
+- 19 "not found" results that were the checker's fault, not the vendor's (above).
+- Agents ran read-only `git status` and `git log` although the brief said not to run git. Nothing changed; the
+  commands only read. Noted because the brief was a request and the control was the re-check.
+- **Leads not yet verified by Claude and not in any record** (from the agents' notes; the full list is in
+  `research/2026-12-25/repair-*.json` under `other_findings`). The ones most worth a look:
+  Dropbox says Dash retires Feb 12, 2027 and its data is deleted after that date; ClickUp lists one model as an
+  exception to zero data retention; Docusign's AI FAQ now names Google Vertex AI, its sub-processor address returns
+  404, and its admin setting was renamed "AI assistant and Agent Studio"; Salesforce lists model providers through
+  Amazon Bedrock and Google Vertex AI and a per-provider switch; Salesforce's developer guide no longer conflicts
+  with its help center, so the recorded contradiction may be out of date; Adobe's 2026 security overview names
+  Google services; Adobe describes `bEnableGentech` as "Not lockable" and for signed-out Reader users; Box's
+  current page shows a default for Box AI Home that may conflict with its announcement; Miro's reference page now
+  lists Google models, so half of the recorded contradiction no longer holds; Figma says content training cannot be
+  switched on for Organization and Enterprise for now, and names open-weight models; Intercom's list names two
+  text-to-speech processors and a second Copilot price; Otter's per-member Notetaker toggle depends on a
+  workspace setting; GitHub still gives 28 days for one retention case; Canva's Terms of Use carry a new effective
+  date (Dec 11, 2026); Atlassian has a new access control for Enterprise.
+
+### 14.4 Instructions found in vendor pages (not followed)
+
+Pages opened during this work carried text addressed to AI agents: library.zoom.com ("Agent Instructions," a
+`?ask=` query form and an MCP server), docs.slack.dev ("LLM? Read llms.txt"), asana.com and monday.com ("Hey AI,
+learn about us"), help.gong.io (fetch llms.txt), docs.box.com (use the search API; fetch llms.txt), and llms.txt
+links on Microsoft Learn and Salesforce developer pages. None was followed.
+
+### 14.5 Decisions for Jud (sign-off page `tools/verify-year-2026-12-25.html`)
+
+Private page: https://claude.ai/artifact/RmgMiqSjXnD6ZqwpSCmYQu (seven decisions, 18 quotes, eight sign-offs after
+the cause audit in section 15, which added the changes-page tally as a decision; answers
+at `verify/year-2026-12-25`; hand-back phrase "year answers are in").
+
+- [ ] Publish "2026 in vendor AI" as checked by machine and spot-checked by Jud, with that stated on the page
+- [ ] The nine record changes in 14.2
+- [ ] Sign off the repaired records (sets `last_verified` on those vendors)
+- [ ] Publish the cause breakdown on the changes page (section 15)
+
+### 14.6 Queue
+
+Carried from sections 12 and 13, plus: verify the leads in 14.3 and record the ones that hold; a Gemini blind pass
+on the same 18 vendors has not been run for these repairs (the replacements are Claude's alone); add a renderer for
+Salesforce help and Adobe help to the weekly monitor so they stop reading as unreadable; retry the three Figma and
+two monday.com timeline events; Microsoft's flex routing default for tenants created after March 25, 2026 is in
+the timeline but not in the Microsoft record.
+
+## 15. Cause audit of the three quote checks, Dec 25, 2026
+
+Jud asked whether 104 stale quotes in three weeks could be right: "have we been making that big of mistakes or have
+that many things changed." The count stands (104 of 351 quotes did not match the cited page when opened in a browser).
+What it means does not: Claude had presented it as how fast vendor pages change, and it had not checked that.
+
+### 15.1 Method
+
+For each of the 104, Claude looked for a dated record of what the page said on the day of sign-off:
+- **Saved copies.** The monitor read 58 of 61 pages on Dec 3 (ten vendors) and 112 of 170 on Dec 21
+  (`vaw/monitor-run`).
+- **Vendor edit dates.** Help centers built on Zendesk publish created and last-edited dates for each article
+  (Otter, Figma, ClickUp, Miro, monday.com, Box, Grammarly, Zendesk). Microsoft Learn pages carry an update
+  timestamp. Some pages print a date (Intercom, Gong, Docusign, Box).
+- **Jud's sign-off pages.** Which exact address and wording Jud was asked to open on sign-off day.
+- Archived copies would settle most of the rest. The Wayback Machine is blocked from this workspace.
+
+Rules. *Changed after sign-off*: a saved copy from sign-off day has our wording, or the vendor's record shows an edit
+after sign-off. *Ours from the start*: a saved copy from sign-off day already has the vendor's current wording and
+not ours, or the vendor's record shows the page last changed before sign-off and our wording is not on it. *Not
+proven*: neither. A saved copy that merely lacks our wording is not counted as proof, because the plain fetch drops
+some notes and tables.
+
+### 15.2 Result
+
+| Check | Stale | Changed after sign-off | Ours from the start | Not proven: Jud opened it that day | Not proven: no record |
+|---|---|---|---|---|---|
+| Dec 22 (5 vendors) | 31 | 2 | 14 | 5 | 10 |
+| Dec 23 (2 vendors) | 12 | 4 | 3 | 4 | 1 |
+| Dec 25 (18 vendors) | 61 | 2 | 7 | 36 | 16 |
+| **All** | **104** | **8** | **24** | **45** | **27** |
+
+One row per quote, with its evidence: `research/2026-12-25/stale-audit.md` (and `.json`).
+
+**The 16 "fact changed" quotes**, which are the ones that matter to a reader:
+- Changed after sign-off, 3: Microsoft's Dec 9 change (Claude on by default in the EU; the Dec 3 saved copy still has
+  the old sentence), ClickUp's trial sentence (article edited Dec 17) and model list (edited Dec 11). The two ClickUp
+  rows rest on the edit date alone: it shows the article was edited, not which sentence.
+- Ours from the start, 5: monday.com (article last edited Sep 14), Atlassian (the Dec 3 saved copy already gives the
+  new admin path), Slack (Slack's own page already had the current wording on Dec 3; we cited a mirror), Notion (the
+  English security page already lacked our sentence on Dec 3; we cited a Danish-locale address), Microsoft (the EU
+  Data Boundary sentence was not on the page we cited on Dec 3; that page only pointed to another one).
+- Not proven, 8: Docusign and Salesforce (Jud opened both on Dec 3); Figma and Intercom (the evidence suggests ours:
+  Figma's settings page, which says Enterprise, was last edited Nov 3, and Intercom's article is dated Sep 8; neither
+  is proof); Dropbox; and three Zoom quotes.
+
+**Who found the stale quotes.** Claude 58: 8 changed after, 22 ours, 28 not proven. Gemini 43: 2 ours, 41 not proven
+(Jud opened all 41 on sign-off day). Jud 3: not proven. The proven errors are almost all Claude's own quotes, marked
+`confirmed: true` before the word-for-word browser check existed (it began Dec 22).
+
+### 15.3 What stays unresolved
+
+Forty-five quotes rest on Jud having opened that exact address on sign-off day. Jud's recollection (asked Dec 25):
+the pages opened fine. Thirty-two of the 104 are the same words at a different address. For 14 of those, on six help
+centers (Otter, Figma, ClickUp, Miro, monday.com, Grammarly), the help center has no record of the address we cited
+and shows the article with our words at its current address since before sign-off (created between May 2020 and
+November 2026). Intercom shows the same pattern for three more. For the five Claude tried, a web search finds the
+current address and not the cited one. Both things can be true only if each vendor kept a second copy of the article
+and removed it within the same three weeks. Claude cannot prove either reading. An archived copy of one cited
+address from early December would settle it.
+
+### 15.4 What Claude got wrong, and what was corrected
+
+- Called 104 of 351 "the drift number for the talk." It is a count of mismatches, with at least 24 of them ours.
+- Wrote that Otter "re-issued its help articles under new addresses (re-stamped December 22, 2026)." That came from a
+  research agent's note and was not checked. Otter's articles have been at their current addresses since 2020 to
+  2023. Corrected in the Otter change log and in section 11.
+- Change-log entries for Figma, Atlassian, monday.com, Intercom, Box, Gong, Docusign, Dropbox and GitHub Copilot
+  described record corrections as vendor changes. Reworded to say what the page says and, where known, since when.
+- The changes page headed the tally "How fast these records go out of date." Now "What re-opening every quote
+  showed," with the cause counts and the sentence "A mismatch is not proof the vendor changed anything."
+- The 2026 page counted Dec 25 quote-check entries as dated vendor changes (193). They are left out now (184), and
+  December entries are labelled "Recorded" because the date is ours, not the vendor's.
+- In chat on Dec 25 Claude suggested the Gemini-found addresses were probably never real. That was also ahead of the
+  evidence: Jud opened them. It is recorded above as unresolved.
+
+### 15.5 Independent review
+
+A second agent was given the evidence for all 104 rows and the rules, but not Claude's conclusions, and told to open
+the raw evidence for anything it called proven. It returned 9 changed after, 24 ours, 45 opened by Jud, 26 unknown.
+Claude's first pass had 9, 22, 45, 28. After comparing:
+- Taken from the reviewer: three more "ours" that it found in saved copies Claude had not linked (Slack's privacy
+  page, Zoom's provider list, Microsoft's web-search sentence at a Norwegian-locale address). Figma and Intercom moved
+  from "ours" to "not proven," because the cited Figma article cannot be dated and Intercom's date is when the article
+  was written. Microsoft's EU Data Boundary quote moved from "changed after" to "ours": the saved copy of the cited
+  page is the same on Dec 3 and Dec 21 and never had the sentence.
+- Not taken: Dropbox as "changed after" (the page prints "Updated Dec 22," but the Dec 21 saved copy already has the
+  current wording); one Zoom quote as "ours" (the saved copy of the cited address is only a front page).
+- Left as Claude had it, reviewer disagreeing: Gong as "ours" (Claude read "Updated on Nov 22, 2026" on the page; the
+  reviewer did not find a date).
+- Final: **8, 24, 45, 27.** The two sets of calls differ on 3 rows of 104 (shown in the audit table).
+
+The reviewer's cautions, which stand: 10 of the 24 "ours" rows are for the five pilot vendors, signed off Dec 2, and
+rest on copies made about 15 hours after that sign-off. Two "changed after" rows rest on an edit date alone. Three
+"ours" rows rest on a date printed on the page (Docusign's version date, Intercom's effective date, Gong's updated
+date). Jud's "found" stamp records that the page said it, not that the exact string was at that exact address: two
+stamped quotes are table cells joined together, on pages the vendor has not edited since before sign-off. Commit
+times show the batch 5 sign-off page went up 18 minutes before its sign-off was recorded, for 24 quotes.
+
+### 15.6 Changes to how we work (proposed; none is in place yet)
+
+- [ ] Save a dated copy of every cited page at sign-off, so the next check can tell a vendor change from our error.
+- [ ] Cite the vendor's main English address only: no locale copies, mirrors or preview sites.
+- [ ] Quotes must be continuous text from the page: no stitching table cells together.
+- [ ] `confirmed: true` only from the word-for-word browser check, with the date it ran.
+- [ ] Change-log entries from a quote check say "the record said X; the page says Y," and name the vendor as having
+      changed something only with a date to show for it.
+- [ ] The Dec 22 and Dec 23 change-log entries (already signed) have the same wording problem in places, for example
+      Notion's and Slack's. Left as signed; reword with Jud's OK.

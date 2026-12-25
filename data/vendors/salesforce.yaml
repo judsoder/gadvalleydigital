@@ -14,9 +14,9 @@ access_verification:
 summary: >-
   Salesforce's AI comes in two kinds: older predictive Einstein features (lead and opportunity scoring and similar)
   and generative AI and agents (Agentforce), which run through the Einstein Trust Layer. Einstein generative AI is
-  switched on automatically for new orgs, and with the Winter '27 release Salesforce turns on the Agentforce platform
+  switched on automatically for new orgs, and with the Winter '27 release Salesforce turned on the Agentforce platform
   for every org with Agentforce access (Enterprise, Performance, Unlimited and Developer Editions with Foundations or
-  Agentforce 1), removing the Setup toggle. Individual agents still have to be built and activated. Separately,
+  Agentforce 1) and removed the Setup toggle the week of November 16, 2026, except in Government Cloud. Individual agents still have to be built and activated. Separately,
   Salesforce's access to customer data for training its global predictive models is on by default (except Government
   Cloud) until an admin opts out. External LLM providers such as OpenAI have zero-retention agreements.
 ai_features:
@@ -24,17 +24,25 @@ ai_features:
     what_it_does: "AI agents, prompt-based generation (e.g., service replies, field summaries) and the Agentforce builder inside Salesforce."
     plans: "Einstein generative AI: new orgs. Agentforce platform: Lightning Experience in Enterprise, Performance, Unlimited and Developer Editions with Foundations or Agentforce 1 Editions; Starter and Pro Suite include packaged AI features."
     default_state: "on"
-    default_notes: "Salesforce's help says the Einstein setting is automatically on for new orgs, and its Winter '27 release notes turn on the Agentforce platform for all orgs with Agentforce access. Individual agents stay inactive until activated."
+    default_notes: "Salesforce's help says the Einstein setting is automatically on for new orgs. Its Winter '27 release note says the Agentforce platform is enabled by default for all orgs with Agentforce access: new orgs at creation, and existing orgs were auto-enabled, with the Agentforce setting removed as of the week of November 16, 2026. Government Cloud is excluded. Individual agents are available to end users only when an agent is active."
     controlled_by: "admin"
-    how_to_turn_off: "Setup > Einstein Setup > 'Turn on Einstein' off. The separate Agentforce toggle on the Agentforce Agents page is being removed in Winter '27; deactivate individual agents instead."
+    how_to_turn_off: "Setup > Einstein Setup > turn off the Einstein setting (this turns off the Agentforce platform too). The separate Agentforce setting on the Agentforce Agents page was removed the week of November 16, 2026, except in Government Cloud, where admins still use it to turn Agentforce on. Deactivate individual agents in Agentforce Builder."
     evidence:
       - url: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_enable.htm&type=5"
         quote: "This step isn't needed for new orgs because the Einstein setting is automatically turned on."
         found_by: "gemini"
         confirmed: true
-      - url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm"
-        quote: "In Winter ʼ27, we plan to turn on the Agentforce platform for all orgs with Agentforce access."
-        found_by: "gemini"
+      - url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm&release=264&type=5"
+        quote: "In Winter ’27, the Agentforce platform is enabled by default for all orgs with Agentforce access, as granted by SKUs, licensing, and editions."
+        found_by: "claude"
+        confirmed: true
+      - url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm&release=264&type=5"
+        quote: "Agentforce has been enabled in all existing orgs and the Agentforce setting has been removed as of the week of November 16, 2026."
+        found_by: "claude"
+        confirmed: true
+      - url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm&release=264&type=5"
+        quote: "This change doesn't apply to Government Cloud."
+        found_by: "claude"
         confirmed: true
       - url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm"
         quote: "This change applies to Lightning Experience in Enterprise, Performance, Unlimited, and Developer Editions with Foundations or Agentforce 1 Editions."
@@ -110,9 +118,9 @@ model_providers:
   disclosed: "partial"
   providers: ["OpenAI", "Microsoft Azure OpenAI", "Salesforce in-house models (e.g., xGen-Sales)", "Bring-your-own LLM"]
   evidence:
-    - url: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5"
-      quote: "We have a zero data retention policy in place with external partner model providers, such as OpenAI or Azure OpenAI."
-      found_by: "gemini"
+    - url: "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html"
+      quote: "To keep your data secure, Salesforce has agreements in place with LLM providers, such as OpenAI."
+      found_by: "claude"
       confirmed: true
 ai_data_retention:
   summary: >-
@@ -121,9 +129,9 @@ ai_data_retention:
     360 when that's enabled; retention period not stated. Data masking applies to many generative features but is
     disabled for agents.
   evidence:
-    - url: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5"
-      quote: "The policy states that data sent to the LLM from Salesforce isn't retained and is deleted after a response is sent back to Salesforce."
-      found_by: "gemini"
+    - url: "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html"
+      quote: "include commitments for zero data retention, allowing you to use generative AI capabilities without worrying about your private data being retained by third-party LLM providers."
+      found_by: "claude"
       confirmed: true
     - url: "https://help.tableau.com/current/online/en-us/tableau_next_setup_guide_enable_gen_ai.htm"
       quote: "Data Masking is disabled for agents."
@@ -131,10 +139,10 @@ ai_data_retention:
 subprocessor_list_url: "https://www.salesforce.com/company/legal/trust-and-compliance-documentation/"
 ai_terms_url: "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/einstein-platform-notices-and-license-information.pdf"
 pages_to_monitor:
-  - "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm"
+  - "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm&release=264&type=5"
   - "https://help.salesforce.com/s/articleView?id=ai.generative_ai_enable.htm&type=5"
   - "https://help.salesforce.com/s/articleView?id=ai.generative_ai_consent_optout.htm&type=5"
-  - "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5"
+  - "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html"
   - "https://developer.salesforce.com/docs/ai/agentforce/guide/org-setup.html"
   - "https://www.salesforce.com/blog/debunking-myths-salesforce-einstein-and-agentforce/"
   - "https://help.salesforce.com/s/articleView?id=ai.agent_execution_data.htm&type=5"
@@ -154,6 +162,11 @@ open_questions:
   - "How long is the generative AI audit trail kept in Data 360?"
   - "Is data masking still disabled for agents, and does Salesforce say when that will change?"
 changelog:
+  - date: "2026-12-25"
+    change: "Quote check. Salesforce's Winter '27 release note now reports the Agentforce change as done: the platform is enabled by default for all orgs with Agentforce access, existing orgs were enabled, and the separate Agentforce setting was removed as of the week of November 16, 2026, except in Government Cloud. Default note, turn-off steps and summary updated. Two Trust Layer quotes now point to a page that carries them."
+    sources:
+      - "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm&release=264&type=5"
+      - "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html"
   - date: "2026-12-22"
     change: "Added what each AI feature can reach and do (reach, outside content, actions, connections), each fact with a source. Two independent research passes merged; Jud verified."
     sources: []

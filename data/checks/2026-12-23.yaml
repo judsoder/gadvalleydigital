@@ -5,6 +5,8 @@ date: "2026-12-23"
 verified_from: "2026-12-02"
 verified_to: "2026-12-03"
 note: "Second check. Every sourced quote for two more vendors was opened in a browser, three weeks after their records were verified. The five vendors re-verified on Dec 22 were re-opened too (155 of 156 quotes matched a day later) and are not counted here."
+# Cause audit, Dec 25, 2026 (VERIFY.md section 15; one row per quote in research/2026-12-25/stale-audit.md).
+causes: { changed_after: 4, ours_from_start: 3, opened_unproven: 4, unknown: 1 }
 vendors:
   - slug: "grammarly"
     tested: 11

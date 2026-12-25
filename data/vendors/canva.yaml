@@ -45,7 +45,7 @@ training_on_customer_data:
       quote: "Canva won’t use your user content to improve AI-powered features unless this is consistent with your Privacy Settings"
       confirmed: true
     - url: "https://www.canva.com/policies/terms-of-use/"
-      quote: "Your Privacy Settings allow you to control whether your general usage data and/or User Content can improve AI-powered features."
+      quote: "allow you to control whether your general usage data and/or User Content can improve AI-powered features."
       found_by: "gemini"
       confirmed: true
 model_providers:
@@ -77,6 +77,9 @@ open_questions:
   - "Confirm the provider list against canva.com/policies/subprocessors (Gemini's list; canva.com blocked direct fetches)."
   - "Retention of prompts and generated content."
 changelog:
+  - date: "2026-12-25"
+    change: "Quote check. One quote shortened to the words that appear together on Canva's page. No change to what the record says."
+    sources: []
   - date: "2026-12-03"
     change: "Jud verified. Free-account test: content-for-AI setting starts off (opt-in), general-usage setting starts on (opt-out)."
     sources: []

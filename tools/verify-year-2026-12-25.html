@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Year and repairs sign-off, Dec 25</title>
+<meta name="claude:search" content="A sign-off worksheet for the 2026 timeline and the December 25 quote check in Vendor AI Watch. The reader settles seven questions, checks 18 quotes against vendor pages, and ticks eight sign-offs. Answers save as they go. A checklist page with a progress bar, also called a review or verification sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm, exact worksheet for one person signing off research.
+   IDEA: an inspector's sign-off sheet: each item gets a stamp.
+   PICTURE: the live checklist itself, with a progress strip across the top band.
+   COLOUR and TYPE: oxford blue band, white panels, magenta only for "still to do"; Red Hat Display + Text.
+   LAYOUT: one centred column, four steps, sticky progress on wide screens. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6fb,#070f26);--panel:light-dark(#ffffff,#0e1a3a);--ink:light-dark(#0b1f4b,#e8ecf7);
+--soft:light-dark(#4a5a80,#a8b3d1);--line:light-dark(#d9dfec,#22305a);--band:#0b1f4b;--hot:#e0115f;
+--ok:light-dark(#0b7a4b,#4fd39a);--okbg:light-dark(#e6f6ee,#0f2e22);--warnbg:light-dark(#fde8ef,#3a0f20);--chip:light-dark(#eef1f8,#16244a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+a{color:inherit}
+.top{background:var(--band);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px) 22px}
+.top h1{font-size:clamp(30px,5vw,44px)}
+.top p{max-width:62ch;margin:10px 0 0;color:#cdd6ef}
+.prog{position:sticky;top:0;z-index:5;background:var(--band);color:#fff;padding:10px max(5vw,16px);display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-top:1px solid #1d3570}
+.bar{flex:1 1 220px;height:10px;background:#1d3570;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#fff;transition:width .3s}
+.prog b{font-family:"Red Hat Display";font-size:18px}
+.save{font-size:13px;color:#cdd6ef}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+section{margin-top:36px}
+.step{display:flex;gap:14px;align-items:baseline;margin-bottom:6px}
+.step span{font-family:"Red Hat Display";font-weight:700;color:var(--hot)}
+h2{font-size:26px}
+.lead{color:var(--soft);margin:4px 0 16px;max-width:66ch}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:12px 0}
+.card.done{border-color:var(--ok)}
+.card h3{font-size:18px;margin-bottom:6px}
+.meta{font-size:14px;color:var(--soft)}
+.ctx{margin:8px 0 12px;font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.links a,.btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--chip);text-decoration:none;font:600 14px "Red Hat Text";color:var(--ink);cursor:pointer}
+.links a:hover,.btn:hover{border-color:var(--ink)}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.opt input{margin-top:4px;width:18px;height:18px;flex:none}
+.opt:has(input:checked){border-color:var(--ink);background:var(--chip)}
+.rec{font-size:12px;font-weight:600;color:var(--ok);margin-left:6px}
+blockquote{margin:10px 0;padding:12px 14px;border-left:4px solid var(--band);background:var(--chip);border-radius:0 8px 8px 0;font-size:15px}
+:root[data-theme=dark] blockquote{border-left-color:#8ea2e0}
+.stamps{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.stamp{min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:transparent;font:600 14px "Red Hat Text";color:var(--ink);cursor:pointer}
+.stamp[aria-pressed=true].found{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.stamp[aria-pressed=true].miss,.stamp[aria-pressed=true].noload{background:var(--warnbg);border-color:var(--hot);color:var(--hot)}
+textarea{width:100%;margin-top:10px;min-height:44px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:16px "Red Hat Text";resize:vertical}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.sign{display:flex;gap:12px;align-items:flex-start}
+.sign input{width:22px;height:22px;margin-top:2px;flex:none}
+.todo{font-size:13px;color:var(--hot);font-weight:600}
+.okt{font-size:13px;color:var(--ok);font-weight:600}
+.finish{background:var(--band);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.finish p{color:#cdd6ef;margin:6px 0 12px}
+.finish .btn{background:#fff;color:#0b1f4b;border-color:#fff}
+pre{white-space:pre-wrap;background:#0a1838;color:#e8ecf7;padding:12px;border-radius:8px;font-size:13px;max-height:220px;overflow:auto}
+.tip{font-size:14px;color:var(--soft)}
+@media(max-width:600px){.prog{position:static}h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Sign-off: the 2026 timeline and 18 repaired vendors</h1>
+  <p>Seven decisions, 18 quotes to eyeball, then eight sign-offs. Your answers save as you go, and Claude can read them directly when you're done. About 25 minutes.</p>
+</header>
+<div class="prog" role="status"><b id="pct">0 of 0</b><div class="bar"><i id="barfill"></i></div><span class="save" id="save">Loading saved answers…</span></div>
+<main>
+  <section>
+    <div class="step"><span>Step 1</span><h2>Settle seven questions</h2></div>
+    <p class="lead">Two things are waiting. First, a dated list of what the 25 vendors changed during 2026. Second, a re-check of every quote for the 18 vendors you signed off on Dec 3: 61 of 184 did not match their page. That is not 61 vendor changes. Only 2 have a dated record of changing after Dec 3; 7 were already wrong on Dec 3; for the other 52 there is no dated record, and 36 of those are links you opened that day. Every one has been replaced or removed, and all quotes now in those records were re-opened. Gemini has not seen these repairs.</p>
+    <div id="decisions"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 2</span><h2>Spot-check 18 quotes</h2></div>
+    <p class="lead">The first eight carry the record changes from Step 1. The last ten are a sample from the timeline, chosen because each one moved a default or changed terms. Salesforce and Docusign help pages take several seconds to load before the jump link lands.</p>
+    <p class="tip">"Close enough" counts as <b>not found</b>. Quotes on the site must be word for word, so Claude will fix the wording or drop the quote.</p>
+    <div id="quotes"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 3</span><h2>Sign off</h2></div>
+    <p class="lead">Your sign-off means you're comfortable with these going live when you merge the pull request. Claude then sets "last verified" to today on the vendors you sign, and your sign-off date on the timeline. Anything you leave unticked stays as it is.</p>
+    <div id="vendors"></div>
+  </section>
+  <section>
+    <div class="step"><span>Step 4</span><h2>Hand it back</h2></div>
+    <div class="finish">
+      <h3>When you're done, tell Claude "year answers are in."</h3>
+      <p>Claude reads your answers from this page, applies your decisions to the vendor files and updates the pull request for you to merge. If saving isn't working, copy your answers and paste them into the chat instead.</p>
+      <button class="btn" id="copy" type="button">Copy my answers</button>
+      <span class="save" id="copied"></span>
+      <pre id="summary"></pre>
+    </div>
+  </section>
+</main>
+<script>
+{
+const GH = "https://github.com/judsoder/gadvalleydigital/blob/vaw/year-2026/data/vendors/";
+const DECISIONS = [
+ {
+  "id": "timeline",
+  "vendor": "timeline",
+  "title": "Publish the \"2026 in vendor AI\" page?",
+  "ctx": "Research agents found 169 dated AI changes on the vendors' own pages. Claude re-opened every quote and date: 164 held up and show on the preview; 5 are hidden until they can be confirmed. No person has read all 164. If you publish, the page will say the entries were checked by machine and that you spot-checked a sample (the ten in Step 2).",
+  "links": [
+   [
+    "Preview: the 2026 page",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/2026/"
+   ],
+   [
+    "The data file",
+    "https://github.com/judsoder/gadvalleydigital/blob/vaw/year-2026/data/timeline/2026.yaml"
+   ]
+  ],
+  "opts": [
+   [
+    "publish",
+    "Publish, and say on the page how it was checked",
+    true
+   ],
+   [
+    "hold",
+    "Keep it hidden for now",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "tally",
+  "vendor": "tally",
+  "title": "Publish the cause breakdown on the changes page?",
+  "ctx": "After your question, Claude traced all 104 quotes that did not match across the three checks. 8 have a dated record of changing after sign-off. 24 were our own errors: the vendor's page already said something else on sign-off day (22 of the 24 are Claude's quotes). For 72 there is no dated record either way; 45 of those are links you opened on sign-off day. A second agent, given the evidence but not the conclusions, came out within three rows of this. The changes page now says this, under the line “A mismatch is not proof the vendor changed anything.” It replaces the heading “How fast these records go out of date.”",
+  "links": [
+   [
+    "Preview: the changes page",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/changes/"
+   ],
+   [
+    "The audit, quote by quote",
+    "https://github.com/judsoder/gadvalleydigital/blob/vaw/year-2026/research/2026-12-25/stale-audit.md"
+   ],
+   [
+    "How it was done (VERIFY section 15)",
+    "https://github.com/judsoder/gadvalleydigital/blob/vaw/year-2026/VERIFY.md"
+   ]
+  ],
+  "opts": [
+   [
+    "publish",
+    "Publish it as drafted, including “our own errors”",
+    true
+   ],
+   [
+    "counts",
+    "Publish the mismatch counts without the causes",
+    false
+   ],
+   [
+    "hold",
+    "Take the tally off the page until more is settled",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "figma",
+  "vendor": "figma",
+  "title": "Figma: who can turn AI off?",
+  "ctx": "The record said Organization and Enterprise admins could turn AI off, citing a help article that no longer exists. Figma's settings page, last edited Nov 3, says Enterprise organization admins can enable or disable AI features, and for other plans describes no way to turn AI off once it is on. That suggests the record was already out of step on Dec 3, but the old article cannot be dated. The branch now says: Enterprise only.",
+  "links": [
+   [
+    "Preview: Figma",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/figma/"
+   ],
+   [
+    "Figma's help page",
+    "https://help.figma.com/hc/en-us/articles/17725942479127"
+   ]
+  ],
+  "opts": [
+   [
+    "enterprise",
+    "Say Enterprise only, as the branch does",
+    true
+   ],
+   [
+    "notstated",
+    "Say Figma no longer states it for Organization",
+    false
+   ],
+   [
+    "hold",
+    "Hold Figma back; I want to look myself",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "salesforce",
+  "vendor": "salesforce",
+  "title": "Salesforce: Agentforce is on by default, and the separate switch is gone",
+  "ctx": "The record said Salesforce planned to turn Agentforce on in Winter '27. The release note now reports it as done: enabled by default for all orgs with Agentforce access, existing orgs enabled, and the separate Agentforce setting removed as of the week of November 16, 2026, except in Government Cloud. The way to turn the platform off is now the Einstein setting. You opened the \"we plan to\" wording on Dec 3; there is no saved copy to date the change.",
+  "links": [
+   [
+    "Preview: Salesforce",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/salesforce/"
+   ],
+   [
+    "Salesforce's release note",
+    "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm&release=264&type=5"
+   ]
+  ],
+  "opts": [
+   [
+    "accept",
+    "Record it as done, as the branch does",
+    true
+   ],
+   [
+    "hold",
+    "Hold Salesforce back",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "clickup",
+  "vendor": "clickup",
+  "title": "ClickUp: three changes",
+  "ctx": "(1) The trial sentence now says ClickUp AI is activated on a trial basis \"on existing paid plans\"; it used to say \"in all Workspaces.\" (2) ClickUp's model list adds DeepSeek, Moonshot AI (Kimi) and NVIDIA (Nemotron). (3) The FAQ sentence saying you are still billed after turning the AI ClickApp off is not on any ClickUp page Claude could find. The branch removes that statement and adds an open question. ClickUp's help center shows it edited the first two articles on Dec 17 and Dec 11.",
+  "links": [
+   [
+    "Preview: ClickUp",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/clickup/"
+   ]
+  ],
+  "opts": [
+   [
+    "accept",
+    "Accept all three",
+    true
+   ],
+   [
+    "keepbilling",
+    "Accept 1 and 2; keep the billing statement, marked as no longer sourced",
+    false
+   ],
+   [
+    "hold",
+    "Hold ClickUp back",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "github",
+  "vendor": "github-copilot",
+  "title": "GitHub Copilot: the page no longer says the default policy starts as enabled",
+  "ctx": "On Dec 3 GitHub's docs said the \"Default policy for new features\" was \"enabled by default.\" That sentence is not on the page now, and there is no record of when it went. The branch keeps the default as \"Depends on setup\" and changes the note to say GitHub no longer states what the policy starts as.",
+  "links": [
+   [
+    "Preview: GitHub Copilot",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/github-copilot/"
+   ],
+   [
+    "GitHub's docs page",
+    "https://docs.github.com/en/copilot/concepts/enterprise/default-availability"
+   ]
+  ],
+  "opts": [
+   [
+    "note",
+    "Keep the default, with the new note",
+    true
+   ],
+   [
+    "hold",
+    "Hold GitHub Copilot back",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "small",
+  "vendor": "small",
+  "title": "Six smaller text changes",
+  "ctx": "Two of these were already wrong on Dec 3. Atlassian: the admin path is AI and Rovo > Access (a copy of the page saved Dec 3 shows it). monday.com: the account-wide switch is under AI Governance > Settings and called \"Enable monday AI\" (article last edited Sep 14). The others have no dated proof. Intercom: trial accounts are among the customers excluded from training (article dated Sep 8). Docusign: the no-storage statement is about third-party model providers in general (the record named Azure OpenAI). Dropbox: the opt-out switch is under \"Products and features.\" Loom: the sentence about Loom AI turning on with Confluence is removed (its source now redirects to a general page). Adobe Acrobat: the note on organizations uses Adobe's current wording.",
+  "links": [
+   [
+    "Preview: Docusign",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/docusign/"
+   ],
+   [
+    "Preview: Atlassian",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/atlassian/"
+   ],
+   [
+    "Preview: monday.com",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/monday/"
+   ],
+   [
+    "Preview: Dropbox",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/dropbox/"
+   ],
+   [
+    "Preview: Intercom",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/intercom/"
+   ],
+   [
+    "Preview: Loom",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/loom/"
+   ],
+   [
+    "Preview: Adobe Acrobat",
+    "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/adobe-acrobat/"
+   ]
+  ],
+  "opts": [
+   [
+    "accept",
+    "Accept all",
+    true
+   ],
+   [
+    "some",
+    "Accept, except the ones in my note",
+    false
+   ]
+  ]
+ }
+];
+const QUOTES = [
+ {
+  "id": "r1",
+  "vendor": "figma",
+  "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+  "q": "On Enterprise plans, organization admins can enable or disable AI features in the organization’s admin settings.",
+  "what": "Figma: who can turn AI off",
+  "where": "Section \"Adjust access to AI across Figma,\" tab \"Enterprise plan.\" Look at the other plan tabs too."
+ },
+ {
+  "id": "r2",
+  "vendor": "salesforce",
+  "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm&release=264&type=5",
+  "q": "Agentforce has been enabled in all existing orgs and the Agentforce setting has been removed as of the week of November 16, 2026.",
+  "what": "Salesforce: the separate switch was removed",
+  "where": "The \"When\" paragraph. Salesforce help pages take several seconds to load."
+ },
+ {
+  "id": "r3",
+  "vendor": "clickup",
+  "url": "https://help.clickup.com/hc/en-us/articles/37837088720151",
+  "q": "On existing paid plans, ClickUp AI is activated on a trial basis.",
+  "what": "ClickUp: trial scope",
+  "where": "Section \"ClickUp AI trial.\""
+ },
+ {
+  "id": "r4",
+  "vendor": "github-copilot",
+  "url": "https://blog.github.com/changelog/2026-09-24-default-enablement-of-copilot-features-for-copilot-business-and-enterprise/",
+  "q": "Starting October 22, the policy takes effect.",
+  "what": "GitHub Copilot: the default policy date"
+ },
+ {
+  "id": "r5",
+  "vendor": "small",
+  "url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=uss1707173279973.html",
+  "q": "No Persistent Data Storage: Third-party model providers do not store customer data persistently after the model processes the data and returns an output.",
+  "what": "Docusign: no-storage statement",
+  "where": "Under \"How is customer data protected when Docusign uses third-party AI models?\""
+ },
+ {
+  "id": "r6",
+  "vendor": "small",
+  "url": "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions",
+  "q": "Note: This tab is only available on the Enterprise plan.",
+  "what": "monday.com: the permissions tab is Enterprise only",
+  "where": "Section \"AI permissions.\""
+ },
+ {
+  "id": "r7",
+  "vendor": "small",
+  "url": "https://help.dropbox.com/installs/dropbox-new-experience",
+  "q": "Under Products and features toggle the New Dropbox experience to Off.",
+  "what": "Dropbox: admin opt-out path",
+  "where": "\"How to opt out of the new Dropbox experience,\" team admin steps, step 4."
+ },
+ {
+  "id": "r8",
+  "vendor": "small",
+  "url": "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning",
+  "q": "Customers on a trial account.",
+  "what": "Intercom: trial accounts excluded from training",
+  "where": "FAQ \"What customer types are automatically excluded from AI model training?\", last item in the list."
+ },
+ {
+  "id": "t1",
+  "vendor": "timeline",
+  "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor",
+  "q": "unless you specifically disable the use of OpenAI operated models by selecting No users for the setting in the Microsoft 365 admin center.",
+  "what": "Microsoft 365, Jul 24: OpenAI-operated models on unless an admin turns them off"
+ },
+ {
+  "id": "t2",
+  "vendor": "timeline",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/introducing-workspace-intelligence-with-admin-controls.html",
+  "q": "Admins: Workspace Intelligence is ON by default; admins can disable access to certain data sources at the domain, OU, or group level.",
+  "what": "Google Workspace, Apr 22: Workspace Intelligence on by default"
+ },
+ {
+  "id": "t3",
+  "vendor": "timeline",
+  "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060437",
+  "q": "By default, summaries are automatically shared with meeting hosts and invitees within the same organization.",
+  "what": "Zoom, Feb 9: meeting summaries shared by default"
+ },
+ {
+  "id": "t4",
+  "vendor": "timeline",
+  "url": "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release",
+  "q": "Also new: Compare and merge agent versions in Agentforce Builder, and the Agentforce platform is now turned on by default.",
+  "what": "Salesforce, Oct 9: Agentforce on by default (developer blog)"
+ },
+ {
+  "id": "t5",
+  "vendor": "timeline",
+  "url": "https://blog.github.com/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/",
+  "q": "from Copilot Free, Pro, and Pro+ users will be used to train and improve our AI models unless they opt out.",
+  "what": "GitHub, Apr 24: individual users' data used for training unless they opt out",
+  "where": "The quote is the end of the post's opening sentence, which begins \"From April 24 onward\"."
+ },
+ {
+  "id": "t6",
+  "vendor": "timeline",
+  "url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=meh1626122393871&topicId=cut1626724527550.html",
+  "q": "The AI data controls setting will be turned on by default for these accounts.",
+  "what": "Docusign, Jul 8: AI data controls on by default for web purchases",
+  "where": "Admin Release Notes 2026, under the heading for July 8, 2026. Docusign's AI Attachment carries the same date (\"Service Attachment Version Date: July 8, 2026\" at https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services). The record's summary already mentions the July 8 term"
+ },
+ {
+  "id": "t7",
+  "vendor": "timeline",
+  "url": "https://support.box.com/hc/en-us/articles/54344125154067-ChatGPT-and-Claude-moving-to-Added-by-Default",
+  "q": "If Claude and/or ChatGPT are currently set to Available, they will move to Added by Default.",
+  "what": "Box, Sep 8: ChatGPT and Claude integrations added by default",
+  "where": "Announcement posted Aug 12, 2026. Already described in the record's summary, but its changelog entry is dated 2026-12-03, so it is listed here with the vendor date."
+ },
+ {
+  "id": "t8",
+  "vendor": "timeline",
+  "url": "https://help.asana.com/s/article/data-contributions",
+  "q": "For Starter and Advanced, sharing usage patterns is on by default, and admins can turn it off.",
+  "what": "Asana, Sep 16: sharing usage patterns on by default"
+ },
+ {
+  "id": "t9",
+  "vendor": "timeline",
+  "url": "https://community.hubspot.com/t/we-got-this-wrong-and-we-are-fixing-it/152063",
+  "q": "We will not move forward with the terms of service changes we communicated on July 1, 2026.",
+  "what": "HubSpot, Jul 5: announced terms withdrawn",
+  "where": "The withdrawal post (Announcements board, by a HubSpot employee) shows only 'Jul 5' with no year; the year comes from the notice HubSpot added at the top of its July 1 legal update post, which also says: 'This update and related terms are no longer in effect.'"
+ },
+ {
+  "id": "t10",
+  "vendor": "timeline",
+  "url": "https://support.zendesk.com/hc/en-us/articles/11444270972442-Announcing-internal-notes-access-for-Copilot-auto-assist",
+  "q": "Auto assist is now always aware of internal notes in tickets.",
+  "what": "Zendesk, Nov 2: auto assist reads internal notes",
+  "where": "The date is the table cell under 'Rollout on'."
+ }
+];
+const VENDORS = [
+ {
+  "id": "tally",
+  "name": "The quote-check tally on the changes page",
+  "gist": "The three checks, the cause counts from the audit, and the corrected wording. Leave unticked to keep the changes page as it is on the live site.",
+  "link": "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/changes/",
+  "linktext": "Open the preview"
+ },
+ {
+  "id": "timeline",
+  "name": "The 2026 timeline",
+  "gist": "164 dated changes across 25 vendors, January to November, each linked to the vendor's own page. Signing here records your sign-off date in the timeline file, which is what makes the page public once merged.",
+  "link": "https://vaw-year-2026-gadvalleydigital.judsoderborg.workers.dev/vendor-ai-watch/2026/",
+  "linktext": "Open the preview"
+ },
+ {
+  "id": "figma",
+  "name": "Figma",
+  "gist": "8 of 11 quotes did not match. Turning AI off is now described as Enterprise only. Seven other sources updated."
+ },
+ {
+  "id": "salesforce",
+  "name": "Salesforce",
+  "gist": "3 of 16 quotes did not match. Agentforce recorded as on by default; the separate setting is gone outside Government Cloud."
+ },
+ {
+  "id": "clickup",
+  "name": "ClickUp",
+  "gist": "5 of 9 quotes did not match. Trial scope narrowed, three model providers added, billing statement removed."
+ },
+ {
+  "id": "github-copilot",
+  "name": "GitHub Copilot",
+  "gist": "3 of 12 quotes did not match. The default-policy note was reworded; the default itself is unchanged."
+ },
+ {
+  "id": "small",
+  "name": "Docusign, Atlassian, monday.com, Dropbox, Intercom, Loom, Adobe Acrobat",
+  "gist": "31 of 72 quotes did not match across these seven (the Adobe total leaves out one page that would not open). Each has one small text change, listed in Step 1.",
+  "link": "https://github.com/judsoder/gadvalleydigital/pull/21/files",
+  "linktext": "Open the changed files"
+ },
+ {
+  "id": "sources",
+  "name": "Box, Miro, Otter.ai, Gong, Canva, HubSpot, Asana",
+  "gist": "11 of 64 quotes did not match across these seven, each with the same statement at another address or in other words; Asana, Canva and HubSpot had none. Only source links and quote wording changed.",
+  "link": "https://github.com/judsoder/gadvalleydigital/pull/21/files",
+  "linktext": "Open the changed files"
+ }
+];
+const vname = id => (VENDORS.find(v=>v.id===id)||{name:"All vendors"}).name;
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const enc = s => encodeURIComponent(s).replace(/-/g,"%2D");
+const frag = q => { const w=q.replace(/[.]$/,"").split(/\s+/); return w.length<=8 ? enc(w.join(" ")) : enc(w.slice(0,4).join(" "))+","+enc(w.slice(-3).join(" ")); };
+
+let state = {decisions:{},quotes:{},signoff:{},notes:{}};
+let ref = null, timer = null, ready = false;
+
+function render(){
+  document.getElementById("decisions").innerHTML = DECISIONS.map(d=>`
+    <div class="card${state.decisions[d.id]?" done":""}" id="d-${d.id}">
+      <div class="meta">${esc(vname(d.vendor))}</div><h3>${esc(d.title)}</h3>
+      <p class="ctx">${esc(d.ctx)}</p>
+      <div class="links">${d.links.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join("")}</div>
+      <div class="opts" role="radiogroup">${d.opts.map(([v,t,rec])=>`<label class="opt"><input type="radio" name="${d.id}" value="${v}" ${state.decisions[d.id]===v?"checked":""} data-dec="${d.id}"><span>${esc(t)}${rec?'<span class="rec">Claude suggests</span>':""}</span></label>`).join("")}</div>
+      <textarea placeholder="Note for Claude (optional)" data-note="${d.id}">${esc(state.notes[d.id]||"")}</textarea>
+    </div>`).join("");
+  document.getElementById("quotes").innerHTML = QUOTES.map((q,i)=>`
+    <div class="card${state.quotes[q.id]?" done":""}">
+      <div class="meta">${i+1} of ${QUOTES.length} · ${esc(vname(q.vendor))}</div><h3>${esc(q.what)}</h3>
+      <blockquote>${esc(q.q)}</blockquote>
+      ${q.where?`<p class="tip">Where to look: ${esc(q.where)}</p>`:""}
+      <div class="links"><a href="${esc(q.url)}#:~:text=${frag(q.q)}" target="_blank" rel="noopener">Jump to quote ↗</a><button class="btn" type="button" data-cq="${q.id}">Copy quote</button></div>
+      <div class="stamps">${[["found","Found, word for word"],["miss","Not found / different wording"],["noload","Page won't load"]].map(([v,t])=>`<button class="stamp ${v}" type="button" aria-pressed="${state.quotes[q.id]===v}" data-q="${q.id}" data-v="${v}">${t}</button>`).join("")}</div>
+      ${state.quotes[q.id]&&state.quotes[q.id]!=="found"?`<textarea placeholder="What did the page say instead? (optional)" data-note="${q.id}">${esc(state.notes[q.id]||"")}</textarea>`:""}
+    </div>`).join("");
+  document.getElementById("vendors").innerHTML = VENDORS.map(v=>{
+    const open = openItems(v.id);
+    return `<div class="card${state.signoff[v.id]?" done":""}">
+      <h3>${esc(v.name)}</h3><p class="ctx">${esc(v.gist)}</p>
+      <div class="links"><a href="${v.link||GH+v.id+".yaml"}" target="_blank" rel="noopener">${esc(v.linktext||"Open the draft file")} ↗</a></div>
+      <label class="sign"><input type="checkbox" data-sign="${v.id}" ${state.signoff[v.id]?"checked":""}><span>I've skimmed it and I'm comfortable publishing: ${esc(v.name)}.<br>${open?`<span class="todo">${open} item${open>1?"s":""} above still open for this sign-off</span>`:`<span class="okt">Steps 1 and 2 done for this sign-off</span>`}</span></label>
+    </div>`}).join("");
+  progress();
+}
+function openItems(vid){
+  return DECISIONS.filter(d=>d.vendor===vid&&!state.decisions[d.id]).length + QUOTES.filter(q=>q.vendor===vid&&!state.quotes[q.id]).length;
+}
+function progress(){
+  const total = DECISIONS.length+QUOTES.length+VENDORS.length;
+  const done = Object.keys(state.decisions).length+Object.keys(state.quotes).length+Object.values(state.signoff).filter(Boolean).length;
+  document.getElementById("pct").textContent = `${done} of ${total} done`;
+  document.getElementById("barfill").style.width = (100*done/total)+"%";
+  document.getElementById("summary").textContent = summary();
+}
+function summary(){
+  const L=["VERIFY ANSWERS (year and repairs, Dec 25)"];
+  DECISIONS.forEach(d=>{const o=d.opts.find(x=>x[0]===state.decisions[d.id]); L.push(`- ${d.title} ${o?o[1]:"(not answered)"}${state.notes[d.id]?" | note: "+state.notes[d.id]:""}`)});
+  QUOTES.forEach((q,i)=>{const v={found:"found",miss:"NOT found",noload:"page won't load"}[state.quotes[q.id]]||"(not checked)"; L.push(`- Quote ${i+1} (${vname(q.vendor)}, ${q.what}): ${v}${state.notes[q.id]?" | "+state.notes[q.id]:""}`)});
+  VENDORS.forEach(v=>L.push(`- Sign off ${v.name}: ${state.signoff[v.id]?"YES":"no"}`));
+  return L.join("\n");
+}
+function setSave(t){document.getElementById("save").textContent=t}
+function persist(){
+  try{localStorage.setItem("vaw-verify-year-2026-12-25",JSON.stringify(state))}catch(e){}
+  if(!ready) return;
+  clearTimeout(timer);
+  timer=setTimeout(async()=>{
+    if(!ref){setSave("Saved in this browser only. Use Copy my answers at the end.");return}
+    try{ state.updated=new Date().toString(); await ref.set(state); setSave("Saved. Claude can read these answers."); }
+    catch(e){ setSave("Couldn't save online. Use Copy my answers at the end."); }
+  },500);
+}
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.dataset.dec){state.decisions[t.dataset.dec]=t.value;render();persist()}
+  if(t.dataset.sign){state.signoff[t.dataset.sign]=t.checked;render();persist()}
+});
+document.addEventListener("input",e=>{
+  const t=e.target; if(t.dataset.note){state.notes[t.dataset.note]=t.value;progress();persist()}
+});
+document.addEventListener("click",async e=>{
+  const t=e.target.closest("button"); if(!t) return;
+  if(t.dataset.q){const cur=state.quotes[t.dataset.q]; if(cur===t.dataset.v) delete state.quotes[t.dataset.q]; else state.quotes[t.dataset.q]=t.dataset.v; render();persist()}
+  if(t.dataset.cq){const q=QUOTES.find(x=>x.id===t.dataset.cq); try{await navigator.clipboard.writeText(q.q);t.textContent="Copied"}catch(err){t.textContent="Select the quote and copy it"}}
+  if(t.id==="copy"){try{await navigator.clipboard.writeText(summary());document.getElementById("copied").textContent=" Copied. Paste it into the chat."}catch(err){document.getElementById("copied").textContent=" Copy blocked: select the text below instead."}}
+});
+try{const s=JSON.parse(localStorage.getItem("vaw-verify-year-2026-12-25")||"null"); if(s) state=Object.assign(state,s)}catch(e){}
+render();
+(async()=>{
+  const fail=setTimeout(()=>{ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.")},10000);
+  try{
+    const c=window.claude; const db=c&&c.use?await c.use("db"):null;
+    if(!db){clearTimeout(fail);ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.");return}
+    ref=db.doc("verify/year-2026-12-25");
+    const snap=await ref.get();
+    const data=snap&&(typeof snap.data==="function"?snap.data():(snap.data!==undefined?snap.data:snap));
+    if(data&&typeof data==="object"&&data.decisions){state=Object.assign({decisions:{},quotes:{},signoff:{},notes:{}},data);render()}
+    clearTimeout(fail);ready=true;setSave("Answers save automatically. Claude can read them.");
+  }catch(e){clearTimeout(fail);ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.")}
+})();
+}
+</script>
+</body>
+</html>
