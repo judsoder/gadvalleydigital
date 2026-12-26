@@ -2,7 +2,7 @@ vendor: "Gong"
 slug: "gong"
 category: "Sales calls & revenue intelligence"
 website: "https://www.gong.io"
-last_verified: "2026-12-03"
+last_verified: "2026-12-26"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"

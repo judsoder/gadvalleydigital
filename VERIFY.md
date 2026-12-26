@@ -609,7 +609,19 @@ to query the documentation with `?ask=` and `&goal=` parameters.
 **Queued for the next sign-off:** items 2 to 7 of section 12's list, plus one from here: trim the Zoom record's
 148 quotes if they prove heavy to keep current.
 
-## 14. The year so far and the last 18 vendors, Dec 25, 2026 (awaiting Jud's sign-off)
+## 14. The year so far and the last 18 vendors, Dec 25, 2026. Jud signed off Dec 26.
+
+> **Signed off, not yet merged.** Jud signed off on Dec 26, 2026 via the sign-off page (answers read from the page's
+> database and matched against the copy he pasted). All seven decisions as the branch had them. All 18 quotes found:
+> the 8 behind the record changes and 10 sampled from the timeline. All eight sign-offs ticked. `last_verified` is now
+> 2026-12-26 on the 18 vendors, and `verification.jud` is set on the timeline with `jud_sample: 10`, which the
+> "2026 in vendor AI" page states in words.
+>
+> Two things went wrong on the page and were fixed the same day. Stamps and ticks did nothing once saved answers
+> were reloaded (the database returns saved documents frozen; the page now loads a copy; fixed in every sign-off
+> page). And Jud could not find the Figma quote: it is on the page, inside a closed "Enterprise plan" tab that the
+> jump link and Ctrl+F cannot reach. The card now says which tab to open. Sign-off pages should say so for every
+> quote the ledger marks as inside a closed section.
 
 Branch `vaw/year-2026`, stacked on the talk-page branch. Two pieces of work, both done by research agents working
 from written briefs, with every quote re-opened by Claude afterwards. Nothing here sets `verification.jud`,
@@ -689,10 +701,11 @@ Private page: https://claude.ai/artifact/RmgMiqSjXnD6ZqwpSCmYQu (seven decisions
 the cause audit in section 15, which added the changes-page tally as a decision; answers
 at `verify/year-2026-12-25`; hand-back phrase "year answers are in").
 
-- [ ] Publish "2026 in vendor AI" as checked by machine and spot-checked by Jud, with that stated on the page
-- [ ] The nine record changes in 14.2
-- [ ] Sign off the repaired records (sets `last_verified` on those vendors)
-- [ ] Publish the cause breakdown on the changes page (section 15)
+- [x] Publish "2026 in vendor AI" as checked by machine and spot-checked by Jud, with that stated on the page
+- [x] The nine record changes in 14.2: accepted as the branch had them (Figma: Enterprise only; Salesforce: recorded
+      as done; ClickUp: all three; GitHub Copilot: keep the default with the new note; the six smaller changes)
+- [x] Sign off the repaired records: all 18 vendors, `last_verified` 2026-12-26
+- [x] Publish the cause breakdown on the changes page (section 15), as drafted, including "our own errors"
 
 ### 14.6 Queue
 

@@ -2,7 +2,7 @@ vendor: "Otter.ai"
 slug: "otter"
 category: "Meeting notes & transcription"
 website: "https://otter.ai"
-last_verified: "2026-12-03"
+last_verified: "2026-12-26"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
