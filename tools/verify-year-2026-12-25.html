@@ -347,7 +347,8 @@ const QUOTES = [
   "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
   "q": "On Enterprise plans, organization admins can enable or disable AI features in the organization’s admin settings.",
   "what": "Figma: who can turn AI off",
-  "where": "Section \"Adjust access to AI across Figma,\" tab \"Enterprise plan.\" Look at the other plan tabs too."
+  "where": "Scroll to the heading \"Adjust access to AI across Figma.\" Under it are three tabs: Starter plans, Professional or Organization plans, Enterprise plan. Click \"Enterprise plan.\" The sentence is the first line in that tab.",
+  "closed": true
  },
  {
   "id": "r2",
@@ -551,7 +552,7 @@ function render(){
     <div class="card${state.quotes[q.id]?" done":""}">
       <div class="meta">${i+1} of ${QUOTES.length} · ${esc(vname(q.vendor))}</div><h3>${esc(q.what)}</h3>
       <blockquote>${esc(q.q)}</blockquote>
-      ${q.where?`<p class="tip">Where to look: ${esc(q.where)}</p>`:""}
+      ${q.closed?`<p class="todo">This one is inside a closed tab. The jump link and Ctrl+F cannot reach it until you open the tab.</p>`:""}${q.where?`<p class="tip">Where to look: ${esc(q.where)}</p>`:""}
       <div class="links"><a href="${esc(q.url)}#:~:text=${frag(q.q)}" target="_blank" rel="noopener">Jump to quote ↗</a><button class="btn" type="button" data-cq="${q.id}">Copy quote</button></div>
       <div class="stamps">${[["found","Found, word for word"],["miss","Not found / different wording"],["noload","Page won't load"]].map(([v,t])=>`<button class="stamp ${v}" type="button" aria-pressed="${state.quotes[q.id]===v}" data-q="${q.id}" data-v="${v}">${t}</button>`).join("")}</div>
       ${state.quotes[q.id]&&state.quotes[q.id]!=="found"?`<textarea placeholder="What did the page say instead? (optional)" data-note="${q.id}">${esc(state.notes[q.id]||"")}</textarea>`:""}
@@ -617,7 +618,7 @@ render();
     ref=db.doc("verify/year-2026-12-25");
     const snap=await ref.get();
     const data=snap&&(typeof snap.data==="function"?snap.data():(snap.data!==undefined?snap.data:snap));
-    if(data&&typeof data==="object"&&data.decisions){state=Object.assign({decisions:{},quotes:{},signoff:{},notes:{}},data);render()}
+    if(data&&typeof data==="object"&&data.decisions){state=Object.assign({decisions:{},quotes:{},signoff:{},notes:{}},JSON.parse(JSON.stringify(data)));render()}
     clearTimeout(fail);ready=true;setSave("Answers save automatically. Claude can read them.");
   }catch(e){clearTimeout(fail);ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.")}
 })();
