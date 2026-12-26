@@ -1,0 +1,761 @@
+{
+ "vendors": [
+  {
+   "slug": "figma",
+   "quotes": [
+    {
+     "where": "ai_features[0].evidence[0]",
+     "old_url": "https://help.figma.com/hc/en-us/articles/30965302901527",
+     "old_quote": "By default, Organization and Enterprise plans are automatically opted in to AI features, but are automatically opted out of content training settings.",
+     "verdict": "fact_changed",
+     "reason": "Article 30965302901527 is gone (404 in the browser and in the help-center API); the surviving settings article says AI features are on by default, but only Enterprise organization admins can disable them, while Professional and Organization admins can only re-enable AI that was disabled during the beta.",
+     "new_url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+     "new_quote": "On Enterprise plans, organization admins can enable or disable AI features in the organization’s admin settings.",
+     "where_on_page": "Section 'Adjust access to AI across Figma' > tab 'Enterprise plan'",
+     "check": "collapsed",
+     "field_change": {
+      "field": "ai_features[0].default_notes",
+      "now_says": "AI features are on by default. On Enterprise plans organization admins can enable or disable them (organization-wide or per workspace). On Starter, Professional and Organization plans admins can only enable AI if it was disabled during the beta, and once on it is 'permanently enabled'.",
+      "replacement_text": "On by default. Figma's help page says only Enterprise organization admins can turn AI features off (organization-wide or per workspace). On Starter, Professional and Organization plans, admins can only re-enable AI that was disabled during the beta; once on, Figma says it is permanently enabled. The beta switch was removed on July 24, 2025."
+     },
+     "extra_field_changes": [
+      {
+       "field": "ai_features[0].how_to_turn_off",
+       "now_says": "Enterprise only: file browser > Admin > Settings tab > AI > AI features; choose to disable for the entire organization, optionally adjust per workspace. No off switch is documented for Starter, Professional or Organization.",
+       "replacement_text": "Enterprise: file browser > Admin > Settings > AI > AI features: disable for the whole organization or per workspace (covers all AI tools, including Figma Make). Starter, Professional and Organization: no off switch documented; AI stays off only where an admin disabled it during the beta. Users can hide on-canvas prompting via Main menu > Preferences > 'Show Agents on canvas'."
+      },
+      {
+       "field": "summary",
+       "now_says": "Same as above: the 'Organization and Enterprise admins can turn it off org-wide' sentence no longer matches the help page (Enterprise only).",
+       "replacement_text": "Replace 'Organization and Enterprise admins can turn it off org-wide; on Professional, the old per-team AI switch was removed...' with 'Only Enterprise admins can turn it off; on Starter, Professional and Organization the old AI switch was removed when AI became generally available on July 24, 2025.'"
+      }
+     ],
+     "more_quotes": [
+      {
+       "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+       "quote": "By default, AI features are turned on.",
+       "where_on_page": "'Adjust access to AI across Figma' > tab 'Enterprise plan'",
+       "check": "collapsed"
+      },
+      {
+       "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+       "quote": "On Professional or Organization plans, team or organization admins can enable AI features in admin settings if previously disabled during beta.",
+       "where_on_page": "'Adjust access to AI across Figma' > tab 'Professional or Organization plans'",
+       "check": "collapsed"
+      },
+      {
+       "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+       "quote": "Once AI features are turned on, they're permanently enabled on your account.",
+       "where_on_page": "shown in the default 'Starter plans' tab; repeated in the 'Professional or Organization plans' tab",
+       "check": "visible"
+      },
+      {
+       "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+       "quote": "Admins on the Enterprise plan continue to have additional controls to manage AI feature access.",
+       "where_on_page": "FAQ 'I’m on a Professional or Organization plan. Why does the Settings tab show that AI features are currently disabled?'",
+       "check": "visible"
+      }
+     ],
+     "vendor_date": "Help-center API: article body last edited 2026-11-03, record updated 2026-12-24. I cannot tell when the Organization wording changed."
+    },
+    {
+     "where": "ai_features[0].evidence[1]",
+     "old_url": "https://www.figma.com/ai/our-approach/",
+     "old_quote": "As of July 24, 2025, Figma AI features became generally available and this beta setting was removed.",
+     "verdict": "reworded_or_moved",
+     "reason": "The approach page was rewritten and no longer mentions the date; the help article's FAQ carries a shorter version of the sentence (without 'became generally available').",
+     "new_url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+     "new_quote": "As of July 24, 2025, this beta setting was removed.",
+     "where_on_page": "FAQ 'I’m on a Professional or Organization plan. Why does the Settings tab show that AI features are currently disabled?' (shown open)",
+     "check": "visible",
+     "field_change": null
+    },
+    {
+     "where": "ai_features[1].evidence[0]",
+     "old_url": "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls",
+     "old_quote": "Turn on Restrict AI traffic to Figma's AWS environment in the AI features modal.",
+     "verdict": "reworded_or_moved",
+     "reason": "Same article, republished under a new ID (45181724424215, created 2026-11-20, edited 2026-12-08 per the help-center API); the old ID is 404 and the sentence is unchanged apart from a curly apostrophe.",
+     "new_url": "https://help.figma.com/hc/en-us/articles/45181724424215-Manage-AI-hosting-controls",
+     "new_quote": "Turn on Restrict AI traffic to Figma’s AWS environment in the AI features modal.",
+     "where_on_page": "Section 'Restrict AI traffic', step 5",
+     "check": "visible",
+     "field_change": null
+    },
+    {
+     "where": "training_on_customer_data.evidence[0]",
+     "old_url": "https://www.figma.com/ai/our-approach/",
+     "old_quote": "For Starter and Professional, content training is set to ‘on’ by default — admins can opt out",
+     "verdict": "reworded_or_moved",
+     "reason": "Same page, same statement, reworded into two sentences.",
+     "new_url": "https://www.figma.com/ai/our-approach/",
+     "new_quote": "For Starter and Professional plans, content training is set to ‘on’ by default. This is a team level setting and admins can opt-out.",
+     "where_on_page": "Section 'Choose how your content is used'",
+     "check": "visible",
+     "field_change": null,
+     "alternatives": [
+      {
+       "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+       "quote": "By default, content training is turned on for Starter teams.",
+       "where_on_page": "'Adjust AI content training settings' > default tab 'Starter plans'",
+       "check": "visible"
+      },
+      {
+       "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+       "quote": "By default, content training is turned on for Professional teams.",
+       "where_on_page": "'Adjust AI content training settings' > tab 'Professional plans'",
+       "check": "collapsed"
+      }
+     ],
+     "render_note": "figma.com/ai/our-approach/ intermittently shows 'Application error: a client-side exception has occurred' in headless Chrome (131 characters of text). It rendered fully in most of my fresh runs; re-run if a check comes back 'missing' with len131."
+    },
+    {
+     "where": "training_on_customer_data.evidence[2]",
+     "old_url": "https://www.figma.com/ai/our-approach/",
+     "old_quote": "Do not permit 3rd party model providers to use data that customers upload or create on the Figma platform for training their own models",
+     "verdict": "reworded_or_moved",
+     "reason": "Same page and list item; '3rd party' is now spelled 'third-party'.",
+     "new_url": "https://www.figma.com/ai/our-approach/",
+     "new_quote": "Do not permit third-party model providers to use data that customers upload or create on the Figma platform for training their own models",
+     "where_on_page": "Section 'Data privacy and security', list under 'When working with third-party companies to process data, we:'",
+     "check": "visible",
+     "field_change": null,
+     "alternatives": [
+      {
+       "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+       "quote": "Do not permit third-party model providers to use data that customers upload or create on the Figma platform for training their own models",
+       "where_on_page": "FAQ 'How does Figma protect my privacy and confidential information?'",
+       "check": "visible"
+      }
+     ]
+    },
+    {
+     "where": "training_on_customer_data.evidence[3]",
+     "old_url": "https://www.figma.com/sub-processors/",
+     "old_quote": "All AI service providers are contractually prohibited from using Prompt Inputs and Outputs for training their own models.",
+     "verdict": "still_there",
+     "reason": "The 131-character result was Figma's intermittent client-side error screen, not the page; on retry the page rendered in full (about 9,400 characters) and the sentence is there word for word.",
+     "new_url": "https://www.figma.com/sub-processors/",
+     "new_quote": "All AI service providers are contractually prohibited from using Prompt Inputs and Outputs for training their own models.",
+     "where_on_page": "Intro paragraph of the 'AI Model Providers' section",
+     "check": "visible",
+     "field_change": null,
+     "vendor_date": "Page says 'Last Updated: Dec 1, 2026'."
+    },
+    {
+     "where": "model_providers.evidence[0]",
+     "old_url": "https://www.figma.com/ai/our-approach/",
+     "old_quote": "We work with multiple vendors, such as OpenAI",
+     "verdict": "reworded_or_moved",
+     "reason": "The approach page was rewritten; it now names OpenAI and Google plus open-weight models instead of 'multiple vendors, such as OpenAI'.",
+     "new_url": "https://www.figma.com/ai/our-approach/",
+     "new_quote": "models from frontier labs like OpenAI and Google, as well as open-weight models such as Qwen, Inkling, Muse Spark Open, and more.",
+     "where_on_page": "Section 'Model strategy' (quote starts mid-sentence, after 'We test and use a variety of')",
+     "check": "visible",
+     "field_change": null,
+     "alternatives": [
+      {
+       "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+       "quote": "leading models from frontier labs like OpenAI and Google, and open-weight models including Qwen, Inkling, Muse Spark Open, and more.",
+       "where_on_page": "FAQ 'What AI models does Figma AI use?' (starts mid-sentence)",
+       "check": "visible"
+      }
+     ]
+    },
+    {
+     "where": "model_providers.evidence[1]",
+     "old_url": "https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls",
+     "old_quote": "This means AI data won't be sent to APIs outside of Figma's AWS environment e.g. OpenAI, Anthropic, or Google Cloud Platform etc.",
+     "verdict": "reworded_or_moved",
+     "reason": "Same article under its new ID (old ID is 404); sentence unchanged apart from a curly apostrophe.",
+     "new_url": "https://help.figma.com/hc/en-us/articles/45181724424215-Manage-AI-hosting-controls",
+     "new_quote": "This means AI data won't be sent to APIs outside of Figma’s AWS environment e.g. OpenAI, Anthropic, or Google Cloud Platform etc.",
+     "where_on_page": "Section 'How AI hosting controls work', second bullet under 'When enabled:'",
+     "check": "visible",
+     "field_change": null
+    },
+    {
+     "where": "ai_data_retention.evidence[0]",
+     "old_url": "https://help.figma.com/hc/en-us/articles/33686459159447-Manage-AI-settings-content-training-for-your-team-or-organization",
+     "old_quote": "We take steps to require our 3rd party model providers to delete inputs and outputs after processing.",
+     "verdict": "reworded_or_moved",
+     "reason": "Article ID 33686459159447 is 404; the article of the same name lives at ID 17725942479127 (already cited elsewhere in the record) and has the sentence word for word.",
+     "new_url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+     "new_quote": "We take steps to require our 3rd party model providers to delete inputs and outputs after processing.",
+     "where_on_page": "FAQ 'How does Figma protect my privacy and confidential information?', last bullet (after 'Limit how long vendors can store data.')",
+     "check": "visible",
+     "field_change": null,
+     "alternatives": [
+      {
+       "url": "https://www.figma.com/ai/our-approach/",
+       "quote": "We take steps to require our third-party model providers to delete inputs and outputs after processing.",
+       "where_on_page": "Section 'Data privacy and security'",
+       "check": "visible"
+      }
+     ]
+    },
+    {
+     "where": "ai_data_retention.evidence[1]",
+     "old_url": "https://www.figma.com/sub-processors/",
+     "old_quote": "processed exclusively in volatile memory during the active request and the cache is automatically cleared within two hours.",
+     "verdict": "still_there",
+     "reason": "Same cause as the other sub-processors quote: the first check hit Figma's client-side error screen; on retry the footnote is there word for word.",
+     "new_url": "https://www.figma.com/sub-processors/",
+     "new_quote": "processed exclusively in volatile memory during the active request and the cache is automatically cleared within two hours.",
+     "where_on_page": "Footnote marked * under the 'AI Model Providers' table",
+     "check": "visible",
+     "field_change": null
+    }
+   ],
+   "other_findings": [
+    {
+     "field": "training_on_customer_data.summary ('Admins can change it any time')",
+     "finding": "For Organization and Enterprise, Figma now says the content-training setting cannot be switched on at all for the moment.",
+     "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+     "quote": "Content training is currently disabled for Organization and Enterprise plans and can't be toggled on right now.",
+     "where_on_page": "'Adjust AI content training settings' > tab 'Organization or Enterprise plans'",
+     "check": "collapsed"
+    },
+    {
+     "field": "ai_features[0].plans ('All paid plans; not enabled for Figma for Education or Figma for Government')",
+     "finding": "Figma now says higher-education and bootcamp Education users get AI tools (K-12 do not), Figma for Government gets Figma Make only, and the Figma agent is available on all plans including Starter.",
+     "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+     "quote": "AI tools are available for higher education and bootcamp Education users. AI tools are not available for K-12 Education users.",
+     "where_on_page": "FAQ 'I'm a Figma for Education or Figma for Government account. What does this mean for me?'",
+     "check": "visible",
+     "more_quotes": [
+      {
+       "url": "https://help.figma.com/hc/en-us/articles/24919293730327-Figma-AI-FAQ",
+       "quote": "Figma Make is available to organizations using Figma for Government, but other Figma AI features are not currently available.",
+       "where_on_page": "FAQ 'Why don’t I have access to AI features?' (starts after 'You're using Figma for Government:')",
+       "check": "visible"
+      },
+      {
+       "url": "https://help.figma.com/hc/en-us/articles/24919293730327-Figma-AI-FAQ",
+       "quote": "Most standalone Figma AI tools require a paid plan, although most are available when using the Figma agent, which is available on all plans.",
+       "where_on_page": "FAQ 'Why don’t I have access to AI features?' (starts after 'You're on the Starter plan:')",
+       "check": "visible"
+      }
+     ]
+    },
+    {
+     "field": "model_providers.providers",
+     "finding": "Figma now names open-weight models (Qwen, Inkling, Muse Spark Open) next to OpenAI and Google. Anthropic is no longer named on the approach page but is still named in the hosting-controls article and listed as 'Anthropic PBC' on the sub-processors page, whose 'AI Model Providers' table for 'Figma AI' also lists Amazon Web Services, Baseten, Cerebras, Cloudflare (Workers AI), FAL, Google, Jasper, Microsoft, OpenAI and Recraft (table cells, not quoted here).",
+     "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+     "quote": "leading models from frontier labs like OpenAI and Google, and open-weight models including Qwen, Inkling, Muse Spark Open, and more.",
+     "where_on_page": "FAQ 'What AI models does Figma AI use?'",
+     "check": "visible"
+    },
+    {
+     "field": "pages_to_monitor",
+     "finding": "Replace https://help.figma.com/hc/en-us/articles/32822108740119-Manage-AI-hosting-controls (404) with the new article URL.",
+     "url": "https://help.figma.com/hc/en-us/articles/45181724424215-Manage-AI-hosting-controls",
+     "quote": "Turn on Restrict AI traffic to Figma’s AWS environment in the AI features modal.",
+     "where_on_page": "",
+     "check": "visible"
+    }
+   ],
+   "notes": "Three of the record's Figma help-center article IDs are 404 today (30965302901527, 32822108740119, 33686459159447), confirmed in the browser and through the Zendesk API. I did not find a page that still says Organization admins can turn AI features off. The summary also needs the Enterprise-only change. figma.com marketing pages fail intermittently in headless Chrome (client-side exception); help.figma.com is stable."
+  },
+  {
+   "slug": "clickup",
+   "quotes": [
+    {
+     "where": "ai_features[0].evidence[0]",
+     "old_url": "https://help.clickup.com/hc/en-us/articles/37837088720151-Super-Credits-pricing-model",
+     "old_quote": "Brain AI is activated on a trial basis in all Workspaces.",
+     "verdict": "fact_changed",
+     "reason": "The article was renamed 'How are AI Credits consumed?' and still has a trial sentence (contrary to the lead), but it now says 'on existing paid plans' instead of 'in all Workspaces'.",
+     "new_url": "https://help.clickup.com/hc/en-us/articles/37837088720151",
+     "new_quote": "On existing paid plans, ClickUp AI is activated on a trial basis.",
+     "where_on_page": "Section 'ClickUp AI trial'",
+     "check": "visible",
+     "field_change": {
+      "field": "ai_features[0].default_notes",
+      "now_says": "On existing paid plans, ClickUp AI is activated on a trial basis; ClickUp AI features are built into the new plans.",
+      "replacement_text": "ClickUp says ClickUp AI is activated on a trial basis on existing paid plans, and AI features are built into the new plans."
+     },
+     "more_quotes": [
+      {
+       "url": "https://help.clickup.com/hc/en-us/articles/37837088720151",
+       "quote": "ClickUp AI features are built into the new plans.",
+       "where_on_page": "Section 'ClickUp AI trial'",
+       "check": "visible"
+      }
+     ],
+     "vendor_date": "Help-center API: article last edited 2026-12-17."
+    },
+    {
+     "where": "ai_features[0].evidence[1]",
+     "old_url": "https://help.clickup.com/hc/en-us/articles/13826034537623-ClickUp-AI-FAQ",
+     "old_quote": "If you turn off the AI ClickApp, you will still be billed for ClickUp AI.",
+     "verdict": "source_gone",
+     "reason": "The ClickUp AI FAQ article now redirects to 'Purchase or cancel ClickUp add-ons', which does not contain the statement, and I found no current ClickUp page that says billing continues when workspace AI is switched off.",
+     "new_url": "",
+     "new_quote": "",
+     "where_on_page": "",
+     "check": "",
+     "field_change": {
+      "field": "ai_features[0].how_to_turn_off (last sentence: 'Turning AI off doesn't stop AI billing.') and summary ('and billing continues')",
+      "now_says": "Not stated on the pages I read. The closest current wording is about per-person settings only: 'Per-person AI settings don't change billing.'",
+      "replacement_text": "Drop 'Turning AI off doesn't stop AI billing.' or replace it with: 'ClickUp says per-person AI settings don't change billing; it doesn't say what happens to billing when AI is turned off for the whole workspace.'"
+     },
+     "looked": [
+      "old URL (redirects to https://help.clickup.com/hc/en-us/articles/6303101719831-Purchase-or-cancel-ClickUp-add-ons)",
+      "help-center search API: 'still be billed', 'still be charged', 'turn off AI billing', 'ClickApp AI turn off billed'",
+      "https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people",
+      "https://help.clickup.com/hc/en-us/articles/37837088720151",
+      "https://help.clickup.com/hc/en-us/articles/9180575416215-Intro-to-billing",
+      "https://help.clickup.com/hc/en-us/articles/10129535087383-Intro-to-pricing",
+      "https://help.clickup.com/hc/en-us/articles/12578085238039-What-is-ClickUp-AI",
+      "https://help.clickup.com/hc/en-us/articles/20686299081879-ClickUp-AI-feature-availability-and-limits",
+      "https://help.clickup.com/hc/en-us/articles/6304327753111-Intro-to-ClickApps",
+      "https://help.clickup.com/hc/en-us/articles/40085008147863-Which-features-are-included-with-the-Brain-AI-add-ons",
+      "WebSearch limited to clickup.com (only user posts on feedback.clickup.com came back, which do not count)"
+     ],
+     "closest": {
+      "url": "https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people",
+      "quote": "Per-person AI settings don't change billing.",
+      "where_on_page": "Note near the top of the article",
+      "check": "visible"
+     }
+    },
+    {
+     "where": "ai_features[0].evidence[2]",
+     "old_url": "https://help.clickup.com/hc/en-us/articles/44785478030615-Manage-ClickUp-AI-access-for-roles-and-people",
+     "old_quote": "Click the All AI Features in This Workspace toggle at the top of the page.",
+     "verdict": "reworded_or_moved",
+     "reason": "The article of this title is at ID 44785311467671 (the ID in the record is 404); the table cell is word for word.",
+     "new_url": "https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people",
+     "new_quote": "Click the All AI Features in This Workspace toggle at the top of the page.",
+     "where_on_page": "Table under 'Turn AI features on or off for the Workspace', first row",
+     "check": "visible",
+     "field_change": null,
+     "vendor_date": "Help-center API: created 2026-11-04, last edited 2026-12-14."
+    },
+    {
+     "where": "ai_features[1].evidence[0]",
+     "old_url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+     "old_quote": "ClickUp Brain and Super Agents use models from OpenAI (ChatGPT), Anthropic (Claude), and Google (Gemini).",
+     "verdict": "fact_changed",
+     "reason": "Same page; the model list now adds DeepSeek, Moonshot AI (Kimi) and NVIDIA (Nemotron) for Brain, and DeepSeek for Super Agents.",
+     "new_url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+     "new_quote": "ClickUp Brain uses models from OpenAI (ChatGPT), Anthropic (Claude), Google (Gemini), DeepSeek, Moonshot AI (Kimi), and NVIDIA (Nemotron).",
+     "where_on_page": "FAQ 'Which AI models and versions does ClickUp use?'",
+     "check": "visible",
+     "field_change": {
+      "field": "model_providers.providers",
+      "now_says": "Brain: OpenAI, Anthropic, Google, DeepSeek, Moonshot AI (Kimi), NVIDIA (Nemotron). Super Agents: OpenAI, Anthropic, Google, DeepSeek. DeepSeek V4.1 Flash, Kimi K3 and Nemotron Ultra are served through Vercel AI Gateway; Nemotron 3 Super through Amazon Bedrock. Seedance (ByteDance) and ElevenLabs are still named.",
+      "replacement_text": "[\"OpenAI\", \"Anthropic\", \"Google (Gemini)\", \"DeepSeek\", \"Moonshot AI (Kimi)\", \"NVIDIA (Nemotron)\", \"ByteDance (Seedance)\", \"ElevenLabs\", \"Vercel AI Gateway and Amazon Bedrock (hosting for some models)\"]"
+     },
+     "extra_field_changes": [
+      {
+       "field": "ai_features[1].name",
+       "now_says": "More models than ChatGPT, Claude and Gemini.",
+       "replacement_text": "Model choice (ChatGPT, Claude, Gemini, DeepSeek, Kimi, Nemotron, ClickUp default)"
+      }
+     ],
+     "more_quotes": [
+      {
+       "url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+       "quote": "Super Agents use models from OpenAI (ChatGPT), Anthropic (Claude), Google (Gemini), and DeepSeek.",
+       "where_on_page": "FAQ 'Which AI models and versions does ClickUp use?'",
+       "check": "visible"
+      },
+      {
+       "url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+       "quote": "ClickUp serves DeepSeek V4.1 Flash, Kimi K3, and Nemotron Ultra through Vercel AI Gateway, and Nemotron 3 Super through Amazon Bedrock.",
+       "where_on_page": "FAQ 'Is my data used to train any AI models?'",
+       "check": "visible"
+      }
+     ],
+     "vendor_date": "Help-center API: article last edited 2026-12-11."
+    },
+    {
+     "where": "model_providers.evidence[1]",
+     "old_url": "https://help.clickup.com/hc/en-us/articles/35394510127127-ClickUp-AI-models-privacy-and-security-FAQ",
+     "old_quote": "Workspace owners and admins can turn these models off in AI settings.",
+     "verdict": "reworded_or_moved",
+     "reason": "Article ID 35394510127127 is 404; the FAQ of that title is at 15428419095831 (already cited in the record) and the sentence now ends at 'off', without 'in AI settings'.",
+     "new_url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+     "new_quote": "Workspace owners and admins can turn these models off.",
+     "where_on_page": "Intro paragraph at the top of the article; 'these models' now covers Seedance, ElevenLabs and Claude Fable 5.2",
+     "check": "visible",
+     "field_change": null
+    }
+   ],
+   "other_findings": [
+    {
+     "field": "ai_data_retention.summary, summary and contradictions ('zero data retention with its main LLM partners'; 'bars its main LLM partners (OpenAI, Anthropic, Google) from ... retaining it')",
+     "finding": "ClickUp now names a third exception to zero data retention: one Anthropic model, Claude Fable 5.2. The training commitment is not listed as excepted for it, only retention.",
+     "url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+     "quote": "The zero data retention commitment doesn't apply to Claude Fable 5.2.",
+     "where_on_page": "FAQ 'Is my data used to train any AI models?' (also in two other answers)",
+     "check": "visible",
+     "more_quotes": [
+      {
+       "url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+       "quote": "Claude Fable 5.2 also doesn't offer zero data retention.",
+       "where_on_page": "Intro paragraph",
+       "check": "visible"
+      }
+     ]
+    },
+    {
+     "field": "training_on_customer_data.summary ('Owners and admins can switch those two providers off in AI settings')",
+     "finding": "ClickUp now describes a single Enterprise-plan setting that blocks every model without zero data retention or that allows training.",
+     "url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+     "quote": "On the Enterprise Plan, Workspace owners and admins can block these models with one setting.",
+     "where_on_page": "FAQ 'Is my data used to train any AI models?'",
+     "check": "visible"
+    },
+    {
+     "field": "open_questions[0] (which features route to ElevenLabs)",
+     "finding": "The AI access article now says which features use ElevenLabs.",
+     "url": "https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people",
+     "quote": "Speech and music generation can use ElevenLabs models.",
+     "where_on_page": "Under 'Turn AI features on or off for the Workspace', after the feature rows",
+     "check": "visible"
+    },
+    {
+     "field": "pages_to_monitor",
+     "finding": "Two listed URLs no longer lead to their articles: .../13826034537623-ClickUp-AI-FAQ redirects to the add-ons article, and .../44785478030615-Manage-ClickUp-AI-access-for-roles-and-people is 404 (use 44785311467671). The credits article slug is now 37837088720151-How-are-AI-Credits-consumed (old slug still resolves).",
+     "url": "https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people",
+     "quote": "AI in My Workspace: Turn AI features on or off for everyone in the Workspace.",
+     "where_on_page": "List under 'Open AI settings'",
+     "check": "visible"
+    }
+   ],
+   "notes": "The summary's 'and billing continues' and the how_to_turn_off sentence about billing have no current source. I did not re-check clickup.com/ai, clickup.com/terms/ai or the security policy; they were not in my list."
+  },
+  {
+   "slug": "miro",
+   "quotes": [
+    {
+     "where": "training_on_customer_data.evidence[2]",
+     "old_url": "https://miro.com/trust/assist-practices/",
+     "old_quote": "Miro neither trains models using customer data nor allows its partners to use customer data to train their models, without the customer’s explicit consent.",
+     "verdict": "reworded_or_moved",
+     "reason": "Every miro.com/trust/... URL now 301-redirects to the new trust center at trust.miro.com, which has no page with this sentence; the same two points (no training, none by providers) are stated in a help article the record already cites, and the trust center's controls page covers the consent part as 'opted-in'.",
+     "new_url": "https://help.miro.com/hc/articles/22874000865554",
+     "new_quote": "Miro doesn't share AI interactions with third-party model providers or developers for their model training.",
+     "where_on_page": "Section 'Measures we apply to safeguard your data' (repeated in the next section)",
+     "check": "visible",
+     "field_change": null,
+     "alternatives": [
+      {
+       "url": "https://trust.miro.com/controls",
+       "quote": "Customer data is excluded from training AI models, and only opted-in, non-enterprise user data may be used for AI improvement, preserving privacy and regulatory compliance.",
+       "where_on_page": "Controls > 'AI governance' > 'AI data handling and training restrictions'",
+       "check": "visible"
+      },
+      {
+       "url": "https://help.miro.com/hc/articles/22874000865554",
+       "quote": "Miro doesn't use AI interactions to train or fine-tune models.",
+       "where_on_page": "Section 'Measures we apply to safeguard your data'",
+       "check": "visible"
+      }
+     ],
+     "caveat": "The exact words 'explicit consent' are no longer on any Miro page I read; the nearest is 'opted-in' on trust.miro.com/controls. The summary sentence 'doesn't let partners do so without explicit consent' and open_questions[0] ('Miro's practices page treats consent as required') lean on the removed page."
+    },
+    {
+     "where": "model_providers.evidence[0]",
+     "old_url": "https://miro.com/trust/assist-practices/",
+     "old_quote": "Miro leverages both external models hosted by partners such as Microsoft Azure OpenAI Service and in-house models hosted by Miro.",
+     "verdict": "reworded_or_moved",
+     "reason": "The page is gone (redirects to trust.miro.com); Miro's admin security help article says the same thing in other words.",
+     "new_url": "https://help.miro.com/hc/en-us/articles/11277533556626-Miro-AI-Admin-security",
+     "new_quote": "Depending on the AI feature used, the AI model might be hosted in Miro or in Microsoft Azure AI.",
+     "where_on_page": "FAQ 'How will my data be used?' under 'Miro AI models & model training'",
+     "check": "visible",
+     "field_change": null
+    },
+    {
+     "where": "model_providers.evidence[1]",
+     "old_url": "https://help.miro.com/hc/en-us/articles/28765795797522-Miro-AI-reference",
+     "old_quote": "Models are generally hosted on provider infrastructure, or Microsoft's Azure AI service or AWS Bedrock.",
+     "verdict": "reworded_or_moved",
+     "reason": "The 'Miro AI reference' article is at ID 20970362792210 (the ID in the record is 404); the sentence is word for word.",
+     "new_url": "https://help.miro.com/hc/en-us/articles/20970362792210-Miro-AI-reference",
+     "new_quote": "Models are generally hosted on provider infrastructure, or Microsoft's Azure AI service or AWS Bedrock.",
+     "where_on_page": "Section 'Miro AI models', first sentence",
+     "check": "visible",
+     "field_change": null,
+     "vendor_date": "Help-center API: article last edited 2026-12-15."
+    }
+   ],
+   "other_findings": [
+    {
+     "field": "contradictions[2] ('Google is missing from ... its Miro AI reference page')",
+     "finding": "The Miro AI reference page now lists Google models (Gemini 2.5 Flash Image, Gemini 2.5 Pro, Vertex AI Imagen) in its feature table and model lists, so that half of the contradiction no longer holds.",
+     "url": "https://help.miro.com/hc/en-us/articles/20970362792210-Miro-AI-reference",
+     "quote": "Claude Opus 4.6 and Gemini 2.5 Pro",
+     "where_on_page": "Feature table, 'Convert image to Prototype' row, Model column",
+     "check": "visible"
+    },
+    {
+     "field": "ai_data_retention.summary ('doesn't keep or cache AI prompts or outputs without explicit consent')",
+     "finding": "That summary sentence has no evidence item of its own and its likely source page is gone; the admin security article has a current, shorter statement.",
+     "url": "https://help.miro.com/hc/en-us/articles/11277533556626-Miro-AI-Admin-security",
+     "quote": "Data isn't retained and isn't used to train AI models.",
+     "where_on_page": "Table under 'Enterprise-grade security', 'Miro AI' cell",
+     "check": "visible"
+    },
+    {
+     "field": "pages_to_monitor and subprocessor_list_url",
+     "finding": "Replace https://miro.com/trust/assist-practices/ with https://trust.miro.com/controls and the reference article URL with ID 20970362792210. The subprocessor PDF URL now 301-redirects to https://miro.com/legal/documents/Miro-Current-Subprocessors-List.pdf (I did not open the PDF). The new trust center also has a subprocessor list at https://trust.miro.com/subprocessors that shows Anthropic and OpenAI for 'AI Functionality', Microsoft for 'Accessibility | OCR functionality | AI' and Google LLC for 'Sensitive Data Discovery (Enterprise Guard)'.",
+     "url": "https://trust.miro.com/controls",
+     "quote": "Customer data is excluded from training AI models, and only opted-in, non-enterprise user data may be used for AI improvement, preserving privacy and regulatory compliance.",
+     "where_on_page": "Controls > 'AI governance'",
+     "check": "visible"
+    }
+   ],
+   "notes": "trust.miro.com is a Miro subdomain but the site is run by a third party ('Powered by Wolfia'); a person should decide whether it counts as Miro's own page. That is why the main replacement for the training quote is the help.miro.com sentence and the trust-center sentence is only an alternative. Most trust-center documents are behind 'Request access' and were not read."
+  },
+  {
+   "slug": "monday",
+   "quotes": [
+    {
+     "where": "ai_features[0].evidence[1]",
+     "old_url": "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions",
+     "old_quote": "All other settings within the AI permissions tab are available on the Enterprise plan only.",
+     "verdict": "fact_changed",
+     "reason": "The article was renamed 'AI Permissions and Governance' and reorganized: the account-wide switch is now under AI Governance > Settings and is called 'Enable monday AI', and the whole AI permissions tab is marked Enterprise-only.",
+     "new_url": "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions",
+     "new_quote": "Note: This tab is only available on the Enterprise plan.",
+     "where_on_page": "Section 'AI permissions'",
+     "check": "visible",
+     "field_change": {
+      "field": "ai_features[0].how_to_turn_off",
+      "now_says": "Profile picture > Administration > AI Governance > Settings > 'Enable monday AI' On/Off. The AI permissions tab (roles, workspaces, per-feature) is Enterprise-only. The article no longer says which plans have the account-wide switch.",
+      "replacement_text": "Profile picture > Administration > AI Governance > Settings: switch 'Enable monday AI' off (whole account). The AI permissions tab, with role-, workspace- and feature-level controls, is Enterprise-only."
+     },
+     "more_quotes": [
+      {
+       "url": "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions",
+       "quote": "Locate the Enable monday AI option and toggle between On and Off as needed",
+       "where_on_page": "Section 'Enable or disable AI capabilities', step 3",
+       "check": "visible"
+      },
+      {
+       "url": "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions",
+       "quote": "Open the AI Governance section and select Settings",
+       "where_on_page": "Section 'Enable or disable AI capabilities', step 2",
+       "check": "visible"
+      },
+      {
+       "url": "https://support.monday.com/hc/en-us/articles/38507028226066-Managing-permissions-for-monday-service-AI-agents",
+       "quote": "you can turn AI on or off for the entire account, or, on the Enterprise plan, control which roles can manage your Service AI agents.",
+       "where_on_page": "Intro (starts after 'As an admin,'); supports 'whole account for admins, finer controls on Enterprise'",
+       "check": "visible"
+      }
+     ],
+     "vendor_date": "Page says 'Last modified on December 11, 2026'.",
+     "caveat": "The record's '(all plans)' for the account-wide switch, and the summary's 'on any plan', are not stated in so many words on the pages I read today."
+    },
+    {
+     "where": "ai_features[1].evidence[0]",
+     "old_url": "https://support.monday.com/hc/articles/26110522716434-Executive-Sprint-Summary-with-AI",
+     "old_quote": "The sprint summary feature is turned on by default.",
+     "verdict": "reworded_or_moved",
+     "reason": "The article of this title is at ID 26084731985042 (the ID in the record is 404 in the browser and the API); the sentence is word for word.",
+     "new_url": "https://support.monday.com/hc/en-us/articles/26084731985042-Executive-Sprint-Summary-with-AI",
+     "new_quote": "The sprint summary feature is turned on by default.",
+     "where_on_page": "Last paragraph of the article",
+     "check": "visible",
+     "field_change": null,
+     "vendor_date": "Page says 'Last modified on March 9, 2026'."
+    }
+   ],
+   "other_findings": [
+    {
+     "field": "ai_features[1].plans ('monday dev paid plans.')",
+     "finding": "The article gives a narrower plan statement.",
+     "url": "https://support.monday.com/hc/en-us/articles/26084731985042-Executive-Sprint-Summary-with-AI",
+     "quote": "Note: The Sprint Summary can be used by users with the Pro tier and above.",
+     "where_on_page": "Note under the intro",
+     "check": "visible"
+    },
+    {
+     "field": "pages_to_monitor",
+     "finding": "The AI permissions article now resolves to .../30934592475410-AI-Permissions-and-Governance (old slug still redirects).",
+     "url": "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions",
+     "quote": "Note: This tab is only available on the Enterprise plan.",
+     "where_on_page": "",
+     "check": "visible"
+    }
+   ],
+   "notes": "I did not re-read monday's AI FAQ, trust center, AI terms or MCP pages beyond a keyword search; they were not in my list."
+  },
+  {
+   "slug": "atlassian",
+   "quotes": [
+    {
+     "where": "ai_features[0].evidence[0]",
+     "old_url": "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features",
+     "old_quote": "AI is available and automatically activated for all apps on Standard, Premium, and Enterprise plans.",
+     "verdict": "reworded_or_moved",
+     "reason": "The article is now 'Manage Rovo access' (old URL redirects) and says the same thing in Rovo terms; the words 'automatically activated' are gone.",
+     "new_url": "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/",
+     "new_quote": "Rovo is available for apps on Standard, Premium, and Enterprise plans. Everyone in your organization will have access to Rovo features.",
+     "where_on_page": "Intro, after the note that 'All references to Rovo in this documentation include Rovo AI-enabled features and AI features.'",
+     "check": "visible",
+     "field_change": null
+    },
+    {
+     "where": "ai_features[0].evidence[1]",
+     "old_url": "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features",
+     "old_quote": "Organization admins can manage AI preferences from Apps > AI settings > AI-enabled apps in Atlassian Administration.",
+     "verdict": "fact_changed",
+     "reason": "The admin path changed: the page now sends admins to 'AI and Rovo' > 'Access' and describes blocking apps, not 'Apps > AI settings > AI-enabled apps'.",
+     "new_url": "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/",
+     "new_quote": "Select AI and Rovo, then Access.",
+     "where_on_page": "Section 'Block apps from Rovo features', step 2 of 'To block an app:'",
+     "check": "visible",
+     "field_change": {
+      "field": "ai_features[0].how_to_turn_off",
+      "now_says": "Atlassian Administration > AI and Rovo > Access > Add app > select the apps > Block access. Blocking an app disables all current and upcoming AI features for it, and Rovo Agents and Chat. Shared Jira-family AI features stay on until every Jira app on the site is blocked. Enterprise plans have their own page.",
+      "replacement_text": "Atlassian Administration > AI and Rovo > Access > Add app, pick the apps, then Block access. Blocking an app turns off its current and upcoming AI features, including Rovo Agents and Chat; AI features shared across Jira apps stay on until every Jira app on the site is blocked. Enterprise plans are covered on a separate page."
+     },
+     "more_quotes": [
+      {
+       "url": "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/",
+       "quote": "Blocking an app will disable all current and upcoming AI features for that app.",
+       "where_on_page": "Section 'Block apps from Rovo features'",
+       "check": "visible"
+      },
+      {
+       "url": "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/",
+       "quote": "Select Block access to confirm.",
+       "where_on_page": "Last step of 'To block an app:'",
+       "check": "visible"
+      }
+     ]
+    },
+    {
+     "where": "ai_features[2].evidence[0]",
+     "old_url": "https://support.atlassian.com/trello/docs/activate-ai-for-your-trello-workspace-or-enterprise/",
+     "old_quote": "AI is automatically activated in all Standard and Premium Workspaces unless you have opted out of this experience before 9 July 2024.",
+     "verdict": "reworded_or_moved",
+     "reason": "The page titled 'Activate AI for your Trello Workspace or Enterprise' lives at a different slug (the one in the record is 404); the sentence is word for word.",
+     "new_url": "https://support.atlassian.com/trello/docs/activate-atlassian-intelligence-for-your-trello-workspace/",
+     "new_quote": "AI is automatically activated in all Standard and Premium Workspaces unless you have opted out of this experience before 9 July 2024.",
+     "where_on_page": "Section 'Activate or deactivate AI in your Standard or Premium Workspace'",
+     "check": "visible",
+     "field_change": null
+    },
+    {
+     "where": "model_providers.evidence[1]",
+     "old_url": "https://atlassian.com/trust/atlassian-intelligence",
+     "old_quote": "Atlassian Intelligence and Rovo leverage dynamic routing between models, and do not support provider selection.",
+     "verdict": "reworded_or_moved",
+     "reason": "The URL redirects to the AI Trust Center, which still describes dynamic routing but no longer says provider selection is unsupported; it now says eligible customers can elect Atlassian-hosted LLMs only (a feature the record already lists).",
+     "new_url": "https://www.atlassian.com/trust/ai",
+     "new_quote": "Our features use dynamic routing to select the appropriate mix of models that can deliver the best experience and accuracy for each scenario.",
+     "where_on_page": "FAQ accordion 'Which LLMs are being used?'",
+     "check": "collapsed",
+     "field_change": null,
+     "more_quotes": [
+      {
+       "url": "https://www.atlassian.com/trust/ai",
+       "quote": "Eligible customers can elect to use only Atlassian-hosted LLMs, restricting LLM usage to those within the Atlassian Cloud boundary.",
+       "where_on_page": "FAQ accordion 'Can I limit which LLM providers are being used?'",
+       "check": "collapsed"
+      }
+     ]
+    },
+    {
+     "where": "ai_data_retention.evidence[2]",
+     "old_url": "https://support.atlassian.com/rovo/docs/open-and-manage-rovo-chat-conversations/",
+     "old_quote": "Rovo Chat stores your prompts and the answers you receive for 30 days, allowing the opportunity to retrieve your conversation history.",
+     "verdict": "reworded_or_moved",
+     "reason": "The page titled 'Open and manage Rovo Chat conversations' lives at the slug 'accessing-chat' (the one in the record is 404); the sentence is word for word.",
+     "new_url": "https://support.atlassian.com/rovo/docs/accessing-chat/",
+     "new_quote": "Rovo Chat stores your prompts and the answers you receive for 30 days, allowing the opportunity to retrieve your conversation history.",
+     "where_on_page": "Section 'Manage your Chat history'",
+     "check": "visible",
+     "field_change": null
+    }
+   ],
+   "other_findings": [
+    {
+     "field": "ai_features[3].plans ('Organizations that request it (aimed at customers with stricter requirements).')",
+     "finding": "Atlassian now ties Atlassian-hosted LLMs to Cloud Enterprise, by request.",
+     "url": "https://www.atlassian.com/trust/ai",
+     "quote": "This functionality is available by request for Cloud Enterprise organizations.",
+     "where_on_page": "FAQ accordion 'Can I limit which LLM providers are being used?'",
+     "check": "collapsed",
+     "more_quotes": [
+      {
+       "url": "https://support.atlassian.com/organization-administration/docs/atlassian-hosted-llms/",
+       "quote": "Atlassian‑hosted LLMs are available by request to Cloud Enterprise customers that activate Rovo AI.",
+       "where_on_page": "Section 'Availability and scope'. The page uses a non-breaking hyphen (U+2011) in 'Atlassian‑hosted'; a quote typed with a plain hyphen fails the checker.",
+       "check": "visible"
+      }
+     ]
+    },
+    {
+     "field": "ai_features[0].how_to_turn_off / default_notes (Enterprise)",
+     "finding": "Enterprise organizations have a separate page and are being moved to a new access control with an allowlist of apps and user groups and a 'default access disabled' mode. I did not go further than the page intro.",
+     "url": "https://support.atlassian.com/organization-administration/docs/manage-rovo-access-for-enterprise/",
+     "quote": "We’re updating Rovo access controls for Enterprise users.",
+     "where_on_page": "Note before 'Original experience: Block apps from Rovo features'",
+     "check": "visible"
+    },
+    {
+     "field": "ai_features[2] (Trello AI) default_notes",
+     "finding": "The Trello page has a matching sentence for Enterprise, which the record's 'Standard, Premium and Enterprise' plans line could cite.",
+     "url": "https://support.atlassian.com/trello/docs/activate-atlassian-intelligence-for-your-trello-workspace/",
+     "quote": "AI is automatically activated in all Enterprises unless you have opted out of this experience before 9 July 2024.",
+     "where_on_page": "Section 'Activate or deactivate AI in your Trello Enterprise'",
+     "check": "visible"
+    },
+    {
+     "field": "pages_to_monitor, ai_data_retention.evidence[1].url, upcoming_changes[0]",
+     "finding": "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features now redirects to .../manage-rovo-access/ (the OpenAI non-EU quote still passes there). The upcoming_changes URL https://www.atlassian.com/licensing/usage-pricing returns 404 and its date (2026-12-03) has passed; I did not research what replaced it.",
+     "url": "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/",
+     "quote": "Select AI and Rovo, then Access.",
+     "where_on_page": "",
+     "check": "visible"
+    }
+   ],
+   "notes": "Unquoted lead: the AI Trust Center FAQ 'Which LLMs are being used?' now names open models from the 'Gemma series, GPT-oss series, LLama series and Nemotron series' (the record says 'e.g., Llama family'); the sentence is too long to quote within 25 words. Two of the record's Atlassian URLs (Trello, Rovo Chat) had slugs that do not exist; the real pages carry the quotes unchanged."
+  },
+  {
+   "slug": "loom",
+   "quotes": [
+    {
+     "where": "ai_features[0].evidence[3]",
+     "old_url": "https://support.atlassian.com/confluence-cloud/docs/enable-loom-in-confluence-for-your-team",
+     "old_quote": "are automatically enabled for your workspace when you enable Loom in Confluence.",
+     "verdict": "source_gone",
+     "reason": "The Confluence article now 301-redirects to the generic 'Add a new Atlassian app or collection to your organization' page, which does not mention Loom AI, and I found no current Atlassian page saying Loom AI turns on automatically when Loom is enabled in Confluence.",
+     "new_url": "",
+     "new_quote": "",
+     "where_on_page": "",
+     "check": "",
+     "field_change": {
+      "field": "ai_features[0].default_notes (last sentence)",
+      "now_says": "Not stated on the pages I read.",
+      "replacement_text": "Included automatically on Business + AI and Enterprise; admins choose whether to keep it on."
+     },
+     "looked": [
+      "old URL (redirects to https://support.atlassian.com/organization-administration/docs/add-a-new-product-to-your-organization/)",
+      "https://support.atlassian.com/confluence-cloud/docs/use-loom-in-confluence-cloud/",
+      "https://support.atlassian.com/loom/docs/use-loom-with-jira-and-confluence/",
+      "https://support.atlassian.com/loom/docs/loom-ai-features/",
+      "https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/",
+      "https://support.atlassian.com/loom/docs/loom-customer-integration-with-atlassian-faq/",
+      "https://support.atlassian.com/loom/docs/use-loom-with-an-atlassian-account/",
+      "https://www.atlassian.com/software/confluence/resources/guides/extend-functionality/confluence-loom",
+      "two WebSearch queries limited to support.atlassian.com, atlassian.com and loom.com",
+      "Confluence Cloud support sidebar: 'Use Loom in Confluence Cloud' is the only Loom article linked"
+     ]
+    }
+   ],
+   "other_findings": [],
+   "notes": "The rest of the Loom record's sources were not in my list; I re-read only the 'Turn off Loom AI' page, which still matches the record's off-switch path (Atlassian Administration > AI and Rovo > Access > Loom)."
+  }
+ ],
+ "instructions_found_in_pages": []
+}

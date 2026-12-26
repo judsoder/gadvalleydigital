@@ -502,7 +502,7 @@ render();
     ref=db.doc("verify/weekly-2026-12-22");
     const snap=await ref.get();
     const data=snap&&(typeof snap.data==="function"?snap.data():(snap.data!==undefined?snap.data:snap));
-    if(data&&typeof data==="object"&&data.decisions){state=Object.assign({decisions:{},quotes:{},signoff:{},notes:{}},data);render()}
+    if(data&&typeof data==="object"&&data.decisions){state=Object.assign({decisions:{},quotes:{},signoff:{},notes:{}},JSON.parse(JSON.stringify(data)));render()}
     clearTimeout(fail);ready=true;setSave("Answers save automatically. Claude can read them.");
   }catch(e){clearTimeout(fail);ready=true;setSave("Saving in this browser only. Use Copy my answers at the end.")}
 })();

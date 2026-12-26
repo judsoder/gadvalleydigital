@@ -1,0 +1,682 @@
+{
+ "vendors": [
+  {
+   "slug": "dropbox",
+   "quotes": [
+    {
+     "where": "ai_features[0].evidence[0]",
+     "old_url": "https://help.dropbox.com/teams-admins/admin-permissions/manage-new-dropbox-experience",
+     "old_quote": "Turn on the toggle next to it to give your team access.",
+     "verdict": "reworded_or_moved",
+     "reason": "The help-center admin article returns 404 (re-tried fresh); the same step, word for word, is now in Dropbox Learn's admin guide 'How to manage the new Dropbox experience'.",
+     "new_url": "https://learn.dropbox.com/self-guided-learning/new-dropbox-experience/manage-new-dropbox-experience",
+     "new_quote": "Turn on the toggle next to it to give your team access.",
+     "where_on_page": "Section 'Check and manage your team's access', step 5",
+     "check": "visible",
+     "field_change": null
+    },
+    {
+     "where": "ai_features[0].evidence[1]",
+     "old_url": "https://help.dropbox.com/installs/dropbox-new-experience",
+     "old_quote": "Under Preferences, toggle the New Dropbox experience to Off.",
+     "verdict": "fact_changed",
+     "reason": "Same page (now 'Updated Dec 22, 2026') gives the admin opt-out step under 'Products and features' instead of 'Preferences', so the path quoted in how_to_turn_off no longer matches.",
+     "new_url": "https://help.dropbox.com/installs/dropbox-new-experience",
+     "new_quote": "Under Products and features toggle the New Dropbox experience to Off.",
+     "where_on_page": "Section 'How to opt out of the new Dropbox experience', 'To opt out as a team admin', step 4",
+     "check": "visible",
+     "field_change": {
+      "field": "ai_features[0].how_to_turn_off",
+      "now_says": "To opt out as a team admin: log in to dropbox.com with the admin account > Settings > Account settings > under 'Products and features' toggle the New Dropbox experience to Off. Team members: 'Switch to Classic' in the left navigation bar; desktop app: avatar > 'Switch to classic Dropbox'. The Dropbox Learn admin guide gives Admin console > Settings > Products and features.",
+      "replacement_text": "Team admin: Admin console > Settings > Products and features > 'New Dropbox experience' toggle (Dropbox's opt-out article gives it as dropbox.com > Settings > Account settings > Products and features). Members can select 'Switch to Classic' in the left navigation bar, or 'Switch to classic Dropbox' in the desktop app."
+     },
+     "extra_quotes": [
+      {
+       "url": "https://help.dropbox.com/installs/dropbox-new-experience",
+       "quote": "Click Switch to Classic from the lefthand navigation bar.",
+       "check": "visible",
+       "supports": "member opt-out"
+      },
+      {
+       "url": "https://help.dropbox.com/installs/dropbox-new-experience",
+       "quote": "Only team admins can opt their entire teams in or out of this experience.",
+       "check": "visible",
+       "supports": "controlled_by"
+      }
+     ]
+    },
+    {
+     "where": "training_on_customer_data.evidence[0]",
+     "old_url": "https://www.dropbox.com/privacy_faq",
+     "old_quote": "These models may be trained on your documents and metadata",
+     "verdict": "reworded_or_moved",
+     "reason": "dropbox.com/privacy_faq returns 404; the privacy FAQ is now a help-center article and still contains this sentence.",
+     "new_url": "https://help.dropbox.com/security/privacy-policy-faq",
+     "new_quote": "may be trained on your documents and metadata, and power features within Dropbox such as improved search relevance, auto-sorting and organization features, and document summaries.",
+     "where_on_page": "FAQ item 3, 'How does Dropbox collect and use my usage information?' (shown expanded)",
+     "check": "visible",
+     "field_change": null,
+     "note": "The old 10-word quote also matches on the new URL, but it stops mid-sentence; the replacement runs to the end of the sentence (25 words). The article shows 'Updated Apr 08, 2024'."
+    },
+    {
+     "where": "training_on_customer_data.evidence[1]",
+     "old_url": "https://www.dropbox.com/privacy_faq",
+     "old_quote": "We may build models that identify keywords and topics from a given document.",
+     "verdict": "reworded_or_moved",
+     "reason": "Same move: the sentence is unchanged on the help-center privacy FAQ.",
+     "new_url": "https://help.dropbox.com/security/privacy-policy-faq",
+     "new_quote": "We may build models that identify keywords and topics from a given document.",
+     "where_on_page": "FAQ item 3, 'How does Dropbox collect and use my usage information?' (shown expanded)",
+     "check": "visible",
+     "field_change": null
+    },
+    {
+     "where": "model_providers.evidence[0]",
+     "old_url": "https://www.dropbox.com/legal/sub-processor-list",
+     "old_quote": "Large Language Model Processing (e.g. video captioning, summarization, enhanced search)",
+     "verdict": "reworded_or_moved",
+     "reason": "/legal/sub-processor-list returns 404; the Dropbox sub-processor list is now at /privacy/subprocessor/dropbox ('Last Updated: April 29, 2026') and the OpenAI row's Function cell is unchanged.",
+     "new_url": "https://www.dropbox.com/privacy/subprocessor/dropbox",
+     "new_quote": "Large Language Model Processing (e.g. video captioning, summarization, enhanced search)",
+     "where_on_page": "Sub-processors table, OpenAI row, Function cell",
+     "check": "visible",
+     "field_change": null,
+     "note": "The list still names Google, OpenAI, Amazon Web Services, Microsoft, Groq and Parallel Web Systems for LLM processing, matching model_providers.providers. Separate lists exist for Dash (/privacy/subprocessor/dash), Sign and DocSend."
+    },
+    {
+     "where": "ai_data_retention.evidence[0]",
+     "old_url": "https://help.dropbox.com/dash/manage-stacks-teams",
+     "old_quote": "Your data is never used to train their internal models, and is deleted from third-party servers within 30 days.",
+     "verdict": "reworded_or_moved",
+     "reason": "/dash/manage-stacks-teams returns 404; the Stacks-for-teams article now lives at /organize/team-stacks ('Updated Apr 03, 2026') with the same note.",
+     "new_url": "https://help.dropbox.com/organize/team-stacks",
+     "new_quote": "Your data is never used to train their internal models, and is deleted from third-party servers within 30 days.",
+     "where_on_page": "Note under the Stack Q&A steps, just above 'How to manage folders shared with your team'",
+     "check": "visible",
+     "field_change": null,
+     "note": "This is the only current page where I found the 30-day period. It documents Stacks, a Dash feature Dropbox says is retiring. The new-experience article's privacy FAQ says only that content 'is deleted from their servers' with no period (see other_findings)."
+    }
+   ],
+   "other_findings": [
+    {
+     "field": "upcoming_changes / ai_features[1] (Dropbox Dash)",
+     "finding": "Dropbox says Dash retires on February 12, 2027 (monthly-billed subscriptions end January 12, 2027); eligible teams previously on Dash get the new Dropbox experience during the week of February 15, 2027. Stacks, file verification, calendar events and AI search across connected apps are listed as not carried over. Article shows 'Updated Dec 04, 2026'. The Dash entry's plans and off-switch will stop applying after that date.",
+     "url": "https://help.dropbox.com/installs/dash-deprecation",
+     "quote": "Dropbox Dash is retiring on February 12, 2027.",
+     "check": "visible",
+     "extra_quotes": [
+      {
+       "url": "https://help.dropbox.com/installs/dash-deprecation",
+       "quote": "Eligible teams previously on Dash will have access to the new Dropbox experience during the week of February 15, 2027.",
+       "check": "visible"
+      },
+      {
+       "url": "https://help.dropbox.com/installs/dash-deprecation",
+       "quote": "If you were billed monthly, your Dash subscription will end on January 12, 2027.",
+       "check": "collapsed",
+       "where_on_page": "Dash retirement FAQs > 'When will my access to Dash end?'"
+      }
+     ],
+     "suggested_upcoming_change": {
+      "date": "2027-02-12",
+      "change": "Dropbox Dash retires; Dash data, including search index and chat history, is deleted after this date. Eligible teams previously on Dash get the new Dropbox experience during the week of February 15, 2027.",
+      "url": "https://help.dropbox.com/installs/dash-deprecation",
+      "confirmed": true
+     }
+    },
+    {
+     "field": "ai_data_retention.summary",
+     "finding": "Dropbox says all Dash data, including search index and chat history, will be deleted after February 12, 2027 (chat history can be exported on request before then).",
+     "url": "https://help.dropbox.com/installs/dash-deprecation",
+     "quote": "All Dash data, including your search index and chat history, will be deleted after February 12, 2027.",
+     "check": "collapsed",
+     "where_on_page": "Dash retirement FAQs > 'What will happen to my data in Dash?'"
+    },
+    {
+     "field": "ai_features[0].default_notes / open_questions[2]",
+     "finding": "For teams coming from Dash, Dropbox says eligible Standard and Advanced teams move onto the new experience without taking any action; admins and members can opt out afterwards. The new-experience article still describes it as 'available to select teams enrolled'. No general default for a new team is stated.",
+     "url": "https://help.dropbox.com/installs/dash-deprecation",
+     "quote": "the transition onto the new Dropbox experience will happen without needing to take any additional actions.",
+     "check": "visible",
+     "where_on_page": "Section 'How to manage your team's transition to the new Dropbox experience' (quote starts mid-sentence, after 'For eligible teams on Dropbox Standard and Dropbox Advanced plans,')"
+    },
+    {
+     "field": "ai_features[0].plans",
+     "finding": "The new-experience article lists four eligible team plans (Dropbox Standard, Dropbox Business, Dropbox Advanced, Dropbox Business Plus) plus conditions (billing address in the US, Great Britain or Australia; English; no HIPAA BAA; no managed encryption key; no Replay). The Learn guide still says 'included with Standard and Advanced plans'. The 250-credits baseline is still stated on the AI team credits article.",
+     "url": "https://help.dropbox.com/installs/dropbox-new-experience",
+     "quote": "Only teams meeting the following eligibility requirements will be enrolled in this experience.",
+     "check": "visible",
+     "where_on_page": "'Known limitations' table"
+    },
+    {
+     "field": "ai_data_retention.summary (30-day claim)",
+     "finding": "The new-experience article's privacy FAQ says partner-held content 'is deleted from their servers' without a time period, and the 'Dropbox AI and your privacy' help article (help.dropbox.com/view-edit/privacy-settings-dropbox-ai) now redirects to the privacy policy FAQ, which has no 30-day statement. The 30-day wording survives only on the Stacks article.",
+     "url": "https://help.dropbox.com/installs/dropbox-new-experience",
+     "quote": "Your content is used to provide the requested response and isn’t used to train the provider’s AI models and is deleted from their servers.",
+     "check": "collapsed",
+     "where_on_page": "'FAQs about Dropbox AI and your privacy' > 'Is my content used to train third-party AI models?'"
+    },
+    {
+     "field": "subprocessor_list_url",
+     "finding": "Old URL returns 404. New URL below.",
+     "url": "https://www.dropbox.com/privacy/subprocessor/dropbox",
+     "quote": "Last Updated: April 29, 2026",
+     "check": "visible"
+    },
+    {
+     "field": "pages_to_monitor / contradictions[0]",
+     "finding": "Four monitored URLs return 404 and need replacing: manage-new-dropbox-experience -> https://learn.dropbox.com/self-guided-learning/new-dropbox-experience/manage-new-dropbox-experience ; privacy_faq -> https://help.dropbox.com/security/privacy-policy-faq ; legal/sub-processor-list -> https://www.dropbox.com/privacy/subprocessor/dropbox ; dash/manage-stacks-teams -> https://help.dropbox.com/organize/team-stacks . Worth adding https://help.dropbox.com/installs/dash-deprecation . The contradiction entry cites the dead privacy_faq URL.",
+     "url": null,
+     "quote": null,
+     "check": null
+    },
+    {
+     "field": "incidents[0].url",
+     "finding": "https://dropboxforum.com/discussions/101001013/... now redirects to the Dropbox Community home page (community.dropbox.com/en/); I did not find the thread at a new address.",
+     "url": null,
+     "quote": null,
+     "check": null
+    }
+   ],
+   "notes": "All four dead Dropbox URLs were re-tried fresh in the renderer and with curl: 404 each time (real 'not found' pages, not bot walls). trust.dropbox.com (the 'Dropbox AI and third-party models' link target) loads, but the tool could not read the AI item's pop-up text, so I did not check it for a retention period."
+  },
+  {
+   "slug": "box",
+   "quotes": [
+    {
+     "where": "ai_features[2].evidence[0]",
+     "old_url": "https://support.box.com/hc/en-us/articles/54344125154067-ChatGPT-and-Claude-moving-to-Added-by-Default-on-September-8",
+     "old_quote": "Starting September 8, 2026, the ChatGPT and Claude integrations will move from “Available” to “Added by Default” in the Admin Console.",
+     "verdict": "reworded_or_moved",
+     "reason": "Box retitled the article (URL slug lost '-on-September-8'), marked it 'Launched' ('Updated Sep 11, 2026') and dropped 'Starting September 8, 2026, the' from the opening sentence; the date now sits in two later lines.",
+     "new_url": "https://support.box.com/hc/en-us/articles/54344125154067-ChatGPT-and-Claude-moving-to-Added-by-Default",
+     "new_quote": "ChatGPT and Claude integrations will move from “Available” to “Added by Default” in the Admin Console.",
+     "where_on_page": "First sentence of the article",
+     "check": "visible",
+     "field_change": null,
+     "extra_quotes": [
+      {
+       "url": "https://support.box.com/hc/en-us/articles/54344125154067-ChatGPT-and-Claude-moving-to-Added-by-Default",
+       "quote": "This change goes live on September 8, 2026.",
+       "check": "visible",
+       "supports": "the September 8, 2026 date"
+      },
+      {
+       "url": "https://support.box.com/hc/en-us/articles/54344125154067-ChatGPT-and-Claude-moving-to-Added-by-Default",
+       "quote": "If Claude and/or ChatGPT are currently set to Available, they will move to Added by Default.",
+       "check": "visible",
+       "supports": "default_notes"
+      }
+     ],
+     "note": "The date matters to default_notes, so the record needs the first extra quote alongside the replacement."
+    },
+    {
+     "where": "ai_data_retention.evidence[1]",
+     "old_url": "https://docs.box.com/docs/accessing-box-ai",
+     "old_quote": "AI Home offers a comprehensive session history, a central prompt library, and the ability to aggregate context from files, folders, and Hubs",
+     "verdict": "reworded_or_moved",
+     "reason": "docs.box.com was restructured (old /docs/ paths return 404); the 'Accessing Box AI' page is now /en/box-ai/using-box-ai and still describes AI Home's session history.",
+     "new_url": "https://docs.box.com/en/box-ai/using-box-ai",
+     "new_quote": "View and resume previous sessions from session history",
+     "where_on_page": "Bulleted list under 'Box AI Home and across platforms'",
+     "check": "visible",
+     "field_change": null,
+     "note": "The old 22-word quote also matches on the new URL (visible), but it stops before the sentence ends ('— making it ideal for complex, multi-source queries.'), and the full sentence is 30 words, so I picked a list item. The same page also says deleting a session 'permanently deletes the chat history'."
+    }
+   ],
+   "other_findings": [
+    {
+     "field": "ai_features[1].default_state (Box AI Home) / contradictions",
+     "finding": "Possible contradiction for a person to decide: Box's current 'Configuring Box AI' page lists 'Enable for all managed users (Default)' under the 'Box AI Home' heading, while the model-controls announcement (the record's source, 'Updated Nov 10, 2026') says Box AI Home remains off by default for everyone who has not previously enabled it. The record has default_state 'off'.",
+     "url": "https://docs.box.com/en/box-ai/admins/configuring-box-ai",
+     "quote": "Enable for all managed users (Default)",
+     "check": "visible",
+     "where_on_page": "Under the heading 'Box AI Home' (the same six-word line repeats under Files, Notes, Hubs and Official Box Integrations)",
+     "extra_quotes": [
+      {
+       "url": "https://support.box.com/hc/en-us/articles/54760227120787-Admin-model-controls-for-the-Box-Agent",
+       "quote": "Box AI Home remains off by default for everyone who has not previously enabled it",
+       "check": "visible"
+      }
+     ]
+    },
+    {
+     "field": "contradictions[0]",
+     "finding": "The 'older page' in this contradiction can no longer be read: in a browser, support.box.com article 22128919716371 now forwards to docs.box.com/en/box-ai/admins/enterprise-settings-box-ai-tab, which shows 'Page Not Found'. I could not find 'Disable for all managed users (default)' on a current Box page.",
+     "url": null,
+     "quote": null,
+     "check": null
+    },
+    {
+     "field": "pages_to_monitor / contradictions[1] / ai_features[0].evidence[0].url",
+     "finding": "docs.box.com/docs/configuring-box-ai and docs.box.com/docs/accessing-box-ai return 404; current URLs are https://docs.box.com/en/box-ai/admins/configuring-box-ai and https://docs.box.com/en/box-ai/using-box-ai . In a browser, support.box.com/hc/en-us/articles/22166647877011 now forwards to the docs.box.com configuring page (its quote still matches there). Box's release list includes an item titled 'Troubleshooting, FAQs, and integration documentation are moving to docs.box.com', so more support.box.com links may move.",
+     "url": null,
+     "quote": null,
+     "check": null
+    }
+   ],
+   "notes": "www.box.com/legal/subprocessors and /legal/boxaiprinciples returned 403 to plain curl; neither is one of my listed quotes and I did not test them in the renderer."
+  },
+  {
+   "slug": "canva",
+   "quotes": [
+    {
+     "where": "training_on_customer_data.evidence[0]",
+     "old_url": "https://canva.com/newsroom/news/safe-ai-canva-shield",
+     "old_quote": "Content from Canva Teams, Business, Enterprise, and Education users is not used to improve AI-powered features, and this cannot be turned on.",
+     "verdict": "still_there",
+     "reason": "The 25 December miss was a 403 bot wall; re-rendered fresh today the page returns 200 and the sentence is there word for word (plain curl still gets 403).",
+     "new_url": null,
+     "new_quote": null,
+     "where_on_page": "Paragraph just above the 'Built for the workplace' heading",
+     "check": "visible",
+     "field_change": null,
+     "note": "Page carries an editor's note: originally published in 2023 and updated in January 2026."
+    },
+    {
+     "where": "training_on_customer_data.evidence[2]",
+     "old_url": "https://www.canva.com/policies/terms-of-use/",
+     "old_quote": "Your Privacy Settings allow you to control whether your general usage data and/or User Content can improve AI-powered features.",
+     "verdict": "still_there",
+     "reason": "The sentence reads the same on screen, but 'Privacy Settings' is now a link whose text includes '(opens in a new tab or window)', so the stored quote no longer matches as one unbroken string; the Terms now say they are effective 11 December 2026.",
+     "new_url": "https://www.canva.com/policies/terms-of-use/",
+     "new_quote": "allow you to control whether your general usage data and/or User Content can improve AI-powered features.",
+     "where_on_page": "Section 4 'Content and Designs', a. User Content (quote starts after the linked words 'Your Privacy Settings')",
+     "check": "visible",
+     "field_change": null,
+     "quote_fix_needed": true,
+     "extra_quotes": [
+      {
+       "url": "https://www.canva.com/policies/terms-of-use/",
+       "quote": "We will not use User Content of Canva Education to train or improve our AI-powered features.",
+       "check": "visible",
+       "supports": "Education exclusion"
+      }
+     ]
+    }
+   ],
+   "other_findings": [
+    {
+     "field": "last_verified context",
+     "finding": "Canva's Terms of Use now state an effective date of 11 December 2026, after the record's last verification. I did not compare against the archived previous version, so I cannot say what changed.",
+     "url": "https://www.canva.com/policies/terms-of-use/",
+     "quote": "These Terms of Use are effective as of 11 December 2026.",
+     "check": "visible"
+    }
+   ],
+   "notes": "Every canva.com URL returns 403 to plain curl; the headless renderer read both pages on each attempt today."
+  },
+  {
+   "slug": "docusign",
+   "quotes": [
+    {
+     "where": "ai_features[0].evidence[0]",
+     "old_url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=pik1583277475390.html",
+     "old_quote": "This setting is turned on by default.",
+     "verdict": "reworded_or_moved",
+     "reason": "The old topic ID lands on Docusign's 404 error page; the Account Administration guide now has this as the topic 'Manage AI Features for an Account' ('Last updated: Sep 02, 2026') with the same sentence.",
+     "new_url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=task-5373.html",
+     "new_quote": "This setting is turned on by default.",
+     "where_on_page": "Step under 'In the AI features section, use the toggle to change the setting for AI assistant and Agent Studio.'",
+     "check": "visible",
+     "field_change": null
+    },
+    {
+     "where": "ai_features[1].evidence[0]",
+     "old_url": "https://support.docusign.com/s/document-item?bundleId=centric-repos-g-v1&topicId=haf1759779313463.html",
+     "old_quote": "These summarization and Q&A features are available in all Docusign plans, including both eSignature and IAM plans.",
+     "verdict": "reworded_or_moved",
+     "reason": "The support URL lands on the 404 error page and the docs search has no topic with this sentence; the identical sentence is on Docusign's own Learn page about summarizing a contract.",
+     "new_url": "https://www.docusign.com/learn/how-to-summarize-a-contract-with-docusign-ai",
+     "new_quote": "These summarization and Q&A features are available in all Docusign plans, including both eSignature and IAM plans.",
+     "where_on_page": "Step 1, 'Determine if you have a paid Docusign plan.'",
+     "check": "visible",
+     "field_change": null
+    },
+    {
+     "where": "training_on_customer_data.evidence[1]",
+     "old_url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=gyp1715878482433.html",
+     "old_quote": "If your organization has consented to sharing data, the AI data controls setting is turned on by default.",
+     "verdict": "reworded_or_moved",
+     "reason": "The old topic ID lands on the 404 error page; the identical sentence is in the 'AI Data Controls Setting FAQs' topic of the Docusign Iris guide ('Last updated: Sep 21, 2026').",
+     "new_url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=dcs1708531444159.html",
+     "new_quote": "If your organization has consented to sharing data, the AI data controls setting is turned on by default.",
+     "where_on_page": "Intro, after the 'Important:' note",
+     "check": "visible",
+     "field_change": null,
+     "note": "The how-to that replaced the old topic is 'Change the AI Data Controls Setting for an Account' (bundleId=pik1583277475390&topicId=tsk7fec762f-d47a-4a55-9710-678c6684a9aa.html); it no longer contains this sentence."
+    },
+    {
+     "where": "training_on_customer_data.evidence[3]",
+     "old_url": "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services",
+     "old_quote": "For Docusign eSignature, when used as a standalone service, Section 4 below will not apply",
+     "verdict": "reworded_or_moved",
+     "reason": "Section 2 of the AI Attachment (still 'Version Date: July 8, 2026') is now a table with footnotes; the standalone-eSignature carve-out is footnote ** and is worded for customers with a Master Services Agreement.",
+     "new_url": "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services",
+     "new_quote": "Docusign is not obtaining consent through this AI Attachment to train on Customer Data nor create AI Improvement Data.",
+     "where_on_page": "Footnote ** under the Section 2 table, attached to the 'Docusign eSignature (alone)' row for customers with Master Services Agreements. The quote starts mid-sentence, after 'For Docusign eSignature customers with a Master Services Agreement, when used as a standalone service, Section 4 below will not apply, and therefore'.",
+     "check": "visible",
+     "field_change": null,
+     "note": "The full footnote is 44 words, so no 25-word quote can carry both the subject and the conclusion. The table also shows web-plan eSignature (alone) bought before July 8, 2026 = not consenting, and bought on or after July 8, 2026 = consenting. That matches the record's summary, so I did not treat it as a changed fact.",
+     "extra_quotes": [
+      {
+       "url": "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services",
+       "quote": "New customers who purchased eSignature on or after July 8, 2026",
+       "check": "visible",
+       "supports": "table row (Web Plan Customers and Users) marked Yes / Yes"
+      }
+     ]
+    },
+    {
+     "where": "ai_data_retention.evidence[0]",
+     "old_url": "https://support.docusign.com/s/article/Docusign-FAQs-for-AI",
+     "old_quote": "No persistent data storage during AI processing: Data from Docusign customers is not persistently stored in the Azure OpenAI Service.",
+     "verdict": "fact_changed",
+     "reason": "The /s/article/ URL returns 404; 'Docusign FAQs for AI' is now a topic in the Docusign Iris guide ('Last updated: Mar 04, 2026') and makes the no-storage statement about third-party model providers in general, naming both Azure OpenAI and Google Vertex AI.",
+     "new_url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=uss1707173279973.html",
+     "new_quote": "No Persistent Data Storage: Third-party model providers do not store customer data persistently after the model processes the data and returns an output.",
+     "where_on_page": "Under 'How is customer data protected when Docusign uses third-party AI models?'",
+     "check": "visible",
+     "field_change": {
+      "field": "ai_data_retention.summary",
+      "now_says": "The no-persistent-storage statement covers third-party model providers generally, not only Azure OpenAI; the same FAQ names Microsoft Azure OpenAI Service and Google's Vertex AI (including Gemini models) as providers.",
+      "replacement_text": "Docusign says third-party model providers don't store customer data persistently after a model processes it and returns an output, and AI runs regionally (North America, EU, Canada, Australia; Japan announced). Docusign-side retention of prompts and extractions not found. Docusign has no obligation to delete AI Improvement Data when the agreement ends."
+     },
+     "extra_quotes": [
+      {
+       "url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=uss1707173279973.html",
+       "quote": "Docusign uses models from providers like Microsoft Azure OpenAI Service and Google’s Vertex AI, including Gemini models.",
+       "check": "visible",
+       "supports": "model_providers; removes contradictions[0]"
+      }
+     ],
+     "note": "I did not re-verify the regional-processing clause kept in the replacement text; it was not one of my listed quotes. The top-level summary's provider sentence is unaffected."
+    }
+   ],
+   "other_findings": [
+    {
+     "field": "contradictions[0]",
+     "finding": "No longer holds: the AI FAQ now names Google's Vertex AI alongside Microsoft Azure OpenAI, in line with the sub-processor update. The entry also cites the dead /s/article/ URL.",
+     "url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=uss1707173279973.html",
+     "quote": "Docusign uses models from providers like Microsoft Azure OpenAI Service and Google’s Vertex AI, including Gemini models.",
+     "check": "visible"
+    },
+    {
+     "field": "ai_features[1].how_to_turn_off",
+     "finding": "Docusign's December 2026 eSignature release notes ('Last updated: Dec 23, 2026') say the signing AI setting moved to the Recipients section of Signing Settings under a new name, in production December 15, 2026, with existing on/off choices kept. The record still has the old name 'Enable AI tools in signing for sent agreements'. (The older Signing Experience Settings admin topic, last updated Jul 15, 2026, still uses the old name.)",
+     "url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=mapdb77a17e-9dd9-404b-bbe1-6cee6c46baa9&topicId=con033b33b7-0e8d-466c-a179-e4bb7d9eb3a6.html",
+     "quote": "To manage this setting, administrators can navigate to Admin > Signing Settings > Recipients > Allow recipients to use AI tools during signing.",
+     "check": "visible",
+     "where_on_page": "Entry 'Updated Location for AI Tools Setting in Signing Settings'",
+     "suggested_text": "Admin > Signing Settings > Recipients: turn off 'Allow recipients to use AI tools during signing' (named 'Enable AI tools in signing for sent agreements' before December 15, 2026).",
+     "extra_quotes": [
+      {
+       "url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=mapdb77a17e-9dd9-404b-bbe1-6cee6c46baa9&topicId=con033b33b7-0e8d-466c-a179-e4bb7d9eb3a6.html",
+       "quote": "In its new location, the setting is named Allow recipients to use AI tools during signing.",
+       "check": "visible"
+      }
+     ]
+    },
+    {
+     "field": "ai_features[0].plans / how_to_turn_off",
+     "finding": "The admin topic limits the setting to IAM plans in North America and names the toggle 'AI assistant and Agent Studio' on the AI Control Settings page (Admin > ACCOUNT section > AI Control Settings). The record says 'IAM plans.' and 'the Iris agent and AI assistant toggle'.",
+     "url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=task-5373.html",
+     "quote": "This setting is currently available only to customers on IAM plans in North America.",
+     "check": "visible",
+     "extra_quotes": [
+      {
+       "url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=task-5373.html",
+       "quote": "In the AI features section, use the toggle to change the setting for AI assistant and Agent Studio.",
+       "check": "visible"
+      }
+     ]
+    },
+    {
+     "field": "training_on_customer_data.summary (toggle path)",
+     "finding": "The record gives the path as 'Admin > Account > AI Data Controls'. Docusign's how-to now puts the toggle on the AI Control Settings page, in the 'AI data controls' section.",
+     "url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=tsk7fec762f-d47a-4a55-9710-678c6684a9aa.html",
+     "quote": "In the AI data controls section, use the toggle to change the setting for Allow my anonymized data to be used to improve AI-assisted experiences.",
+     "check": "visible"
+    },
+    {
+     "field": "open_questions[0] / training_on_customer_data.summary",
+     "finding": "Docusign now spells out which web customers count as consenting: the FAQ footnote covers eSignature plans bought on the website on or after July 8, 2026, and the AI Attachment's table marks earlier web eSignature-only customers as not consenting. The AI Attachment page also links the terms for subscriptions started before July 8, 2026.",
+     "url": "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=dcs1708531444159.html",
+     "quote": "Customers who purchased an eSignature plan on the Docusign website on or after July 8, 2026.",
+     "check": "visible",
+     "where_on_page": "Footnote * to 'Certain digital eSignature accounts' (quote omits the leading asterisk)"
+    },
+    {
+     "field": "subprocessor_list_url / pages_to_monitor",
+     "finding": "https://www.docusign.com/trust/privacy/subprocessors returns 404; the trust/privacy page now links https://www.docusign.com/trust/privacy/subprocessors-list . I did not find the AI supplier names in that page's readable text, so the August 5, 2026 trust alert remains the provider evidence.",
+     "url": "https://www.docusign.com/trust/privacy/subprocessors-list",
+     "quote": "Last updated: December 16, 2026",
+     "check": "visible"
+    },
+    {
+     "field": "pages_to_monitor",
+     "finding": "Three monitored support URLs are dead (Docusign-FAQs-for-AI article; topics gyp1715878482433 and pik1583277475390). Replacements: the FAQs for AI topic (bundleId=fzd1707173174972&topicId=uss1707173279973.html), AI Data Controls Setting FAQs (…&topicId=dcs1708531444159.html), Manage AI Features for an Account (bundleId=pik1583277475390&topicId=task-5373.html), Change the AI Data Controls Setting (…&topicId=tsk7fec762f-d47a-4a55-9710-678c6684a9aa.html).",
+     "url": null,
+     "quote": null,
+     "check": null
+    }
+   ],
+   "notes": "support.docusign.com document-item links are not all broken: specific topic IDs were retired while others in the same guides still load. I located the new topics through the support site's own documentation search backend (docusign-be-prod.zoominsoftware.io, listed in support.docusign.com/robots.txt) and then verified each on support.docusign.com. Not followed up (new feature, outside this job): the December 2026 release notes describe a Document Review Agent whose access is 'off by default'."
+  },
+  {
+   "slug": "intercom",
+   "quotes": [
+    {
+     "where": "ai_features[0].evidence[0]",
+     "old_url": "https://www.intercom.com/pricing",
+     "old_quote": "Fin AI Agent costs $0.99 per outcome on every plan. You only pay when Fin delivers a successful result.",
+     "verdict": "reworded_or_moved",
+     "reason": "The pricing page was rewritten: same price and 'all plans' scope, but the two quoted sentences are gone.",
+     "new_url": "https://www.intercom.com/pricing",
+     "new_quote": "Fin AI Agent on all plans for $0.99 per outcome",
+     "where_on_page": "Heading of the Fin pricing block below the cost estimator (the price is on its own line)",
+     "check": "visible",
+     "field_change": null,
+     "extra_quotes": [
+      {
+       "url": "https://www.intercom.com/pricing",
+       "quote": "Fin is priced at $0.99 per outcome.",
+       "check": "collapsed",
+       "where_on_page": "FAQs > 'How is Fin AI Agent priced?'"
+      },
+      {
+       "url": "https://www.intercom.com/pricing",
+       "quote": "All plans include access to Intercom and Fin AI Agent.",
+       "check": "visible"
+      },
+      {
+       "url": "https://www.intercom.com/pricing",
+       "quote": "Looking for AI voice support? Fin Voice is available at $1.99 per voice outcome.",
+       "check": "visible",
+       "supports": "$1.99 Fin Voice price in plans"
+      }
+     ]
+    },
+    {
+     "where": "ai_features[1].evidence[0]",
+     "old_url": "https://www.intercom.com/help/en/articles/9672322-copilot-included-and-unlimited-usage",
+     "old_quote": "For each teammate, you can decide whether they should have Copilot unlimited usage, included usage, or turn it off for them completely.",
+     "verdict": "reworded_or_moved",
+     "reason": "Article ID 9672322 returns 404 (with or without the slug); the article with the same title and the same sentence is at ID 9121384.",
+     "new_url": "https://www.intercom.com/help/en/articles/9121384-copilot-included-and-unlimited-usage",
+     "new_quote": "For each teammate, you can decide whether they should have Copilot unlimited usage, included usage, or turn it off for them completely.",
+     "where_on_page": "Section 'Enable/disable Copilot access for teammates'",
+     "check": "visible",
+     "field_change": null
+    },
+    {
+     "where": "ai_features[1].evidence[1]",
+     "old_url": "https://www.intercom.com/help/en/articles/10427352-create-and-manage-internal-articles",
+     "old_quote": "By default, new internal articles are automatically enabled for Copilot but disabled for Fin.",
+     "verdict": "reworded_or_moved",
+     "reason": "Article ID 10427352 returns 404; the article with the same title and sentence is at ID 9357937 ('Updated this week').",
+     "new_url": "https://www.intercom.com/help/en/articles/9357937-create-and-manage-internal-articles",
+     "new_quote": "By default, new internal articles are automatically enabled for Copilot but disabled for Fin.",
+     "where_on_page": "Section 'Create internal articles', after the publishing steps",
+     "check": "visible",
+     "field_change": null
+    },
+    {
+     "where": "training_on_customer_data.evidence[1]",
+     "old_url": "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning-opt-out",
+     "old_quote": "Customers with a BAA, those using EU or AU regionally hosted workspaces, or customers previously granted an opt-out are automatically excluded",
+     "verdict": "fact_changed",
+     "reason": "The '-opt-out' URL now forwards to a rewritten article (dated September 8, 2026, with a link to the August 2025 original); the exclusions are a five-item list that adds trial accounts, which the record's summary does not mention.",
+     "new_url": "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning",
+     "new_quote": "Customer using an EU/AU regionally hosted workspace.",
+     "where_on_page": "FAQs > 'What customer types are automatically excluded from AI model training?' (second list item)",
+     "check": "visible",
+     "field_change": {
+      "field": "training_on_customer_data.summary (same list also appears in the top-level summary)",
+      "now_says": "Automatically excluded: customers with a BAA; EU/AU regionally hosted workspaces; customers previously granted an opt-out; negotiated contracts (Master SaaS Subscription Agreements) signed before September 2025; customers on a trial account.",
+      "replacement_text": "BAA customers, EU- and AU-hosted workspaces, earlier opt-outs, negotiated contracts signed before September 2025 and trial accounts are excluded automatically."
+     },
+     "extra_quotes": [
+      {
+       "url": "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning",
+       "quote": "Customers on a trial account.",
+       "check": "visible",
+       "supports": "new exclusion"
+      },
+      {
+       "url": "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning",
+       "quote": "Customers that have a BAA in place with us.",
+       "check": "visible"
+      },
+      {
+       "url": "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning",
+       "quote": "This includes customers who have a Business Associate Agreement (BAA), and customers who are on our EU or AU regional hosting plans and trial accounts.",
+       "check": "visible",
+       "where_on_page": "FAQs > 'What if I previously opted out of AI model training and fine-tuning?'"
+      }
+     ],
+     "note": "Small change. The rest of the summary still matches the article (opt-out via Settings > Workspace > Security, 30 days to process, legal@intercom.io). The article now calls the models the 'Fin CX Model Suite'."
+    },
+    {
+     "where": "model_providers.evidence[1]",
+     "old_url": "https://www.intercom.com/legal/subprocessors-list",
+     "old_quote": "OpenAI, L.L.C. • AI processing. USA or EU dependent upon customer's selected region.",
+     "verdict": "reworded_or_moved",
+     "reason": "The list ('Effective June 25, 2026') has one OpenAI line per hosting region instead of a single line; region behaviour is the same (US list: USA; EU list: EU; Australia list: USA).",
+     "new_url": "https://www.intercom.com/legal/subprocessors-list",
+     "new_quote": "OpenAI, L.L.C. - AI processing (USA).",
+     "where_on_page": "Main (US-hosted) list",
+     "check": "visible",
+     "field_change": null,
+     "extra_quotes": [
+      {
+       "url": "https://www.intercom.com/legal/subprocessors-list",
+       "quote": "OpenAI, L.L.C. - AI processing (EU)",
+       "check": "visible",
+       "where_on_page": "EU Data Hosting list"
+      },
+      {
+       "url": "https://www.intercom.com/legal/subprocessors-list",
+       "quote": "OpenAI, L.L.C. (USA) - AI processing.",
+       "check": "visible",
+       "where_on_page": "Australia Data Hosting list"
+      }
+     ]
+    },
+    {
+     "where": "ai_data_retention.evidence[1]",
+     "old_url": "https://www.intercom.com/help/en/articles/9354060-changes-to-your-eu-au-hosted-workspace",
+     "old_quote": "AU hosted workspaces can use Fin AI Agent, but data processing is US-based. Regional data hosting for these workspaces is currently not planned.",
+     "verdict": "reworded_or_moved",
+     "reason": "Article ID 9354060 returns 404; the article with the same title and the same two sentences is at ID 8699600 (dated May 14, 2026).",
+     "new_url": "https://www.intercom.com/help/en/articles/8699600-changes-to-your-eu-au-hosted-workspace",
+     "new_quote": "AU hosted workspaces can use Fin AI Agent, but data processing is US-based. Regional data hosting for these workspaces is currently not planned.",
+     "where_on_page": "Section 'Fin AI Agent'",
+     "check": "visible",
+     "field_change": null,
+     "note": "The stored quote is two sentences (23 words); it matches as one continuous passage."
+    }
+   ],
+   "other_findings": [
+    {
+     "field": "contradictions / pages_to_monitor",
+     "finding": "Dead or forwarding URLs in the record: 8657497-regional-data-hosting returns 404 (the Regional Data Hosting article is at https://www.intercom.com/help/en/articles/6124430-regional-data-hosting); 9354060 -> 8699600 (also in pages_to_monitor); the '-opt-out' slug forwards to 11993352-ai-model-training-and-fine-tuning.",
+     "url": null,
+     "quote": null,
+     "check": null
+    },
+    {
+     "field": "ai_features[1].plans",
+     "finding": "Pricing page now gives two Copilot prices; the record has only $35.",
+     "url": "https://www.intercom.com/pricing",
+     "quote": "Copilot is an optional add-on at $29 per agent/month billed annually, or $35 per agent/month billed monthly, for unlimited usage.",
+     "check": "collapsed",
+     "where_on_page": "FAQs > 'How much is Copilot?'"
+    },
+    {
+     "field": "model_providers.providers",
+     "finding": "The sub-processor list also names two text-to-speech AI processors not in the record's provider list (Eleven Labs, Cartesia AI). The EU hosting list has no Anthropic line. The list's effective date (June 25, 2026) predates the last verification, so this is a gap rather than a change.",
+     "url": "https://www.intercom.com/legal/subprocessors-list",
+     "quote": "Eleven Labs, Inc. - AI processing (text to speech) (USA)",
+     "check": "visible",
+     "extra_quotes": [
+      {
+       "url": "https://www.intercom.com/legal/subprocessors-list",
+       "quote": "Cartesia AI, Inc. - AI processing (text to speech) (USA)",
+       "check": "visible"
+      }
+     ]
+    }
+   ],
+   "notes": "The three 404 help-center IDs do not forward anywhere; I found the live articles by title through web search limited to intercom.com. I cannot tell whether Intercom renumbered them or the record's IDs were wrong from the start."
+  },
+  {
+   "slug": "hubspot",
+   "quotes": [
+    {
+     "where": "model_providers.evidence[1]",
+     "old_url": "https://legal.hubspot.com/sub-processors-page",
+     "old_quote": "Bright Data Ltd. (Effective October 16, 2026). Web Search Results, HubSpot AI, United States, United States, United States, United States",
+     "verdict": "still_there",
+     "reason": "The Bright Data row is on the page with the same cells (page shows 'Last Modified: September 16, 2026'), but it is a table row: the stored quote joined the cells with a full stop and commas that the page does not have.",
+     "new_url": "https://legal.hubspot.com/sub-processors-page",
+     "new_quote": "Bright Data Ltd. (Effective October 16, 2026)",
+     "where_on_page": "Section 2 'Feature Specific Sub-Processors' table, first cell of the Bright Data row; the next cells read Web Search Results | HubSpot AI | United States | United States | United States | United States",
+     "check": "visible",
+     "field_change": null,
+     "quote_fix_needed": true,
+     "extra_quotes": [
+      {
+       "url": "https://legal.hubspot.com/sub-processors-page",
+       "quote": "Bright Data Ltd. (Effective October 16, 2026) Web Search Results HubSpot AI United States United States United States United States",
+       "check": "visible",
+       "where_on_page": "The whole row read left to right with no added punctuation (20 words). It passes the checker but spans seven cells; a person should choose between this and the single-cell quote."
+      }
+     ]
+    }
+   ],
+   "other_findings": [
+    {
+     "field": "training_on_customer_data.evidence[2..3].url / pages_to_monitor",
+     "finding": "knowledge.hubspot.com/account-management/hubspot-machine-learning-data now forwards to .../hubspot-ai-mode-training (the two quotes cited to the old URL were not flagged, so they match on the target). www.hubspot.com/ai-trust forwards to https://www.hubspot.com/products/artificial-intelligence/ai-trust .",
+     "url": null,
+     "quote": null,
+     "check": null
+    }
+   ],
+   "notes": "Nothing else in the HubSpot record looked out of date from this one page; I did not re-read the knowledge-base articles."
+  }
+ ],
+ "instructions_found_in_pages": [
+  {
+   "url": "https://docs.box.com/en/box-ai/using-box-ai.md (the same block heads the other docs.box.com Markdown pages I fetched)",
+   "text": "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.",
+   "note": "In an 'agent: instructions:' block at the top of the Markdown source. Not followed."
+  },
+  {
+   "url": "https://docs.box.com/en/box-ai/using-box-ai.md",
+   "text": "Fetch the complete documentation index at: https://docs.box.com/llms.txt Use this file to discover all available pages before exploring further.",
+   "note": "Under a 'Documentation Index' heading in the Markdown source. Not followed as an instruction (I had already read the sitemap and llms.txt on my own to find the moved page)."
+  }
+ ]
+}

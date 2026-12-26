@@ -5,6 +5,8 @@ date: "2026-12-22"
 verified_from: "2026-12-02"
 verified_to: "2026-12-03"
 note: "First full check. Every sourced quote for five vendors was opened in a browser, about three weeks after the records were verified."
+# Cause audit, Dec 25, 2026 (VERIFY.md section 15; one row per quote in research/2026-12-25/stale-audit.md).
+causes: { changed_after: 2, ours_from_start: 14, opened_unproven: 5, unknown: 10 }
 vendors:
   - slug: "microsoft-365"
     tested: 39
