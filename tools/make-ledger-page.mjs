@@ -188,7 +188,7 @@ renderSample(); renderList();
     ref=db.doc("ledger/"+D.date);
     const snap=await ref.get();
     const data=snap&&(typeof snap.data==="function"?snap.data():(snap.data!==undefined?snap.data:snap));
-    if(data&&typeof data==="object"&&data.s){state=Object.assign({s:{}},data);renderSample()}
+    if(data&&typeof data==="object"&&data.s){state=Object.assign({s:{}},JSON.parse(JSON.stringify(data)));renderSample()} // saved documents come back frozen: load a copy
     clearTimeout(fail);ready=true;setSave("Stamps save automatically. Claude can read them.");
   }catch(e){clearTimeout(fail);ready=true;setSave("Saving in this browser only.")}
 })();
