@@ -8,6 +8,7 @@ const vendors = await getVendors();
 const nameOf = new Map(vendors.map((v) => [v.slug, v.vendor]));
 const tl = (await getCollection('timeline')).map((e) => e.data).find((t) => t.year === 2026);
 const signedOff = Boolean(tl?.verification.jud);
+const longDay = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const show = Boolean(tl) && (SHOW_DRAFTS || signedOff);
 
 const kindLabel: Record<string, string> = {
@@ -70,6 +71,14 @@ const vendorCount = new Set(events.map((e) => e.slug)).size;
   {show && (
     <>
       <p class="yr-count"><strong>{events.length}</strong> dated changes across <strong>{vendorCount}</strong> vendors. <strong>{count('default_changed')}</strong> moved a default or switched something on; <strong>{count('can_act')}</strong> gave a feature the ability to act or connect.</p>
+      {signedOff && (
+        <p class="small muted" style="max-width:70ch">
+          How this list was checked: for each January to November entry, the quoted words and the date were found on
+          the vendor's page by machine{tl!.verification.claude ? ` on ${longDay(tl!.verification.claude)}` : ''}.
+          {tl!.verification.jud_sample ? ` Jud Soderborg opened ${tl!.verification.jud_sample} of those ${backfill.length} entries himself and found each one, then signed the list off on ${longDay(tl!.verification.jud!)}.` : ` Jud Soderborg signed the list off on ${longDay(tl!.verification.jud!)}.`}
+          {' '}Most entries have not been read by a person. If you find one that is wrong, <a href="mailto:jud@gadvalleydigital.com?subject=Vendor AI Watch correction: 2026 timeline">email a correction</a>.
+        </p>
+      )}
       <div class="yr-filter" role="group" aria-label="Show one kind of change">
         <button type="button" class="yr-chip" data-kind="" aria-pressed="true">All ({events.length})</button>
         {kinds.map((k) => <button type="button" class="yr-chip" data-kind={k} aria-pressed="false">{kindLabel[k]} ({count(k)})</button>)}

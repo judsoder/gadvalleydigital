@@ -152,7 +152,12 @@ const timeline = defineCollection({
   loader: glob({ pattern: '**/*.yaml', base: './data/timeline' }),
   schema: z.object({
     year: z.number().int(),
-    verification: z.object({ claude: date.nullable(), jud: date.nullable() }),
+    verification: z.object({
+      claude: date.nullable(),
+      jud: date.nullable(),
+      // How many entries the person signing off opened themselves. The page says so.
+      jud_sample: z.number().int().nonnegative().optional(),
+    }),
     note: z.string().default(''),
     events: z.array(
       z.object({

@@ -1,10 +1,12 @@
 # Dated changes to AI features during 2026, from each vendor's own pages.
 # checked: true means the quote and the date text were both found on the cited page in a browser on the claude date below.
 # Events are public only after verification.jud is set; preview builds show them as drafts.
+# Jud signed off Dec 26, 2026 on the basis of the machine check plus a sample he opened himself (jud_sample).
 year: 2026
 verification:
   claude: "2026-12-25"
-  jud: null
+  jud: "2026-12-26"
+  jud_sample: 10 # entries Jud opened himself on the sign-off page; all 10 found
 note: Backfill of 1 January to 30 November 2026 for the 25 tracked vendors. Later changes come from each vendor record's change log.
 events:
   - date: "2026-01-07"
