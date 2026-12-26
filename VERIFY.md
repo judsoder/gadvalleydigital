@@ -878,6 +878,11 @@ a different address." The page is rebuilt with `node tools/make-ledger-page.mjs 
 (18 the tool called visible, 2 inside a closed section). 20 of 20 agree with the tool. Twenty clean samples rule out
 a badly wrong tool; they cannot rule out a small error rate (by the usual rule of thumb, up to about one in seven).
 
+**Sign-off-day record, Dec 26.** When Jud signed off the 18 vendors (section 14), the tool was run on those records
+the same hour and saved to `data/evidence/2026-12-26/`: 186 quotes on 131 pages; 157 visible, 14 inside a closed
+section, 14 found without a browser, 0 missing, 1 unreadable (the same Adobe blog post). This is the first sign-off
+with a dated record of every quote behind it.
+
 **Decisions for Jud**
 - [ ] The tool presents as an ordinary browser, obeys robots.txt, and falls back to a named bot and then curl. Keep,
       or restrict it to the named bot (which a third of pages refuse)?
