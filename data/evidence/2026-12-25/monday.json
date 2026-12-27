@@ -1,0 +1,284 @@
+{
+ "vendor": "monday",
+ "date": "2026-12-25",
+ "tool": "pipeline/evidence.mjs",
+ "counts": {
+  "visible": 12
+ },
+ "quotes": [
+  {
+   "where": "ai_features[0].evidence[0]",
+   "url": "https://monday.com/w/faqs",
+   "quote": "AI capabilities are automatically enabled in all monday.com accounts.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "rom your interactions with AI, this allows us to continually improve the platform and ensure the best output for your work. Your data is not used to train AI models. What if I can't find these AI features in my account? ",
+   "after": " If you can't find AI-labeled features in your boards or columns, you can contact your monday.com admin, or account representative, or reach out to support. Which AI models does monday AI use? monday.com powers its AI ca",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "monday.com FAQs | Platform, Pricing, Security, AI & Product Questions",
+   "page_chars": 50306,
+   "page_sha256": "8f31b035b33e925e66761924103af51b7a748d1bb4df8bd325c9368bc5c99f2a",
+   "page_dates": {
+    "http_last_modified": "Wed, 23 Dec 2026 10:58:03 GMT"
+   },
+   "checked_at": "2026-12-25T06:12:16.557Z"
+  },
+  {
+   "where": "ai_features[0].evidence[1]",
+   "url": "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions",
+   "quote": "Note: This tab is only available on the Enterprise plan.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ntral place to manage and monitor AI across the account. From here, you can control access to AI features, review how AI credits are being used, set usage limits, and manage AI access across your account. AI permissions ",
+   "after": " The AI permissions tab lets you control AI access at the account level. Once AI is enabled, the page is organized into two main sections: AI agents and AI features. Every agent type is managed at the top of this tab: us",
+   "landed_on": "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions-and-Governance",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI Permissions and Governance – Support",
+   "page_chars": 10533,
+   "page_sha256": "df5249389e960fd3842cd05530edbdb6b5aff9546b5878318e1943c7f0ca0fce",
+   "page_dates": {
+    "help_center_created": "2025-11-10T09:57:04Z",
+    "help_center_edited": "2026-09-14T09:32:17Z"
+   },
+   "checked_at": "2026-12-25T06:12:20.243Z"
+  },
+  {
+   "where": "ai_features[1].evidence[0]",
+   "url": "https://support.monday.com/hc/en-us/articles/26084731985042-Executive-Sprint-Summary-with-AI",
+   "quote": "The sprint summary feature is turned on by default.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "tems - AI-driven suggestions to enhance future sprints ranging from improving task estimation to enhancing team collaboration Agile insights - seamlessly integrated into the summary for a familiar and comprehensive view ",
+   "after": " If you do not want the summary to be generated, you can turn it off in your board's settings. Last modified on March 9, 2026 Related content Sprint management with monday dev Get started with monday dev Enhance sprint p",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Executive Sprint Summary with AI – Support",
+   "page_chars": 6375,
+   "page_sha256": "ea19e53521a8a2c2d010a7b64ea7c21fb539640c83c11f47d3dd881207f8238b",
+   "page_dates": {
+    "help_center_created": "2025-04-16T13:31:50Z",
+    "help_center_edited": "2025-04-22T08:30:24Z"
+   },
+   "checked_at": "2026-12-25T06:12:20.287Z"
+  },
+  {
+   "where": "ai_features[2].evidence[0]",
+   "url": "https://support.monday.com/hc/en-us/articles/38507028226066-Managing-permissions-for-monday-service-AI-agents",
+   "quote": "Turning this off disables every Service AI agent immediately, whether it was active or not",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ce settings. As an admin, you can turn this on or off for the entire account. To manage this, click on your profile picture, go to Administration, then AI governance, Settings, and use the Enable monday AI toggle. Note: ",
+   "after": ", and no one can manage agents while it's off. Turning it back on doesn't automatically restore agents to their previous state; each one keeps whatever status it had when AI was disabled. Set granular permissions On the ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Managing permissions for monday service AI agents – Support",
+   "page_chars": 6921,
+   "page_sha256": "dff1a093289030f5da1e04efb4d2367c9b54e393458b87def715bfdfcc21d51e",
+   "page_dates": {
+    "help_center_created": "2026-08-31T08:26:47Z",
+    "help_center_edited": "2026-08-31T11:18:43Z"
+   },
+   "checked_at": "2026-12-25T06:12:20.306Z"
+  },
+  {
+   "where": "ai_features[3].evidence[0]",
+   "url": "https://support.monday.com/hc/en-us/articles/35696101067154",
+   "quote": "By default, when MCP is enabled it works across all workspaces in your account.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": ". For example, to allow Microsoft Copilot but block other AI agents from accessing your monday data through MCP, leave the two Microsoft options checked and uncheck Public Hosted MCP. Restrict MCP to specific workspaces ",
+   "after": " If you want to limit it, for example to keep sensitive workspaces excluded, you can scope it down. Where to find it 1Open the Admin panel. 2Go to Apps. 3Find monday MCP in the list and open its Permissions. 4Under App m",
+   "landed_on": "https://support.monday.com/hc/en-us/articles/35696101067154-Managing-AI-Connectors-and-MCP-Access",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Managing AI Connectors and MCP Access – Support",
+   "page_chars": 9661,
+   "page_sha256": "d8ca4b0b18d9fb19ca81505b042dd4ea5b44fed7ad273f5a3250b06321bd7b58",
+   "page_dates": {
+    "help_center_created": "2026-05-19T06:22:58Z",
+    "help_center_edited": "2026-06-14T08:15:10Z"
+   },
+   "checked_at": "2026-12-25T06:12:23.600Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[0]",
+   "url": "https://monday.com/w/ai-trust-center",
+   "quote": "We do not use your input or output to train machine-learning models, and we don’t allow others to do so.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "al AI across our platform and product suite. End-to-end privacy and protection for your data We implement multiple layers of security and moderation to ensure safe and reliable AI experiences. Putting your privacy first ",
+   "after": " Enterprise-grade encryption We use industry-leading encryption to safeguard your data. All information is encrypted both in transit (TLS 1.3) and at rest (AES-256), ensuring protection against unauthorized access. Stayi",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI trust center",
+   "page_chars": 7017,
+   "page_sha256": "ae1777618f88510501be61353d741045d2e18b952dca06b463532b368d757f5c",
+   "page_dates": {
+    "http_last_modified": "Tue, 22 Dec 2026 11:42:48 GMT"
+   },
+   "checked_at": "2026-12-25T06:12:44.839Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[1]",
+   "url": "https://monday.com/l/privacy/ai/",
+   "quote": "To clarify, regardless of whether your Admin(s) opts-out, such data will not be used to train models.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": " parties and may be retained by us for up to 60 days. Your Admin(s) can opt-out your Account from use of Customer Data and/or Content to improve our Services, by contacting our Support here or via ai-support@monday.com. ",
+   "after": " 7. Acceptable Use Policies. You acknowledge and agree that you must use monday AI in accordance with our Acceptable Use Policy, and that your use of monday AI is also subject to our AI related model providers policies, ",
+   "landed_on": "https://monday.com/l/legal/ai/",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "monday AI Terms and Conditions - monday.com Legal Portal",
+   "page_chars": 18689,
+   "page_sha256": "48105cfc91cd8e56ba04d8ed04217b8e49e468ddc4bd57674fc3efdd48d0a080",
+   "page_dates": {
+    "article:modified_time": "2026-05-06T15:03:46+00:00"
+   },
+   "checked_at": "2026-12-25T06:12:45.794Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[2]",
+   "url": "https://support.monday.com/hc/en-us/articles/23227256685842",
+   "quote": "Can I opt out of monday.com's temporary access to my content for Improvement?",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " from your interactions with monday AI. This allows us to detect and prevent harmful or unlawful activities, comply with legal obligations, and continually improve the platform. Your data is not used to train AI models. ",
+   "after": " Yes, you can opt out by submitting a request via ai-support@monday.com or by contacting your account representative. If your email address is linked to multiple monday.com accounts, please specify in your request which ",
+   "landed_on": "https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI FAQs – Support",
+   "page_chars": 13420,
+   "page_sha256": "48198d4f3d7627677170cc46166cec67a9c7a8b2cfc97edd6c66edcfaafbbd99",
+   "page_dates": {
+    "help_center_created": "2024-12-11T16:05:26Z",
+    "help_center_edited": "2026-09-17T10:11:17Z"
+   },
+   "checked_at": "2026-12-25T06:12:46.254Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[3]",
+   "url": "https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs",
+   "quote": "monday.com’s agreements explicitly prohibit the use of customer data for model training or any purpose other than processing the specific request.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "rs store our data and do they use it for training? monday.com's AI model providers operate under Zero Data Retention commitments. This means they do not store any customer data processed through monday AI. Additionally, ",
+   "after": " In cases where the AI models are hosted on monday.com-controlled servers (such as AWS Bedrock, Azure AI, and Vertex), the model providers do not have any access to customer data at all. Some models, for example Fable 5 ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI FAQs – Support",
+   "page_chars": 13420,
+   "page_sha256": "48198d4f3d7627677170cc46166cec67a9c7a8b2cfc97edd6c66edcfaafbbd99",
+   "page_dates": {
+    "help_center_created": "2024-12-11T16:05:26Z",
+    "help_center_edited": "2026-09-17T10:11:17Z"
+   },
+   "checked_at": "2026-12-25T06:12:50.957Z"
+  },
+  {
+   "where": "model_providers.evidence[0]",
+   "url": "https://monday.com/w/ai-trust-center",
+   "quote": "monday.com leverages LLMs through managed APIs from Microsoft Azure and AWS Bedrock, ensuring data privacy and security with zero retention policies.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ed fairness, transparency, and accountability in our AI design to safeguard against harmful or biased content, proactively mitigating risks and upholding ethical standards. How do we guarantee secure AI data processing? ",
+   "after": " These providers do not store or use user inputs or outputs for model training and enforce comprehensive encryption. monday.com's AI Evaluation framework Guardrails AI Gateaway Rate limits Token limits Moderation & Secur",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI trust center",
+   "page_chars": 7017,
+   "page_sha256": "ae1777618f88510501be61353d741045d2e18b952dca06b463532b368d757f5c",
+   "page_dates": {
+    "http_last_modified": "Tue, 22 Dec 2026 11:42:48 GMT"
+   },
+   "checked_at": "2026-12-25T06:12:44.839Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[0]",
+   "url": "https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs",
+   "quote": "monday.com’s AI model providers operate under Zero Data Retention commitments.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "they meet our standards before deployment. You can find the most up to date list of our AI providers on our Sub Processor List. How long do monday.com's AI model providers store our data and do they use it for training? ",
+   "after": " This means they do not store any customer data processed through monday AI. Additionally, monday.com's agreements explicitly prohibit the use of customer data for model training or any purpose other than processing the ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI FAQs – Support",
+   "page_chars": 13420,
+   "page_sha256": "48198d4f3d7627677170cc46166cec67a9c7a8b2cfc97edd6c66edcfaafbbd99",
+   "page_dates": {
+    "help_center_created": "2024-12-11T16:05:26Z",
+    "help_center_edited": "2026-09-17T10:11:17Z"
+   },
+   "checked_at": "2026-12-25T06:12:50.957Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[1]",
+   "url": "https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs",
+   "quote": "Some models, for example Fable 5 by Anthropic, may retain input and output data for a limited 30-day period if enabled.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " processing the specific request. In cases where the AI models are hosted on monday.com-controlled servers (such as AWS Bedrock, Azure AI, and Vertex), the model providers do not have any access to customer data at all. ",
+   "after": " This data is used solely to support automated and human harm-prevention processes and is strictly excluded from model training. Such models are enabled via the Admin settings. What datasets are used to power monday.com'",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI FAQs – Support",
+   "page_chars": 13420,
+   "page_sha256": "48198d4f3d7627677170cc46166cec67a9c7a8b2cfc97edd6c66edcfaafbbd99",
+   "page_dates": {
+    "help_center_created": "2024-12-11T16:05:26Z",
+    "help_center_edited": "2026-09-17T10:11:17Z"
+   },
+   "checked_at": "2026-12-25T06:12:50.957Z"
+  }
+ ]
+}

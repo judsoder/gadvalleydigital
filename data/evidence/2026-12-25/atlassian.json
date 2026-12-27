@@ -1,0 +1,367 @@
+{
+ "vendor": "atlassian",
+ "date": "2026-12-25",
+ "tool": "pipeline/evidence.mjs",
+ "counts": {
+  "visible": 9,
+  "collapsed": 7
+ },
+ "quotes": [
+  {
+   "where": "ai_features[0].evidence[0]",
+   "url": "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/",
+   "quote": "Rovo is available for apps on Standard, Premium, and Enterprise plans. Everyone in your organization will have access to Rovo features.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "an do this? Role:Organization admin Atlassian Cloud: Standard, Premium, Enterprise Atlassian Government Cloud: Not available All references to Rovo in this documentation include Rovo AI-enabled features and AI features. ",
+   "after": " Some apps, such as Jira Service Management and Bitbucket Cloud, may need extra configuration in their admin settings to manage Rovo features. Rovo is not available in Atlassian Government organizations. Supported apps f",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage Rovo access | Atlassian Support",
+   "page_chars": 23218,
+   "page_sha256": "94f62215dc92873fd104b350ad28032e7c59177068927cd9501ad89315e59318",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:59:16 GMT"
+   },
+   "checked_at": "2026-12-25T06:06:03.643Z"
+  },
+  {
+   "where": "ai_features[0].evidence[1]",
+   "url": "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/",
+   "quote": "Select AI and Rovo, then Access.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " sandbox environments, some features may not be available because of the environment's specific settings and features. To block an app: Go to Atlassian Administration. Select your organization if you have more than one. ",
+   "after": " From here, you can configure which apps have access to Rovo features. Select Add app. You'll see a list of apps that have Rovo features. Select the apps you want to disable Rovo features for. Review your selection. Sele",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage Rovo access | Atlassian Support",
+   "page_chars": 23218,
+   "page_sha256": "94f62215dc92873fd104b350ad28032e7c59177068927cd9501ad89315e59318",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:59:16 GMT"
+   },
+   "checked_at": "2026-12-25T06:06:03.643Z"
+  },
+  {
+   "where": "ai_features[0].evidence[2]",
+   "url": "https://www.atlassian.com/trust/ai",
+   "quote": "We currently only offer opt-out controls for AI features at the app level.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "collapsed",
+   "note": null,
+   "flags": [
+    "in_closed_section"
+   ],
+   "before": "learn more about managing AI in your apps in our documentation. To see a list of Rovo features available with AI activated, see our documentation.Can I limit the data or restrict the data that is shared with AI and Rovo?",
+   "after": "As a reminder, Rovo Search, Studio, and Bookmarks features are always available and always on, as they are now part of the Atlassian platform. You can learn more about the available opt-out controls in our documentation.",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI Trust Center - Atlassian",
+   "page_chars": 25920,
+   "page_sha256": "d36ab6c09da4adf4fa467d91f25da990caee10690e703ddb41ed27de192da37f",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:06:08.044Z"
+  },
+  {
+   "where": "ai_features[1].evidence[0]",
+   "url": "https://www.atlassian.com/hu/trust/ai",
+   "quote": "Rovo Search, Studio, and Bookmarks features are always available and always on, as they are now part of the Atlassian platform.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "collapsed",
+   "note": null,
+   "flags": [
+    "locale_address",
+    "landed_elsewhere",
+    "in_closed_section"
+   ],
+   "before": "tures available with AI activated, see our documentation.Can I limit the data or restrict the data that is shared with AI and Rovo?We currently only offer opt-out controls for AI features at the app level.As a reminder, ",
+   "after": " You can learn more about the available opt-out controls in our documentation.You can also configure an allowlist or blocklist to limit the content indexed by Rovo from Google Drive or Microsoft SharePoint. To configure ",
+   "landed_on": "https://www.atlassian.com/trust/ai",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI Trust Center - Atlassian",
+   "page_chars": 25920,
+   "page_sha256": "d36ab6c09da4adf4fa467d91f25da990caee10690e703ddb41ed27de192da37f",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:06:11.646Z"
+  },
+  {
+   "where": "ai_features[2].evidence[0]",
+   "url": "https://support.atlassian.com/trello/docs/activate-atlassian-intelligence-for-your-trello-workspace/",
+   "quote": "AI is automatically activated in all Standard and Premium Workspaces unless you have opted out of this experience before 9 July 2024.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ively. Here are some resources to help you learn more about AI: Understand AI Check if it's right for your organization See the AI features Trello provides Activate or deactivate AI in your Standard or Premium Workspace ",
+   "after": " However, AI can be deactivated or re-activated at any time by following these steps. Only Workspace admins will be able to change these settings. Open your Premium Workspace. Go to your Workspace settings. Under AI, use",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Activate AI for your Trello Workspace or Enterprise | Trello | Atlassian Support",
+   "page_chars": 18168,
+   "page_sha256": "100b163c269b6abad24a9778af9885cfaf0eb3521d9bbc1965cd52e9c9d1f083",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:58:08 GMT"
+   },
+   "checked_at": "2026-12-25T06:06:13.216Z"
+  },
+  {
+   "where": "ai_features[3].evidence[0]",
+   "url": "https://support.atlassian.com/organization-administration/docs/atlassian-hosted-llms/",
+   "quote": "When this setting is enabled, no customer data leaves Atlassian’s Cloud boundary for LLM processing.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "sing to that provider alone.) These customers can opt into Atlassian-hosted LLMs, allowing organizations with Cloud Enterprise to confidently adopt Rovo AI features while meeting their security and compliance standards. ",
+   "after": " How Atlassian‐hosted LLMs work Rovo normally uses dynamic routing between trusted third‐party LLMs and Atlassian‐hosted LLMs to select the best model for each request. It runs on infrastructure managed by Atlassian and ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Atlassian-hosted LLMs | Atlassian Support",
+   "page_chars": 22685,
+   "page_sha256": "3fe2a17c5259f79a64c608a3c57e08a71242b91b51a2e4056dafcb5526125096",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:59:37 GMT"
+   },
+   "checked_at": "2026-12-25T06:06:15.950Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[0]",
+   "url": "https://support.atlassian.com/rovo/kb/How-Rovo-customer-data-is-handled/",
+   "quote": "is never shared with third-party AI providers to train, fine-tune, or improve their AI models or services.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": ". Solution When you use Rovo, your data is not used by third-party-hosted LLM providers for training Customer data, including data submitted to or generated by Rovo and Atlassian Intelligence, metadata, and in-app data, ",
+   "after": " Our third-party hosted LLM partners operate under strict zero data retention (ZDR) agreements. How Data is Processed Atlassian may use metadata to fine-tune open-source models that operate strictly within Atlassian's in",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "How Rovo customer data is handled | Rovo | Atlassian Support",
+   "page_chars": 6339,
+   "page_sha256": "d70fee43419fef606f5f6478fdca5b933aa48ccf862d907245aa09ae516a08e6",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:54:53 GMT"
+   },
+   "checked_at": "2026-12-25T06:06:19.856Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[1]",
+   "url": "https://support.atlassian.com/security-and-access-policies/docs/understand-data-contribution/",
+   "quote": "can be used in accordance with your settings to improve our apps and AI experiences for all customers.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ms achieve more with our platform. A big part of that is building meaningful AI experiences that are genuinely useful in your day‐to‐day. With data contribution, metadata and in-app data from your Atlassian organization ",
+   "after": " This allows us to learn from richer, more diverse customer data and usage patterns, so we can deliver enhanced AI capabilities that unlock even greater value across your organization. For example, it enables smarter ass",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Understand data contribution | Atlassian Support",
+   "page_chars": 16678,
+   "page_sha256": "d1d7c9ecf7825c27fe038a32b95294efa9e0b4de83b52dce426f1573b87f0d59",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:59:40 GMT"
+   },
+   "checked_at": "2026-12-25T06:06:21.770Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[2]",
+   "url": "https://www.atlassian.com/trust/ai/data-contribution/faqs",
+   "quote": "If your Atlassian organization has an active Enterprise plan, you can opt-out of metadata contribution.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "collapsed",
+   "note": null,
+   "flags": [
+    "in_closed_section"
+   ],
+   "before": "ution due to their compliance requirements, so default settings are not available.Visit Atlassian Administration to see your organization's specific data contribution settings.Can I adjust data contribution for metadata?",
+   "after": "If your Atlassian organization's highest active plan is Free, Standard, or Premium, metadata contribution is always on, and you're not able to opt-out.All metadata is de-identified and aggregated before it is used to imp",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data contribution FAQs",
+   "page_chars": 41705,
+   "page_sha256": "bdff2e60228b8b35e70d508411c1bbf74516f0de24bec1422050ba1be9421a1e",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:06:23.362Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[3]",
+   "url": "https://www.atlassian.com/trust/ai/data-contribution/faqs",
+   "quote": "Data contribution default settings follow the highest active plan in each Atlassian cloud organization.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "collapsed",
+   "note": null,
+   "flags": [
+    "in_closed_section"
+   ],
+   "before": "view and adjust our data contribution settings?Organization admins can view and adjust data contribution settings in Atlassian Administration.What are the default data contribution settings for my Atlassian organization?",
+   "after": "FreeMetadata: OnIn-app data: OnStandardMetadata: OnIn-app data: OnPremiumMetadata: OnIn-app data: OffEnterpriseMetadata: OnIn-app data: OffSome Atlassian cloud organizations are excluded from data contribution due to the",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data contribution FAQs",
+   "page_chars": 41705,
+   "page_sha256": "bdff2e60228b8b35e70d508411c1bbf74516f0de24bec1422050ba1be9421a1e",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:06:23.362Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[4]",
+   "url": "https://www.atlassian.com/trust/ai/data-contribution/faqs",
+   "quote": "Common patterns are phrases, keywords, and topics we extract from search queries and results, Rovo Chat (conversations, prompts, and responses), and custom configuration data",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "collapsed",
+   "note": null,
+   "flags": [
+    "in_closed_section"
+   ],
+   "before": " statistical characteristics, numeric fields, and derivatives of your in-app data.Examples of content attributes may include the number of story points assigned to a Jira work item or the complexity of a Confluence page.",
+   "after": " that are frequently seen across many customers, while omitting rare data that may be unique to your organization.Examples of common patterns may include common words, phrases, or Rovo Chat prompt topics that are frequen",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data contribution FAQs",
+   "page_chars": 41705,
+   "page_sha256": "bdff2e60228b8b35e70d508411c1bbf74516f0de24bec1422050ba1be9421a1e",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:06:23.362Z"
+  },
+  {
+   "where": "model_providers.evidence[0]",
+   "url": "https://www.atlassian.com/trust/ai",
+   "quote": "By default, Rovo leverages dynamic routing between models. This means Rovo uses a mixture of Atlassian-hosted and third-party LLM providers.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "collapsed",
+   "note": null,
+   "flags": [
+    "in_closed_section"
+   ],
+   "before": " use to train or improve their services. Each data request is sent to the external provider individually over an SSL-encrypted service to process and send back to Atlassian.Can I limit which LLM providers are being used?",
+   "after": " Eligible customers can elect to use only Atlassian-hosted LLMs, restricting LLM usage to those within the Atlassian Cloud boundary. This functionality is available by request for Cloud Enterprise organizations. To initi",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI Trust Center - Atlassian",
+   "page_chars": 25920,
+   "page_sha256": "d36ab6c09da4adf4fa467d91f25da990caee10690e703ddb41ed27de192da37f",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:06:08.044Z"
+  },
+  {
+   "where": "model_providers.evidence[1]",
+   "url": "https://www.atlassian.com/trust/ai",
+   "quote": "Our features use dynamic routing to select the appropriate mix of models that can deliver the best experience and accuracy for each scenario.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "collapsed",
+   "note": null,
+   "flags": [
+    "in_closed_section"
+   ],
+   "before": "ma series and Nemotron series, alongside third-party hosted LLMs from OpenAI's GPT series of models, Anthropic's Claude series of models, and Google's Gemini series of models, to deliver the best outcomes for customers. ",
+   "after": "The LLM providers we use do not retain your inputs and outputs, or use them to improve their services.Please refer to our list of data sub-processors for more information on our third-party hosted LLM providers. You can ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI Trust Center - Atlassian",
+   "page_chars": 25920,
+   "page_sha256": "d36ab6c09da4adf4fa467d91f25da990caee10690e703ddb41ed27de192da37f",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:06:08.044Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[0]",
+   "url": "https://support.atlassian.com/rovo/kb/How-Rovo-customer-data-is-handled/",
+   "quote": "Our third-party hosted LLM partners operate under strict zero data retention (ZDR) agreements.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "er data, including data submitted to or generated by Rovo and Atlassian Intelligence, metadata, and in-app data, is never shared with third-party AI providers to train, fine-tune, or improve their AI models or services. ",
+   "after": " How Data is Processed Atlassian may use metadata to fine-tune open-source models that operate strictly within Atlassian's infrastructure, solely to improve the quality of responses and experiences we deliver to customer",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "How Rovo customer data is handled | Rovo | Atlassian Support",
+   "page_chars": 6339,
+   "page_sha256": "d70fee43419fef606f5f6478fdca5b933aa48ccf862d907245aa09ae516a08e6",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:54:53 GMT"
+   },
+   "checked_at": "2026-12-25T06:06:19.856Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[1]",
+   "url": "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features",
+   "quote": "certain AI providers like OpenAI may process data in non-EU regions.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "vironments based on your organization's privacy needs. Any data processed through AI, including Rovo features, is securely transferred using SSL encryption and adheres to Atlassian's data protection guidelines. However, ",
+   "after": " More about our data processing practices and sub-processors Was this helpful? Yes No Provide feedback about this article Still need help? The Atlassian Community is here for you. Ask the Community Manage Rovo AI Manage ",
+   "landed_on": "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage Rovo access | Atlassian Support",
+   "page_chars": 23218,
+   "page_sha256": "94f62215dc92873fd104b350ad28032e7c59177068927cd9501ad89315e59318",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:59:16 GMT"
+   },
+   "checked_at": "2026-12-25T06:06:24.517Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[2]",
+   "url": "https://support.atlassian.com/rovo/docs/accessing-chat/",
+   "quote": "Rovo Chat stores your prompts and the answers you receive for 30 days, allowing the opportunity to retrieve your conversation history.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "elect Ask Rovo from the top navigation bar, near your profile avatar Type /ai or /rovo wherever you're working and select Ask Rovo Add the Rovo browser extension to access Rovo from your toolbar Manage your Chat history ",
+   "after": " These chats are private and only visible to you. To view your chat history, select the three-line hamburger menu in the top-left of Chat. The heading, Chats, contains an expandable list of your most recent conversations",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Open and manage Rovo Chat conversations | Rovo | Atlassian Support",
+   "page_chars": 9847,
+   "page_sha256": "5503b2357354b993422d6d165a64178bb075e2c2dc65d47f5733a37f7f772203",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:59:03 GMT"
+   },
+   "checked_at": "2026-12-25T06:06:27.759Z"
+  }
+ ]
+}

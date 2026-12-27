@@ -1,0 +1,207 @@
+{
+ "vendor": "loom",
+ "date": "2026-12-25",
+ "tool": "pipeline/evidence.mjs",
+ "counts": {
+  "visible": 8,
+  "collapsed": 1
+ },
+ "quotes": [
+  {
+   "where": "ai_features[0].evidence[0]",
+   "url": "https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/",
+   "quote": "Our Business + AI and Enterprise plans automatically include Loom AI functionality. However, workspace admins can easily disable Loom AI for workspace members.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "Skip to main content Documentation Resources Contact us Sign in Atlassian Support Loom Resources Record, manage and edit your videos Automate daily tasks with AI Turn off Loom AI (Business + AI and Enterprise) ",
+   "after": " Our Business + AI and Enterprise plans automatically include Loom AI functionality. However, workspace admins can easily disable Loom AI for workspace members. As of October 2026, Loom AI settings will begin moving to A",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Turn off Loom AI (Business + AI and Enterprise) | Loom | Atlassian Support",
+   "page_chars": 16258,
+   "page_sha256": "783dedea64fbed19fa713871342c9471a66523b0fad2f1417131326b28ad1146",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:58:13 GMT"
+   },
+   "checked_at": "2026-12-25T06:11:18.513Z"
+  },
+  {
+   "where": "ai_features[0].evidence[1]",
+   "url": "https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/",
+   "quote": "Choose whether to keep AI on or turn it off for all workspace members.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " or remove AI access. If you grant AI access, Loom appears in the list of AI-enabled apps. When a Loom workspace isn't yet integrated with an Atlassian organization Go to Workspace settings, then select the Loom AI tab. ",
+   "after": " You can change this setting later. If I turn off Loom AI, what features will be disabled? Loom AI titles, summaries & chapters AI tasks Semantic search Overlays AI workflows (write a message or document, create a Jira w",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Turn off Loom AI (Business + AI and Enterprise) | Loom | Atlassian Support",
+   "page_chars": 16258,
+   "page_sha256": "783dedea64fbed19fa713871342c9471a66523b0fad2f1417131326b28ad1146",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:58:13 GMT"
+   },
+   "checked_at": "2026-12-25T06:11:18.513Z"
+  },
+  {
+   "where": "ai_features[0].evidence[2]",
+   "url": "https://support.atlassian.com/loom/docs/loom-ai-features/",
+   "quote": "Auto titles are now available on all plans for any new videos that you record.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "dual video, you can do so by toggling settings in your editing side panel. Workspace settings: If you're an admin of a Business + AI or Enterprise workspace, you can turn AI settings on or off for all workspace members. ",
+   "after": " All other Loom AI features are available for videos recorded after purchasing Business + AI or Enterprise. AI summaries, titles, and chapters are supported on the Loom iOS app (Android app is not supported). Loom AI is ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Loom AI features | Loom | Atlassian Support",
+   "page_chars": 19568,
+   "page_sha256": "6c7d5b0f3a08d3f7a691d26a3c98140d9c0685124b712db951ead4c9d94e6ff0",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:59:30 GMT"
+   },
+   "checked_at": "2026-12-25T06:11:22.971Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[0]",
+   "url": "https://support.atlassian.com/security-and-access-policies/docs/data-contribution-settings-availability/",
+   "quote": "Atlassian doesn’t use metadata or in-app data from apps that do not yet have data contribution settings available, such as Loom or Bitbucket.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "re about this change Currently, data contribution settings apply to metadata and in-app data from the following apps: Confluence Jira Jira Service Management Platform apps More about data contribution from platform apps ",
+   "after": " When data contribution settings become available for those apps, we'll notify organizations with those apps. Data contribution settings are available at the Atlassian organization level and the default settings are dete",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data contribution settings availability | Atlassian Support",
+   "page_chars": 16229,
+   "page_sha256": "23599412ef248d8a7d4149005dbd4a50a8a9e31f514ed89f5e3021a421af355b",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:58:27 GMT"
+   },
+   "checked_at": "2026-12-25T06:11:23.089Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[1]",
+   "url": "https://www.atlassian.com/legal/ai-terms",
+   "quote": "Atlassian must not permit its subcontractors to use Input or Output to train or improve their models.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " in product (for instance, as \"Uses AI\") or in Documentation. 2. Input and Output 2.1. Atlassian Obligations. The AI Offerings provide Output in response to Input. Input and Output are Customer Data under the Agreement. ",
+   "after": " The Documentation provides more information about Atlassian's use of Input and Output and the privacy preserving measures Atlassian applies. 2.2. Additional Customer Obligations, Restrictions and Disclaimers. (a) Output",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Atlassian AI Terms | Atlassian",
+   "page_chars": 19089,
+   "page_sha256": "5822d9be8955e331c71a2e30a8a412408f5adda680c6c1f9b57fee7c0feddc51",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:11:25.765Z"
+  },
+  {
+   "where": "model_providers.evidence[0]",
+   "url": "https://support.atlassian.com/loom/docs/loom-ai-features/",
+   "quote": "OpenAI receives transcript data as text files to generate titles, summaries, chapters, and text documents.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "n addition to recordings made within Loom. Upload videos from other tools or your device and automatically generate clear titles, concise summaries, chapters, transcripts, and more. FAQ What data do LLMs have access to? ",
+   "after": " OpenAI does not receive video or audio content. OpenAI does not receive any transcript data when Loom AI is not used. Google Gemini receives video and audio content to generate Action Plans for AI Agents. Neither OpenAI",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Loom AI features | Loom | Atlassian Support",
+   "page_chars": 19568,
+   "page_sha256": "6c7d5b0f3a08d3f7a691d26a3c98140d9c0685124b712db951ead4c9d94e6ff0",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:59:30 GMT"
+   },
+   "checked_at": "2026-12-25T06:11:22.971Z"
+  },
+  {
+   "where": "model_providers.evidence[1]",
+   "url": "https://support.atlassian.com/loom/docs/loom-ai-features/",
+   "quote": "Google Gemini receives video and audio content to generate Action Plans",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "I receives transcript data as text files to generate titles, summaries, chapters, and text documents. OpenAI does not receive video or audio content. OpenAI does not receive any transcript data when Loom AI is not used. ",
+   "after": " for AI Agents. Neither OpenAI nor any other LLM provider retains your inputs and outputs. Which LLMs are being used? Loom uses Open AI's GPT and Google's Gemini series of models, as well as open-source self-hosted model",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Loom AI features | Loom | Atlassian Support",
+   "page_chars": 19568,
+   "page_sha256": "6c7d5b0f3a08d3f7a691d26a3c98140d9c0685124b712db951ead4c9d94e6ff0",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:59:30 GMT"
+   },
+   "checked_at": "2026-12-25T06:11:22.971Z"
+  },
+  {
+   "where": "model_providers.evidence[2]",
+   "url": "https://www.atlassian.com/trust/ai",
+   "quote": "Our third-party hosted LLM partners, including OpenAI, Anthropic, and Google, operate under strict zero data retention (ZDR) agreements.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "collapsed",
+   "note": null,
+   "flags": [
+    "in_closed_section"
+   ],
+   "before": "ou using my inputs and outputs to train Atlassian apps and services?Atlassian does not share customer metadata or in-app data with our third-party-hosted LLM providers for them to use to train or improve their services. ",
+   "after": "Atlassian may use metadata to fine-tune open-source models that operate strictly within Atlassian's infrastructure, solely to improve the quality of responses and experiences we deliver to customers. This use of contribu",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "AI Trust Center - Atlassian",
+   "page_chars": 25920,
+   "page_sha256": "d36ab6c09da4adf4fa467d91f25da990caee10690e703ddb41ed27de192da37f",
+   "page_dates": {},
+   "checked_at": "2026-12-25T06:06:08.044Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[0]",
+   "url": "https://support.atlassian.com/loom/docs/configure-data-retention-rules-for-your-team/",
+   "quote": "You can set how long Loom videos should remain in your Workspace or a Space before automatic deletion.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ged through the legacy Loom admin console (not Atlassian administration), this feature is not available on your current plan. Admins on an Enterprise or Premium (Business+AI) plan have access to data retention features. ",
+   "after": " This is useful if you want videos to automatically delete after a certain amount of time has passed. You can configure retention periods separately for Loom videos and screenshots and for Meeting recordings. Below you c",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Configure data retention rules for your team | Loom | Atlassian Support",
+   "page_chars": 19710,
+   "page_sha256": "0a0294de19c47a71f6aeb446eec35899b3cc64f17c2b1bb16ea32830a18350fd",
+   "page_dates": {
+    "http_last_modified": "Thu, 24 Dec 2026 04:58:18 GMT"
+   },
+   "checked_at": "2026-12-25T06:11:30.668Z"
+  }
+ ]
+}

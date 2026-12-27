@@ -1,0 +1,195 @@
+{
+ "vendor": "clickup",
+ "date": "2026-12-25",
+ "tool": "pipeline/evidence.mjs",
+ "counts": {
+  "visible": 8
+ },
+ "quotes": [
+  {
+   "where": "ai_features[0].evidence[0]",
+   "url": "https://help.clickup.com/hc/en-us/articles/37837088720151",
+   "quote": "On existing paid plans, ClickUp AI is activated on a trial basis.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "o ClickUp AI features. ClickUp AI usage limits may change as we assess usage and costs. Some Workspaces see a new set of plans that include more ClickUp AI. Your current plan and features do not change. ClickUp AI trial ",
+   "after": " ClickUp AI features are built into the new plans. AI trial usage limits vary by plan. Purchase ClickUp AI Once your trial is over, upgrade to a new plan to keep using ClickUp AI. What are AI Credits? AI Credits are appl",
+   "landed_on": "https://help.clickup.com/hc/en-us/articles/37837088720151-How-are-AI-Credits-consumed",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "How are AI Credits consumed? – ClickUp Help",
+   "page_chars": 7825,
+   "page_sha256": "118c40857d8de24e57c2e410c155064e2854335b3f9b6b1c9b77435d11765273",
+   "page_dates": {
+    "help_center_created": "2026-01-21T18:50:36Z",
+    "help_center_edited": "2026-12-17T19:35:43Z"
+   },
+   "checked_at": "2026-12-25T06:06:56.089Z"
+  },
+  {
+   "where": "ai_features[0].evidence[1]",
+   "url": "https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people",
+   "quote": "Click the All AI Features in This Workspace toggle at the top of the page.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "orkspace opens, you'll be viewing one switch for all AI features, with a switch for each feature below it. Use the following controls on the page: Action How Turn every AI feature on or off for everyone in the Workspace ",
+   "after": " Turn one feature on or off Click its toggle at the right end of its row. Turn AI Notetaker on or off Click the AI Notetaker toggle under Additional AI Settings. Manage AI Notetaker recording, sharing, and retention Clic",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage ClickUp AI access for roles and people – ClickUp Help",
+   "page_chars": 9625,
+   "page_sha256": "0feff4868c3993080378facccda9907073a4e32b41aacd5211523d8311e81c64",
+   "page_dates": {
+    "help_center_created": "2026-11-04T22:58:08Z",
+    "help_center_edited": "2026-12-14T22:03:05Z"
+   },
+   "checked_at": "2026-12-25T06:06:56.240Z"
+  },
+  {
+   "where": "ai_features[1].evidence[0]",
+   "url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+   "quote": "ClickUp Brain uses models from OpenAI (ChatGPT), Anthropic (Claude), Google (Gemini), DeepSeek, Moonshot AI (Kimi), and NVIDIA (Nemotron).",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "cation We have achieved certification for ISO 42001, a rigorous standard for managing AI responsibly and securely. Contact sales@clickup.com for ClickUp's ISO certificates. Which AI models and versions does ClickUp use? ",
+   "after": " Super Agents use models from OpenAI (ChatGPT), Anthropic (Claude), Google (Gemini), and DeepSeek. In Brain, you can pick a supported external model or use ClickUp's recommended default. ClickUp tunes this default for th",
+   "landed_on": "https://help.clickup.com/hc/en-us/articles/15428419095831-ClickUp-AI-models-privacy-and-security-FAQ",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "ClickUp AI models, privacy, and security FAQ – ClickUp Help",
+   "page_chars": 14635,
+   "page_sha256": "bb34667da408a14e90d867fb2de72d342007ab402a2e7ef2576b9bef3a7883ff",
+   "page_dates": {
+    "help_center_created": "2023-06-19T21:59:00Z",
+    "help_center_edited": "2026-12-11T16:54:36Z"
+   },
+   "checked_at": "2026-12-25T06:06:59.159Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[0]",
+   "url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+   "quote": "ClickUp AI is not trained on data from your Workspace.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": ". On the Enterprise Plan, Workspace owners and admins can block these models with one setting. The setting blocks every model that doesn't offer zero data retention or that allows training, including models added later. ",
+   "after": " ClickUp has agreements with its large language model (LLM) partners that prohibit using your Workspace data for training and provide zero data retention. The agreements require our partners not to retain any data from y",
+   "landed_on": "https://help.clickup.com/hc/en-us/articles/15428419095831-ClickUp-AI-models-privacy-and-security-FAQ",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "ClickUp AI models, privacy, and security FAQ – ClickUp Help",
+   "page_chars": 14635,
+   "page_sha256": "bb34667da408a14e90d867fb2de72d342007ab402a2e7ef2576b9bef3a7883ff",
+   "page_dates": {
+    "help_center_created": "2023-06-19T21:59:00Z",
+    "help_center_edited": "2026-12-11T16:54:36Z"
+   },
+   "checked_at": "2026-12-25T06:06:59.159Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[1]",
+   "url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+   "quote": "Both providers may keep the data you send. ElevenLabs may also use that data to train its models.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "features. ClickUp AI refers to all of our AI features and interfaces, including Brain, Brain MAX, Autopilot Agents, and Super Agents. Seedance models from ByteDance and ElevenLabs models don't offer zero data retention. ",
+   "after": " Claude Fable 5.2 also doesn't offer zero data retention. Workspace owners and admins can turn these models off. AI ISO certification We have achieved certification for ISO 42001, a rigorous standard for managing AI resp",
+   "landed_on": "https://help.clickup.com/hc/en-us/articles/15428419095831-ClickUp-AI-models-privacy-and-security-FAQ",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "ClickUp AI models, privacy, and security FAQ – ClickUp Help",
+   "page_chars": 14635,
+   "page_sha256": "bb34667da408a14e90d867fb2de72d342007ab402a2e7ef2576b9bef3a7883ff",
+   "page_dates": {
+    "help_center_created": "2023-06-19T21:59:00Z",
+    "help_center_edited": "2026-12-11T16:54:36Z"
+   },
+   "checked_at": "2026-12-25T06:06:59.159Z"
+  },
+  {
+   "where": "model_providers.evidence[0]",
+   "url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+   "quote": "Seedance models from ByteDance and ElevenLabs models don't offer zero data retention.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "These are frequently asked questions about the privacy and security of our ClickUp AI features. ClickUp AI refers to all of our AI features and interfaces, including Brain, Brain MAX, Autopilot Agents, and Super Agents. ",
+   "after": " Both providers may keep the data you send. ElevenLabs may also use that data to train its models. Claude Fable 5.2 also doesn't offer zero data retention. Workspace owners and admins can turn these models off. AI ISO ce",
+   "landed_on": "https://help.clickup.com/hc/en-us/articles/15428419095831-ClickUp-AI-models-privacy-and-security-FAQ",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "ClickUp AI models, privacy, and security FAQ – ClickUp Help",
+   "page_chars": 14635,
+   "page_sha256": "bb34667da408a14e90d867fb2de72d342007ab402a2e7ef2576b9bef3a7883ff",
+   "page_dates": {
+    "help_center_created": "2023-06-19T21:59:00Z",
+    "help_center_edited": "2026-12-11T16:54:36Z"
+   },
+   "checked_at": "2026-12-25T06:06:59.159Z"
+  },
+  {
+   "where": "model_providers.evidence[1]",
+   "url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+   "quote": "Workspace owners and admins can turn these models off.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ByteDance and ElevenLabs models don't offer zero data retention. Both providers may keep the data you send. ElevenLabs may also use that data to train its models. Claude Fable 5.2 also doesn't offer zero data retention. ",
+   "after": " AI ISO certification We have achieved certification for ISO 42001, a rigorous standard for managing AI responsibly and securely. Contact sales@clickup.com for ClickUp's ISO certificates. Which AI models and versions doe",
+   "landed_on": "https://help.clickup.com/hc/en-us/articles/15428419095831-ClickUp-AI-models-privacy-and-security-FAQ",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "ClickUp AI models, privacy, and security FAQ – ClickUp Help",
+   "page_chars": 14635,
+   "page_sha256": "bb34667da408a14e90d867fb2de72d342007ab402a2e7ef2576b9bef3a7883ff",
+   "page_dates": {
+    "help_center_created": "2023-06-19T21:59:00Z",
+    "help_center_edited": "2026-12-11T16:54:36Z"
+   },
+   "checked_at": "2026-12-25T06:06:59.159Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[0]",
+   "url": "https://clickup.com/ai",
+   "quote": "We don't allow third-party AI providers to store any of your data.",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [
+    "landed_elsewhere"
+   ],
+   "before": "ammate 8:07:52 PM • in Team Updates Changed status on task 8:06:41 PM • in Bug Fixes Update database entry 8:05:28 PM • in Data Sync Generate analytics report 8:04:15 PM • in Weekly Stats Zero third-party data retention ",
+   "after": " n2j/)fIk5m(\\s9ZrL:XG<}#IlgUeyi46P(z2w-FbarSLi2oc+6-<Sm%JS-oPKHFZ8zC5]-(eV*]1$_F4nO/\\RtI+yuPf{&u$K_ymq[1V:adb20YQ2kw|P<kD@!G2bAJX0PdmkvmMx/GvpP>Z@CJM=-Yo*1{zD]4(CCGMXGl$<Au_NtsdwVT0[o_GQ\\({H(P^x#vjCZxDP&>Av|V/R/;WA6mF;e-",
+   "landed_on": "https://clickup.com/brain",
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "ClickUp Brain² | One AI to Replace them All",
+   "page_chars": 33322,
+   "page_sha256": "838b0d8074c95484b16ee1221426feeafac5478cf8f3baa231fa81b9fab49ad5",
+   "page_dates": {
+    "http_last_modified": "Wed, 23 Dec 2026 22:25:40 GMT"
+   },
+   "checked_at": "2026-12-25T06:07:04.084Z"
+  }
+ ]
+}

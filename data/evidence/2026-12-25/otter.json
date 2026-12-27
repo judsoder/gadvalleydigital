@@ -1,0 +1,213 @@
+{
+ "vendor": "otter",
+ "date": "2026-12-25",
+ "tool": "pipeline/evidence.mjs",
+ "counts": {
+  "visible": 9
+ },
+ "quotes": [
+  {
+   "where": "ai_features[0].evidence[0]",
+   "url": "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-Otter-Notetaker-from-automatically-joining-your-meetings",
+   "quote": "On the Meetings tab, click on AI Notetaker settings and select Meetings I manually select.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "oin your synced calendar events. There are multiple ways to access your Notetaker meeting auto-join settings. Homepage AI Notetaker Settings Easily access your Notetaker auto-join settings through the homepage Copy link ",
+   "after": " Account Settings AI Notetaker Settings Manage your Notetaker settings in your account settings Copy link Click Integrations → Meetings tab → Default auto-join settings and select Meetings I manually select. Review your ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Stop Otter Notetaker from automatically joining your meetings – Otter Help Center",
+   "page_chars": 3629,
+   "page_sha256": "5597a33401c4526497fdf0c24909b6523980d491a75dc494f2cd9109d7354aa6",
+   "page_dates": {
+    "help_center_created": "2023-03-07T00:03:14Z",
+    "help_center_edited": "2026-05-04T23:21:04Z"
+   },
+   "checked_at": "2026-12-25T06:13:45.753Z"
+  },
+  {
+   "where": "ai_features[0].evidence[1]",
+   "url": "https://help.otter.ai/hc/en-us/articles/13352888993815-Manage-Otter-Notetaker-for-your-workspace",
+   "quote": "Enterprise admins can control whether individual workspace members can use Notetaker, helping organizations manage meeting-recording policies, security, and compliance across the workspace.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "Not yet followed by anyone Plan required This content is available for the Otter Enterprise plan and may require admin permissions. Otter Notetaker helps automate meeting notes, transcripts, summaries, and action items. ",
+   "after": " Getting Started: This setting is managed by Otter. To manage Notetaker for your workspace, contact your Otter account manager. Control which members can use Notetaker Copy link Note: When Manage Notetaker for Workspace ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Manage Otter Notetaker for your workspace – Otter Help Center",
+   "page_chars": 4429,
+   "page_sha256": "9311ace41ea33546cba94f3f107adf476f66a4a53441c28d1fd739399432522b",
+   "page_dates": {
+    "help_center_created": "2023-03-24T22:45:13Z",
+    "help_center_edited": "2026-07-07T21:38:01Z"
+   },
+   "checked_at": "2026-12-25T06:13:48.641Z"
+  },
+  {
+   "where": "ai_features[1].evidence[0]",
+   "url": "https://help.otter.ai/hc/en-us/articles/16710185962775-Opt-out-of-Otter-AI-Chat",
+   "quote": "Opting out of AI Chat will remove the AI Chat feature from your workspace.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "followed by anyone Otter AI Chat and Topics are part of Otter's AI features. These features can help make your conversations more valuable by using AI. Learn more about AI Chat & Topics. Tip: Check out our AI Chat FAQs. ",
+   "after": " Opting out of AI Chat only affects the conversations owned by your workspace's members. If an Otter user outside of your workspace shares a conversation with you and they have AI Chat enabled in their account, you will ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Opt out of Otter AI Chat – Otter Help Center",
+   "page_chars": 2895,
+   "page_sha256": "3e1b0d00c469690d7be92000c14e92723af645ad2d43ef2c243d4ff46d4ec5b2",
+   "page_dates": {
+    "help_center_created": "2023-08-11T22:38:01Z",
+    "help_center_edited": "2026-04-08T18:09:12Z"
+   },
+   "checked_at": "2026-12-25T06:13:52.083Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[0]",
+   "url": "https://otter.ai/privacy-policy",
+   "quote": "Improve and monitor the Services, including training our proprietary AI technology on de-identified audio recordings and on transcriptions (which may contain Personal Information)",
+   "found_by": "claude",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ervice providers Analytics providers Providers of integrated third-party programs, apps, or platforms Payment processors Contractual necessity. We must process your Personal Information to provide you with the Services. ",
+   "after": " Meeting and Uploaded Information Usage Information Device Information Cookies Location Information Cloud service providers Platform support providers Data labeling service providers Artificial intelligence service provi",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Otter.ai Privacy Policy | Otter.ai",
+   "page_chars": 41607,
+   "page_sha256": "cbed570ad64406ec7495d43d8bbdd13ef7189aa39420b82cad2fba574b48d045",
+   "page_dates": {
+    "http_last_modified": "Wed, 23 Dec 2026 18:47:05 GMT"
+   },
+   "checked_at": "2026-12-25T06:13:52.959Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[1]",
+   "url": "https://help.otter.ai/hc/en-us/articles/13352505516695-Enterprise-Admin-Controls-Overview",
+   "quote": "By default, Enterprise workspaces are opted out of AI model training.",
+   "found_by": "jud",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "-only invites and allow members to send workspace invites, contact your Otter account manager. No AI model training for Enterprise workspaces Enterprise workspaces are opted out of AI model training by default Copy link ",
+   "after": " Meeting recordings, transcripts, and notes are processed only to power features within that workspace (such as transcription, summaries, and search) and are not used to improve Otter's global models or any third-party L",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Enterprise Admin Controls Overview – Otter Help Center",
+   "page_chars": 41073,
+   "page_sha256": "50a9ee939e2e3fe0b8ba0005d4fda0256162aed81d18efd4a7ac47f16b7c2e72",
+   "page_dates": {
+    "help_center_created": "2023-03-24T22:24:05Z",
+    "help_center_edited": "2026-12-22T22:24:03Z"
+   },
+   "checked_at": "2026-12-25T06:13:56.008Z"
+  },
+  {
+   "where": "training_on_customer_data.evidence[2]",
+   "url": "https://otter.ai/subprocessors",
+   "quote": "No Customer Data will be used to train or improve Anthropic’s artificial intelligence models.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "ment Processing United States Zuora Subscription Management & Billing United States Slack Internal messaging platform for communications. United States Anthropic Provider for backend support of AI-enabled functionality. ",
+   "after": " Anthropic does not store Customer Data sent through the API on their platform. United States OpenAI Provider for evaluating the effectiveness of our Large Language Models (LLM). The provider is used to provide input on ",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Otter.ai Subprocessors: Third-Party Data Processors",
+   "page_chars": 8354,
+   "page_sha256": "0b11b323aba987de626c16f7414eb966e89ed1275324cc2bd37752841ed05ebc",
+   "page_dates": {
+    "http_last_modified": "Wed, 23 Dec 2026 18:50:07 GMT"
+   },
+   "checked_at": "2026-12-25T06:13:58.554Z"
+  },
+  {
+   "where": "model_providers.evidence[0]",
+   "url": "https://otter.ai/subprocessors",
+   "quote": "Anthropic does not store Customer Data sent through the API on their platform.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "rnal messaging platform for communications. United States Anthropic Provider for backend support of AI-enabled functionality. No Customer Data will be used to train or improve Anthropic's artificial intelligence models. ",
+   "after": " United States OpenAI Provider for evaluating the effectiveness of our Large Language Models (LLM). The provider is used to provide input on whether product feature(s) may contain harmful information. No Customer Data wi",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Otter.ai Subprocessors: Third-Party Data Processors",
+   "page_chars": 8354,
+   "page_sha256": "0b11b323aba987de626c16f7414eb966e89ed1275324cc2bd37752841ed05ebc",
+   "page_dates": {
+    "http_last_modified": "Wed, 23 Dec 2026 18:50:07 GMT"
+   },
+   "checked_at": "2026-12-25T06:13:58.554Z"
+  },
+  {
+   "where": "model_providers.evidence[1]",
+   "url": "https://otter.ai/subprocessors",
+   "quote": "OpenAI does not store Customer Data sent through the API on their platform",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": "arge Language Models (LLM). The provider is used to provide input on whether product feature(s) may contain harmful information. No Customer Data will be used to train or improve OpenAI's artificial intelligence models. ",
+   "after": ". United States Intercom Support services. Intercom will only process customer data if it is shared between Customer and Otter.ai in the support tool. United States Research Transcriptions Provider for annotating trainin",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Otter.ai Subprocessors: Third-Party Data Processors",
+   "page_chars": 8354,
+   "page_sha256": "0b11b323aba987de626c16f7414eb966e89ed1275324cc2bd37752841ed05ebc",
+   "page_dates": {
+    "http_last_modified": "Wed, 23 Dec 2026 18:50:07 GMT"
+   },
+   "checked_at": "2026-12-25T06:13:58.554Z"
+  },
+  {
+   "where": "ai_data_retention.evidence[0]",
+   "url": "https://help.otter.ai/hc/en-us/articles/360048258953-Data-security-and-privacy-policies",
+   "quote": "Otter uses AWS services for its data storage in the AWS region West, United States.",
+   "found_by": "gemini",
+   "confirmed_in_record": true,
+   "result": "visible",
+   "note": null,
+   "flags": [],
+   "before": " California Resident Privacy Notice for information on individuals residing in California and compliance with the California Consumer Privacy Act (CCPA). See a list of subprocessors with access to certain customer data. ",
+   "after": " Otter uses AWS S3 storage and enables AWS SSE (Server Side Encryption) on data (S3 buckets). It encrypts the key itself with a root key that it regularly rotates. Amazon S3 server-side encryption uses a 256-bit Advanced",
+   "landed_on": null,
+   "http_status": 200,
+   "read_with": "browser",
+   "page_title": "Data security and privacy policies – Otter Help Center",
+   "page_chars": 2268,
+   "page_sha256": "def6643602b1b7891dd6d0fc5b621affd292cd76a96205c6865b27fc25e09976",
+   "page_dates": {
+    "help_center_created": "2020-05-12T20:35:55Z",
+    "help_center_edited": "2022-10-06T19:13:39Z"
+   },
+   "checked_at": "2026-12-25T06:13:59.314Z"
+  }
+ ]
+}
