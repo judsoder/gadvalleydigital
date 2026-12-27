@@ -884,8 +884,8 @@ section, 14 found without a browser, 0 missing, 1 unreadable (the same Adobe blo
 with a dated record of every quote behind it.
 
 **Decisions for Jud**
-- [ ] The tool presents as an ordinary browser, obeys robots.txt, and falls back to a named bot and then curl. Keep,
-      or restrict it to the named bot (which a third of pages refuse)?
+- [x] The tool presents as an ordinary browser, obeys robots.txt, and falls back to a named bot and then curl. Keep,
+      or restrict it to the named bot (which a third of pages refuse)? **Jud, Dec 27: keep as is.**
 - [ ] Update the 52 forwarding addresses to where they land? Each is in the ledger with the words found there.
 - [ ] Keep only excerpts and fingerprints (now), or also keep the full page text at sign-off?
 - [ ] Run the ledger as part of every sign-off from now on, and weekly in Actions?
