@@ -1,0 +1,129 @@
+ZoomMate analyzes, learns, and acts on your conversations to complete your work.
+ZoomMate plans starting at
+/month/user
+Find what you need
+Finds decisions and details buried in your conversations and apps.
+Move work forward
+Hand off tasks and workflow execution to AI.
+Uplevel your output
+Your conversations become completed deliverables.
+Key features
+Capabilities that move work forward
+Work surface
+AI agents
+Workflows
+Agentic search
+Productivity
+Connect third-party integrations like Salesforce, Jira, Google Drive, and OneDrive to help ZoomMate act on your work's context.
+Schedule recurring automations like daily briefings, weekly action items, or meeting prep summaries.
+ZoomMate follows your work with a memory layer designed to make its responses relevant every time, without extensive prompting.
+Need a specific structure or level of detail for meeting summaries? Create your own formats, and ZoomMate will follow for recaps.
+Use cases
+Execute with an AI that evolves alongside you
+Capture meeting momentum
+Before the meeting: ZoomMate creates agendas and gathers prep materials from past interactions.
+During the meeting: My Notes captures meeting content and context automatically.
+After the meeting: ZoomMate automates meeting tasks like Salesforce updates, follow-up emails, and drafting decks.
+Everything you need to start using ZoomMate: notes, search, workflows, and AI tools — all in Zoom Workplace.
+Understand how AI Credits work, and how to track, manage, and maximize them across your team.
+Connect your meetings, notes, and apps to automatically turn conversations into finished deliverables.
+Meet ZoomMate — the AI workspace built into Zoom Workplace that uses agentic retrieval, orchestration, and creation to move work from conversation to completion.
+Learn how to get started with ZoomMate to help perform tasks, answer questions, and streamline workflows across Zoom Workplace.
+My Notes captures insights from your conversations — on Zoom, in-person, on mobile, and across third-party platforms — so you can focus on the discussion, not documentation.
+Annually
+ZoomMate Basic
+Limited ZoomMate features included with Workplace Basic.
+Free
+Highlights:
+AI features
+Meeting summaries (for 3 hosted meetings per month)
+In meeting questions (for 3 hosted meetings per month)
+AI note-taking (My Notes) for Zoom and third-party meeting platforms (3 uses per month)
+AI queries (20 per month)
+Agentic search (10 total files and 3 meetings)
+Workflows running in Zoom applications only (10 runs per month)
+AI Productivity Suite
+Limited AI capabilities
+AI help me write (Canvas) (3 docs per month)
+Meetings
+40 minutes per meeting
+100 participants per meeting
+ZoomMate
+Your AI teammate.
+/user/month
+billed annually
+includes 2,200 AI credits
+recurring monthly
+All of ZoomMate Basic , and:
+AI work surface
+AI Credits to boost productivity
+2,200 credits /user per month
+Agentic capabilities to help you complete tasks like document creation and updates, slide generation, and more
+Complete post meeting deliverables automatically
+Unlimited AI note-taking
+Unlimited custom meeting summary templates
+Agents
+Custom agent builder with third-party app connections
+Knowledge bank for agent customization
+Pre-built agents for Sales, IT, Marketing, Finance, and more
+Agent library and channel deployment
+Agentic Search
+Web search, Zoom sources, and connected third-party data sources
+Deep research
+Workflows
+Workflows with access to Zoom and third-party applications, using advanced AI nodes and tools
+Workflow templates and personal library
+AI Productivity Suite
+Slides, Sheets, Paper, and Canvas
+Voice Translator
+Live audio translation for Meetings
+/user/month
+billed monthly
+includes 2,200 AI credits
+recurring monthly
+All of ZoomMate Basic , and:
+AI work surface
+AI Credits to boost productivity
+2,200 credits /user per month
+Agentic capabilities to help you complete tasks like document creation and updates, slide generation, and more
+Complete post meeting deliverables automatically
+Unlimited AI note-taking
+Unlimited custom meeting summary templates
+Agents
+Custom agent builder with third-party app connections
+Knowledge bank for agent customization
+Pre-built agents for Sales, IT, Marketing, Finance, and more
+Agent library and channel deployment
+Agentic Search
+Web search, Zoom sources, and connected third-party data sources
+Deep research
+Workflows
+Workflows with access to Zoom and third-party applications, using advanced AI nodes and tools
+Workflow templates and personal library
+AI Productivity Suite
+Slides, Sheets, Paper, and Canvas
+Voice Translator
+Live audio translation for Meetings
+Connect with us
+See how ZoomMate fits into your organization
+FAQs
+Got questions? We've got answers.
+First, it means reasoning — the ability to analyze situations, make decisions, and figure out the best way forward. For example, when prepping for a meeting, it can pull information from across your connected data and identify the most relevant topics to focus on.
+Second, it has memory — using your past interactions to determine what matters most to you and who you're working with, helping to surface the right context when you need it.
+Third, it takes task actions — not just identifying what needs to be done, but actually carrying out the work, like drafting content or sending messages with the right context.
+And finally, it provides orchestration — coordinating across different skills, tools, and even other AI agents to manage complex workflows end-to-end.
+In short, this is AI that doesn't just lighten the load — it drives real outcomes, helping us get more done, with less effort, in less time.
+ZoomMate goes beyond traditional AI assistants in several key ways:
+Context awareness: Unlike regular AI assistants that respond to isolated prompts, ZoomMate can understand your work context by connecting to your meetings, documents, chats, and integrated apps like Salesforce, Google Drive, and Jira.
+Proactive execution: Rather than just answering questions, ZoomMate can actively execute tasks and workflows — from generating complete documents and slide decks to updating CRM records and routing approvals.
+Memory and learning: ZoomMate remembers your preferences, team dynamics, and project history over time, allowing it to provide increasingly personalized and relevant assistance.
+Agentic capabilities: It features reasoning (analyzing situations to determine the best approach), memory (learning from past interactions), task actions (carrying out work autonomously), and orchestration (coordinating across multiple tools and AI agents).
+Custom agents and workflows: You can create specialized AI agents for specific roles (sales, IT, marketing) and build custom workflows that automate multi-step processes across your tech stack.
+Unified workspace: ZoomMate provides a centralized work surface where your content, meetings, and projects live together, giving it the context to turn conversations into finished deliverables.
+In essence, ZoomMate isn't just a chatbot. It's your chief of staff — it lightens the load, yes, but it also helps drive real outcomes by understanding your work, anticipating needs, and completing tasks end-to-end.
+Get a ZoomMate license: You'll need an active ZoomMate license to unlock access to advanced AI capabilities within ZoomMate.
+Understand credit usage: ZoomMate operates on a credit-based system, allowing your organization to manage and allocate AI activity based on usage needs. Learn more about how credits work here.
+Use ZoomMate's included capabilities: Some ZoomMate features are available without using credits, so you can start benefiting from AI assistance right away.
+Explore plans: Visit the ZoomMate pricing page to review plan options and purchase a license. https://zoom.us/pricing/aic
+Yes. Zoom for ChatGPT and Zoom for Claude, the official integrations built by Zoom on the Zoom MCP server, let ChatGPT and Claude search your Zoom account: meetings, recordings, transcripts, notes, Team Chat messages, phone calls and voicemail, docs, whiteboards, and calendar events. Search can also include files your organization connected to Zoom, such as Google Drive or SharePoint, and it only reaches content your Zoom account can already access.
+No. Search and the other tools in Zoom for ChatGPT and Zoom for Claude work without a ZoomMate license. Ask, which returns one reasoned answer with citations across Zoom and connected apps, requires a ZoomMate license. See the setup guides for plan and admin requirements.

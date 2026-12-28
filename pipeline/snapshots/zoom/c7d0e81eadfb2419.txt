@@ -1,0 +1,172 @@
+Classic Notes (Zoom Notes) no longer supports creating new notes. Existing notes remain accessible and retain their functionality through the Zoom web portal and Zoom Workplace desktop and mobile apps on versions earlier than 6.7.5. To create new notes, use My Notes through the Zoom Web App, Zoom Workplace desktop app, or Zoom Workplace mobile app. Learn more about using My Notes.
+Users and admins can configure auto-deletion policies for My Notes, My Notes transcripts, and Classic Notes (formerly Zoom Notes). My Notes and My Notes transcripts have separate retention policies, giving users and admins granular control over how long each type of data is kept.
+When My Notes meet the set deletion criteria, they are automatically moved to the trash, where they remain for 30 days before being permanently deleted. During this period, notes can be restored or manually deleted at any time. If no action is taken, they are permanently removed once the 30-day window expires.
+When My Notes transcripts meet the set deletion criteria, they are permanently deleted and are not moved to the trash. The following rules apply to transcript deletion:
+A transcript cannot be retained longer than its associated note. If a note is deleted due to its retention policy, its associated transcript is also deleted, even if the transcript's own retention criteria have not yet been met.
+Transcript deletion also applies to transcripts associated with notes that are already in the trash.
+My Notes transcript retention is managed separately from Zoom meeting transcript retention.
+Unlike note retention policies, reminders cannot be set before a transcript is deleted.
+Requirements for managing retention policies
+Account owner or admin privileges to manage account-level and group-level retention policies
+Licensed user account to manage user-level retention policies
+Table of Contents
+How to enable or disable deletion policies for My Notes
+Enable or disable deletion policies for My Notes for the entire account
+Enable or disable deletion policies for My Notes for a group of users
+Enable or disable deletion policies for My Notes for your personal account
+How to enable or disable deletion policies for My Notes transcripts
+Enable or disable deletion policies for My Notes transcripts for the entire account
+Enable or disable deletion policies for My Notes transcripts for a group of users
+Enable or disable deletion policies for My Notes transcripts for your personal account
+How to enable or disable auto-deletion of specified Classic Notes (Zoom Notes)
+Enable or disable auto-deletion of specified Classic Notes (Zoom Notes) for the entire account
+Enable or disable auto-deletion of specified Classic Notes (Zoom Notes) for a group of users
+Enable or disable auto-deletion of specified Classic Notes (Zoom Notes) for your personal account
+How to enable or disable deletion policies for My Notes
+Enable or disable deletion policies for My Notes for the entire account
+This setting allows account owners or admins to enable or disable deletion policies for My Notes for all users in the account.
+Sign in to the Zoom web portal as an admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Settings .
+Click Notes.
+Click the My Notes tab.
+Under My Notes retention, click the Deletion policies for My Notes toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Under My Notes that meet the criteria will be deleted, use the drop-down menus to define when My Notes are automatically moved to trash:
+Select either Last modified date or Created date.
+Select a time value: 30, 60, 90, 120, 180, or 270.
+Select the corresponding time unit: Days, Months, or Years ago.
+(Optional) Under Starred notes, select the Keep starred notes, exempting them from deletion checkbox to exclude starred notes from the deletion policies.
+Under Set the reminder before, choose how many days in advance users will be notified before their applicable My Notes are automatically deleted. From the drop-down menu, select 5, 10, 15, or 30 days.
+(Optional) To prevent all users in your account from changing this setting, click the lock icon , and then click Lock to confirm the setting.
+Click Save.
+Enable or disable deletion policies for My Notes for a group of users
+This setting allows account owners or admins to enable or disable deletion policies for My Notes for a specific group of users. Changes apply only to users in the selected group.
+Sign in to the Zoom web portal as an admin with the privilege to edit groups.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users .
+Click Groups.
+Click the applicable group name from the list.
+In the General configuration section, click Edit product settings.
+Click the My Notes tab.
+Under My Notes retention, click the Deletion policies for My Notes toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Note: If the option is grayed out, it has been locked at the account level and must be changed at that level.
+Under My Notes that meet the criteria will be deleted, use the drop-down menus to define when My Notes are automatically moved to trash:
+Select either Last modified date or Created date.
+Select a time value: 30, 60, 90, 120, 180, or 270.
+Select the corresponding time unit: Days, Months, or Years ago.
+(Optional) Under Starred notes, select the Keep starred notes, exempting them from deletion checkbox to exclude starred notes from the deletion policies.
+Under Set the reminder before, choose how many days in advance users in the group will be notified before their applicable My Notes are automatically deleted. From the drop-down menu, select 5, 10, 15, or 30 days.
+(Optional) To prevent all users in the group from changing this setting, click the lock icon , and then click Lock to confirm the setting.
+Click Save.
+Enable or disable deletion policies for My Notes for your personal account
+This setting allows individual users to enable or disable deletion policies for My Notes for their personal account. You do not need admin permissions to change the setting, unless it is locked by an admin for the entire account or a group of users.
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click Settings.
+In the side menu, click Notes.
+Click the My Notes tab.
+Under My Notes retention, click the Deletion policies for My Notes toggle to enable or disable it.
+If a verification dialog displays, click Enable or Disable to verify the change.
+Note: If the option is grayed out, it has been locked at either the group or account level. You cannot change it yourself and must contact your Zoom admin.
+Under My Notes that meet the criteria will be deleted, use the drop-down menus to define when My Notes are automatically moved to trash:
+Select either Last modified date or Created date.
+Select a time value: 30, 60, 90, 120, 180, or 270.
+Select the corresponding time unit: Days, Months, or Years ago.
+(Optional) Under Starred notes, select the Keep starred notes, exempting them from deletion checkbox to exclude starred notes from the deletion policies.
+Under Set the reminder before, choose how many days in advance you want to be notified before applicable My Notes are automatically deleted. From the drop-down menu, select 5, 10, 15, or 30 days.
+Click Save.
+How to enable or disable deletion policies for My Notes transcripts
+Enable or disable deletion policies for My Notes transcripts for the entire account
+This setting allows account owners or admins to enable or disable deletion policies for My Notes transcripts for all users in the account.
+Sign in to the Zoom web portal as an admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Settings .
+Click Notes.
+Click the My Notes tab.
+Under My Notes retention, click the Deletion policies for My Notes transcript toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Under Transcripts that meet this criteria will be deleted, in the Day(s) field, enter a number of days to define when transcripts are permanently deleted.
+(Optional) To prevent all users in your account from changing this setting, click the lock icon , and then click Lock to confirm the setting.
+Click Save.
+Enable or disable deletion policies for My Notes transcripts for a group of users
+This setting allows account owners or admins to enable or disable deletion policies for My Notes transcripts for a specific group of users. Changes apply only to users in the selected group.
+Sign in to the Zoom web portal as an admin with the privilege to edit groups.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users .
+Click Groups.
+Click the applicable group name from the list.
+In the General configuration section, click Edit product settings.
+Click the My Notes tab.
+Under My Notes retention, click the Deletion policies for My Notes transcript toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Note: If the option is grayed out, it has been locked at the account level and must be changed at that level.
+Under Transcripts that meet this criteria will be deleted, in the Day(s) field, enter a number of days to define when transcripts are permanently deleted.
+(Optional) To prevent all users in the group from changing this setting, click the lock icon , and then click Lock to confirm the setting.
+Click Save.
+Enable or disable deletion policies for My Notes transcripts for your personal account
+This setting allows individual users to enable or disable deletion policies for My Notes transcripts for their personal account. You do not need admin permissions to change the setting, unless it is locked by an admin for the entire account or a group of users.
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click Settings.
+In the side menu, click Notes.
+Click the My Notes tab.
+Under My Notes retention, click the Deletion policies for My Notes transcript toggle to enable or disable it.
+If a verification dialog displays, click Enable or Disable to verify the change.
+Note: If the option is grayed out, it has been locked at either the group or account level. You cannot change it yourself and must contact your Zoom admin.
+Under Transcripts that meet this criteria will be deleted, in the Day(s) field, enter a number of days to define when transcripts are permanently deleted.
+Click Save.
+How to enable or disable auto-deletion of specified Classic Notes (Zoom Notes)
+Enable or disable auto-deletion of specified Classic Notes (Zoom Notes) for the entire account
+This setting allows account owners or admins to enable or disable auto-deletion of specified Classic Notes (Zoom Notes) for all users in the account.
+Sign in to the Zoom web portal as an admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Settings .
+Click Notes.
+Click the Deprecated Notes tab.
+Under Notes Retention, click the Auto-delete specified notes toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+To the right of Delete Notes with, use the drop-down menus to define when Classic Notes (Zoom Notes) are automatically moved to trash:
+Select either Last modified date or Created date.
+Select a time value: 30, 60, 90, 120, or 180.
+Select the corresponding time unit: Days or Months ago.
+(Optional) Select the Save starred notes checkbox to exclude starred notes from the deletion policies.
+Under Set the reminder before, choose how many days in advance users will be notified before their applicable Classic Notes (Zoom Notes) are automatically deleted. From the drop-down menu, select 5, 15, or 30 days.
+(Optional) To prevent all users in your account from changing this setting, click the lock icon , and then click Lock to confirm the setting.
+Click Save.
+Enable or disable auto-deletion of specified Classic Notes (Zoom Notes) for a group of users
+This setting allows account owners or admins to enable or disable auto-deletion of specified Classic Notes (Zoom Notes) for a specific group of users. Changes apply only to users in the selected group.
+Sign in to the Zoom web portal as an admin with the privilege to edit groups.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users .
+Click Groups.
+Click the applicable group name from the list.
+In the General configuration section, click Edit product settings.
+Click the My Notes tab.
+Click the Deprecated Notes tab.
+Under Notes Retention, click the Auto-delete specified notes toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Note: If the option is grayed out, it has been locked at the account level and must be changed at that level.
+To the right of Delete Notes with, use the drop-down menus to define when Classic Notes (Zoom Notes) are automatically moved to trash:
+Select either Last modified date or Created date.
+Select a time value: 30, 60, 90, 120, or 180.
+Select the corresponding time unit: Days or Months ago.
+(Optional) Select the Save starred notes checkbox to exclude starred notes from the deletion policies.
+Under Set the reminder before, choose how many days in advance users in the group will be notified before their applicable Classic Notes (Zoom Notes) are automatically deleted. From the drop-down menu, select 5, 15, or 30 days.
+(Optional) To prevent all users in the group from changing this setting, click the lock icon , and then click Lock to confirm the setting.
+Click Save.
+Enable or disable auto-deletion of specified Classic Notes (Zoom Notes) for your personal account
+This setting allows individual users to enable or disable auto-deletion of specified Classic Notes (Zoom Notes) for their personal account. You do not need admin permissions to change the setting, unless it is locked by an admin for the entire account or a group of users.
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click Settings.
+In the side menu, click Notes.
+Click the Deprecated Notes tab.
+Under Notes Retention, click the Auto-delete specified notes toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Note: If the option is grayed out, it has been locked at either the group or account level. You cannot change it yourself and must contact your Zoom admin.
+To the right of Delete Notes with, use the drop-down menus to define when Classic Notes (Zoom Notes) are automatically moved to trash:
+Select either Last modified date or Created date.
+Select a time value: 30, 60, 90, 120, or 180.
+Select the corresponding time unit: Days or Months ago.
+(Optional) Select the Save starred notes checkbox to exclude starred notes from the deletion policies.
+Under Set the reminder before, choose how many days in advance you want to be notified before applicable Classic Notes (Zoom Notes) are automatically deleted. From the drop-down menu, select 5, 15, or 30 days.
+Click Save.

@@ -1,0 +1,94 @@
+NextPrevious
+Actions,activity,access logs,accessibility,add,add an app,Add members,Add to Slack,administrators,all passwords,analytics,android,announcement,announcements,App Directory,app icon,Apple Watch,approving apps,archive,Asana,Atlassian,Automation apps,badge,billing details,billing,Bitbucket,bot user,box,browse,calls,Calls:,cancel,changes,channels,channel instantly,channel management,channel notification,channel suggestions,claim domains,close,company culture,compliance exports,compose,computers,conversations,convert,connect,connected accounts,connection,connecting,copy messages,create,customization,customize,custom SAML,custom,customer support teams,data exports,data security,deactivate,default channels,delete,deletion,deploy slack,desktop,direct messages,directory,disable,discover and join,Discovery APIs,display name,DMs,Do Not Disturb,domain,domains,downgrade,dropbox,duplicate accounts,edit,editing,education,email address,email,emoji,emoticons,Enterprise Grid,Enterprise Mobility Management,executives,export,failed payments,Fair Billing,faqs,finding,format,formatting,framework for apps,free trials,general,getting started,giphy,github integration,github organization,github,glossary,google apps,google calendar,google drive,guests,highlights,hipchat,human resources,IFTTT,import,Incoming WebHooks,integrations,ios,invite,IT teams,JIRA,join,Keep up,keyboard layout,keyboard shortcuts,Keychain Access,keyword notifications,language,languages,leave,link previews,loading,limits,links,linux,mac,manage a workspace,manage apps,manage members,marketing,mention,merge,message actions,messages are displayed,message display,microsoft products,mobile,mobile push,move channels,moving workspaces,multiple,mute,name,names,noise,nonprofits,notify,OneDrive,onboard,owners,password,payment,payments,permissions,phones,pin,plan,plans,plus plan,polls,primary ownership,privacy policies,prioritize tasks,private,private channel,private notes and files,project management,public channel,purpose,Quick Switcher,quote,reactivate,read,recruitment,referrer information,reminder,remove,rename,retention,Request a new workspace,role,roles,RSS,sales,Salesforce,SAML,SCIM,SCIM provisioning,screen reader,search,send,session duration,share messages,share,shared channel,shared channels,sidebar,sign in,sign out,signup mode,single sign-on,Slack Day,Slack for Teams,Slack notifications,Save notes and files,Service Level Agreements,ServiceNow,sign up,slack status,slackbot,slash commands,snippet,snooze,software developers,star,statistics,Stride,sync,tablets,tax,threads,time zone,tips,to-do lists,topic,triage channels,Terms of Service,Trello,troubleshoot,trouble receiving,tour,twitter,two-factor authentication,unread messages,updates,upgrade,upload,username,user groups,URL,vacation,Vendor and remittance,video,voice call,voice,what is,what's important,whitelisting,windows phone,windows,working in,workspace apps,workspace creation requests,workspace discovery,workspace's settings,wunderlist,your actions,Zapier,zoom,features,#general,File storage,posts,dark mode,theme,Workflow Builder,Voice,video,screen sharing,workflows,Outlook Calendar,Invited members,Transfer ownership,Whitelist,Enterprise Key Management,Transport Layer Security,Strong customer authentication,CSV,text file,work hours,
+Search for "[term]"See [n]+ more results →
+Navigate your workday with help from Slackbot, your personal agent for work. Slackbot has the same context and access to information you do, so answers are always relevant and personalized. Start a conversation to prepare for your next meeting, analyze that giant spreadsheet, or find just about anything (though maybe not your misplaced housekeys).
+Why Slackbot?
+Unlike other agents you work with inside or outside of Slack, Slackbot has direct access to all of the public information in your workspace or Enterprise organization (and any private information you can access). You can also build out its memory to help it learn how you work. With all of your context, Slackbot is ready to get to work so you can focus on what's most important. Here's a peek at some of the things Slackbot can do:
+View your Google or Outlook calendar and help you prep for meetings
+Send a daily recap of important messages and outstanding to-dos
+Create Google or PowerPoint presentations
+Search and take actions in Salesforce
+Automate tasks and use skills to execute complex processes
+What to expect
+By default, all members of a workspace or Enterprise organization can use Slackbot. If you don't see it, you might need to upgrade your plan or ask an owner or admin if they've restricted access.
+Responses from Slackbot are based only on information you can view in Slack, and no one using Slackbot can see anything they don't have permission to view (like private channels or direct messages they aren't a part of).
+Slackbot can help with just about anything. Get started by summarizing past conversations in advance of a planning session, creating a first draft of a new blog post, or tracking down that one message you need to follow up on. You can also use Slackbot to access information from Salesforce, third-party apps installed in your workspace, and enterprise search data sources.
+The number of messages you can send to Slackbot and which features you can use depend on your Slack plan. Visit Slackbot limits and credit usage for more details.
+Note: Slackbot is protected by the Slack AI Guardrails, a built-in security framework designed to ensure privacy and security while using Slack AI features.
+How to write great prompts
+A prompt is a set of instructions you provide to Slackbot in order to get a specific response. The best prompts are short and precise, and include references to additional context you want Slackbot to consider in its response (like files, channels, or Salesforce records).
+Example prompts
+Instead of this...
+Try this!
+What needs my attention?
+Which direct messages or mentions do I need to follow up on this morning?
+Make an agenda for my meeting with @name.
+Create an agenda for my Thursday meeting with @name using the conversations in #channel-name from March 19 and our previous meeting notes [link to canvas].
+Tell me what's going on with [project].
+What decisions were made in [link to thread] about [project name]?
+How is [customer account] doing lately?
+Can you summarize recent meetings with [customer account] and make a canvas for the quarterly business review scheduled next month?
+Draft a project brief for launching [feature].
+Write a first draft of a project brief for the launch of [feature] using these resources — [link to slides], [link to product brief].
+Tip: When it's time to ask Slackbot about something new, it's better to start a fresh conversation than switch to a totally different topic in an existing one.
+Start a conversation
+Desktop
+Mobile
+Click Slackbot in the top-right corner of the screen or the top of your sidebar.
+Type your message or question, or click the microphone icon to dictate your prompt. Press Enter or click Send.
+As Slackbot works on generating a response, you can see the steps it's taking (like performing searches, checking your calendar, creating documents, etc.). If Slackbot starts going in the wrong direction or you realize you need to ask a different question, click the Stop button.
+When Slackbot tries to make edits to a shared canvas, you'll need to click Confirm before new content is added. If you click Cancel, it won't make any changes.
+Tap Slackbot at the bottom of the screen.
+Type your message or question, or tap the microphone icon to dictate your prompt instead.
+As Slackbot works on generating a response, you can see the steps it's taking (like performing searches, checking your calendar, creating documents, etc.). If Slackbot starts going in the wrong direction or you realize you need to ask a different question, tap Stop.
+Note: Slackbot voice dictation works with all Slack supported languages and many others, though it's currently optimized for English. Dictated messages are transcribed, but audio data is not stored.
+Search the Internet and use deep research
+Slackbot can search the Internet so you don't have to leave Slack in order to find information from outside your workspace. You can also turn on deep research to research complex topics across all available sources (channels and files, the Internet, Salesforce data, and connected MCP servers) and produce a comprehensive report, rather than a standard shorter response.
+Desktop
+Mobile
+Click Slackbot in the top-right corner of the screen or the top of your sidebar.
+Slackbot will search the Internet automatically when prompted, as long as your admins have enabled the feature.
+To use deep research, click the plus button next to the message field and select Deep research.
+Describe what you'd like Slackbot to research, then send your request. It can take Slackbot up to 10 minutes to complete more complex requests.
+Tap Slackbot at the bottom of the screen.
+Tell Slackbot what you want to search for. It will search the Internet automatically, as long as your admins have enabled the feature and you have the preference set.
+To confirm Internet search is enabled, tap the plus sign and look for a check sign next to Internet search.
+Note: Deep research isn't available on mobile.
+Work with documents and files
+Slackbot can analyze and summarize files, as well as create and edit them. Here are the types of files Slackbot is able to read:
+Canvases
+CSV and TXT files (up to 1MB)
+Lists
+PDFs (up to 4.5 MB or 100 pages in length)
+PNG, JPG, static GIF, webP, and HEIC images (up to 30 MB, though images over 3.75MB will be resized)
+Note: Slackbot can only read Box files from direct links that start with https://company-name.app.box.com. It cannot access files shared from Box with links starting with https://company-name.box.com.
+You can also use Slackbot to create content and edit documents you've written. Slackbot can create the following types of files:
+Audio clips
+Canvases
+Google Docs and Google Slides
+Lists
+Microsoft OneDrive files (Excel spreadsheets, PowerPoint presentations, Word documents)
+In order to create Google or OneDrive files, you'll need to connect your Google or Microsoft account to Slack.
+Share prompts
+Crafting the perfect set of instructions for a particular task can take time. Once you've fine-tuned a prompt to work just the way you need, share it with others so they can use it too.
+From your desktop, click Slackbot in the top-right corner of the screen or the top of your sidebar.
+Type your prompt to start a new conversation with Slackbot, or open a previous conversation.
+Hover over the prompt and click Forward message.
+Select a channel or person from the drop-down menu, and add a message about the prompt you're sharing if you'd like.
+Check the box next to Forward as prompt, then click Forward.
+Anyone who can see the message can click Send to Slackbot to start a conversation using your prompt.
+View conversation history
+You can always access previous conversations with Slackbot to find information or pick up where you left off. Conversations are named automatically, and you can rename them from Slack on desktop if you'd like.
+Desktop
+Mobile
+Click Slackbot in the top-right corner of the screen or the top of your sidebar.
+Click the History tab, or choose a conversation from the left sidebar.
+Select a conversation to re-read it or send a followup message.
+Tap Slackbot at the bottom of the screen.
+Tap the menu icon in the top-right corner and select History.
+Select a conversation to re-read it or send a followup message.
+Awesome!
+Thanks so much for your feedback!
+For questions or support, go to the Slack Help Center.
+For questions or support, go to the Slack Help Center.
+Oops! We're having trouble. Please try again later!

@@ -1,0 +1,59 @@
+Smart Recording brings the power of Zoom AI to cloud recordings, allowing hosts to get more out of their Zoom Meetings and Webinars. Smart Recording supports multi-language cloud recordings, uses AI technology, which may include third-party models, to automatically divide cloud recordings into smart chapters for easy review, highlight important information, create next steps for attendees to take action, and even provide the host with analytics on key meeting and conversation factors, including talk speed, talk-listen ratio, longest spiel (or monologue), filler word usage, and patience.
+Learn more about using Smart Recording and how Zoom AI features handle your data.
+Requirements for enabling or disabling Smart Recording with AI
+A Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, Enterprise Bundle, or Zoom Workplace for Education account
+Account owner or admin privileges to modify settings at the account or group level
+Cloud recording enabled
+Create audio transcript enabled
+Note: AI features may not be available for select industry verticals and select regional customers.
+Table of Contents
+How to enable or disable the Smart Recording with AI feature
+Enable or disable Smart Recording with AI for the entire account
+Enable or disable Smart Recording with AI for a group of users
+Enable or disable Smart Recording with AI for your personal account
+How to enable or disable the Smart Recording with AI feature
+Note: This feature only applies to new recordings generated after this setting is enabled.
+Enable or disable Smart Recording with AI for the entire account
+This setting allows account owners or admins to enable or disable Smart Recording with AI for all users in the account:
+Sign in to the Zoom web portal as an admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Settings .
+Click Zoom AI.
+Under Recording, click the Smart Recording with AI toggle to enable or disable it.
+(Optional) Under Create with each recording section:
+Recording highlights: Zoom will automatically highlight the most important parts of the recording. Hosts can adjust the highlights as needed and share the video summary with users.
+Summary and smart chapters: Zoom will automatically group sections of the recording into chapters with an overview. Hosts can edit the chapters manually.
+Next steps: Zoom will automatically summarize any actions to take after the recorded session. Hosts can edit the next steps manually.
+Note: If you clear all the checkboxes, Smart Recording will be disabled.
+Click Save.
+(Optional) To prevent all users in your account from changing this setting, click the lock icon, and then click Lock to confirm the setting.
+If Smart Recording is disabled and locked, there will be an additional option below, allowing admins to control if the Smart Recording option is still shown in a meeting or not. If shown in a meeting, the host can request to have the feature enabled. If there is an admin in the current meeting that can adjust account or group settings, they will see the request during the meeting and be prompted to take action or ignore. If no admin is in the current meeting, an email will be sent by Zoom to all account admins.
+Enable or disable Smart Recording with AI for a group of users
+This setting allows account owners or admins to enable or disable Smart Recording with AI for a specific group of users. Changes apply only to users in the selected group.:
+Sign in to the Zoom web portal as an admin with the privilege to edit groups.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users .
+Click Groups.
+Click the applicable group name from the list.
+In the General configuration section, click Edit product settings.
+Click Zoom AI.
+Under Recording, click the Smart Recording with AI toggle to enable or disable it.
+(Optional) Under Create with each recording section:
+Recording highlights: Zoom will automatically highlight the most important parts of the recording. Hosts can adjust the highlights as needed and share the video summary with users.
+Summary and smart chapters: Zoom will automatically group sections of the recording into chapters with an overview. Hosts can edit the chapters manually.
+Next steps: Zoom will automatically summarize any actions to take after the recorded session. Hosts can edit the next steps manually.
+Note: If you clear all the checkboxes, Smart Recording will be disabled.
+Click Save.
+(Optional) To prevent all users in the group from changing this setting, click the lock icon, and then click Lock to confirm the setting.
+Enable or disable Smart Recording with AI for your personal account
+This setting allows individual users to enable or disable Smart Recording with AI for their personal account. You do not need admin permissions to change the setting, unless it is locked by an admin for the entire account or a group of users.
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click Settings.
+In the side menu, click Zoom AI.
+Under Recording, click the Smart Recording with AI toggle to enable or disable it.
+(Optional) Under Create with each recording section:
+Recording highlights: Zoom will automatically highlight the most important parts of the recording. Hosts can adjust the highlights as needed and share the video summary with users.
+Summary and smart chapters: Zoom will automatically group sections of the recording into chapters with an overview. Hosts can edit the chapters manually.
+Next steps: Zoom will automatically summarize any actions to take after the recorded session. Hosts can edit the next steps manually.
+Note: If you clear all the checkboxes, Smart Recording will be disabled.
+Click Save.

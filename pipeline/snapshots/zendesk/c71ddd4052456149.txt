@@ -1,0 +1,206 @@
+Custom agents can be updated at any time.
+What's my plan?
+All Suites
+Team, Growth, Professional, Enterprise, or Enterprise Plus
+Summary: ◀▼
+You can edit, activate, deactivate, and delete custom agents that automate tasks using AI and predefined workflows. Activate agents when ready to use, deactivate them to pause without deleting, and delete agents you no longer need. Managing custom agents helps maintain and update automated customer support processes effectively.
+Note: Custom agents are free to use until January 31, 2027. After that date, usage
+will be charged. You'll be notified before charges begin.
+Custom agents use a combination of AI, user-defined procedures, and approved
+articles, tools, and custom actions to automate complex tasks and resolve customer
+issues. After custom agents are created, admins can take the following actions to manage
+custom agents and maintain their workflows:
+Editing custom agents
+Activating and deactivating custom agents
+Monitoring your custom agent activity
+Deleting custom agents
+Testing custom agents
+Troubleshooting custom agent issues
+Related resources:
+Understanding custom agents in
+Zendesk
+Creating and using custom agents in
+Zendesk
+Editing custom agents
+Custom agents can be updated at any time.
+To edit a custom agent
+In Admin Center, click
+AI in the sidebar, then select Agent builder > Custom agents.
+Click the name of the custom agent you want to edit.The custom
+agent's configuration opens.
+Make the necessary changes.
+Click Save.
+Activating and deactivating custom agents
+Custom agents are inactive by default. When you're ready to use them, activate
+them. If you need to modify a custom agent or temporarily don't need it, you can
+deactivate custom agents. They can be re-activated at any time. If you want to
+permanently remove a custom agent, you can delete it.
+Note: Action flows that have a hand off step
+connected to a custom agent will break if the custom agent is
+deactivated.
+To activate or deactivate a custom agent
+In Admin Center, click
+AI in the sidebar, then select Agent builder > Custom agents.
+Next to the custom agent, click the options menu () and select Activate or
+Deactivate.
+Monitoring your custom agent activity
+Use the custom agent Runs page to review details about all completed custom agent
+executions, including what happened during a run, inputs to the agent, and the final
+outputs it produced. This is useful when trying to confirm that an agent completed a
+run, review how long a custom agent's run times are, monitor which actions the agent
+used, review the information returned, and more.
+To view custom agent activity
+In Admin Center, click
+AI in the sidebar, then select Agent builder > Runs.
+(Optional) Click Filter, select a specific custom agent or specify a
+date range and click Apply filters to filter the Runs list.
+Click on a run to open a detail panel with the custom agent's name, run ID,
+status, start time, duration, and a numbered list of run steps that were
+performed by the custom agent during the run.The run steps are displayed
+in the order the custom agent completed them, including an input step
+that was provided when the run was initiated, steps for each action the
+agent used, and an output step at the end. Select a step to review
+additional information.
+Deleting custom agents
+If you no longer need a custom agent, you can delete it. If you might need the custom
+agent again in the future, you can deactivate it instead.
+To delete a custom agent
+In Admin Center, click
+AI in the sidebar, then select Agent builder > Custom agents.
+Next to the custom agent, click the options menu () and select Delete.
+In the confirmation dialog, click Delete.
+Testing custom agents
+Testing is an important part of creating and maintaining custom agents and ensuring
+you feel confident that it can and will successfully perform the job it's designed
+to do. Because custom agents are always initiated by an action flow and testing
+action flows can result in updates to real data in your account, it's best to start
+out by creating and testing the custom agent and the action flow that initiates it
+in a sandbox environment.
+For testing and troubleshooting purposes, it's important to make the agent's activity
+visible so it will be clear whether the agent ran and what it decided. For example,
+this could be adding an internal note to a ticket recording the decision,
+information considered, or why it couldn't complete all or part of its job.
+Alternatively, this could be a specific ticket tag used by the custom agent to
+indicate the custom agent's success and error outcomes, a dedicated multi-line
+ticket field that captures the agent's decision and reasoning, or a defined output
+for the custom agent that is used as input for a subsequent step in the action
+flow.
+To test a custom agent
+Open the custom agent to test and switch to the Test tab.
+Test the action flow with safe,
+test data to ensure the handoff to the custom agent and downstream steps
+work as intended.
+Review the custom agent and action flow test runs:
+From the Action flows page, review the details of the action
+flow's test run.Expand the Handoff to custom
+agent step in the test results to inspect the returned
+values. If an output is missing, has the wrong type, or doesn'tm
+atch the expected field tag, or other errors are identified,
+correct the custom agent's configuration before changing
+downstream steps in the action flow.
+If you delete and
+recreate a Handoff to custom agent step, review every
+downstream step to reconfigure their variable inputs from the
+custom agent step.
+From the custom agent Runs page, review the details of the custom agent's test run.
+Troubleshooting custom agent issues
+When troubleshooting a custom agent, review the action flow's run details and the
+custom agent's run details where the issue occurred, identify the problem, and make
+a narrowly focused change to the custom agent's procedures, inputs, actions, or the
+action flow's steps related to the issue, and then test again with two scenarios:
+one expected case and one case with missing, vague, or unsupported information.
+To identify and fix a problem with a custom agent
+Confirm the expected action flow ran and that it reached the Handoff to
+custom agent step. See Monitoring real-time action flow
+execution logs and traces.
+If the handoff step was reached, review the agent's configuration. The
+details available depend on how you chose to make the custom agent's
+activity observable.
+If the custom agent correctly completed its job, review the subsequent
+steps in the action flow to figure out what step prevented the intended
+outcome.
+Identifying an issue with a custom agent
+Use the following scenarios as a starting point when trying to identify an issue
+with a custom agent:
+If the expected agent action or output didn't happen, confirm
+that the action flow ran and reached the handoff step. Then confirm that
+the agent has the necessary action or outputs configured and that the
+procedures state when and how to use it.
+If the agent completed its task, but performed the wrong action,
+review the custom agent's procedures for unclear, overlapping, or
+conflicting decision rules. Verify the available actions give the agent
+an unambiguous way to complete the task.
+If the agent selected the wrong field value, verify the field's
+ID and permitted values (and tag value for dropdown fields). Confirm
+that the agent received the information it needs to select the
+value.
+If the agent returned an unexpected or invented result, verify
+that the custom agent's procedures define the allowed values and what do
+to when information is missing, ambiguous, or unsupported.
+If the agent's output can't be used later in the action flow,
+confirm that the output is confirmed, the output name and type match the
+downstream step, and an object output is valid JSON. Check that the
+branch, step, or action is using the correct handoff output.
+If the handoff to the custom agent failed or timed out, review
+the integration log and action flow
+execution logs for the error details, the values mapped to
+agent inputs, and the action flow's error handling configuration. This
+problem is usually an issue with the action flow or a technical issue
+rather than an unexpected agent decision.
+Checking a custom agent's configuration
+When troubleshooting a custom agent's configuration, you can focus on different
+aspects of the configuration based on the type of issue you're seeing. When
+reviewing the custom agent configuration, check the following and watch out for
+common issues.
+Procedures: Ensure the custom agent's procedures clearly state
+the task, decision rules, permitted actions, and fallback behavior,
+define allowed values, and provide explicit instructions for what to do
+if the custom agent can't make a decision. Watch out for conflicting or
+overlapping instructions in the procedures.
+Actions: Add every action the agent needs to be able to retrieve
+the information necessary to complete its job. Use the most specific
+available action and state exactly what it can and can't change when
+using the action. Watch out for a missing action that would provide
+necessary information or allow the agent to perform the expected action,
+and also ensure you're using the best-suited actions for the job you
+want the custom agent to perform.
+Inputs: Confirm each user-defined input is configured in the
+custom agent and mapped with the correct name and data type in the
+action flow's Handoff to custom agent step. Watch out for the
+custom agent receiving missing, incorrect, or incomplete input
+data.
+Outputs: Ensure each of the custom agent's outputs is defined
+separately in the procedures, with unique names and specified data
+types, allowed values or formatting, and clear conditions for when to
+return the output. Watch out for the custom agent returning an unsuable
+output value or omitting an output.
+Checking the action flow steps after the handoff
+If the action flow initiated the custom agent and the custom agent correctly
+completed its job, it's time to look at the steps and actions in the action flow
+downstream from the Handoff to custom agent step. Consider the
+following:
+For branch conditions, make sure the correct custom agent output is
+selected and that you're using the exact value and data type.
+If the downstream steps vary based on the outcome from the custom agent,
+ensure the branch steps include separate paths for success, review, and
+errors.
+Ensure the custom agent's outputs are properly mapped as inputs with the
+same data type for subsequent steps in the action flow.
+Configure error handling for all steps and actions in the action flow
+that can fail, including the Handoff to custom agent.
+If the integration log and action flow execution logs show a persistent technical
+error after you've checked the flow configuration and agent inputs, record the
+action flow and custom agent run details and contact Zendesk Customer Support.
+Article Q&A
+Click to view
+How do I edit or permanently remove a custom agent?
+In Admin Center, go to AI > Agent builder > Custom agents and select the agent to edit. Make your changes and click Save. To delete an agent, open its options menu, select Delete, and confirm. If you might need it again, deactivate it instead of deleting it.
+How do I activate or deactivate a custom agent, and what happens to its action flows?
+In Admin Center, go to AI > Agent builder > Custom agents, open the options menu next to the agent, and select Activate or Deactivate. Agents are inactive by default and can be reactivated later. Deactivating an agent breaks action flows that have a handoff step connected to it.
+How can I review what my custom agent did during a run?
+In Admin Center, go to AI > Agent builder > Runs. You can filter the list by agent or date range, then open a run to see its status, start time, duration, inputs, actions, output, and ordered run steps. Select a step for more details.
+How do I test my custom agent without risking unintended changes to real data?
+Start by creating and testing the custom agent and its initiating action flow in a sandbox, because testing action flows can update real account data. Make the agent's activity visible, open its Test tab, test the action flow with safe test data, and review both the action flow and custom agent test runs. If you recreate the handoff step, reconfigure downstream variable inputs.
+Why isn't my custom agent producing the expected result, and how can I troubleshoot it?
+Review the action flow run details to confirm it reached the Handoff to custom agent step, then inspect the agent run and configuration. Check that procedures clearly define decision rules and fallback behavior, actions and inputs are configured correctly, and outputs have the expected names, types, and values. If the agent completed its task, check downstream flow steps and mappings. Make a focused change and test both an expected case and a case with missing, vague, or unsupported information. For persistent technical errors after checking the flow and inputs, record the run details and contact Zendesk Customer Support.
+Powered by Zendesk

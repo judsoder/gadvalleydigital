@@ -1,0 +1,1010 @@
+Zoom provides up-to-date release notes for ZoomMate. This article contains information about recent changes to ZoomMate, including new and enhanced features, updates to existing features, and bug fixes. In addition, you can find information about upcoming changes (if available) and see a full history of updates made in the last two years.
+Other platform updates: Release notes for the Zoom Workplace app
+Table of Contents
+Upcoming Release
+Released
+December 21, 2026
+November 23, 2026
+October 30, 2026
+October 19, 2026
+September 21, 2026
+August 31, 2026
+Previous dates
+Upcoming Release
+Details about upcoming releases will be posted as they become available.
+Released
+December 21, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Zoom Data Table action tools in workflows
+Users can use Zoom Data Table action tools, including Insert Row and Update Row, directly within Zoom Workflows to automate data management tasks. Connecting workflow triggers to Data Table actions allows users to automatically populate or modify table entries based on real-time events, such as when a meeting concludes. Both dedicated Data Table documents and Data Tables within standard documents are supported. New prebuilt workflow templates designed for Zoom Data Table provide ready-made automation starting points to help users get started.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to tool selection in AI reasoning nodes
+Users can now select which specific tools within a connected app an AI reasoning node is permitted to use during workflow execution. After adding an app to an AI reasoning node, a tool selection interface allows users to include or exclude individual tools from the node's scope. Any unselected tools are completely excluded and cannot be invoked by the AI reasoning node under any circumstances. All tools within an app are selected by default, preserving existing behavior for users who do not modify the selection. This gives users precise control over the toolset available to the AI reasoning node, supporting more intentional and predictable workflow designs.
+Web app
+Windows
+macOS
+Linux
+iOS
+Android
+New or enhanced feature
+Enhancements to the review action items email button
+Users who click "Review action items" in the meeting assets email land directly on that meeting's Details page in the ZoomMate Meetings tab instead of the ZoomMate homepage. The page displays the meeting's summary and action items without extra navigation, and the follow-up prompt remains prefilled when the page loads. If the Meeting Details page is unavailable, users land on the ZoomMate homepage instead, with the prompt still prefilled. This change applies only to ZoomMate-enabled users; the existing behavior for users without ZoomMate access is unchanged.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to My Notes workflow triggers
+Users can trigger automated workflows based on My Notes tags in two new ways. A new Tag Added trigger event fires a workflow whenever a specified tag is applied to a note, and the trigger fires again if the tag is removed and later re-added. Users can select one or more tags to monitor for this trigger, and the workflow activates when any of the selected tags is added. Additionally, the Transcript/Note Created trigger supports tag-based filtering, allowing users to specify one or more My Notes tags as criteria. Users can choose whether a note must match any selected tag (OR) or all selected tags (AND) before the workflow activates, with any (OR) as the default.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+AI decision node for workflow automation
+Users can add an AI decision node to their workflows to make structured, AI-powered decisions without manual intervention. The node supports three decision types: boolean (yes/no or true/false), category-based (routing to user-defined classification branches), and scale-based (routing based on user-specified score conditions such as equal to, higher than, or lower than a threshold). Users can capture the decision as an output variable to pass into downstream workflow steps, or use it to dynamically route the flow to different branches. The node is located in the AI Powered Node category of the workflow builder and is accessible through natural language via conversational UI.
+Web app
+Windows
+macOS
+Linux
+November 23, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Enhancements to the notification system
+Users can access a new Notification Center in ZoomMate through a bell icon in the header, which displays all notifications in a single list ordered from newest to oldest, with unread indicators and a running badge count. Notifications are delivered for key events including tasks awaiting input, completed tasks, automation run updates, and projects or tasks shared with the user. Clicking a notification marks it as read and navigates directly to the related content, while a one-click mark-all-as-read button clears all unread indicators and updates the ZoomMate tab badge at once. The ZoomMate tab badge reflects the combined unread count from the Notification Center and the Meetings tab, displayed as 1–99 or 99+ when over 99, and hidden when zero. Users can configure notification preferences at the user level, toggling the in-app notification master switch, selecting which notification types generate new entries, and independently controlling the Meetings tab unread count. Account owners and admins can enable or disable ZoomMate email notifications at the account, group, or user level through a new setting in ZoomMate Settings, which is on by default.
+Web portal
+New or enhanced feature
+Enhancements to admin controls for AI workflow feature visibility
+Account owners and admins can use the Zoom AI Workflows enable/disable toggle in the admin portal to control the visibility of AI-powered workflow features within Zoom Workplace. When the toggle is disabled, Zoom Workplace hides the Conversational Builder entry point and removes AI Nodes from the node picker in the workflow editor. Existing workflows that contain AI Nodes are preserved in their saved state but cannot be edited or published until the toggle is re-enabled. ZoomMate on the web and within the Zoom Workplace tab continues to display Conversational Builder and AI Nodes regardless of the toggle state, as it operates under a separate ZoomMate entitlement rather than the Zoom Workplace workflow toggle.
+Web portal
+General features
+New or enhanced feature
+Whiteboard tool support in AI Reasoning workflows
+Users can create automated workflows using Zoom Whiteboard tools within the AI Reasoning node. These workflows can generate new whiteboards directly from meeting content, capturing ideas, decisions, and action items discussed during a session. Users can also configure workflows to update project trackers with relevant meeting outcomes at the same time. When a meeting concludes, the workflow can be configured to trigger automatically, converting meeting discussions into structured visual outputs without manual effort. This integration keeps meeting insights organized within the Zoom ecosystem, reducing the need to switch between tools after a session.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Human-in-the-loop action node for workflows
+Workflow owners can add a human-in-the-loop action node to automated workflows to collect structured input and approvals from designated reviewers. When configuring the node, workflow owners can write a custom instruction message, define which fields require review by specifying labels and values using upstream variables, and set a review due date ranging from 1 to 28 days. Reviewers can be individually specified or parsed from an array variable such as meeting participants, with support limited to reviewers within the same account. Notifications are sent to reviewers via email, Zoom Chat, or both. Reviewers interact with the form through an agentic experience where they can edit field values, preview markdown-formatted content, and approve or decline the review, with all actions logged in the workflow run's activity log including reviewer name, email, action type, and timestamp.
+Web app
+Windows
+macOS
+Linux
+iOS
+Android
+New or enhanced feature
+Enhancements to workflow triggers for Zoom Revenue Accelerator conversations
+Users can create automated workflows that activate when a Zoom Revenue Accelerator conversation is completed, regardless if it was recorded in a Zoom meeting, phone, or other places. The trigger returns structured conversation metadata--including participants, duration, and topic--in a format consistent with the metadata returned by meeting triggers. Users can map this data to downstream actions such as CRM updates, notifications, or reporting. To validate workflow logic before going live, users can perform a test run by selecting an existing Zoom Revenue Accelerator conversation to confirm that all data fields flow correctly. Requires a separate license to Zoom Revenue Accelerator.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to tool selection in AI reasoning nodes
+Users can now select which specific tools within a connected app an AI reasoning node is permitted to use during workflow execution. After adding an app to an AI reasoning node, a tool selection interface allows users to include or exclude individual tools from the node's scope. Any unselected tools are completely excluded and cannot be invoked by the AI reasoning node under any circumstances. All tools within an app are selected by default, preserving existing behavior for users who do not modify the selection. This gives users precise control over the toolset available to the AI reasoning node, supporting more intentional and predictable workflow designs.
+Web app
+Windows
+macOS
+Linux
+iOS
+Android
+New or enhanced feature
+Meetings tab
+Users can access a dedicated meetings tab that proactively surfaces meeting content without requiring a prompt. The tab displays a persistent meeting list on the left and a content area on the right, with a Home section featuring a daily overview, meeting insights, suggested follow-ups, and a view of today's meetings. Each meeting has a detail page that aggregates the meeting summary, notes, and recommended actions, available before and after the meeting. Users on Zoom Workplace free plans can access the meeting list and meeting detail pages, while users on ZoomMate paid and Zoom Workplace paid plans also have access to the Home section. ZoomMate paid users can customize when Home content is generated, which data sources it uses, and add up to three custom sections.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to recurrent workflow trigger control in My Notes
+Users can select meeting trigger criteria, such as all meetings or internal meetings only, when creating recurrent "Send meeting summary to" workflows through My Notes' New Workflows experience. Once a workflow is active, its trigger information is displayed inline on the running workflow, giving users visibility into how the workflow is configured.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to My Notes workflow triggers
+Users can trigger automated workflows based on My Notes tags in two new ways. A new Tag Added trigger event fires a workflow whenever a specified tag is applied to a note, and the trigger fires again if the tag is removed and later re-added. Users can select one or more tags to monitor for this trigger, and the workflow activates when any of the selected tags is added. Additionally, the Transcript/Note Created trigger supports tag-based filtering, allowing users to specify one or more My Notes tags as criteria. Users can choose whether a note must match any selected tag (OR) or all selected tags (AND) before the workflow activates, with any (OR) as the default.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to HTML file support in the AI reasoning node
+Users can upload an HTML file as a Resource within the AI reasoning node in Workflow. The uploaded file is processed as text, allowing the AI to read and interpret its full HTML structure, layout, and styling. Users can then prompt the AI to generate new HTML content, such as meeting summary emails, that follows the uploaded file as a template. This reduces the need to describe complex HTML structures in plain text or manually reformat AI-generated output before use.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to custom meeting summary drop-down in Meeting and MyNotes triggers
+Users can select admin-deployed summary templates from the custom meeting summary drop-down field within Meeting and MyNotes triggers in ZoomMate workflows. Admins deploy these templates through ZoomMate, making them available for users to apply directly when configuring trigger-based automations. When a template is selected, the trigger automatically generates meeting summaries using the predefined structure, such as key discussion points, action items, and next steps. This allows organizations to maintain consistent meeting documentation across automated workflows without requiring users to manually configure summary formatting each time.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+AI decision node for workflow automation
+Users can add an AI decision node to their workflows to make structured, AI-powered decisions without manual intervention. The node supports three decision types: boolean (yes/no or true/false), category-based (routing to user-defined classification branches), and scale-based (routing based on user-specified score conditions such as equal to, higher than, or lower than a threshold). Users can capture the decision as an output variable to pass into downstream workflow steps, or use it to dynamically route the flow to different branches. The node is located in the AI Powered Node category of the workflow builder and is accessible through natural language via conversational UI.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+AgencyZoom app connector for workflow automation
+Users can connect their separate AgencyZoom accounts to Zoom workflow automation to search for existing customers and leads, retrieve contact and pipeline details, and log interaction outcomes as notes on customer or lead records, all without manual CRM entry. Workflows triggered by Zoom Phone calls, SMS, or email can automatically look up a matching contact in AgencyZoom using a phone number or email address. When a match is found, the workflow can update pipeline stages, contact fields, or other CRM data based on the outcome of the interaction. Users can also configure workflows to create follow-up tasks for future actions, such as a callback or a quote. When no matching record is found, the workflow can automatically create a new lead or customer in AgencyZoom so unrecognized contacts are captured for future outreach.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to the ZoomMate side panel
+Users experience an upgraded ZoomMate side panel that transitions from version 3.0 to 4.0 of the underlying web platform framework. The upgrade introduces service API readiness, enabling more reliable communication between the side panel and Zoom's backend services. Users benefit from improved performance and stability when interacting with ZoomMate's AI-assisted features within the side panel. The updated architecture supports enhanced compatibility with current service endpoints, providing a more consistent and responsive experience.
+Web app
+Windows
+macOS
+Linux
+October 30, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Send meeting data action node for workflows
+Users can use the Send Meeting Data action node in their workflows to send customized meeting summaries to multiple first-party and third-party app destinations in a single, reusable workflow step. The node allows users to edit the meeting title and summary content, and each destination app provides its own set of configuration fields based on that app's requirements. Users can manage destinations independently, adding, updating, or deleting them, without affecting other configured destinations. This node is built on a consistent template to support standardized summary delivery across use cases. Post-meeting, the workflow automatically routes the summary to all configured destinations, helping to remove the need to manually copy or reformat content across tools.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to meeting criteria filters for the My Notes trigger
+Users can apply meeting criteria filters to the My Notes trigger in personal workflows to control which meetings activate their automations. Available filters include all notes, notes from external meetings only, notes from internal meetings only, notes from meetings whose topic contains a specific keyword, notes from meetings with required participants, and notes from meetings within a defined date range. Keyword-based topic filtering also supports recurring meeting series. These filters mirror the options already available in the meeting trigger, giving users consistent and declarative control over when their workflows run.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to HTML file support in the AI reasoning node
+Users can upload an HTML file as a Resource within the AI reasoning node in Workflow. The uploaded file is processed as text, allowing the AI to read and interpret its full HTML structure, layout, and styling. Users can then prompt the AI to generate new HTML content, such as meeting summary emails, that follows the uploaded file as a template. This reduces the need to describe complex HTML structures in plain text or manually reformat AI-generated output before use.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to custom meeting summary drop-down in Meeting and MyNotes triggers
+Users can select admin-deployed summary templates from the custom meeting summary drop-down field within Meeting and MyNotes triggers in ZoomMate workflows. Admins deploy these templates through ZoomMate, making them available for users to apply directly when configuring trigger-based automations. When a template is selected, the trigger automatically generates meeting summaries using the predefined structure, such as key discussion points, action items, and next steps. This allows organizations to maintain consistent meeting documentation across automated workflows without requiring users to manually configure summary formatting each time.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to follow-up task suggestions in My Notes
+Users can access a new Follow ups tab in My Notes that replaces the previous Workflow tab, providing an expanded follow-up experience with integrated task suggestions. The Follow ups tab surfaces suggested tasks derived from meeting notes and connects directly with Workflows and ZoomMate to support action completion. Users can review, accept, or manage suggested tasks without leaving the My Notes interface.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to Workflows regional availability
+Users in EU regions can access and run automated workflows through local infrastructure. Data processed through this service remains within the selected region, subject to applicable data residency requirements.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Post-meeting attach workflow in My Notes to allow users to select workflows with any types of meeting-end trigger
+Users can attach workflows to My Notes when the workflows use either the "When meeting ends and summary created" or "When meeting ends" trigger. These workflows appear in the Attach Workflow list regardless of the selected "Which meetings to monitor" setting.
+Web app
+Windows
+macOS
+Linux
+October 19, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Admin-deployed workflows using the My Notes trigger
+Account owners and admins can deploy and enforce automated workflow runs for their users using the My Notes trigger, which activates whenever a note is created or updated. Admins can deploy these workflows organization-wide, meaning all users benefit from automated post-note processing without any individual configuration required, or among selected users or groups. Supported downstream actions include task creation, notifications, and data capture, etc. This allows organizations to standardize how notes are acted upon across teams consistently.
+Web portal
+New or enhanced feature
+Add meeting summary length metrics to ROI Dashboard
+Two new meeting summary metrics are available in the ROI Dashboard to help track AI ROI:
+Average Meeting Summary Length: Shows the average word count of AI-generated meeting summaries in the Key performance indicator section, with daily, weekly, and monthly views.
+Total Meeting Summary Length per Meeting: Shows the total word count of AI-generated summaries for each meeting instance in the Usage and engagement details section, based on the selected date range.
+Web portal
+General features
+New or enhanced feature
+Zoom Workspace nodes in workflows
+Users with a Zoom Workspace license can access Workspace-specific action nodes when building workflows. The Find a Workspace action node supports searching by user, meeting, or workspace name. Together, these nodes allow users to automate workspace management tasks, such as routing notifications across teams based on room or desk booking activity.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Workflow tab within a channel
+Users can access a dedicated Workflow tab directly within a channel, allowing them to view and manage workflows without leaving their current context. The tab surfaces relevant workflow activity associated with the channel, such as quick access, feature, and list of running workflows. This keeps workflow actions and status visible alongside channel conversations.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Workflow Model Context Protocol server for agentic solutions
+Users can integrate the Workflow Model Context Protocol server into their agentic solutions and applications, enabling AI agents to invoke pre-defined workflows from Zoom AI Workflows through simple calls rather than constructing workflow logic dynamically. The server provides a centralized repository of workflows that agents can trigger for multi-step processes such as identity verification, notifications, and escalation procedures. This separation of workflow logic from agent logic reduces agent complexity and produces more consistent, reliable process execution. Users can also use ZoomMate skills within the AI reasoning node and call custom skills created in the AI reasoning node from ZoomMate, allowing teams to update and optimize workflows centrally without modifying agent code. Learn more about Zoom Workflows MCP Server.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Workflow automation support for abandoned Zoom Phone queue calls
+Users can build workflows triggered when a caller abandons a Zoom Phone queue, with the trigger providing metadata including the caller's number, queue, timestamp, and wait duration. This enables automated follow-up sequences, such as sending a personalized SMS reply to the caller or routing the event through conditional logic based on contact data from third-party tools like Salesforce. The new trigger node integrates with existing workflow actions, supporting multi-step automations that respond to missed queue interactions consistently and without manual monitoring.
+Note: Requires a separate license to Zoom Phone.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Meeting participant joined trigger for Workflows
+Users can add a new "When anyone joins my meeting" trigger node to the Workflow designer, which fires once each time an individual participant enters a live meeting owned by the workflow's user or account. Unlike existing meeting-level triggers that fire at meeting creation, start, or end, this trigger provides rich participant context, such as participant identity and join time, that downstream workflow actions can reference immediately. This enables real-time automations including personalized welcome messages, VIP arrival alerts sent to the host, attendance logging, and updates to external systems the moment a specific person enters the meeting. Hosts can also apply filters within the workflow to branch logic based on participant attributes, such as email domain or name, without waiting for the meeting to end.
+Zoom AI
+New or enhanced feature
+Enhancements to Workflows regional availability
+Users in the EU can access and use Workflows directly. This expansion allows users in these regions to create and run automated workflow sequences while supporting organizations with data residency requirements.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to rich text editing for chat action nodes in workflows
+Users can compose messages in chat action nodes, such as Send Message to a Channel, using a rich text composer instead of raw Markdown. The composer provides a visual editing experience that better reflects how messages will appear when delivered in chat. The underlying Markdown protocol is updated so that mentions and hyperlinks render correctly in the resulting messages. This resolves previous inconsistencies where formatted content appeared malformed or interactive elements failed to function as intended.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to recurrent workflow trigger control in My Notes
+Users can select meeting trigger criteria, such as all meetings or internal meetings only, when creating recurrent "Send meeting summary to" workflows through My Notes' New Workflows experience. Once a workflow is active, its trigger information is displayed inline on the running workflow, giving users visibility into how the workflow is configured.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to meeting-end trigger workflow visibility in My Notes attach workflow
+Users can view and attach all workflows with meeting-end triggers in the "attach workflow" section of My Notes, regardless of which "Which meetings to monitor" scope was selected during workflow configuration. Previously, only workflows configured to monitor all meetings appeared in this list. With this change, both "When meeting ends and summary created" and "When meeting ends" trigger types are listed in full, giving users access to their complete library of meeting-end triggered workflows. This allows users to select and attach the most relevant workflow to their notes without needing to reconfigure existing workflows.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to meeting summary destinations in My Notes workflows
+Users can send AI-generated meeting summaries to additional destinations directly from the New Workflows section of My Notes, including HubSpot, OneDrive, Dynamics 365, Google Drive, Confluence, Notion, Salesforce, Zoom Canvas, Zoom Mail and more.
+After a summary is sent to a document or CRM platform, a result link to the created record or document is provided. The supported destinations are also available within Workflows Builder, including conversational user interface, AI reasoning nodes, and app-specific action nodes.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to in-progress workflow visibility in My Notes
+Users can click on any in-progress workflow running in My Notes to view detailed progress information, including the current step being executed and the number of steps remaining. This interactive progress view surfaces real-time status details so users can track where a workflow is within its sequence at any given moment.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to attach workflow experience in meeting scheduling and My Notes
+Users can access an updated attach workflow experience with a "Send meeting summary" option that allows them to select a destination for meeting summaries directly from My Notes and meeting scheduling. The "Send meeting summary" quick start experience is consistent across pre-meeting, in-meeting, and post-meeting contexts on desktop. When a workflow is triggered, the meeting summary is sent to the selected destination using updated "Meeting Summary to [destination]" templates built on the new My Notes trigger. A Note URL is automatically appended to the end of each summary sent.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Create workflows using natural language in My Notes
+Users can describe their desired post-meeting task in natural language within the "Describe it" tab, available in the "Attach Workflow" dialog when scheduling a meeting or in the "+ New Workflows" dialog during or after meetings in My Notes. The system interprets the description and automatically generates a corresponding workflow through a conversational interface. The created workflow uses a My Notes trigger that runs automatically after meetings conclude. Users receive conversational feedback at the end of the creation process to help them understand when and how their workflow will execute.
+Web app
+Windows
+macOS
+Linux
+September 21, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Admin-deployed workflows using the My Notes trigger
+Account owners and admins can deploy and enforce automated workflow runs for their users using the My Notes trigger, which activates whenever a note is created or updated. Admins can deploy these workflows organization-wide, meaning all users benefit from automated post-note processing without any individual configuration required, or among selected users or groups. Supported downstream actions include task creation, notifications, and data capture, etc. This allows organizations to standardize how notes are acted upon across teams consistently.
+Web portal
+New or enhanced feature
+Enhancements to BAA and K-12 compliance controls
+Accounts with a signed Zoom Business Associate Agreement (BAA) can use ZoomMate as a covered service under that BAA. BAA Admins can restrict available connectors and skills, configure data residency boundaries, and set retention periods for conversation history and agent memory. Audit logs are generated for all ZoomMate interactions on BAA accounts and are accessible through Zoom's existing compliance reporting interface.
+K-12 admins can disable ZoomMate for student-role accounts across all entry points, restrict which skills and connectors are available within their tenant, and configure automatic deletion of student-generated data upon student de-provisioning.
+Web portal
+General features
+New or enhanced feature
+Enhancements to workflow creation from natural language prompts
+Users can create workflows in the Conversational UI by describing their automation goal in natural language, ranging from brief to detailed prompts. When user intent is unclear, the Conversational UI asks targeted clarification questions before building the workflow. This reduces manual configuration effort and helps to avoid misconfigured automations. This release also enhances the support of creating/updating workflows with custom script, HTML and send SMS, and send voice message nodes using natural language prompts. The conversational user interface automatically generates code for each component so that workflows run successfully. This capability helps lowers the technical barrier for users who lack coding expertise and is designed to reduce the time and cost associated with building functional workflows.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to meeting-end and My Notes triggers for on-demand workflow attachment
+Users can configure meeting-end trigger and My Notes trigger in the workflow builder to only trigger the workflow when they manually attach the workflow to a meeting or a My Notes note. Workflows configured with this remain in Active status but do not auto-execute when meetings end or notes are generated; they only run when explicitly attached to a specific meeting or My Notes. This helps avoid the need to keep workflows in an inactive state as a workaround for on-demand use, making the intended behavior of each workflow clear. The trigger is supported across user-created workflows, admin-published templates, and admin-deployed workflows.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+HubSpot app tools support in workflows
+Users who have connected their HubSpot accounts to workflows can leverage a set of HubSpot tools within workflows to automate CRM data management through AI reasoning nodes or action nodes. The tools include the ability to search contacts by phone number, update contact lifecycle stage and lead status, and create, update, retrieve, and associate notes and leads directly in HubSpot, Associate Contact to Campaign, Update Contact, Create Deal, Update Deal, Create Company, and Upsert Contacts Batch, etc. These capabilities allow teams to build end-to-end automated workflows that read, create, update, and delete HubSpot records.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to AI reasoning node to support indexed data retrieval in workflows
+Users can configure AI reasoning node in workflows to retrieve relevant content from their organization's indexed data sources connected to ZoomMate and use that content as contextual input during content generation. Previously, AI reasoning node outputs were limited to information passed in from prior nodes or directly API tool calls, with no access to existing organizational indexed materials. With this enhancement, users can instruct the AI reasoning node to incorporate indexed documents, such as Google Drive files, alongside meeting content when generating summaries or reports. This allows the generated output to reflect how meeting discussions relate to or diverge from referenced materials, producing more complete and actionable results. This feature is available for ZoomMate license.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Centralized permission checks for accessing first-party nodes in workflows
+Users building workflows in the workflow builder can only see and select first-party nodes that correspond to products they are licensed to use, based on admin-configured settings. The system automatically checks each user's license entitlements and feature access before surfacing nodes for first-party services, including Zoom Phone, Zoom Workspace, and Clinical Notes. Nodes for unlicensed or restricted services are not presented as available options. This validation runs seamlessly at the point of node discovery, so users are guided toward building workflows that are compatible with their assigned licenses from the start.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Healthcare clinical note nodes for workflow automation
+Users with a valid Zoom Healthcare license can access specialized healthcare nodes within the workflow builder to automate clinical documentation processes. A trigger node initiates a workflow when a clinical note is created, and action nodes allow users to retrieve an individual clinical note, list multiple clinical notes, and update clinical note information programmatically. Access to these nodes is controlled by Healthcare license validation and admin-configured settings, restricting use to authorized users only.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to the home tab in Zoom Workplace
+Users can access ZoomMate directly from the Zoom Workplace home tab through an embedded iframe integration that replaces the default AI side panel. The home tab renders the full ZoomMate homepage, providing immediate access to agentic task completion, agentic search, and meeting intelligence from a single entry point. The home tab automatically expands ZoomMate content after the user's first content creation. Full ZoomMate functionality remains accessible in the side panel in parallel with the home tab experience. The experience is consistent across ZoomMate Free, Trial, and Paid tiers, with appropriate feature gating applied.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Publish and share ZoomMate-generated HTML with organization members
+Users can publish AI-generated HTML content from ZoomMate using a dedicated Publish action, which produces a shareable link that can be distributed to colleagues within the same organization. Organization members who receive the link can open it to view the fully rendered HTML in read-only mode, removing the need for each recipient to generate the content independently. Access is enforced at the organization boundary, meaning external users and unauthenticated users are denied access. Owners retain control over the published item and can revoke access by unpublishing the link or update the shared content by re-publishing, which automatically reflects the latest generated HTML.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Custom agents and agent teams for multi-role collaboration
+Users can build and save their own custom agents entirely through chat by describing a name, persona or instructions, and optional bindings to specific skills, connected apps, and knowledge sources â€" no graphical builder is required. Saved custom agents persist for reuse across conversations and can be edited or republished later, also through chat. Users can also assemble a named agent team by describing the team name, description, and member roles in chat; each role can be filled generically or by one of the user's saved custom agents. Once assigned a name and role, a team member retains its identity and prior context for the rest of the conversation, so follow-up tasks directed at a specific member continue from where that member left off. Team members can pass information to each other automatically in the background, removing the need for the user to manually relay results between roles. Approval and input prompts for sensitive actions surface to the user the same way they do for any other agent.
+Web portal
+Web app
+Windows
+macOS
+Linux
+August 31, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Custom skill import for AI reasoning nodes in workflows
+Users can add custom skills to AI reasoning nodes in workflows through multiple import methods: pasting skill content directly, uploading a local .md file or a skill folder containing .md files, or specifying a public GitHub repository to import all available skills at once. Custom skills let users define how the reasoning node approaches and completes tasks, aligning its behavior with domain-specific knowledge or organizational methodologies. The interface communicates format constraints during the addition process, as only markdown-based skills without code scripts are supported in this release. Once imported, the reasoning node applies the custom skills when processing tasks within the workflow.
+Web portal
+Web app
+Windows
+macOS
+Linux
+August 24, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Admin control over workflow action nodes and triggers by user group
+Account owners and admins can define which workflow action nodes and triggers are available to specific user groups or all users across the organization. Permissions are configured at the group level, restricting access to only the integrations and triggers that have been explicitly approved for each group. When users open the workflow builder, they see only the action nodes and triggers their admin has permitted. This control supports organizations in maintaining governance over automation workflows by limiting user access to sensitive systems and data connections.
+Web portal
+General features
+New or enhanced feature
+Third-party connector expansion for engineering, design, and enterprise workflows
+Users can connect ZoomMate with a growing set of third-party tools through a phased connector expansion. For the August release, ZoomMate supports Canva, Coda, Zendesk, Asana, Box, and Microsoft Teams. Future phases will expand the available integrations to include additional tools across engineering, design, enterprise collaboration, and other specialized workflows.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Zoom Mail action nodes support in workflows
+Users can create a workflow automation with Zoom Mail using the new action nodes including send message, get message, search threads and get attachment. Certain feature limitations apply depending on users' email security settings.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Workspace reservation triggers and actions in workflows
+Users with a Zoom Workspace license can build automated workflows using workspace reservation action nodes, including create reservation, update reservation, delete reservation, list meetings, list reservations, list workspaces, search workspace users, and search workspaces. It empowers organizations to build end-to-end automated workflows directly within the room and desk booking process.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+New Zoom Phone workflow nodes for voicemail escalation and post-call insights
+Users with a Zoom Phone license can build automated workflows using new Zoom Phone trigger and action nodes designed to handle voicemail and post-call events. A new trigger fires when a voicemail is recorded and passes along metadata such as caller number, timestamp, and duration, while action nodes allow users to forward voicemails or retrieve voicemail details within a workflow. A separate trigger activates when a Zoom Phone call ends and includes call transcript data as part of the metadata, supporting post-call insight workflows. An additional trigger fires when a call is abandoned in a Zoom Phone queue, providing context such as caller number, queue name, timestamp, and wait duration. Together, these nodes allow Zoom Phone users to create intelligent, automated follow-up workflows, such as sending an SMS to a caller after a voicemail is received or routing post-call data to a doc or sheet.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to the webhook trigger full payload output variable
+Users can access the full payload output in the "From webhook" trigger that captures the entire raw request body as a nested JSON structure, accessible via dot-notation in downstream workflow nodes. This enhancement is designed to eliminate the need to predefine every expected field before building a workflow, reducing the risk of silently missing data when a provider's payload structure varies by event type. The full payload variable preserves the original structure of the webhook body, including arrays delivered in a single webhook call, so users can iterate over batched events using a loop iterator node and reference nested properties dynamically. The existing field-declaration option remains available for users who prefer structured, typed definitions alongside raw body capture.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to storing meeting summaries in OneDrive and Google Drive using workflows
+Users can create automated workflows that store ZoomMate-generated meeting summaries directly into OneDrive or Google Drive as new documents, saved to a folder location they designate within the workflow. Once the workflow is configured, each time a meeting ends, the workflow is triggered automatically, routing the summary into the specified folder without any manual copying or filing. Both user-level and org-level connectors are supported, and the workflow respects the admin-configured meeting summary settings.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Support My Notes triggers in Workflows
+Users can configure automated workflows that activate when a My Notes summary or recording transcript becomes ready, retrieving that content and routing it to Zoom or connected third-party applications supported by Workflows. This reduces the need to manually copy and distribute meeting summaries or transcripts across multiple platforms after each meeting. Workflows using the My Notes triggers are also surfaced within My Notes in the Attach Workflows dialog, listed under "My workflows,", making relevant workflows accessible directly from where the content is generated.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to meeting summary templates in workflows
+Users can benefit from updated pre-defined meeting summary workflow templates that use Zoom AI-generated summaries instead of the AI reasoning node. The updated templates also produce summaries that are consistent with the meeting summaries users see directly in Zoom AI.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to human-in-the-loop notifications and card readability in workflows
+Users receive proactive Zoom Team Chat, email, and Zoom Activity Center notifications when a workflow is pending their review at a human-in-the-loop step, allowing users to take timely action without manually monitoring the Workflows tab. A link included in the notification takes users directly to the corresponding pending action page. Users can configure their notification preferences to receive chat messages, emails, both, or neither, with both channels enabled by default.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Custom HTTP APIs as workflow tools
+The HTTP node lets a workflow talk to web services over HTTP. User gives it a method (GET, POST, UPDATE, PATCH, DELETE), a URL, optional headers, query parameters, and a body, and it send the request and hands the response back to the rest of user's workflow.
+Web portal
+Web app
+Windows
+macOS
+Linux
+August 17, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+AI Dashboard: Expanded AI feature metrics, redesigned KPIs, and enhanced Leaderboard
+Account owners and admins can access an expanded AI usage insights across their organization using the Zoom AI Dashboard. The dashboard includes:
+Expanded AI feature coverage: Dashboard now includes usage data for ZoomMate features: ZoomMate Agent, Custom Agent, Workflows, Custom AI, and Agentic Search, in addition to all existing AI features in Workplace.
+Adoption Summary: Adoption funnel showing licensed users and active users.
+Redesigned KPI section: Replaces the previous carousel layout with a scalable design that supports a larger number of metrics, including new KPIs for ZoomMate and My Notes.
+Enhanced historical trending: Date picker with last week, last month, last quarter, and last year presets; CSV export support.
+Enhanced Leaderboard: Top 10 users ranked by total assisted actions, with an expanded column set and full export capability.
+Group and department filtering: Multi-select group filter (primary and secondary groups) and department search/filter support.
+Web portal
+New or enhanced feature
+AI Dashboard Enhancement
+Account owners and admins can now access additional data points in the Zoom AI Dashboard, including My Notes created with transcripts, Canvas active users and assisted actions, and more.
+Web portal
+General features
+Changes to existing features
+Additional support for all users with ZM+
+ZoomMate availability has been expanded to all users, running on the Zoom-Hosted Models Plus (ZM+) model deployment. ZM+ leverages Zoom's own models alongside Anthropic Claude on AWS Bedrock. When using ZM+, ZoomMate's core text reasoning, document, spreadsheet, meeting, and connected enterprise data workflows are powered by Anthropic Claude models.
+Note: Some feature limitations currently apply when using ZoomMate with ZM+. Web search, image generation or editing, speech synthesis, microphone input, and video generation are not available. Zoom Slides has limited capabilities for online research and visual assets. Deep Research is limited to customer-provided or connected enterprise content only. Advanced and agentic AI features require a ZoomMate license and available Zoom AI Credits.
+Web portal
+Web app
+Windows
+macOS
+Linux
+July 27, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+New HTML page node and custom script node in workflows
+Users with a ZoomMate license can add a custom script node to their workflows to execute custom Python code for advanced data transformation, cleanup, and processing tasks. An HTML page node is also available, allowing users to generate rendered HTML pages for richer report visualization directly within a workflow. ZoomMate license holders can use the built-in AI assistant to automatically generate Python code for the custom script node and produce HTML pages from workflow data, reducing the need for manual coding. These nodes extend workflow capabilities beyond standard built-in functionality, enabling complex business logic and custom reporting without leaving the workflow builder.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Support toolsets that connect with customers' own MCP servers in the AI reasoning node
+Users can select toolsets from their own Multi-Channel Protocol (MCP) apps directly within the AI reasoning node when building workflow automations. These apps must be published to Zoom Marketplace at the account level by an admin to the organization, a group, or specific users, and must be configured with Workflows in the app surface settings using Multi-Channel Protocol connectivity in Marketplace app builder. Apps meeting these criteria are displayed in Workflows AI reasoning node. This allows users to incorporate specialized capabilities, such as custom analytics or domain-specific tools that are not available in Zoom's prebuilt toolsets. The MCP app owners in development can also test their apps within Workflows to verify functionality before publishing to the organization.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Zoom Workspace Reservation support in workflow automation
+Users with a Zoom Workspace Reservation plan can build end-to-end automated workflows for room and desk booking directly within the workflow builder. A set of action nodes support use cases across both end-user and admin scenarios, including reserving a workspace, finding a user in office, getting reservation information, and setting buffer, delegate, and check-in policies. Admins can configure these nodes to automate cross-team coordination, such as notifying facilities, catering, or IT teams based on booking activity and policy rules.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Snowflake app and tools support in workflows
+Users can integrate Snowflake as a connected app within their automated workflows, enabling direct data operations without custom scripts or manual intervention. Supported tools include executing SQL queries, retrieving query results, selecting rows, inserting rows, updating rows, and deleting rows. These tools are available both within AI reasoning nodes for context-driven automation and as dedicated action nodes for structured pipeline execution. This capability is available for users with a ZoomMate license.
+Web portal
+Web app
+Windows
+macOS
+Linux
+July 20, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Enhancements to workflow creation using natural language prompts
+Users can create workflows directly from natural language prompts within the Conversational UI, removing the need for manual automation configuration. When a prompt is ambiguous, the Conversational UI asks targeted clarification questions to capture the correct intent before generating the workflow. Once the workflow is built, the Conversational UI performs a self-verification step to validate that it is logically sound and ready to run. The resulting workflow is presented to the user as a functional, executable automation.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to workflows in My Notes on mobile
+Users can attach, review, and approve workflows directly within My Notes on mobile after meetings. When opening a My Notes entry with an attached workflow, the workflow status card is displayed in an expanded view by default. The mobile interface includes larger controls optimized for small screens, consistent Workflows tab behavior, and an adaptive UI for Human-in-the-Loop cards.
+iOS
+Android
+New or enhanced feature
+Enhancements to admin-enforced workflow visibility in My notes
+Users can view all post-meeting workflows - both personally attached and admin-enforced - in the Workflow tab of My Notes, regardless of whether they manually added the workflow to the meeting. Admin-enforced workflows appear first in the list, followed by any user-attached workflows. This consolidated view allows users to manage all post-meeting triggered workflows from a single location, including completing human-in-the-loop reviews, authenticating connectors, and monitoring running statuses.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to workflow visibility in My notes after meetings
+Users who create workflows with a "meeting ended" trigger configured for "all my meetings" can see those workflows automatically listed in the My Notes Workflow tab after a meeting concludes, without needing to manually attach them to their notes in advance. Previously, these workflows would execute without appearing in My Notes unless the user had explicitly attached them beforehand, creating a visibility gap. Workflow statuses are kept in sync across all My Notes associated with the same meeting.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Zoom Workspace Reservation support in workflow automation
+Users with a Zoom Workspace Reservation plan can build end-to-end automated workflows for room and desk booking directly within the workflow builder. A set of action nodes support use cases across both end-user and admin scenarios, including reserving a workspace, finding a user in office, getting reservation information, and setting buffer, delegate, and check-in policies. Admins can configure these nodes to automate cross-team coordination, such as notifying facilities, catering, or IT teams based on booking activity and policy rules.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to meeting summary workflow templates
+Users can access updated pre-defined meeting summary workflow templates that use Zoom AI-generated summaries instead of the AI reasoning node. This change produces meeting summaries that are consistent with the summaries users see directly in ZoomMate. By replacing the AI reasoning node with meeting summary generation, the templates also accelerates the workflow completion time.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to workflow template library with new Out of Office catch-up templates
+Users can access a new "Zoom Saves Summer" template category in the ZoomMate workflow template library, which contains purpose-built templates designed to help employees prepare the time off and get up to speed after returning from time off. The templates use AI-driven context and continuity tools to surface relevant updates, meeting recaps, and team activity from while the user was away. These additions are available directly from the workflow template library within ZoomMate.
+Web portal
+Web app
+Windows
+macOS
+Linux
+Admin features
+New or enhanced feature
+Enhancements to workflow management in Zoom Chat channels
+Channel owners and admins can control which workflows are permitted to post messages to their channels and meetings using the existing Workflow Automation settings in Zoom Chat. Admins can also configure specific channels to block all workflow-posted messages entirely. When a workflow sends a message to a chat or channel, the workflow owner's name and email alias are displayed alongside the workflow name, giving recipients the information they need to contact the workflow owner directly. These changes apply to ZoomMate workflow messages and extend the governance capabilities already available in Zoom Chat.
+Web portal
+New or enhanced feature
+Enhancements to workflow and custom agent availability for BAA-covered organizations
+Account owners and admins at organizations covered by a Business Associate Agreement can deploy workflow automation for use cases that involve protected health information. Access to these features is governed by the BAA framework applicable to the organization's account.
+Web portal
+New or enhanced feature
+Enhancements to admin controls for agentic workflow on education accounts
+Account owners and admins on K12 and education accounts can manage agentic workflow access through two updated admin controls: the Workflow toggle under Conversations and the Workflow Automation toggle. Both toggles default to off, and enabling either one triggers a modal dialog that describes the scope of the change and provides next-step actions before the setting is committed. Each toggle also displays descriptive text with a direct link to the other toggle location, so admins are aware of both entry points controlling agentic workflow access. Additionally, the Workflow toggle is now accessible for education accounts when Show conversational AI is enabled, which previously did not appear.
+Web portal
+New or enhanced feature
+Enhancements to admin-enforced workflow controls for organizations
+Account owners and admins can hide Zoom-prebuilt workflow templates from end users and disable end-user workflow creation across the organization. When workflow creation is disabled, users lose access to the My Workflows view, the ability to save templates as personal copies, and AI-recommended workflows in My Notes, retaining only read and run access to admin-approved templates and their activity logs. Additionally, admins can view analytics and monitor how workflow templates are being executed and used across the organization to assess adoption and identify issues. Note that if user only enables the "Workflows" under Zoom AI section, they will also need to go to the Workflow Automation tab and enable Workflow Automation and Create and Share settings for Workflows to fully function in ZoomMate.
+Web portal
+June 29, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Enhancements to attaching and reviewing workflows in meeting notes on mobile
+Users can attach, review, and approve workflows from within their My notes on mobile, consolidating note-taking and workflow actions in a single location. Workflow attachment is available both during and after a meeting, and review or approval actions can be taken post-meeting directly from the My notes mobile interface. This eliminates the need to return to a desktop to manage workflow actions after a meeting concludes. The feature is available with My notes and ZoomMate licenses.
+Some actions may consume AI credits.
+Android
+iOS
+New or enhanced feature
+Attach workflows to meetings using natural language
+Users can create and attach custom post-meeting workflows to meetings by describing their desired tasks in natural language, such as sending a meeting summary or creating action items in a project tracker. This can be done at any point in the meeting lifecycle: during scheduling, in-meeting, or post-meeting through My Notes. Behind the scenes, the Workflow Builder agent interprets the description and generates a workflow to run after the meeting without requiring knowledge of workflow automation syntax.
+Web portal
+Web app
+Windows
+macOS
+Linux
+June 22, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Enhancements to error messages and run statuses for failed and terminated workflows
+Users can now more easily identify and troubleshoot workflow runs with enhanced statuses and error messaging in Agentic Workflows. A new Terminated status distinguishes workflows that end early due to missing input from those that encounter actual errors. Updated error states also differentiate between workflow failures, configuration issues, expected workflow outcomes, and temporary errors that may be resolved by retrying.
+Refined error messages provide greater visibility into the cause of an issue and include actionable guidance to help users resolve it. Workflow runs that require user action, such as approving a pending step, are now clearly identified. These improvements apply to workflows created from templates and those built with the low-code builder.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Zoom Phone trigger nodes for agentic workflows
+Users with Zoom Phone enabled can build automated workflows using new Zoom Phone-specific trigger nodes in the personal workflows builder. Available triggers include when a call is missed, when an SMS is received, and when a new voicemail is recorded on the user's Zoom Phone number. These nodes can be combined with conditional logic and third-party integrations, such as Salesforce, to create automated communication workflows that respond to missed calls, incoming messages, or voicemails without manual intervention.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to attaching and reviewing workflows in My Notes on mobile
+Users can attach, review, and approve workflows from within their My notes on mobile, consolidating note-taking and workflow actions in a single location. Workflow attachment is available both during and after a meeting, and review or approval actions can be taken post-meeting directly from the My notes mobile interface. This eliminates the need to return to a desktop to manage workflow actions after a meeting concludes. The feature is available with My Notes and ZoomMate licenses.
+Some actions may consume AI credits.
+iOS
+Android
+New or enhanced feature
+Store ZoomMate meeting summaries to OneDrive and Google Drive via workflows
+Users can create automated workflows that save AI-generated meeting summaries directly to OneDrive or Google Drive as new documents, stored in a folder location they designate within the workflow configuration. Each time a meeting summary is generated, a new file is automatically created in the specified folder without any manual copying or filing. Prebuilt workflow templates are also available for this use case, allowing users to get started quickly and customize the automation to fit their needs. This feature is available for ZoomMate licenses.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to the agentic workflow homepage and template gallery
+Users can more easily create agentic workflows directly from the homepage or the template gallery, which have been updated to provide a clearer, more guided experience. The homepage is redesigned to present a self-explanatory starting point, reducing friction for users who are new to building workflows. The template gallery surfaces relevant, ready-to-use templates so users can quickly start automating tasks without configuring a workflow from scratch. These updates are intended to make the workflow creation process more accessible and approachable across different use cases and skill levels.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Custom AI agents for Chat channels
+Users can create and deploy a custom AI agent directly in a Zoom chat or channel, no code required. Once deployed, users can @mention or use slash commands to use the agent for retrieving information from across Zoom — chats, meetings, and other Zoom products — as well as your internal apps and third-party tools like Salesforce, Jira, and Asana, returning answers and running workflows right in the conversation. Admins stay in control with policies governing who can create agents and which apps and data each agent can access.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to customer managed key support for workflows
+Users can apply customer managed key encryption to Zoom Workflows. Workflow definition, metadata, logs, and all associated data will be encrypted with the customer managed key. The encryption mechanism follows the centralized Zoom Customer Managed Key configurations and Admin settings.
+Web portal
+Web app
+Windows
+macOS
+Linux
+June 1, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Introducing ZoomMate
+ZoomMate is an AI-powered work companion that helps users streamline tasks and workflows from conversation through completion. It understands work context in real time, learns from meetings and connected content, and helps automate follow-up across tasks, workflows, documents, and business systems. ZoomMate combines conversational AI, automation, search, and productivity tools into a unified experience. It can be accessed through the Zoom desktop app and supported web browsers. Key features include:
+Automated task creation, follow-up drafting, commitment tracking, and next-step execution after meetings
+A unified conversational workspace integrated with Zoom Workplace
+Agentic workflows, automation, and enterprise search across connected information sources
+AI Productivity Suite, including Canvas, Sheets, Slides, and Paper
+Browser Operator and computer-use capabilities for interacting with websites
+Deep-link support for launching workflows and productivity experiences
+Support for integrations with third-party applications such as Salesforce, Jira, and ServiceNow
+Workflow automation and orchestration across Zoom Workplace
+Support for MCP tools and extensible integrations
+Project-based collaboration for organizing AI work and outputs
+Note: While this feature is generally available, it may not be accessible to all users right away, as it is being rolled out gradually. Some capabilities require available AI credits to use.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Admin-controlled Workflow template publishing and sharing across the organization
+To enforce governance and control over the template publishing process, users with Admin role assigned can publish workflows templates to their organization through a centralized workflow template library. Admins can configure which user or user groups can access the templates. Once available in the library, users with sufficient permission can browse and adopt templates created by the Admin to build their own workflows.
+Web portal
+New or enhanced feature
+Enhancements to workflow form trigger with file attachment support
+Users can add a file attachment field to a workflow form trigger, allowing form respondents to upload files directly when submitting a form that initiates a workflow run. The uploaded files are captured as part of the form trigger node's output and become immediately accessible to downstream workflow nodes without requiring additional integration steps or manual file transfers. This enables workflows to process, store, or route submitted files automatically as part of the same automated sequence.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to form trigger workflows
+Users can create form-based workflows using a URL link trigger and share them in Team Chat channels. Team members can click the link and complete the form directly within Team Chat, eliminating the need to switch to a separate tool or interface. Once the form is submitted, the workflow runs automatically. Search Input fields for Contacts, Meetings, Chat Channels, and Docs now expose individual attributes, such as user names and email addresses, as selectable variables in subsequent workflow nodes, eliminating the intermediate extraction step previously required. The person control in form triggers now displays each person's email alias alongside their display name, helping distinguish between users with the same name. Workflow owners can also export collected form responses to a CSV file for further analysis and record-keeping.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Workflow import and export using JSON files
+Users can export existing workflows as JSON files and import JSON files to create new workflow instances. This enables workflows to be shared with team members, migrated across environments, or stored for backup and version control. Exported files preserve the complete workflow configuration, including all settings, steps, and dependencies. Importing a JSON file instantly recreates the workflow without requiring manual reconfiguration of each step and without overwriting the current workflow. Unique properties like Workflow ID will be recreated for the new workflow as the template gets imported.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Credit-based consumption model for AI feature usage
+Users access certain metered AI-powered capabilities across Zoom products, including ZoomMate and the AI Productivity Suite, through a credit-based consumption model. AI actions consume credits from an allocated balance rather than being provided as an unlimited per-seat entitlement. Enterprise users receive credits allocated by their administrators, while online users can purchase and replenish credits through their account settings.When a credit balance runs low or is fully depleted, users receive in-product prompts to purchase additional credits, upgrade their plan, or contact their admin. Credits are subject to expiration, and users receive notifications before their credits expire, allowing them time to take action and avoid service interruptions.
+Web portal
+Web app
+Windows
+macOS
+Linux
+May 18, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Access AI Companion Workflows builder via the Workflow Automation tab
+The Workflow Automation tab in the Zoom Workplace desktop app has been updated to incorporate the new AI Companion Workflow feature. New users without any classic workflows will be directed to the AI Companion Workflows builder. Existing users who have used the Workflow Automation tab will see a message encouraging them to transition to the new AI Companion Workflows experience, providing a clear migration path to the latest workflow functionality, while still retaining access to the legacy Workflow Automation builder. In addition, admins will have access to a new Allow incoming Webhook for agentic workflows setting, available under the main Workflow Automation setting, to control webhook access in new agentic workflows. This setting will be enabled by default.
+Web portal
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Support for personal workflows in meetings
+Users can utilize personal workflow with My notes to automate post-meeting actions and tasks. Users can select predefined workflow templates designed for their role (Sales, Marketing, IT, HR, etc.) or their own workflows when scheduling meetings, add or view workflows during the session, and manage all activities post‑meeting directly in My notes.
+Web portal
+Web app
+Windows
+macOS
+Linux
+May 11, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Slash command menu for invoking built-in skills
+Users can type a forward slash (/) in the AI Companion on the web prompt input to open a menu of available built-in skills. Selecting a skill from the menu injects structured intent directly into the prompt, and the system routes execution to the appropriate skill automatically. This allows users to quickly access and run pre-built skills without needing to manually compose a request from scratch. The slash command menu displays only built-in skills; creating or editing custom skills is not supported through this interface.
+Web portal
+Web App
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to personal meeting templates for scheduling and sharing
+Users with a Custom AI Companion add-on or standalone license can apply personal meeting templates directly when scheduling a meeting, in addition to applying them via the post-meeting card. Templates are also accessible from the Zoom Web Portal meeting detail page, giving hosts a centralized location to manage their preferences. Users can share personal meeting templates with others, extending template use beyond individual workflows. This release also addresses UX gaps and improves consistency across the AI Companion and Meeting experiences.
+Web portal
+Web App
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to data source selection for agentic retrieval
+Users can manage data sources for AI Companion through a redesigned panel that consolidates personal and company sources into a unified Sources section alongside Web and Zoom sources. Each category includes a toggle to enable or disable all connectors within it at once, and disabling a category grays out its nested connectors while preserving their individual states for when the category is re-enabled. Within each category, users can expand a customizable view to independently toggle individual connectors, such as Google Drive or Salesforce, with state changes saved immediately. If a connector requires authentication, enabling its toggle triggers the relevant authorization flow, and if access expires, the toggle turns off automatically. Connection management for personal and organizational data sources moves to Settings > Connectors, which now includes separate Personal and Organization tabs, with organizational sources requiring admin enablement.
+Web portal
+Web App
+Windows
+macOS
+New or enhanced feature
+Access and query AI Companion 2.0 knowledge bases using @mention
+Users with knowledge bases created in AI Companion 2.0 can invoke them directly within AI Companion for Web by typing "@" and selecting the relevant knowledge base from the displayed list. The selected knowledge base scopes the AI's retrieval to its indexed content, allowing users to query existing organizational knowledge without recreating or migrating their data. AI Companion 2.0 knowledge bases are surfaced as data-source agents within the @mention framework, and the underlying retrieval logic and storage infrastructure remain unchanged. Each query supports a single knowledge base reference; multi-source @mention combinations are not available.
+Web portal
+Web App
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to the AI Companion admin dashboard
+Account owners and admins can monitor AI Companion 3.0 usage across both web and in-client access points from a single consolidated dashboard, eliminating the need to manage separate reporting interfaces. The adoption summary merges AI Companion 3.0 active users and query counts into existing KPI tiles, with updated titles and tooltips to reflect the broader scope of data. New KPI tiles surface AI Companion 3.0 specific metrics, including total threads, average queries per user, and average threads per user. Time series graphs for AI Companion 3.0 usage and adoption, as well as a breakdown by query category, are added alongside existing feature graphs and support the same time range selections. The leaderboard and thumbs up/down feedback chart are updated to incorporate AI Companion 3.0 data using the same hierarchical structure as the adoption summary, where the AI Companion parent row is collapsed by default and can be expanded to reveal query type breakdowns (such as Deep Research and Writing).
+Web portal
+April 20, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Web crawling node in personal workflows
+Users can incorporate web crawling functions into workflow automation by configuring dedicated crawling nodes with adjustable parameters. The feature allows users to define start URLs, set crawl depth to limit the scope of data retrieval, and apply URL prefix filters to restrict processing to specific content sources. This capability enables collection of web-based data from users' websites as part of automated workflow processes.
+Web portal
+New or enhanced feature
+SMS and voice notifications for workflows
+Users can configure their personal workflows to include SMS messages and voice notification actions. Supported notification scenarios include reminders for scheduled meetings, alerts when a user is mentioned in workflow discussions or comments, and updates when workflow events require attention or move to a new stage. The feature includes usage limits and measures intended to reduce misuse. This functionality enables notifications to be delivered to workflow users through multiple communication channels as part of automated workflow processes, so they can easily keep up to date.
+Web portal
+New or enhanced feature
+New Reasoning AI node supported in personal workflow
+The new Reasoning AI node in personal workflow is an LLM-powered action node that lets users describe a task in natural language, ground the model with selected knowledge documents, and connect Zoom and third-party apps or prebuilt skills so the node can reason through unstructured inputs and take the right action. With this, users can set up a workflow with this reasoning node, for example, to review every new customer conversation against configured playbooks, policies, and product documentation, interpret signals like customer intent, sentiment, urgency, and issue type, and then automatically take the appropriate next step, e.g., creating a Jira ticket when it identifies a product bug or technical blocker, updating Salesforce when it detects account risk or expansion signals, and drafting a Gmail follow-up when the best next step is customer communication.
+Web portal
+New or enhanced feature
+Interactive conversational workflow creation and editing
+Users can create workflows through an enhanced interactive conversational interface that integrates guided prompts with automated data entry. The system generates relevant workflow components and configurations based on user-defined objectives in an enhanced workflow canvas. Throughout the workflow setup, users receive contextual guidance on available actions and next steps, minimizing manual input and uncertainty. The workflow canvas updates in real time to reflect changes as components are added or adjusted. This approach simplifies workflow creation and supports a more efficient, dialog-based setup process.
+Web portal
+New or enhanced feature
+Human-in-the-loop approval for AI workflow actions
+Users can add approval checkpoints to AI workflows to review and authorize actions before they are executed. When AI nodes initiate tool calls or external operations, the workflow pauses and requests user confirmation. The approval interface displays the proposed action and allows the user to review, modify, or decline it before proceeding.
+Users can review the AI-generated content and editing prior to actions such as sending messages or updating external systems through a centralized dashboard. This functionality enables user review and control over automated AI-driven actions within the workflow.
+Web portal
+New or enhanced feature
+Memory preview and management interface
+Users can import their saved memories from other AI assistants, such as ChatGPT, to carry over existing context into AI Companion. The feature provides guidance on how to retrieve memory data from external platforms, explains the purpose of memory import, and offers a preview to confirm successful transfers. Users also have access to a memory management interface that shows summaries of stored memories before deletion. This cross-platform integration helps maintain continuity in user interactions by consolidating personalized context within a single environment.
+Web portal
+April 6, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Memory from past conversations for personalized responses
+Users can allow AI Companion to retain certain personal context, such as role, preferences, and focus areas, across conversations. This information may be saved when users request it or when relevant context appears during interactions. Users can access a "My Memory" interface to delete or disable the use of saved memories. Administrators can manage whether this capability is available at the account level. This feature is intended to reduce the need for users to repeat the same context in multiple conversations.
+Web portal
+March 23, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Usage and adoption dashboard for AI Companion on the web
+Account owners and administrators can monitor AI Companion for Web adoption and usage through a dedicated analytics dashboard. It provides an adoption funnel (licensed, enabled, and active users), key metrics such as daily, weekly, and monthly active users, and historical trends for user activity, queries, and conversation threads across categories like General, Writing, Deep Research, and Workflow. The dashboard also supports filtering by groups or departments, customizable date ranges, and report exports in CSV or PDF formats to help administrators track engagement and optimize deployment.
+Web portal
+General features
+New or enhanced feature
+Guest mode for exploring AI Companion capabilities
+Users can access a guest mode that allows limited interaction with AI Companion without signing in. The homepage presents example prompts to illustrate available capabilities. Users may enter text in the input field; however, signing in is required before submitting queries or initiating AI actions.Feature and profile pages include sign-in prompts with explanatory information about available functionality. This guest mode provides an overview of the product prior to authentication.
+Web portal
+New or enhanced feature
+Enhancements to navigation layout and menu positioning
+Users can access an updated interface layout with navigation elements placed in new positions. The profile entry is now located in the top right corner, and a waffle menu has been added to provide centralized access to features and applications. Settings remain in the bottom left corner for access to configuration options. These changes adjust the structure and organization of the interface.
+Web portal
+New or enhanced feature
+Direct meeting content access from post-meeting summary emails
+Users receive meeting summary emails that include links to open the content in AI Companion for Web while retaining the related meeting context. The system identifies first-time users and may display introductory tips based on the meeting content. Returning users can access their meeting summaries with associated metadata and recording links. The linked content opens directly without additional navigation steps.
+Web portal
+New or enhanced feature
+Chat history search with real-time results
+Users can search past conversations using a search function within the chat history panel. The feature displays matching results as users type, based on keywords found in chat titles and message content. Users can select a result or press Enter to open the corresponding conversation thread. This functionality supports locating specific discussions within existing chat history.
+Web portal
+February 13, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Changed feature
+Personal workflows general availability
+Personal workflows is generally available for users within AI Companion for Web (not currently available for all users or in all areas). The tool enables users to automate repetitive tasks using natural language on a flexible, node-based visual canvas that integrates with existing data sources and connects to first and third-party applications. Users can create workflows without requiring IT admin assistance, using simple everyday language to build automation. Feature and usage limits for personal workflows may apply based on the user's account type
+Web portal
+General features
+New or enhanced feature
+Personal transcription for in-person meetings
+Users can transcribe in-person conversations directly from AI Companion for Web. Users can view real-time transcripts and ask questions based on the live content. After transcription completes, users can access AI-generated summaries, interact with the full transcript, and use AI Companion to create content based on the transcript, such as notes, documents, and action items.
+Web portal
+February 9, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Changed feature
+UX enhancements for connected data sources
+Users can view and manage access to different categories of data sources through an updated source selection panel in AI Companion on the web. The interface allows users to enable or disable entire categories, such as Web search, My sources, and Organization sources, and to customize access to individual third-party sources using independent toggle controls. When categories are disabled, all nested sources will appear grayed out with visual feedback, and individual connector states are preserved when categories are re-enabled. The feature allows users to control which data sources AI Companion on the web will access and use as context in responding to user queries.
+Web portal
+Changed feature
+Customize AI Companion pre-built agents using natural language
+The feature allows users to customize prebuilt agents for common tasks, such as post-meeting follow-ups, by providing natural-language feedback, such as "make it more concise" or "add a gratitude section." This feedback adjusts the agent's behavior and response style. Users can save their customized agents, give them personalized titles and descriptions, and access them directly from the homepage.
+Web portal
+Changed feature
+Agentic retrieval of Zoom chat messages and meeting recordings
+Users can search across Zoom chat messages with comprehensive indexing that captures message content, participants, timestamps, and mentions from individual, group, and channel chats. Users can apply search filters and keyword-based queries to find specific information with better precision across their chat history.
+Web portal
+General features
+New or enhanced feature
+Support for uploading images
+Users can upload images to AI Companion on the web, such as documents, charts, and whiteboards, so that AI Companion can extract insights from the uploaded image through AI-powered image understanding. The feature supports up to 10 files, with a 10MB per-file limit, and accepts PNG, JPG, JPEG, GIF, and WebP formats. Users can ask AI Companion questions about the uploaded visual content.
+Web portal
+New or enhanced feature
+Personal meeting summary templates
+Users can create personalized meeting summary templates with natural-language descriptions to define their preferred format and content structure. Templates are managed from a centralized location (Templates), which is located under the Meetings tab within AI Companion on the web. Here, users can view, edit, and organize all their custom templates. When reviewing meeting details, users can apply their personal templates to generate.
+Note: Using personal meeting summary templates requires the Custom AI Companion add-on.
+Web portal
+December 15, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+New or enhanced feature
+AI Companion standalone web application for task completion and knowledge search
+AI Companion on the web is designed to boost productivity by offering an AI-driven, intuitive web interface that connects to your work context, providing a personalized experience by integrating with the tools you already use. AI Companion on the web is accessible through supported browsers at https://ai.zoom.us and key features include:
+Conversational Work Surface : Central space to interact with AI Companion, integrating Zoom Docs and Meetings with web search support and any enabled third-party data sources. Add specified context by selecting meetings, docs, or uploading files.
+Writing Mode : Draft, edit, and refine business documents side-by-side with AI Companion, using meeting notes and docs to create release plans or executive summaries.
+Deep Research Mode : Available only with the Custom AI Companion add-on, generate comprehensive insights by analyzing multiple documents or meetings, such as competitor analysis or business model evaluation.
+Conversation Starters : Utilize pre-built assistants and tools to help accelerate productivity, including the Post-Meeting Follow-up Assistant and Project Tracker Across Multiple Meetings.
+Agentic Retrieval : Finds insights across meeting conversations, docs, and connected apps with context-aware filtering to customize search scope.
+Personal Workflows : Currently available in beta, users can configure personal agentic AI workflows from templates or a low-code builder to automate multi‑step actions across Meetings, Team Chat, Docs, and Tasks. Some usage limitations may apply.
+Web portal

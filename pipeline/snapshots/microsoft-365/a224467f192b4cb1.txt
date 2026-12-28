@@ -1,0 +1,13 @@
+Microsoft Copilot is available with Microsoft 365 E7 or as an add-on for eligible commercial, US Government, and education Microsoft 365 subscription plans.
+You can also purchase Microsoft 365 Copilot without a qualifying Microsoft 365 subscription. The Copilot experiences available to each user depend on the Microsoft 365 apps and services license.
+Make sure users have licenses for the Microsoft 365 apps and services where they plan to use Copilot.
+For more information about Copilot feature availability, see Microsoft Copilot service description.
+For details about Microsoft 365 E3, E5, and E7, see Compare Microsoft 365 E3, E5, and E7 license features.
+Important
+Licensing availability and product terms can change. Before you purchase or assign
+licenses, confirm eligibility in the Microsoft Product Terms,
+and Microsoft Copilot pricing and plans.
+Set up Microsoft Copilot
+Use the following resources to assign licenses and prepare your environment:
+Assign or unassign licenses for users in the Microsoft 365 admin center
+Microsoft 365 app and network requirements for Microsoft Copilot

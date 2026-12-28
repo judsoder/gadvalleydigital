@@ -1,0 +1,34 @@
+Announced on
+Rollout on
+October 8, 2026
+November 10, 2026
+We're excited to announce quality score, a new way to understand the quality of your customer service interactions directly in Zendesk. Quality score analyzes solved tickets handled by human agents and provides an overall score with a breakdown of the factors that contributed to it.
+This announcement answers the following questions
+What's changing?
+Why is Zendesk making this change?
+What do I need to do?
+What's changing?
+Quality score gives support leaders and team managers visibility into service quality without requiring a separate QA setup. Quality score includes:
+A dashboard with quality trends over time, evaluated ticket volume, team and agent breakdowns, score distribution, and the lowest-performing tickets.
+Ticket-level quality scores in Agent Workspace, including a percentage score and a breakdown of the underlying categories.
+Links between dashboard results and the relevant ticket view so you can investigate individual interactions.
+Scores calculated after a ticket is solved. If a ticket is reopened and solved again, the score is recalculated using the updated conversation.
+Quality score combines two perspectives:
+Service quality: empathy, agent tone, and whether a solution was offered.
+Customer experience: customer tone, detected churn risk, and whether the customer requested an escalation.
+Quality score is intended to help you identify patterns, recognize strengths, and find opportunities for coaching and process improvement. It is not a real-time score, but calculated after solving the ticket. All of the categories are weighted equally. To set up your own categories and weights, you can use Zendesk QA.
+Important: Quality score is designed to provide operational insight into service quality. It is not meant to be used for employment decisions. It should be used alongside existing coaching, review, and performance-management processes.
+If you don't want to receive quality scores, you can opt out from Admin Center > Quality Assurance > Quality score.
+Why is Zendesk making this change?
+Support leaders need a practical way to understand service quality across their teams and identify where coaching or process improvements can make the greatest difference. Quality score brings this insight into the Zendesk interface, helping teams recognize strengths, investigate low-scoring interactions, and monitor quality trends over time.
+What do I need to do?
+Quality score begins rolling out on Nov 10, 2026. Because the rollout is phased, the feature may not appear in every eligible account immediately. If you do not see quality score after November 10th, we will be enabling it for your account later together with a 30-day advanced notification period. All customers should have quality scores by the end of February 2027.
+The initial rollout is for human agent conversations only. Quality score for AI-agent-only conversations is not displayed to customers in this release and will be considered for a future release.
+Tickets handled by human agents are scored and can be shown in the dashboard and ticket view.
+For tickets that include both an AI agent and a human agent (escalated tickets), the service-quality score reflects the human agent interaction. The customer-experience score considers the full ticket conversation.
+Voice conversations are not included in this rollout.
+Quality score will be available for Zendesk Suite Professional, Enterprise, and Enterprise Plus accounts.
+Access is controlled through Admin Center. Administrators can grant quality score dashboard and ticket-view access to the appropriate team members. Agents do not receive access by default.
+For more information, see Evaluating your customer service with quality scores.
+If you have feedback or questions about this announcement, use the feedback option in your account, where we collect and manage customer product feedback. For general assistance with your Zendesk products, contact Zendesk Customer Support.
+Powered by Zendesk

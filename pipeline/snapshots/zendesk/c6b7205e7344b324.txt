@@ -1,0 +1,158 @@
+Quality score is an AI-powered feature that automatically evaluates the quality of your customer service interactions. It analyzes solved and closed tickets to provide an overall quality score based on multiple metrics, helping you understand and improve your customer service performance. Quality score is designed for admins and quality assurance managers who want to identify trends, recognize high performers, and spot opportunities for training and improvement across their teams.
+What's my plan?
+All Suites
+Professional, Enterprise, or Enterprise Plus
+Summary: ◀▼
+Use AI-powered quality scores to assess solved and closed ticket interactions across agent service quality and customer experience, including tone, empathy, solutions, churn risk, and escalation. Review scores and trends to identify team strengths and coaching opportunities, and provide feedback to improve future evaluations. Scores apply only to eligible public conversations and should support—not replace—human review.
+Quality score is an AI-powered feature that automatically evaluates the quality of your
+customer service interactions. It analyzes solved and closed tickets to provide an
+overall quality score based on multiple metrics, helping you understand and improve your
+customer service performance. Quality score is designed for admins and quality assurance
+managers who want to identify trends, recognize high performers, and spot opportunities
+for training and improvement across their teams.
+Important: By keeping quality score turned on, you agree that Zendesk will
+process conversation and agent data using AI to evaluate tickets. Quality score
+provides information on the quality of ticket interactions only and should not be
+used as a basis for employment decisions.
+This article contains the following topics:
+About quality scores
+Understanding how quality score is calculated
+Understanding which tickets receive quality scores
+Viewing quality score
+Providing feedback for quality scores
+Turning quality score off or on
+Understanding quality score limitations
+Understanding quality score privacy and security
+Related articles:
+Using Zendesk QA
+Understanding the analyst copilot quality score
+dashboard
+About quality scores
+Quality score examines agent communication, customer satisfaction, and potential
+churn risks, then combines these factors into a single overall score. This gives you
+a quick, automated way to assess quality.
+Note: Use quality score as one input alongside manual reviews and human judgment. Don't use it as
+the sole basis for performance decisions.
+Quality score consists of six evaluation components across two categories.
+Agent quality components
+Tone: Rates the agent's communication style on a 1 to 5 scale (1 = poor,
+rude, or inappropriate; 5 = excellent).
+Empathy: Indicates whether the agent showed understanding and compassion
+toward the customer's situation (yes or no).
+Solution: Assesses whether the agent provided a complete solution,
+partial resolution, or no solution (complete, partial, or none).
+Customer experience components
+Customer tone: Rates the customer's sentiment by the end of the
+conversation on a 1 to 5 scale.
+Churn risk: Identifies whether the customer threatened to cancel, stop
+using the service, or seek alternatives (yes or no).
+Escalation: Detects whether the customer requested to speak with a
+manager or threatened external action such as legal or regulatory complaints
+(yes or no).
+The overall quality score combines the agent quality score and the customer
+experience score into a single rating.
+Understanding how quality score is calculated
+Quality score uses AI to evaluate customer service interactions and combines two
+equally weighted components:
+Component
+What it evaluates
+Service quality
+Each human agent's tone, empathy, and the solution they
+provided.
+Customer experience
+The customer's tone, indications of churn risk, and requests
+for escalation.
+Each component is scored on a 0–100 scale. Higher scores indicate better quality. The
+overall score is calculated as follows:
+Quality score = (service quality score + customer experience score) ÷ 2
+For example, a service quality score of 90 and a customer experience score of
+60 produce an overall quality score of 75.
+When multiple human agents participate in a ticket, their individual service quality
+scores are averaged to calculate the ticket's service quality score. Customer
+experience is evaluated across the entire ticket, so the overall quality score
+reflects the ticket as a whole, not an individual agent's performance.
+AI-agent service quality is excluded from the calculation. Tickets handled entirely
+by AI agents do not receive a displayed Quality Score.
+Understanding which tickets receive quality scores
+Quality score is calculated only for tickets that meet all of the following
+conditions:
+At least one public message from an agent (human or bot)
+At least one public message from the end user
+Each public message contains at least 10 words
+Fewer than 200 total messages in the ticket
+The conversation format allows clear distinction between parties
+If both an AI agent and a human agent participate in a conversation with a customer,
+the ticket receives a quality score that evaluates the conversation as a whole
+rather than separating bot and human contributions.
+When a ticket is reopened and solved again, quality score recalculates based on all
+messages in the ticket history, not just new messages added since the previous
+evaluation.
+Turning quality score off or on
+Quality score is turned on by default. If required, you can turn it off or back on in
+Admin Center.
+To turn quality score off or on
+In Admin Center, click
+Workspaces in the sidebar, then click Quality assurance ().
+On the Quality score page, select or deselect the Quality score
+checkbox.
+Click Save.
+Viewing quality score
+Quality score data appears in ticket views and dashboards in your Zendesk instance.
+By default, only admins and billing admins can view quality scores. You can adjust
+visibility settings to provide other team members with access to this data.
+By default, only admins can view quality scores. If you're on an Enterprise plan, you
+can give other team members access by turning on the View quality score
+setting under Quality assurance in the role settings.
+To view quality score for an individual ticket
+In a ticket, click the quality score icon () in the right sidebar.
+A detailed view of all score components opens.
+For comprehensive quality score data and trends across your organization, access the
+analyst copilot dashboard, which provides
+filtering capabilities, and export options in several formats.
+Providing feedback for quality scores
+After you view your quality scores, you can provide feedback on them. This feedback
+helps Zendesk provide more accurate quality scores in the future.
+To provide feedback on quality scores
+While viewing quality scores, click the thumbs-up or thumbs-down icons to
+register your feedback.
+Understanding quality score limitations
+Quality score currently has the following limitations:
+Quality score does not calculate for tickets on voice channels.
+Quality score does not calculate for conversations involving only a bot with no
+human agent participation.
+Quality score does not calculate for tickets with fewer than 10 total words,
+more than 200 messages, or formatting that makes message attribution
+unclear.
+The feature is not customizable; you cannot adjust scoring categories, scales,
+calculation formulas, or component weights.
+Internal notes are not included in the evaluation.
+In order to receive a quality score, tickets must be in a closed or solved
+status.
+Understanding quality score privacy and security
+Quality score has the following privacy and security features:
+Quality score processes only public ticket comments. Internal notes are not
+evaluated.
+Zendesk's standard data handling and compliance policies are followed. For
+customers with specific compliance requirements such as HIPAA agreements,
+quality score evaluation is based on your contractual agreements.
+Zendesk uses enterprise agreements with AI providers that ensure zero data
+retention. Ticket data sent for evaluation is not stored by the AI provider and
+is processed in real time only.
+Quality score results are retained according to Zendesk's general data retention
+policies. If a ticket is deleted, the associated quality score data is also
+deleted. Scores are typically retained for between one and two years for
+operational and analytical purposes.
+Quality scores are not currently calculated for AI agents or bots tickets.
+Article Q&A
+Click to view
+How is my ticket's quality score calculated, especially when several agents handled it?
+The score is the average of two equally weighted 0–100 scores: service quality and customer experience. Service quality evaluates human agents' tone, empathy, and solution; if multiple human agents participate, their service quality scores are averaged. Customer experience evaluates the entire ticket, including the customer's tone, churn risk, and escalation. The overall score is not an individual-agent score. Use it alongside manual reviews and human judgment, not as the sole basis for performance decisions.
+Which of my tickets qualify for a quality score, and what happens if I reopen one?
+A ticket needs at least one public agent message and one public end-user message, with at least 10 words in each public message, fewer than 200 total messages, and a format that clearly distinguishes who sent each message. When a ticket is reopened and solved again, its score is recalculated using the full ticket history. If a human and AI agent both participated, the score evaluates the conversation as a whole.
+How can I view quality scores for my team and an individual ticket?
+In a ticket, click the quality score icon in the right sidebar to see its component scores. Quality score data also appears in ticket views and dashboards. Only admins and billing admins can view scores by default, but you can adjust visibility settings to give other team members access. The analyst copilot dashboard offers organization-wide trends, agent leaderboards, filters, and export options.
+Why might my ticket have no quality score, and can I customize how scores are calculated?
+Scores are not calculated for voice tickets, conversations handled only by a bot without a human agent, tickets with fewer than 10 total words or more than 200 messages, or conversations whose formatting makes message attribution unclear. Internal notes are excluded. The feature is not customizable: you cannot change its categories, scales, formula, or component weights. Tickets handled entirely by AI agents do not receive a displayed score.
+How does Zendesk handle my ticket data and retain quality score results?
+Quality score evaluates public ticket comments only; internal notes are not evaluated. Ticket data sent to AI providers is processed in real time and is not stored by those providers under Zendesk's enterprise agreements. Zendesk's standard data handling and compliance policies apply, with evaluation based on contractual agreements for customers with specific requirements such as HIPAA. Results follow Zendesk's general retention policies, typically one to two years, and deleting a ticket also deletes its associated score.
+Powered by Zendesk

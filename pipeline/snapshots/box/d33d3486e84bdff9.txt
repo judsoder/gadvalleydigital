@@ -1,0 +1,40 @@
+Released
+We're excited to announce new enhancements to model controls and compliance management for Box AI, giving admins more control over model availability and helping organizations align Box Agent usage with applicable compliance requirements.
+What's New
+Administrators will gain direct visibility and granular governance over AI models across their organization.
+Admin Model Governance: Admins will have granular control over how models are used across the enterprise, including the ability to disable or enable specific models based on compliance, tier, provider, or preferences.
+Model Compliance Settings: Admins can enable compliance requirements, including FedRAMP, DoD, and ISMAP, from the Model Settings section of the Models page. When enabled, models that do not meet the selected requirement are hidden from end users.
+Box AI Home for Regulated Environments: With administrator model selection, Box AI Home can now be enabled for organizations requiring FedRAMP Class D (High) and DoD Impact Level 4 (IL-4) compliance.
+These governance settings apply directly to experiences powered by the Box Agent across Box AI Home, Notes, Files, Hubs, and custom Box Agents built in Box AI Studio.
+Compliance settings apply only to the Box Agent in Box AI Home and Box Automate. They do not affect Box Extract or Box Shield.
+Key Capabilities & Admin Controls
+Admin Console Model Governance
+Granular control over models used across the organization: From the Admin Console Models page, admins will be able to see:
+The models that support Pro mode
+The compliance levels of that model, such as FedRAMP Class C (FRC / Moderate), FedRAMP Class D (FRD / High), DoD Impact Level 2 (IL2), and DoD Impact Level 4 (IL4)
+Model pricing tier
+The ability to disable or enable models
+Model compliance settings: Admins can enable compliance requirements, including FedRAMP, DoD, and ISMAP, from the Model Settings section of the Models page. When a requirement is enabled, models that do not meet it are hidden from end users wherever model selection applies to the Box Agent.
+Automatic handling of new models: When a new model becomes available, it remains hidden while an enabled compliance requirement is being evaluated. It becomes available automatically once it is approved for that requirement; admins do not need to take additional action.
+Impact on Custom Agents & Pro Mode: If a model powering a custom agent in AI Studio is disabled, that agent is deactivated until reconfigured with an approved model.
+Default Activation State: Box AI Home remains off by default for everyone who has not previously enabled it. Compliance requirements are also off by default and do not affect model availability until an admin enables one.
+Why This Matters
+For Enterprise IT & AI Administrators: Delivers centralized, granular governance without compromising user productivity. Admins gain visibility to curate, enable, or disable specific AI models and ensure enterprise AI usage aligns with internal standards and compliance requirements.
+For Regulated Industries & Public Sector Teams: With admin-level model filtering, organizations adhering to stringent compliance standards can confidently unlock Box AI Home and intelligent agents while limiting model availability to approved options.
+Important Admin considerations
+Compliance settings are off by default: Admins must enable a requirement for it to affect model availability.
+End users do not need to take action: End users simply see fewer model options wherever model selection applies to the Box Agent.
+New models are handled automatically: Models that do not yet meet an enabled requirement remain hidden until they are approved.
+Mobile Experience: This experience is coming soon on Mobile.
+Top use cases unlocked
+Centralize AI Governance Without Slowing Innovation: IT and security teams can curate approved foundation models.
+Unlock Enterprise AI in High-Security & Regulated Environments: Confidently roll out Box AI Home and agent workflows across Federal, Defense, and public sector teams with the ability to select only approved models.
+Future-Proof Custom Agents & Automated Workflows: Easily adapt and power tailored Box AI Studio agents with vetted, compliant models that meet organizational baselines.
+Scale Intelligent Workflows and Automation: Organizations can leverage Box AI queries and agents across large sets of files, folders, hubs, and collections, as well as custom AI agents built in Box Automate workflows.
+Foundational commitments
+Zero Training on Customer Content: Enterprise files are never used to train or improve Box or third-party AI models.
+Native Permissions Enforced: Box AI strictly respects existing Box permission architectures and access controls.
+A Note on Release Timing
+This feature started roll out to customers on August 24 and continues through early September.
+👉 Learn more about available models and compliance levels: box.com/models.
+👉 See step-by-step instructions for leveraging these new features here.

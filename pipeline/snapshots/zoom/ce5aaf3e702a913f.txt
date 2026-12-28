@@ -1,0 +1,253 @@
+> For the complete documentation index, see [llms.txt](https://library.zoom.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://library.zoom.com/ai/ai-whitepaper/my-notes.md). Agents can also search and read this documentation through its [MCP server](https://library.zoom.com/~gitbook/mcp).
+
+# My Notes
+
+An introduction to Zoom My Notes
+
+## **Overview**
+
+## **Overview**
+
+#### <mark style="color:blue;">My Notes is a personal note-taking assistant that works across user conversation settings</mark>
+
+My Notes is a personal note-taking assistant in the Zoom Workplace app that supports users across multiple conversation settings: Zoom Meetings, third-party meeting platforms, in-person discussions, and Zoom Phone calls. My Notes is built around the individual user rather than the meeting as a whole, combining the notes a user writes with a generated transcript of the conversation when the user enables speech-to-text data processing.
+
+In the My Notes interface, the transcript appears alongside the user's own notes, and the Ask AI feature can answer questions based on the transcript. After the conversation ends, My Notes can generate a summary shaped by what the user chose to record: the topics and details the user noted manually receive emphasis, while the transcript may contribute additional relevant information from the rest of the conversation.
+
+Refer to Zoom's support center for more information on [enabling or disabling My Notes](https://support.zoom.com/hc/en/article?id=zm_kb\&sysparm_article=KB0083850) and [using My Notes](https://support.zoom.com/hc/en/article?id=zm_kb\&sysparm_article=KB0083849).
+
+#### <mark style="color:blue;">My Notes serves as a personal context layer that helps ZoomMate operate with greater continuity and relevance</mark>
+
+My Notes functions as a personal context layer within Zoom's broader AI experience by capturing user-specific notes, meeting details, and related context that can persist over time. Rather than existing only as a static record of a single conversation, My Notes can help preserve the details, annotations, and follow-up context that matter to the individual user. This context can provide ZoomMate with a stronger foundation for referencing prior discussions, recurring priorities, and the user's own focus areas across meetings and related work.
+
+Because My Notes can capture both user-authored content and AI-supported meeting context, it helps provide ZoomMate with a more continuous view of the user's work over time. This context can help improve the relevance of later summaries, question answering, task identification, follow-up drafting, and other AI-assisted experiences that benefit from awareness of what has already been discussed. In this way, My Notes is not only a place to store information, but also a mechanism for preserving personal context that can help make later AI interactions more informed and more useful.
+
+## **How it Works**
+
+#### <mark style="color:blue;">My Notes transmits audio to the Zoom cloud to generate a transcript and post-meeting notes</mark>
+
+When a user enables transcription, the Zoom Workplace app transmits audio to the Zoom cloud, where Zoom's Automatic Speech Recognition (ASR) service generates a transcript. The transcript is delivered to the user's device during the meeting and can later be used to support post-meeting note generation. Post-meeting notes may draw on the transcript along with any notes the user wrote manually.
+
+#### <mark style="color:blue;">The audio that My Notes transcribes depends on where it is used</mark>
+
+In Zoom Meetings, My Notes transcribes the shared meeting audio routed through the meeting's Multi-Media Router (MMR). In third-party and in-person meetings, My Notes transcribes audio captured directly from the user's own device and routed through a dedicated My Notes Service Module. In Zoom Phone calls, My Notes transcribes the audio of both parties on the call, which is also routed through the My Notes Service Module. These differences determine which audio is transcribed, how mute controls apply, and who can stop transcription:
+
+{% hint style="info" %}
+**Note**
+
+Transcription availability depends on feature enablement, account admin settings, and, for third-party and in-person meetings, operating systems permissions
+{% endhint %}
+
+| Characteristic   | Zoom Meetings                          | Zoom Phone calls                       | Third-party and in-person meetings                              |
+| ---------------- | -------------------------------------- | -------------------------------------- | --------------------------------------------------------------- |
+| Audio source     | Zoom cloud resource                    | Zoom cloud resource                    | Device microphone and, where supported, system audio            |
+| Effect of muting | Muted participants are not transcribed | Muted participants are not transcribed | Muting in a third-party application does not stop transcription |
+
+#### <mark style="color:blue;">After a conversation ends and transcription is complete, audio data is not retained</mark>
+
+My Notes uses audio data to generate a transcript through Zoom's transcription services, but it does not store audio recordings. After a captured conversation ends and transcription is complete, the audio data used for processing the transcript is not retained, while the resulting notes and transcripts remain saved in the user's Zoom account according to the applicable retention settings.
+
+Refer to Zoom's support center for more information on [My Notes retention length](https://support.zoom.com/hc/en/article?id=zm_kb\&sysparm_article=KB0073651).
+
+#### <mark style="color:blue;">After conversations, My Notes summaries are saved to the user's Zoom account and are not automatically shared with other participants</mark>
+
+After a captured conversation ends, My Notes summaries are saved to the user's Zoom account and can be accessed in Zoom Hub (Zoom's unified content repository) under the My Notes section, from the meeting card for the associated Zoom meeting, and through Zoom Canvas. By default, My Notes summaries are only available to the user who created them and are not automatically shared with the meeting host or other participants; however, authorized account admins may be able to view them through the admin portal and can export My Notes content for the account, subject to applicable account settings.
+
+Refer to Zoom's support center for more information on [accessing My Notes](https://support.zoom.com/hc/en/article?id=zm_kb\&sysparm_article=KB0083849#mcetoc_1jgahu8nqak).
+
+### **In Zoom Meetings**
+
+#### <mark style="color:blue;">In Zoom Meetings, My Notes transcribes the meeting audio routed through the meeting's MMR session</mark>
+
+In Zoom Meetings, My Notes uses the meeting's Multi-Media Router (MMR) to access the shared meeting audio routed for all connected participants. That meeting audio is processed by Zoom's Automatic Speech Recognition (ASR) service to generate a transcript, which is delivered to the user's device and later used to support post-meeting note generation. In this context, transcription is based on Zoom meeting audio, not on all audio present on the user's local device. Because transcription follows the meeting audio, a participant who is muted in the Zoom meeting is not transcribed by My Notes.
+
+The following diagram illustrates how My Notes works in Zoom Meetings:
+
+<div data-with-frame="true"><figure><img src="https://1175968039-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FctBXUMeBy4rtLMmMkKRG%2Fuploads%2Fmg7c13pX47CwKqywys3d%2FMy-Notes-in-Zoom-Meetings-v4.png?alt=media&amp;token=77beb1fd-a082-47e5-a62b-281247b5cd65" alt="" width="563"><figcaption><p>Data flows for My Notes within a Zoom meeting.</p></figcaption></figure></div>
+
+#### <mark style="color:blue;">My Notes supports over 45 languages for transcription in Zoom Meetings</mark>
+
+The list of supported languages includes:
+
+| <ul><li>Afrikaans</li><li>Arabic</li><li>Arabic (Gulf)</li><li>Bengali</li><li>Cantonese</li><li>Catalan</li><li>Chinese (Simplified)</li><li>Chinese (Traditional)</li><li>Croatian</li><li>Czech</li><li>Danish</li><li>Dutch</li><li>English</li><li>Estonian</li><li>Finnish</li><li>French (Canada)</li><li>French (France)</li></ul> | <ul><li>Galician</li><li>German</li><li>German (Switzerland)</li><li>Greek</li><li>Hebrew</li><li>Hindi</li><li>Hungarian</li><li>Indonesian</li><li>Italian</li><li>Japanese</li><li>Korean</li><li>Latvian</li><li>Malay</li><li>Norwegian</li><li>Persian</li><li>Polish</li></ul> | <ul><li>Portuguese</li><li>Romanian</li><li>Russian</li><li>Serbian</li><li>Slovak</li><li>Somali</li><li>Spanish</li><li>Swedish</li><li>Tagalog</li><li>Tamil</li><li>Telugu</li><li>Thai</li><li>Turkish</li><li>Ukrainian</li><li>Vietnamese</li><li>Zulu</li></ul> |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+
+### **In Zoom Phone Calls**
+
+#### <mark style="color:blue;">In Zoom Phone calls, My Notes transcribes the call audio routed through the Zoom Phone cloud</mark>
+
+Where supported, My Notes transcription for Zoom Phone calls is cloud-based. During a call, the audio from both participants is combined in the Zoom Phone cloud, and that combined call audio is sent to the My Notes Service Module, which passes it to Zoom's Automatic Speech Recognition (ASR) service to generate a transcript. In this context, the Zoom Phone cloud serves a similar role that the meeting's Multi-Media Router (MMR) serves in Zoom Meetings.
+
+Because transcription draws on the call audio in the Zoom Phone cloud, My Notes does not rely on operating system–level access to the device's microphone or system audio during a Zoom Phone call to produce a transcript.
+
+The following diagram illustrates how My Notes works during a Zoom Phone call:
+
+<div data-with-frame="true"><figure><img src="https://1175968039-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FctBXUMeBy4rtLMmMkKRG%2Fuploads%2FtGtHVZxbovmtEl7Ewg8n%2FMy-Notes-in-Zoom-Phone-v2.png?alt=media&amp;token=5041c1de-0c27-4816-8076-9f133c5f33b6" alt="" width="563"><figcaption><p>Data flows for My Notes within a Zoom Phone call.</p></figcaption></figure></div>
+
+#### <mark style="color:blue;">Zoom Phone call transcripts appear in My Notes alongside personal notes and AI-assisted questions</mark>
+
+The transcript of a Zoom Phone call becomes available in the My Notes interface during the call, where users can write their own notes about the call and use Ask AI to help get answers to questions based on the transcript.
+
+#### <mark style="color:blue;">My Notes supports 35 languages for transcription in Zoom Phone calls</mark>
+
+The list of currently supported languages includes:
+
+| <ul><li>Arabic</li><li>Bengali</li><li>Cantonese</li><li>Chinese</li><li>Czech</li><li>Danish</li><li>Dutch</li><li>English</li><li>Estonian</li><li>Finnish</li><li>French</li><li>German</li></ul> | <ul><li>Greek</li><li>Hebrew</li><li>Hindi</li><li>Hungarian</li><li>Indonesian</li><li>Italian</li><li>Japanese</li><li>Korean</li><li>Malay</li><li>Persian</li><li>Polish</li><li>Portuguese</li></ul> | <ul><li>Romanian</li><li>Russian</li><li>Spanish</li><li>Swedish</li><li>Tagalog</li><li>Tamil</li><li>Telugu</li><li>Thai</li><li>Turkish</li><li>Ukrainian</li><li>Vietnamese</li></ul> |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+
+### **In Third-Party and In-Person Meetings**
+
+#### <mark style="color:blue;">My Notes uses operating system permissions to capture microphone and system audio in third-party and in-person meetings</mark>
+
+My Notes can transcribe third-party and in-person meetings by using operating system permissions to access two audio sources on the user's device: the selected microphone and, where supported, the device's system audio. The microphone captures local audio, including the participant’s voice. System audio captures the audio the device plays back—such as the voices of remote participants in a third-party meeting application—regardless of which microphone is selected. This operating system–level audio access is used only when a user explicitly enables My Notes through the Zoom Workplace app and the feature is enabled by an account admin.
+
+Because My Notes captures audio at the device level, transcription may be available beyond Zoom Meetings when the Zoom Workplace app is running on the device and has been granted the required permissions by an admin and the user. In these scenarios, audio capture relies on the device's microphone and system audio inputs rather than the mute controls of a third-party meeting application or web browser, so the user must pause or stop transcription directly within My Notes when audio capture is not desired.
+
+{% hint style="warning" %}
+**Caution**
+
+On Windows, My Notes can capture third-party meeting audio only when the third-party application's speaker output matches the device's system speaker output.
+{% endhint %}
+
+#### <mark style="color:blue;">In third-party and in-person meetings, My Notes transcribes local device audio through the My Notes Service Module</mark>
+
+If enabled in third-party and in-person meetings, My Notes uses operating system permissions to capture local device audio from the user's microphone and, where supported, the device's system audio. That local audio is transmitted to the My Notes Service Module, which passes it to Zoom's Automatic Speech Recognition (ASR) service to generate a transcript. The My Notes Service Module returns the resulting transcript to the user's device during the meeting, and the transcript is stored to support later viewing, editing, and post-meeting note generation. In this context, transcription is based on audio transmitted from the local device and does not depend on a Zoom meeting session.
+
+The following diagram illustrates how My Notes works outside of Zoom Meetings:
+
+<div data-with-frame="true"><figure><img src="https://1175968039-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FctBXUMeBy4rtLMmMkKRG%2Fuploads%2FpvARQa4iiO3d7G6BflDe%2FMy-Notes-in-Third-Party-Meetings-v8.png?alt=media&amp;token=c0f83b6c-a8e0-4c34-b29e-e2ea01ebee7e" alt="" width="563"><figcaption><p>Data flows for My Notes outside of a Zoom meeting.</p></figcaption></figure></div>
+
+#### <mark style="color:blue;">My Notes can prompt a user to start a new note when device microphone activity is detected</mark>
+
+If enabled, My Notes on the Zoom Workplace desktop app can use automatic voice activity detection to identify when the device microphone becomes active and display a prompt to start a new note. This signal can help My Notes identify meeting activity held outside Zoom, including in third-party applications and browsers such as Microsoft Teams and Google Chrome. The prompt can appear in a range of everyday scenarios where the microphone is used, including joining or hosting a meeting in a third-party app or browser, recording a clip in a web browser, or using other applications that activate the device microphone. Account admins can control whether these My Notes prompts are displayed to users on the account.
+
+#### <mark style="color:blue;">On mobile devices, My Notes uses microphone audio only</mark>
+
+In the Zoom Workplace mobile app, My Notes uses the device microphone, so when a third-party meeting application on the same mobile device takes control of the microphone, My Notes audio capture may be interrupted.
+
+#### <mark style="color:blue;">My Notes supports 12 languages for transcription for in-person and third-party meetings</mark>
+
+The list of currently supported languages includes:
+
+| <ul><li>Arabic</li><li>Chinese (Simplified)</li><li>Dutch</li><li>English</li><li>French</li><li>German</li></ul> | <ul><li>Indonesian</li><li>Italian</li><li>Japanese</li><li>Korean</li><li>Portuguese</li><li>Spanish</li></ul> |
+| ----------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+
+## **Feature Controls**
+
+My Notes controls differ between Zoom Meetings, where hosts can manage participant transcription; third-party meetings, where control rests with the user and the user's Zoom account admins; and Zoom Phone calls, where account admins enable the feature and call participants are notified when transcription starts and stops. Refer to Zoom's support center for more information on [using My Notes](https://support.zoom.com/hc/en/article?id=zm_kb\&sysparm_article=KB0083849) and the features and settings described below.
+
+### Zoom Meetings Feature Controls
+
+#### <mark style="color:blue;">My Notes can be stopped in Zoom Meetings by ending transcription or restricting participant access</mark>
+
+My Notes activity in a Zoom Meeting includes two features: the personal note itself and the transcript for post-meeting note generation. In-meeting controls primarily apply to transcript generation, including whether transcription can continue in that meeting.
+
+Zoom Meeting hosts can stop active My Notes transcription for all participants in the meeting or for specific participants. Host controls are available while the host (or co-host) is in the meeting and require a supported Zoom desktop client version (6.7.5 or higher) to manage participant transcription.
+
+Hosts can also manage whether participants are allowed to use My Notes with transcription in meetings they host through web settings under **Settings → Notes → My Notes**. Admins can also disable My Notes on the account level through web settings under **Account Management → Account Settings → Notes → My Notes**.
+
+Refer to Zoom's support center for more information on [using My Notes and stopping participant transcription](https://support.zoom.com/hc/en/article?id=zm_kb\&sysparm_article=KB0083849).
+
+#### <mark style="color:blue;">Meeting participants can request that transcription be stopped</mark>
+
+Meeting participants cannot directly stop another participant's use of My Notes; however, participants can request that the host stop their use of transcription during the meeting. When this occurs, the host receives the request and can either choose to stop transcription or decline the request and allow transcription to continue. If transcription is stopped, other in-meeting features that rely on transcription are also stopped.
+
+#### <mark style="color:blue;">Stopping transcription affects future capture, not what has already been captured</mark>
+
+Stopping My Notes transcription prevents additional meeting audio from being transcribed going forward. Transcript content generated before transcription is stopped will remain available to the participant who started My Notes. If the host deletes the associated meeting assets, then transcripts generated with My Notes will also be deleted, unless the participant completed and saved the transcript before the host stopped transcription.
+
+#### <mark style="color:blue;">My Notes transcription stops when the Zoom meeting ends</mark>
+
+When My Notes is used in a Zoom meeting, My Notes transcription will stop automatically when the meeting concludes. Notes and the associated transcript remain accessible to the notetaker after the meeting through Zoom Hub, Zoom Canvas, and the meeting card, subject to the applicable account retention settings for note files and transcripts.
+
+#### <mark style="color:blue;">Visibility and control depend on supported host version and enabled settings</mark>
+
+My Notes includes a banner and transcription indicator that appear in the Zoom Meeting window when transcription is active, and helps hosts and participants to identify participants using My Notes via a participant list icon. Host control over participants' use of My Notes transcription requires the meeting host to be on a supported client version and to have participants' use of My Notes transcription enabled in meeting settings.
+
+### Zoom Phone Feature Controls
+
+#### <mark style="color:blue;">Admins can enable My Notes for Zoom Phone separately from Zoom Meetings</mark>
+
+Account admins can enable My Notes for Zoom Phone at the account level. This setting is separate from the account-level My Notes setting for Zoom Meetings.
+
+#### <mark style="color:blue;">Call participants are notified by a voice announcement when transcription starts and stops</mark>
+
+My Notes includes a voice announcement feature for Zoom Phone calls to notify call participants that the call is being transcribed when transcription starts, and a second announcement to notify participants when transcription stops.
+
+#### <mark style="color:blue;">Call participants can request that transcription be stopped only by asking the My Notes user directly</mark>
+
+Zoom Phone does not provide call participants with an in-call Zoom Phone control to stop another participant's use of My Notes. A participant who wants transcription to stop must ask the person using My Notes to stop it, and that person must then stop transcription manually. If more than one person on the call has enabled My Notes, each must stop their transcription individually.
+
+#### <mark style="color:blue;">Pause events do not trigger a voice announcement for call participants</mark>
+
+The voice announcement is designed to play when My Notes transcription starts and when it stops, but not when it is paused. As a result, a pause does not generate a separate audio announcement, and the stop announcement may be the only indication call participants receive that transcription has ended.
+
+### Third-Party Meetings Feature Controls
+
+#### <mark style="color:blue;">My Notes does not support third-party-native host controls</mark>
+
+My Notes can be used during third-party meetings when the Zoom Workplace app is running on the user's device and has permission to access the device microphone and system audio. In these scenarios, My Notes operates as a local, user-initiated note-taking and transcription tool rather than as an in-meeting feature controlled through the third-party platform.
+
+Third-party meeting hosts do not have a Zoom-native mechanism to prevent an attendee from using My Notes. My Notes does not depend on third-party host settings or permissions to run, and it can continue transcribing device audio even when host-side controls exist in the third-party platform. Control over My Notes use in third-party meetings rests with the user and with the admins of the user's Zoom account.
+
+Refer to Zoom's support center for more information on [using My Notes](https://support.zoom.com/hc/en/article?id=zm_kb\&sysparm_article=KB0083849).
+
+#### <mark style="color:blue;">Admins can restrict My Notes audio capture to Zoom Meetings or to Zoom Meetings and in-person meetings</mark>
+
+Account admins can restrict My Notes from capturing third-party meeting audio by disabling system audio capture in the account's admin settings. Two restricted configurations are available: My Notes can be permitted for Zoom Meetings and in-person meetings only, which is designed to block capture from third-party meetings, or My Notes can be restricted to Zoom Meetings exclusively. When system audio capture is disabled, users can still open My Notes, but My Notes will not generate transcripts from audio captured through third-party meeting platforms.
+
+Refer to Zoom's support center for more information on [enabling or disabling My Notes settings](https://support.zoom.com/hc/en/article?id=zm_kb\&sysparm_article=KB0083850) as an admin.
+
+#### <mark style="color:blue;">Users and account admins, not meeting hosts, control when My Notes starts and stops in third-party meetings</mark>
+
+Use of My Notes in third-party meetings requires user action to start transcription. Users can control whether automatic prompts that suggest starting a new note appear, and account admins can manage these prompts at the account level. Once transcription is active, users must pause or stop transcription from within My Notes when audio capture is not desired.
+
+#### <mark style="color:blue;">Third-party app mute controls do not stop My Notes transcription when local device audio capture is active</mark>
+
+When My Notes transcription is enabled in a third-party meeting context, My Notes may capture audio from the user's device based on operating system permissions for microphone input and system audio. As a result, muting within a third-party meeting application or browser does not prevent My Notes from transcribing audio detected by the device. Users should pause or stop transcription directly within My Notes when audio capture is not intended.
+
+For example, if a user mutes themselves in a Microsoft Teams meeting using the Teams application, the local device microphone may remain active even though the user is muted in Teams. As a result, any words the user speaks out loud while muted may still be captured by My Notes and appear in the transcript and resulting notes. To prevent ongoing transcription, the user must pause or stop transcription directly in My Notes.
+
+{% hint style="info" %}
+**Note**
+
+This does not apply to Zoom Meetings, where transcription uses the meeting's Multi-Media Router. Consequently, if a user is muted in a Zoom meeting, their audio will not be captured by My Notes.
+{% endhint %}
+
+#### <mark style="color:blue;">User responsibility and notice expectations in third-party meetings</mark>
+
+When My Notes is used outside Zoom Meetings, users who enable the feature receive a tool tip notification to follow applicable laws when transcribing conversations, which may include providing notice to all meeting participants. When used in third-party meetings, My Notes does not provide participants with Zoom-native in-meeting indicators or host-managed requests to stop transcription.
+
+## **Limitations**
+
+#### <mark style="color:blue;">Meeting Summary Zero Data Retention controls do not govern My Notes</mark>
+
+Zoom's Meeting Summary Zero Data Retention (ZDR) controls are not compatible with My Notes. Retention for My Notes content, including for My Notes transcripts, is managed through separate My Notes retention settings in the Zoom web portal.
+
+Refer to Zoom's support center for more information on [managing My Notes retention](https://support.zoom.com/hc/en/article?id=zm_kb\&sysparm_article=KB0073651).
+
+#### <mark style="color:blue;">My Notes in the Zoom Web App has minimum operating system and browser requirements</mark>
+
+Microphone and system audio capture in the Zoom Web App is supported on Windows 10 or later with Chrome or Edge version 107 or later, on macOS 14.2 or later with Chrome or Edge version 142 or later, and on ChromeOS version 114 or later. Compatibility may vary based on browser and operating system configuration.
+
+
+---
+
+# Agent Instructions
+This documentation is published with GitBook. GitBook is the documentation platform designed so that both humans and AI agents can read, navigate, and reason over technical content effectively. Learn more at gitbook.com.
+
+## Querying This Documentation
+If you need additional information that is not directly available in this page, you can query the documentation by asking a question.
+
+Perform an HTTP GET request on the following URL with the `ask` and `goal` query parameters:
+
+```
+GET https://library.zoom.com/ai/ai-whitepaper/my-notes.md?ask=<question>&goal=<user_goal>
+```
+
+`ask` is the immediate question: it should be specific, self-contained, and written in natural language.
+`goal` is what the user is ultimately trying to achieve, the reason they need the answer. Sharing it helps GitBook give you a better, more relevant answer. A goal is most helpful when it describes the outcome the user wants rather than restating the question. For example, with `ask=how do I create an API token`, a goal like `automate deployments from our CI pipeline` lets GitBook tailor the answer to that use case.
+
+The response will contain a direct answer to the question and relevant excerpts and sources from the documentation.
+
+Use this mechanism when the answer is not explicitly present in the current page, you need clarification or additional context, or you want to retrieve related documentation sections.

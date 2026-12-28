@@ -26,7 +26,6 @@ AI Expanded Access
 Business Starter*
 Business Standard*
 Business Plus*
-Enterprise Starter
 Enterprise Standard
 Enterprise Plus
 Essentials
@@ -105,17 +104,23 @@ Standard access to features & models with enterprise-grade security & privacy
 Pro access to features & models with enterprise-grade security & privacy
 Higher access to features & models with enterprise-grade security & privacy
 Models
-Argon
-Up to 200 prompts per day
-Pro
-Basic access - access varies; daily limits may change frequently.
-Up to 25 prompts per 4 hours
-Thinking
-Basic access - access varies; daily limits may change frequently.
-Up to 80 prompts per 4 hours
-Up to 600 prompts per day
-Fast
+Auto
+Adapts to your needs
 General access
+Helium
+Everyday help
+Basic access. Access varies, and limits may change frequently.
+Up to 100 prompts per 5 hours
+Up to 200 prompts per 5 hours
+Neon
+Deeper analysis
+Basic access. Access varies, and limits may change frequently.
+Up to 30 prompts per 5 hours
+Up to 50 prompts per 5 hours
+Carbon
+Code & complex work
+Up to 10 prompts per 5 hours
+Up to 20 prompts per 5 hours
 Context Window
 Context size
 32,000
@@ -131,12 +136,8 @@ Deep research
 1 report per 4 hours
 5 reports per 4 hours
 5 reports per 4 hours
-Deep Think 3.1
-Image generation & editing with Nano Banana 2**
+Image generation & editing with Nano Banana**
 Up to 20 images per day
-Up to 100 images per day
-Redo images with Nano Banana Pro**
-3 images per day
 Up to 100 images per day
 Up to 200 images per day
 Scheduled actions
@@ -153,7 +154,7 @@ Video generation
 Up to 3 videos per day using Omni
 Up to 3 videos per day using Omni
 Slide generation
-Up to 20 presentations per day
+Unlimited
 Additional features*
 Usage limits subject to the selected model
 Terms of Service & data handling-
@@ -177,8 +178,29 @@ gemini.google.com, Gemini mobile
 app, and Gemini in Chrome) across devices counts toward your usage limits. For
 example, when you use Gemini in Chrome, then switch to the Gemini mobile app
 using the same model, both will apply to your usage limits.
-Note: Limits are subject to
+Limits are subject to
 change as required to accommodate capacity constraints.
+For users with Standard access, features that require more compute resources,
+such as Deep research, might be unavailable during periods of high demand. If
+capacity changes, Google might reduce limits for users with Standard access
+before users with Pro access, AI Expanded Access, or
+AI Ultra Access.
+How nonprofits get Pro access: Organizations on the no-cost
+Google Workspace for Nonprofits plan pay $0 USD per user per month and receive
+Standard access in the Gemini app. Administrators can upgrade to a
+discounted Business Standard, Business Plus,
+Enterprise Standard, or Enterprise Plus edition at
+70% to 75%+ off the standard price. Business Standard starts at
+$3.50 USD per user per month on the Annual Plan, or $4.20 USD per user per month
+on the Flexible Plan.
+Upgrading unlocks Pro access, Gemini in Workspace apps,
+and eligibility to buy the AI Expanded Access add-on while keeping your
+verified nonprofit status. In the Google Admin console, go to Billing
+Buy or upgrade. For details, go to Upgrade or activate
+Workspace for
+Nonprofits or
+compare nonprofit
+plans.
 Education offerings
 Gemini Apps as a core service with:
 Education Fundamentals
@@ -193,14 +215,20 @@ Minimum age
 All ages***
 18 or over
 Models
-Pro
-Up to 25 prompts per 4 hours
-Up to 25 prompts per 4 hours with prioritized access
-Thinking
-Up to 80 prompts per 4 hours
-Up to 80 prompts per 4 hours with prioritized access
-Fast
+Auto
+Adapts to your needs
 General access
+Helium
+Everyday help
+Up to 100 prompts per 5 hours
+Up to 100 prompts per 5 hours with prioritized access
+Neon
+Deeper analysis
+Up to 30 prompts per 5 hours
+Up to 30 prompts per 5 hours with prioritized access
+Carbon
+Code & complex work
+Up to 10 prompts per 5 hours
 Context Window
 Context size
 32,000
@@ -215,11 +243,8 @@ General access
 Deep research
 1 report per 4 hours
 5 reports per 4 hours
-Image generation & editing with Nano Banana 2**
+Image generation & editing with Nano Banana**
 Up to 20 images per day
-Up to 100 images per day
-Redo images with Nano Banana Pro**
-3 images per day
 Up to 100 images per day
 Scheduled actions
 Up to 10 active actions at a time
@@ -234,7 +259,7 @@ Up to 20 tracks per day
 Video generation
 Up to 3 videos per day using Omni
 Slide generation
-Up to 20 presentations per day
+Unlimited
 General availability features*
 Usage limits subject to the selected model
 * Tip: There are more features that are not listed above, like
@@ -245,13 +270,24 @@ Learn more in the Gemini Apps help center.
 ** Image generation & editing is in high demand. Limits may change frequently and will reset daily.
 *** Some features are only available to users 18 and over.
 Learn more about age-based feature access.
+Note: Limits are subject to
+change as required to accommodate capacity constraints.
 Features available to users under the age of 18
 Google Workspace for Education users
 Under 18
 Models
-Pro
-Thinking
-Fast
+Auto
+Adapts to your needs
+3.5 Flash-Lite
+Quick answers
+Helium
+Everyday help
+3.1 Pro
+Detailed research
+Neon
+Deeper analysis
+Carbon
+Code & complex work
 Features
 Audio Overviews
 Canvas
@@ -280,11 +316,19 @@ Gemini Apps has usage limits designed to ensure an optimal experience for
 everyone. This means we may at times have to cap the number of prompts and
 conversations you can have, or how much you can use some features, within a
 specific timeframe.
-The number of prompts you can use before hitting the limit varies and depends on
-factors like how long and complex your prompts are, the size and number of files
-you upload, and the length of your conversations with Gemini Apps.
 Your capacity replenishes regularly, so you can get back to chatting with Gemini
 Apps soon, or you can upgrade to a higher plan.
+For Google Workspace for Nonprofits admins: If your organization is on the
+no-cost Google Workspace for Nonprofits plan, you can upgrade to a discounted
+Business Standard, Business Plus,
+Enterprise Standard, or Enterprise Plus edition
+for higher limits. Organizations on those 4 editions, including discounted
+nonprofit plans, can also buy the
+AI Expanded Access
+add-on for higher access. To view current limits, go to Business and Enterprise
+offerings. For upgrade steps, go to Upgrade or
+activate Workspace for
+Nonprofits.
 Learn more about:
 How model limits work
 How feature limits work
@@ -354,7 +398,8 @@ agreement.
 You can extend access to all users, regardless of their
 Google Workspace license:
 In the Google Admin console, go to Menu
-Generative AI
+AI and agents
+Settings
 Gemini app.
 Requires having the Gemini Settings administrator privilege.
 Click User access.
@@ -368,7 +413,8 @@ Note: To turn on the Gemini app on Android, ensure that you turn
 on the Search and Assistant service setting. If this setting isn't turned
 on, your Android users can't use the Gemini app.
 In the Google Admin console, go to Menu
-Generative AI
+AI and agents
+Settings
 Gemini app.
 Requires having the Gemini Settings administrator privilege.
 Click Service status.
@@ -396,7 +442,8 @@ Only Workspace admins have access to the Gemini conversation history setting.
 The setting can't be changed by Workspace users. Conversation history is on by
 default.
 In the Google Admin console, go to Menu
-Generative AI
+AI and agents
+Settings
 Gemini app.
 Requires having the Gemini Settings administrator privilege.
 Click Gemini conversation history.

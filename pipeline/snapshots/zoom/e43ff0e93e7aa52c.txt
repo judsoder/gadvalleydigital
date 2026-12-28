@@ -1,0 +1,2 @@
+The human‑in‑the‑loop (HITL) settings for AI agents provide users with tools for human oversight of AI agents. Designed to support responsible AI use, these HITL settings allow admins or creators to specify checkpoints for human review, requiring the AI agent to pause and wait for approval before completing a particular action.
+By default, AI agent read operations do not require approval. Users can require approval for read actions within the Tool Permissions sections of their settings.

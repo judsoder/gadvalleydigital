@@ -1,0 +1,86 @@
+When enabled, licensed users can invite Zoom AI to attend meetings on third-party platforms (Google Meet and Microsoft Teams). Once invited, Zoom AI will join the meeting as a participant, transcribe the meeting to provide a summary, and answer questions post-meeting. You can enable or disable the third-party meeting capability manually or allow it to join automatically, depending on your preferences or admin configuration.
+Requirements for using Zoom AI in third-party meetings
+Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, or Zoom Workplace for Education account
+Calendar and contacts integration is connected to your calendar
+Allow Zoom AI to join third-party meetings is enabled
+Zoom Workplace desktop app:
+Windows: 6.4.5 or higher
+macOS: 6.4.5 or higher
+Linux: 6.4.5 or higher
+Table of Contents
+How to invite Zoom AI to third-party meetings
+Invite Zoom AI to scheduled third-party meetings
+Invite Zoom AI while you're in a third-party meeting
+How to access notes and transcripts from third-party meetings
+View my notes
+View meeting transcripts
+How to enable pre-meeting email notifications
+How to understand Zoom AI consent notices during third-party meetings
+How to invite Zoom AI to third-party meetings
+Invite Zoom AI to scheduled third-party meetings
+Sign in to the Zoom desktop app.
+In the side menu, click the Home tab.
+Locate the meeting you want to add Zoom AI to.
+In the meeting card, click the Ask AI drop-down.
+Click the Invite Zoom AI toggle to enable or disable.
+Note: If calendar sync has not been completed, a prompt will appear to sync your calendar before you can invite Zoom AI.
+Invite Zoom AI while you're in a third-party meeting
+Sign in to the Zoom desktop app.
+In the side menu, click the Home tab.
+Locate the meeting you want to add Zoom AI to.
+In the meeting card, click the Ask AI drop-down.
+In the active meeting card, click the Invite Zoom AI toggle to enable or disable the assistant.
+The assistant will immediately leave the meeting when the Invite Zoom AI toggle is disabled and will not rejoin unless the Invite Zoom AI toggle is re-enabled
+How to access notes and transcripts from third-party meetings
+View my notes
+View meeting transcripts
+How to enable or disable pre-meeting email notifications
+When enabled, either the host or all meeting invitees will receive an email notification approximately 10 minutes before the scheduled start time, informing them that the meeting will be transcribed. The email includes the meeting title, time, and a disclosure that Zoom AI will join to assist with transcription.
+Enable or disable pre-meeting email notifications for the entire account
+This setting allows account owners or admins to enable or disable pre-meeting email notifications for all users in the account.
+Sign in to the Zoom web portal as an admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Settings .
+Click Zoom AI.
+Under Meeting, enable Allow Zoom AI to join third-party meetings, then select the Pre-meeting email notification check box.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Select one of the following options:
+All invitees
+Only meeting host
+Click Save.
+(Optional) To prevent all users in your account from changing this setting, click the lock icon , and then click Lock to confirm the setting.
+Enable or disable pre-meeting email notifications for a group of users
+This setting allows account owners or admins to enable or disable pre-meeting email notifications for a specific group of users. Changes apply only to users in the selected group.
+Sign in to the Zoom web portal as an admin with the privilege to edit groups.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users .
+Click Groups.
+Click the applicable group name from the list.
+In the General configuration section, click Edit product settings.
+Click Zoom AI.
+Under Meeting, enable Allow Zoom AI to join third-party meetings, then select the Pre-meeting email notification check box.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Select one of the following options:
+All invitees
+Only meeting host
+Click Save.
+(Optional) To prevent all users in the group from changing this setting, click the lock icon , and then click Lock to confirm the setting.
+Enable or disable pre-meeting email notifications for your personal account
+This setting allows individual users to enable or disable pre-meeting email notifications for their personal account. You do not need admin permissions to change the setting, unless it is locked by an admin for the entire account or a group of users.
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click Settings.
+In the side menu, click Zoom AI.
+Under Meeting, enable Allow Zoom AI to join third-party meetings, then select the Pre-meeting email notification check box.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Select one of the following options:
+All invitees
+Only meeting host
+Click Save.
+How to understand Zoom AI consent notices during third-party meetings
+When the Zoom AI joins a Google Meet or Microsoft Teams meeting:
+A chat message is posted 3 minutes after the meeting starts to inform meeting participants of Zoom AI's presence and purpose.
+The assistant's video tile includes:
+Zoom branding and Zoom AI indicator
+The name of the assistant's owner
+Activity status (Transcribing)
+These visual elements are designed to provide third-party meeting participants with notice of the Zoom AI bot.

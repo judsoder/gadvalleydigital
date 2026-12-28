@@ -1,11 +1,11 @@
 {
   "https://www.atlassian.com/trust/ai": {
-    "slug": "atlassian",
-    "file": "atlassian/7be77bc34858f1e6.txt",
+    "slug": "loom",
+    "file": "loom/7be77bc34858f1e6.txt",
     "hash": "a59351a27bac017ee48af24529adb2cad89322c807e0b9baec7fa9c1abd5bdce",
     "firstSeen": "2026-12-03T16:12:54.054Z",
     "lastChanged": "2026-12-03T16:12:54.054Z",
-    "lastChecked": "2026-12-03T16:12:54.054Z",
+    "lastChecked": "2026-12-28T15:42:08.993Z",
     "method": "fetch"
   },
   "https://www.atlassian.com/trust/ai/data-contribution": {
@@ -14,16 +14,16 @@
     "hash": "263b3ef4d11af2f0846fff20b7b7a2a14896f33e837c36a930a4f80c802d62af",
     "firstSeen": "2026-12-03T16:12:57.006Z",
     "lastChanged": "2026-12-03T16:12:57.006Z",
-    "lastChecked": "2026-12-03T16:12:57.006Z",
+    "lastChecked": "2026-12-28T15:22:13.539Z",
     "method": "fetch"
   },
   "https://www.atlassian.com/trust/ai/data-contribution/faqs": {
-    "slug": "atlassian",
-    "file": "atlassian/b5298e2c6695f8de.txt",
+    "slug": "loom",
+    "file": "loom/b5298e2c6695f8de.txt",
     "hash": "5aa6f461ad3bddf607ce59f8af0c52463cbd9595c5c3eb19a2b4a781ffe505ea",
     "firstSeen": "2026-12-03T16:13:00.008Z",
     "lastChanged": "2026-12-03T16:13:00.008Z",
-    "lastChecked": "2026-12-03T16:13:00.008Z",
+    "lastChecked": "2026-12-28T15:42:03.281Z",
     "method": "fetch"
   },
   "https://support.atlassian.com/organization-administration/docs/activate-rovo-ai-features": {
@@ -41,7 +41,7 @@
     "hash": "91bbd0a2e1fcd87c4415115748d64a72415f76d3643f93963b9e656cbfb29108",
     "firstSeen": "2026-12-03T16:13:07.213Z",
     "lastChanged": "2026-12-03T16:13:07.213Z",
-    "lastChecked": "2026-12-03T16:13:07.213Z",
+    "lastChecked": "2026-12-28T15:22:21.966Z",
     "method": "fetch"
   },
   "https://support.atlassian.com/rovo/kb/rovo-and-atlassian-intelligence-customer-data-is-not-used-for-ai-model/": {
@@ -50,7 +50,7 @@
     "hash": "91bbd0a2e1fcd87c4415115748d64a72415f76d3643f93963b9e656cbfb29108",
     "firstSeen": "2026-12-03T16:13:09.985Z",
     "lastChanged": "2026-12-03T16:13:09.985Z",
-    "lastChecked": "2026-12-03T16:13:09.985Z",
+    "lastChecked": "2026-12-28T15:22:24.783Z",
     "method": "fetch"
   },
   "https://support.atlassian.com/security-and-access-policies/docs/understand-data-contribution/": {
@@ -59,7 +59,7 @@
     "hash": "b1785a842c1752879dd68f4a2c672b14d646a21bcd764476c17ece666dc030f0",
     "firstSeen": "2026-12-03T16:13:13.057Z",
     "lastChanged": "2026-12-03T16:13:13.057Z",
-    "lastChecked": "2026-12-03T16:13:13.057Z",
+    "lastChecked": "2026-12-28T15:22:27.713Z",
     "method": "fetch"
   },
   "https://support.atlassian.com/organization-administration/docs/atlassian-hosted-llms/": {
@@ -68,7 +68,7 @@
     "hash": "c0222a30536099fb4cd019f1ebb8db831bc001020db1aa8fd80d35a9af2ef247",
     "firstSeen": "2026-12-03T16:13:15.656Z",
     "lastChanged": "2026-12-03T16:13:15.656Z",
-    "lastChecked": "2026-12-03T16:13:15.656Z",
+    "lastChecked": "2026-12-28T15:22:30.971Z",
     "method": "fetch"
   },
   "https://www.atlassian.com/legal/sub-processors": {
@@ -77,43 +77,43 @@
     "hash": "d4e94880dfa89329d36dee4cb84e8e5a2d6d146f09c776b33d3b411bc96b16e0",
     "firstSeen": "2026-12-03T16:13:18.846Z",
     "lastChanged": "2026-12-03T16:13:18.846Z",
-    "lastChecked": "2026-12-03T16:13:18.846Z",
+    "lastChecked": "2026-12-28T15:22:33.968Z",
     "method": "fetch"
   },
   "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en": {
     "slug": "google-workspace",
     "file": "google-workspace/a233adbbcae13f3b.txt",
-    "hash": "cec35fdae2667993e92ec5d7f461c3636bb61dab3b214565424945df90bf972e",
+    "hash": "73a86cedcd455b72c34363b690d7c5f9db1a2662ee35cfffdc3f8a3e0ac7fbc8",
     "firstSeen": "2026-12-03T16:13:21.854Z",
-    "lastChanged": "2026-12-03T16:13:21.854Z",
-    "lastChecked": "2026-12-03T16:13:21.854Z",
+    "lastChanged": "2026-12-28T15:38:35.831Z",
+    "lastChecked": "2026-12-28T15:38:35.831Z",
     "method": "fetch"
   },
   "https://support.google.com/a/answer/15698295": {
     "slug": "google-workspace",
     "file": "google-workspace/6df4f26ae5458b69.txt",
-    "hash": "288e0beaecb0861ce90da070b3e72fa52290715a2799e784f127ad890d3d5596",
+    "hash": "cce88f6cda7cbecf8cf484a836dc73ae5ad9d8031b400350218990e7e7a1d11b",
     "firstSeen": "2026-12-03T16:13:25.504Z",
-    "lastChanged": "2026-12-03T16:13:25.504Z",
-    "lastChecked": "2026-12-03T16:13:25.504Z",
+    "lastChanged": "2026-12-28T15:38:39.184Z",
+    "lastChecked": "2026-12-28T15:38:39.184Z",
     "method": "fetch"
   },
   "https://support.google.com/a/answer/14571493": {
     "slug": "google-workspace",
     "file": "google-workspace/66a9993ab44223eb.txt",
-    "hash": "266ec95ca41c08cb510f4cbe94d27b4f843ed1697033ba9f6b6853eb15d04786",
+    "hash": "c7ad0c508c395b6161b2626dbb78c625b467ee655f6e79b767fdb4c11c99792f",
     "firstSeen": "2026-12-03T16:13:28.754Z",
-    "lastChanged": "2026-12-03T16:13:28.754Z",
-    "lastChecked": "2026-12-03T16:13:28.754Z",
+    "lastChanged": "2026-12-28T15:38:42.342Z",
+    "lastChecked": "2026-12-28T15:38:42.342Z",
     "method": "fetch"
   },
   "https://support.google.com/a/answer/10095404": {
     "slug": "google-workspace",
     "file": "google-workspace/1d13b60195ac877c.txt",
-    "hash": "f7216cf2f4a4ae8d4396a5ad099a1eb61e7fefc1b189fb6e099053c2f8040683",
+    "hash": "cb500881ba911a7a9ab6fa843b1d2c4318a9ba943f69e3ebf08cdcc379db8b7a",
     "firstSeen": "2026-12-03T16:13:32.216Z",
-    "lastChanged": "2026-12-03T16:13:32.216Z",
-    "lastChecked": "2026-12-03T16:13:32.216Z",
+    "lastChanged": "2026-12-28T15:38:45.265Z",
+    "lastChecked": "2026-12-28T15:38:45.265Z",
     "method": "fetch"
   },
   "https://support.google.com/a/answer/14620100": {
@@ -128,10 +128,10 @@
   "https://workspace.google.com/terms/service-terms/": {
     "slug": "google-workspace",
     "file": "google-workspace/c63e91784711d1c5.txt",
-    "hash": "beacf6eeb2dbc492ee35264cb4b76d4081ba76e1999f6ab4ac8b3a0ab891da0c",
+    "hash": "0b45c4e7070b15e2c6e9996243ffa7e4e77e48aba044a2d7ecb05a8976129e5d",
     "firstSeen": "2026-12-03T16:13:38.241Z",
-    "lastChanged": "2026-12-03T16:13:38.241Z",
-    "lastChecked": "2026-12-03T16:13:38.241Z",
+    "lastChanged": "2026-12-28T15:38:47.993Z",
+    "lastChecked": "2026-12-28T15:38:47.993Z",
     "method": "fetch"
   },
   "https://workspace.google.com/intl/en/terms/subprocessors.html": {
@@ -140,23 +140,23 @@
     "hash": "f65e90921ac8f28c639fd7e6f025dfdca8ca0e80db036c3b1bea08f2523865e0",
     "firstSeen": "2026-12-03T16:13:41.132Z",
     "lastChanged": "2026-12-03T16:13:41.132Z",
-    "lastChecked": "2026-12-03T16:13:41.132Z",
+    "lastChecked": "2026-12-28T15:38:50.760Z",
     "method": "fetch"
   },
   "https://support.grammarly.com/hc/en-us/articles/25555503115277": {
     "slug": "grammarly",
     "file": "grammarly/8fddc8170da5174e.txt",
-    "hash": "fcae46f6a1df9e77927d03dd7b389bcd25076371b45f1d035c2f7349725d23bf",
+    "hash": "c4849445e3dd697dab7c8f631b26fb4f1810c4a1777d3872237c51e5ec1e3b8a",
     "firstSeen": "2026-12-03T16:13:44.341Z",
-    "lastChanged": "2026-12-03T16:13:44.341Z",
-    "lastChecked": "2026-12-03T16:13:44.341Z",
+    "lastChanged": "2026-12-28T15:39:51.174Z",
+    "lastChecked": "2026-12-28T15:39:51.174Z",
     "method": "fetch"
   },
   "https://support.grammarly.com/hc/en-us/articles/21530921234829": {
     "slug": "grammarly",
     "file": "grammarly/c9ff653a0cf83ea1.txt",
-    "lastAttempt": "2026-12-03T16:13:53.212Z",
-    "lastError": "page text too short (likely JavaScript-only)"
+    "lastAttempt": "2026-12-28T15:40:54.209Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://support.grammarly.com/hc/en-us/articles/21530921234829\", waiting until \"networkidle\"\n"
   },
   "https://www.grammarly.com/business/learn/grammarly-business-gen-ai": {
     "slug": "grammarly",
@@ -164,7 +164,7 @@
     "hash": "93f3314cc61ff36e0fcea6c4278a22b31dddef4063cf229a6e8603e3dc0a1a15",
     "firstSeen": "2026-12-03T16:13:56.531Z",
     "lastChanged": "2026-12-03T16:13:56.531Z",
-    "lastChecked": "2026-12-03T16:13:56.531Z",
+    "lastChecked": "2026-12-28T15:40:57.255Z",
     "method": "fetch"
   },
   "https://www.grammarly.com/responsible-ai": {
@@ -173,7 +173,7 @@
     "hash": "bd2171fc1ea2b22f8d4fc8a9965383fff08729d3af57a709225abb685078520a",
     "firstSeen": "2026-12-03T16:13:59.249Z",
     "lastChanged": "2026-12-03T16:13:59.249Z",
-    "lastChecked": "2026-12-03T16:13:59.249Z",
+    "lastChecked": "2026-12-28T15:40:59.898Z",
     "method": "fetch"
   },
   "https://www.grammarly.com/enterprise": {
@@ -182,7 +182,7 @@
     "hash": "dc5abef9565a0b2e88c2efe95805f58aad01f60daf7dd655e8f5fb41c3d1b35d",
     "firstSeen": "2026-12-03T16:14:01.962Z",
     "lastChanged": "2026-12-03T16:14:01.962Z",
-    "lastChecked": "2026-12-03T16:14:01.962Z",
+    "lastChecked": "2026-12-28T15:41:02.531Z",
     "method": "fetch"
   },
   "https://support.grammarly.com/hc/en-us/articles/360036884632": {
@@ -194,10 +194,10 @@
   "https://knowledge.hubspot.com/account-management/manage-your-ai-settings": {
     "slug": "hubspot",
     "file": "hubspot/a780658fdf9bd974.txt",
-    "hash": "4e349272fc3cdb7d213a41ba4abb30e36f068463a9589feebc25f3b13bde15e8",
+    "hash": "062fdc83e683ed720ebedbfeb33deb91b26220f4b30f8ea2e5b03830d3d06917",
     "firstSeen": "2026-12-03T16:14:12.306Z",
-    "lastChanged": "2026-12-03T16:14:12.306Z",
-    "lastChecked": "2026-12-03T16:14:12.306Z",
+    "lastChanged": "2026-12-28T15:41:16.369Z",
+    "lastChecked": "2026-12-28T15:41:16.369Z",
     "method": "fetch"
   },
   "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training": {
@@ -206,7 +206,7 @@
     "hash": "d05b356c753b4c6130f7945e027bc6c40b34c8e294d15d26227cfe86e22eeba1",
     "firstSeen": "2026-12-03T16:14:15.041Z",
     "lastChanged": "2026-12-03T16:14:15.041Z",
-    "lastChecked": "2026-12-03T16:14:15.041Z",
+    "lastChecked": "2026-12-28T15:41:19.206Z",
     "method": "fetch"
   },
   "https://knowledge.hubspot.com/account-management/hubspot-machine-learning-data": {
@@ -215,7 +215,7 @@
     "hash": "d05b356c753b4c6130f7945e027bc6c40b34c8e294d15d26227cfe86e22eeba1",
     "firstSeen": "2026-12-03T16:14:18.099Z",
     "lastChanged": "2026-12-03T16:14:18.099Z",
-    "lastChecked": "2026-12-03T16:14:18.099Z",
+    "lastChecked": "2026-12-28T15:41:22.389Z",
     "method": "fetch"
   },
   "https://knowledge.hubspot.com/account-security/hubspot-ai-cloud-infrastructure-frequently-asked-questions": {
@@ -224,7 +224,7 @@
     "hash": "78b2d0d9c4b08dacbb76b9c7513a56bb3ea2c1fce2f91cc49b011afd57975dd7",
     "firstSeen": "2026-12-03T16:14:20.781Z",
     "lastChanged": "2026-12-03T16:14:20.781Z",
-    "lastChecked": "2026-12-03T16:14:20.781Z",
+    "lastChecked": "2026-12-28T15:41:25.104Z",
     "method": "fetch"
   },
   "https://www.hubspot.com/ai-trust": {
@@ -233,7 +233,7 @@
     "hash": "fd06a9a5e5dc485de3644f7624d5b63022826d5f866c32252cb604a1381bf032",
     "firstSeen": "2026-12-03T16:14:24.272Z",
     "lastChanged": "2026-12-03T16:14:24.272Z",
-    "lastChecked": "2026-12-03T16:14:24.272Z",
+    "lastChecked": "2026-12-28T15:41:28.046Z",
     "method": "fetch"
   },
   "https://legal.hubspot.com/sub-processors-page": {
@@ -242,7 +242,7 @@
     "hash": "1129abc7627e3a68305566f71628117833a6073064ac9401d22581b61dbd8a35",
     "firstSeen": "2026-12-03T16:14:27.172Z",
     "lastChanged": "2026-12-03T16:14:27.172Z",
-    "lastChecked": "2026-12-03T16:14:27.172Z",
+    "lastChecked": "2026-12-28T15:41:30.824Z",
     "method": "fetch"
   },
   "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy": {
@@ -251,7 +251,7 @@
     "hash": "f35a51d97c61547da545356346ea8c5fe392bc4b46b017feab39e933d09adbc0",
     "firstSeen": "2026-12-03T16:14:30.240Z",
     "lastChanged": "2026-12-03T16:14:30.240Z",
-    "lastChecked": "2026-12-03T16:14:30.240Z",
+    "lastChecked": "2026-12-28T15:42:16.435Z",
     "method": "fetch"
   },
   "https://learn.microsoft.com/copilot/manage": {
@@ -260,16 +260,16 @@
     "hash": "241cfb666e9ddb3076a0163d94b8f28a08c3a86493efea572cf67da839e32684",
     "firstSeen": "2026-12-03T16:14:33.665Z",
     "lastChanged": "2026-12-03T16:14:33.665Z",
-    "lastChecked": "2026-12-03T16:14:33.665Z",
+    "lastChecked": "2026-12-28T15:42:20.930Z",
     "method": "fetch"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor": {
     "slug": "microsoft-365",
     "file": "microsoft-365/0e2d5fbe3c7728dd.txt",
-    "hash": "c0a85048332f6e1fad90561f34eb69cc56ec7b762db6103776369286b52d6c89",
+    "hash": "68c0428820ec6b95b20aa92a01382e01500f3952a532ddc362b82c4cb5941baa",
     "firstSeen": "2026-12-03T16:14:36.374Z",
-    "lastChanged": "2026-12-03T16:14:36.374Z",
-    "lastChecked": "2026-12-03T16:14:36.374Z",
+    "lastChanged": "2026-12-28T15:42:23.693Z",
+    "lastChecked": "2026-12-28T15:42:23.693Z",
     "method": "fetch"
   },
   "https://learn.microsoft.com/en-us/copilot/microsoft-365/openai-subprocessor": {
@@ -278,16 +278,16 @@
     "hash": "642c74e133c5d4f12c6b1d61d63a0a1743ce39c8a9e49d317714d580bc01650b",
     "firstSeen": "2026-12-03T16:14:39.342Z",
     "lastChanged": "2026-12-03T16:14:39.342Z",
-    "lastChecked": "2026-12-03T16:14:39.342Z",
+    "lastChecked": "2026-12-28T15:42:29.497Z",
     "method": "fetch"
   },
   "https://learn.microsoft.com/copilot/microsoft-365/enterprise-data-protection": {
     "slug": "microsoft-365",
     "file": "microsoft-365/8ed2f8b01327083b.txt",
-    "hash": "8f88bb1ff3538e8086023b97756db23f2d37a4ea9b8f9b3683fc089ad298b90b",
+    "hash": "f73249dea416181031775c56d94dc3b64080fc0c9a05dc67bff897ef256f77d5",
     "firstSeen": "2026-12-03T16:14:42.295Z",
-    "lastChanged": "2026-12-03T16:14:42.295Z",
-    "lastChecked": "2026-12-03T16:14:42.295Z",
+    "lastChanged": "2026-12-28T15:42:32.395Z",
+    "lastChecked": "2026-12-28T15:42:32.395Z",
     "method": "fetch"
   },
   "https://learn.microsoft.com/en-us/purview/retention-policies-copilot": {
@@ -296,7 +296,7 @@
     "hash": "ecd337223ef2c02e22f7e9db400511220e61228be2a074521324a01c85db49cc",
     "firstSeen": "2026-12-03T16:14:44.917Z",
     "lastChanged": "2026-12-03T16:14:44.917Z",
-    "lastChecked": "2026-12-03T16:14:44.917Z",
+    "lastChecked": "2026-12-28T15:42:34.966Z",
     "method": "fetch"
   },
   "https://www.notion.com/help/notion-ai-security-practices": {
@@ -305,7 +305,7 @@
     "hash": "809ea8e59686347d4a58f956e66ede72609cc9545dac6eec6ccd7aa56096b663",
     "firstSeen": "2026-12-03T16:14:47.964Z",
     "lastChanged": "2026-12-03T16:14:47.964Z",
-    "lastChecked": "2026-12-03T16:14:47.964Z",
+    "lastChecked": "2026-12-28T15:46:11.554Z",
     "method": "fetch"
   },
   "https://www.notion.com/help/notion-ai-faqs": {
@@ -314,16 +314,16 @@
     "hash": "0b12a8dc03e716c0153a7ad331aeb4c821cd2c8329539dec6d0c901b4cc0aeef",
     "firstSeen": "2026-12-03T16:14:50.752Z",
     "lastChanged": "2026-12-03T16:14:50.752Z",
-    "lastChecked": "2026-12-03T16:14:50.752Z",
+    "lastChecked": "2026-12-28T15:46:14.643Z",
     "method": "fetch"
   },
   "https://www.notion.com/help/manage-ai-models-and-member-credit-spend": {
     "slug": "notion",
     "file": "notion/2c50f82a71f23b98.txt",
-    "hash": "53eb96524933d82cf8fe50fcca5cfe5804e2ce7067874b3cd5643d58ee8cc4c1",
+    "hash": "a5a56efe77607930d4217b684f797df7621abdbf20259d9a330b1300bb096936",
     "firstSeen": "2026-12-03T16:14:54.367Z",
-    "lastChanged": "2026-12-03T16:14:54.367Z",
-    "lastChecked": "2026-12-03T16:14:54.367Z",
+    "lastChanged": "2026-12-28T15:46:17.448Z",
+    "lastChecked": "2026-12-28T15:46:17.448Z",
     "method": "fetch"
   },
   "https://www.notion.com/help/data-residency": {
@@ -332,7 +332,7 @@
     "hash": "82d25d70bc536a1fe8185e5d576c9d3bf1a962e591ce9894ccf6c3d7e20c507b",
     "firstSeen": "2026-12-03T16:14:57.823Z",
     "lastChanged": "2026-12-03T16:14:57.823Z",
-    "lastChecked": "2026-12-03T16:14:57.823Z",
+    "lastChecked": "2026-12-28T15:46:20.617Z",
     "method": "fetch"
   },
   "https://www.notion.com/help/ai-safety": {
@@ -341,13 +341,13 @@
     "hash": "6d1aad7901c118e91041822aa58e67688806c370adb7d820f155a3b3b5075c8f",
     "firstSeen": "2026-12-03T16:15:00.719Z",
     "lastChanged": "2026-12-03T16:15:00.719Z",
-    "lastChecked": "2026-12-03T16:15:00.719Z",
+    "lastChecked": "2026-12-28T15:46:23.383Z",
     "method": "fetch"
   },
   "https://www.notion.com/legal/notion-ai-and-notion-credit-supplementary-terms": {
     "slug": "notion",
     "file": "notion/78daa429ceaf7f3a.txt",
-    "lastAttempt": "2026-12-03T16:16:03.677Z",
+    "lastAttempt": "2026-12-28T15:47:26.224Z",
     "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.notion.com/legal/notion-ai-and-notion-credit-supplementary-terms\", waiting until \"networkidle\"\n"
   },
   "https://notion.notion.site/Notion-s-List-of-Subprocessors-268fa5bcfa0f46b6bc29436b21676734": {
@@ -356,16 +356,16 @@
     "hash": "fbad07b34f57f8c0a5e85b878b78c3d3a18a32bfcae8f70e376e3f1442e42518",
     "firstSeen": "2026-12-03T16:16:06.481Z",
     "lastChanged": "2026-12-03T16:16:06.481Z",
-    "lastChecked": "2026-12-03T16:16:06.481Z",
+    "lastChecked": "2026-12-28T15:47:29.471Z",
     "method": "fetch"
   },
   "https://developer.salesforce.com/docs/ai/agentforce/guide/org-setup.html": {
     "slug": "salesforce",
     "file": "salesforce/208e57cff2fb8eaf.txt",
-    "hash": "a4d814a7c34ddc51886f8b90d0fd1880f4b25df720b1167442af0cdc807ea0df",
+    "hash": "874f159d304fdbaa1c640efea1750707df617ee2b53b9e9da9e32ff954d26368",
     "firstSeen": "2026-12-03T16:16:11.779Z",
-    "lastChanged": "2026-12-03T16:16:11.779Z",
-    "lastChecked": "2026-12-03T16:16:11.779Z",
+    "lastChanged": "2026-12-28T15:49:47.604Z",
+    "lastChecked": "2026-12-28T15:49:47.604Z",
     "method": "browser"
   },
   "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html": {
@@ -374,7 +374,7 @@
     "hash": "4de9e30e0e5a14907f792c39995b32595813b0e44d62aa3e390b452bc9075d26",
     "firstSeen": "2026-12-03T16:16:16.778Z",
     "lastChanged": "2026-12-03T16:16:16.778Z",
-    "lastChecked": "2026-12-03T16:16:16.778Z",
+    "lastChecked": "2026-12-28T15:49:43.238Z",
     "method": "browser"
   },
   "https://www.salesforce.com/blog/debunking-myths-salesforce-einstein-and-agentforce/": {
@@ -383,7 +383,7 @@
     "hash": "ec29ab0bb312e02d7d035c50ddae9ee45df889e94f7ebc4e1f4ba46a2daac373",
     "firstSeen": "2026-12-03T16:16:20.162Z",
     "lastChanged": "2026-12-03T16:16:20.162Z",
-    "lastChecked": "2026-12-03T16:16:20.162Z",
+    "lastChecked": "2026-12-28T15:49:50.837Z",
     "method": "fetch"
   },
   "https://www.salesforce.com/blog/llm-data-masking/": {
@@ -410,7 +410,7 @@
     "hash": "279df754dd2be3a54c543228b812b640e5f0e35b7b750b032d576eacaf545a2c",
     "firstSeen": "2026-12-03T16:16:29.799Z",
     "lastChanged": "2026-12-03T16:16:29.799Z",
-    "lastChecked": "2026-12-03T16:16:29.799Z",
+    "lastChecked": "2026-12-28T15:50:09.269Z",
     "method": "fetch"
   },
   "https://slack.com/trust/data-management/privacy-principles": {
@@ -419,16 +419,16 @@
     "hash": "008d61658828e5f3bf20d1921f42f6b0bb77b83e25f3bc96d218545383d3125b",
     "firstSeen": "2026-12-03T16:16:32.419Z",
     "lastChanged": "2026-12-03T16:16:32.419Z",
-    "lastChecked": "2026-12-03T16:16:32.419Z",
+    "lastChecked": "2026-12-28T15:50:11.856Z",
     "method": "fetch"
   },
   "https://slack.com/help/articles/28244420881555-Manage-access-to-AI-features-in-Slack": {
     "slug": "slack",
     "file": "slack/03f54364ed4a864d.txt",
-    "hash": "db1238936a0a31a14a2e84878302df6481572b1c1b0b543ed42e210b99a1152c",
+    "hash": "a13b36087f7906d7e66c6d36a11bc54e31c800870dd48feb075c67cd90c80747",
     "firstSeen": "2026-12-03T16:16:35.042Z",
-    "lastChanged": "2026-12-03T16:16:35.042Z",
-    "lastChecked": "2026-12-03T16:16:35.042Z",
+    "lastChanged": "2026-12-28T15:50:14.427Z",
+    "lastChecked": "2026-12-28T15:50:14.427Z",
     "method": "fetch"
   },
   "https://slack.com/help/articles/28310650165907-Security-for-Slack-AI": {
@@ -437,7 +437,7 @@
     "hash": "248401ad5169495a1fdbdcaace3b2ed788d7a1d8d027d54d437e097a4957ac0d",
     "firstSeen": "2026-12-03T16:16:37.815Z",
     "lastChanged": "2026-12-03T16:16:37.815Z",
-    "lastChecked": "2026-12-03T16:16:37.815Z",
+    "lastChecked": "2026-12-28T15:50:17.013Z",
     "method": "fetch"
   },
   "https://slack.com/help/articles/33498045392659": {
@@ -452,10 +452,10 @@
   "https://slack.com/slack-subprocessors": {
     "slug": "slack",
     "file": "slack/68b1c958bdeed8a9.txt",
-    "hash": "b52a5736d603874e3c33b1e393c0f1cb49ad6fc16d2a4127f85fd531eb996eb2",
+    "hash": "9044f6ad661a6fad64cd41bb1f0f7b23dae4ea9083752854c8c6a469b6ca09a4",
     "firstSeen": "2026-12-03T16:16:46.901Z",
-    "lastChanged": "2026-12-03T16:16:46.901Z",
-    "lastChecked": "2026-12-03T16:16:46.901Z",
+    "lastChanged": "2026-12-28T15:50:23.163Z",
+    "lastChecked": "2026-12-28T15:50:23.163Z",
     "method": "fetch"
   },
   "https://slack.com/slack-supplemental-terms": {
@@ -464,16 +464,16 @@
     "hash": "5fd1fbf654321cc13cd628bb461927dcd17a6e8ceab4e89bdcca47675b65c5b9",
     "firstSeen": "2026-12-03T16:16:49.536Z",
     "lastChanged": "2026-12-03T16:16:49.536Z",
-    "lastChecked": "2026-12-03T16:16:49.536Z",
+    "lastChecked": "2026-12-28T15:50:42.798Z",
     "method": "fetch"
   },
   "https://support.zendesk.com/hc/en-us/articles/10519557362202": {
     "slug": "zendesk",
     "file": "zendesk/39adde3606403e46.txt",
-    "hash": "3a00f0686b43baf580869b4e1e14e59885fd82d35adada6ad892349d693cba8a",
+    "hash": "3fee80893c8ccc107dab25c126c73a1f276d4644e33c27e0567a42bcc1e64c3c",
     "firstSeen": "2026-12-03T16:16:52.624Z",
-    "lastChanged": "2026-12-03T16:16:52.624Z",
-    "lastChecked": "2026-12-03T16:16:52.624Z",
+    "lastChanged": "2026-12-28T15:51:17.430Z",
+    "lastChecked": "2026-12-28T15:51:17.430Z",
     "method": "fetch"
   },
   "https://support.zendesk.com/hc/en-us/articles/5729714731290": {
@@ -482,7 +482,7 @@
     "hash": "a09808341b2688bd7f0aa3251ac2be3a8e6c183524f84443c6982c2110c0af9f",
     "firstSeen": "2026-12-03T16:16:55.497Z",
     "lastChanged": "2026-12-03T16:16:55.497Z",
-    "lastChecked": "2026-12-03T16:16:55.497Z",
+    "lastChecked": "2026-12-28T15:51:20.270Z",
     "method": "fetch"
   },
   "https://support.zendesk.com/hc/en-us/articles/9196781863578": {
@@ -491,7 +491,7 @@
     "hash": "fd1bc2c91d898e895bd9349a9ce586f4d3f87e96e911d7d3359f56a6ee4bc403",
     "firstSeen": "2026-12-03T16:16:58.284Z",
     "lastChanged": "2026-12-03T16:16:58.284Z",
-    "lastChecked": "2026-12-03T16:16:58.284Z",
+    "lastChecked": "2026-12-28T15:51:23.180Z",
     "method": "fetch"
   },
   "https://support.zendesk.com/hc/en-us/articles/6059285322522": {
@@ -500,7 +500,7 @@
     "hash": "542de2fa0abc9f12c6d74c634970b77baf5ec628881a4362be9e147b69075f5b",
     "firstSeen": "2026-12-03T16:17:01.119Z",
     "lastChanged": "2026-12-03T16:17:01.119Z",
-    "lastChecked": "2026-12-03T16:17:01.119Z",
+    "lastChecked": "2026-12-28T15:51:25.969Z",
     "method": "fetch"
   },
   "https://www.zoom.com/en/lp/zoom-ai-whitepaper": {
@@ -515,19 +515,19 @@
   "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md": {
     "slug": "zoom",
     "file": "zoom/9e4469009c96949a.txt",
-    "hash": "75808836d798ae1643063961715dd418668544a1becd734933aca432557a9b99",
+    "hash": "32458ec374d3b22aead4621bcf2c74a5429aa7a52614b6edeb8fdc4ebbdd9976",
     "firstSeen": "2026-12-03T16:17:07.756Z",
-    "lastChanged": "2026-12-03T16:17:07.756Z",
-    "lastChecked": "2026-12-03T16:17:07.756Z",
+    "lastChanged": "2026-12-28T15:52:41.785Z",
+    "lastChecked": "2026-12-28T15:52:41.785Z",
     "method": "fetch"
   },
   "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage.md": {
     "slug": "zoom",
     "file": "zoom/35039cdb863d0448.txt",
-    "hash": "47243520419bc2fee1dc16f03984a32a9b6d169d56f375796167dc10da56a26c",
+    "hash": "0e80240037d428a6d82364536b9952629b2b4e23170e95852818fd07310ef9c3",
     "firstSeen": "2026-12-03T16:17:10.397Z",
-    "lastChanged": "2026-12-03T16:17:10.397Z",
-    "lastChecked": "2026-12-03T16:17:10.397Z",
+    "lastChanged": "2026-12-28T15:52:44.361Z",
+    "lastChecked": "2026-12-28T15:52:44.361Z",
     "method": "fetch"
   },
   "https://www.zoom.com/en/trust/subprocessors/": {
@@ -536,7 +536,1945 @@
     "hash": "5fc38b86d21f500067da0923db25cb1d8b2e8ff65afa86176da819f444437d34",
     "firstSeen": "2026-12-03T16:17:13.438Z",
     "lastChanged": "2026-12-03T16:17:13.438Z",
-    "lastChecked": "2026-12-03T16:17:13.438Z",
+    "lastChecked": "2026-12-28T15:52:55.111Z",
+    "method": "fetch"
+  },
+  "https://helpx.adobe.com/acrobat/using/disable-generative-ai.html": {
+    "slug": "adobe-acrobat",
+    "file": "adobe-acrobat/410ac283e6f03fcd.txt",
+    "lastAttempt": "2026-12-28T15:20:26.184Z",
+    "lastError": "HTTP 403"
+  },
+  "https://helpx.adobe.com/acrobat/using/data-usage-and-handling.html": {
+    "slug": "adobe-acrobat",
+    "file": "adobe-acrobat/b63f544bc98207f0.txt",
+    "lastAttempt": "2026-12-28T15:20:29.410Z",
+    "lastError": "HTTP 403"
+  },
+  "https://helpx.adobe.com/acrobat/using/administer-acrobat-ai-assistant-for-enterprises.html": {
+    "slug": "adobe-acrobat",
+    "file": "adobe-acrobat/2d436e153119c333.txt",
+    "lastAttempt": "2026-12-28T15:20:32.624Z",
+    "lastError": "HTTP 403"
+  },
+  "https://business.adobe.com/blog/adobe-acrobat-ai-assistant-enterprise-our-commitment-data-governance-security": {
+    "slug": "adobe-acrobat",
+    "file": "adobe-acrobat/0c07a2b753c36920.txt",
+    "lastAttempt": "2026-12-28T15:21:15.277Z",
+    "lastError": "browser fallback failed: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://business.adobe.com/blog/adobe-acrobat-ai-assistant-enterprise-our-commitment-data-governance-security\nCall log:\n  - navigating to \"https://business.adobe.com/blog/adobe-acrobat-ai-assistant-enterprise-our-commitment-data-governance-security\", waiting until \"networkidle\"\n"
+  },
+  "https://helpx.adobe.com/acrobat/web/manage-cloud-storage/manage-adobe-cloud-files/cloud-storage-data-centers.html": {
+    "slug": "adobe-acrobat",
+    "file": "adobe-acrobat/af49499c34db9af5.txt",
+    "lastAttempt": "2026-12-28T15:21:18.494Z",
+    "lastError": "HTTP 403"
+  },
+  "https://helpx.adobe.com/acrobat/using/ai-assistant-chat-history.html": {
+    "slug": "adobe-acrobat",
+    "file": "adobe-acrobat/2809206e6c66450d.txt",
+    "lastAttempt": "2026-12-28T15:21:21.700Z",
+    "lastError": "HTTP 403"
+  },
+  "https://www.adobe.com/devnet-docs/acrobatetk/tools/PrefRef/Macintosh/FeatureLockDown.html": {
+    "slug": "adobe-acrobat",
+    "file": "adobe-acrobat/1caefda6d31dd1a6.txt",
+    "hash": "7b3ac84d2cd5c8c2bdf9a2a3e4b92546d6d12261aee40886fa694200c6ee11e1",
+    "firstSeen": "2026-12-28T15:21:24.976Z",
+    "lastChanged": "2026-12-28T15:21:24.976Z",
+    "lastChecked": "2026-12-28T15:21:24.976Z",
+    "method": "fetch"
+  },
+  "https://help.asana.com/s/article/asana-ai-features-and-admin-controls": {
+    "slug": "asana",
+    "file": "asana/2c14ec22114b8faa.txt",
+    "hash": "6565d61ae2db3490c2efa14518635c7e5793702e478d733429be520fd47f7a1d",
+    "firstSeen": "2026-12-28T15:21:32.986Z",
+    "lastChanged": "2026-12-28T15:21:32.986Z",
+    "lastChecked": "2026-12-28T15:21:32.986Z",
+    "method": "browser"
+  },
+  "https://help.asana.com/s/article/Asana-AI-customization": {
+    "slug": "asana",
+    "file": "asana/289d930c2acd9d92.txt",
+    "hash": "28f6c7000319e0062a0b9d1fa5c6dd01621307a8788ca1190ab5ef7aa29c9554",
+    "firstSeen": "2026-12-28T15:21:40.007Z",
+    "lastChanged": "2026-12-28T15:21:40.007Z",
+    "lastChecked": "2026-12-28T15:21:40.007Z",
+    "method": "browser"
+  },
+  "https://help.asana.com/s/article/asana-ai-faq": {
+    "slug": "asana",
+    "file": "asana/b8558903bd58a1cf.txt",
+    "hash": "620ef2e242d0ff23e18f2b7461321544137f2b085d75fb7ed5dfd7e128f91243",
+    "firstSeen": "2026-12-28T15:21:47.337Z",
+    "lastChanged": "2026-12-28T15:21:47.337Z",
+    "lastChecked": "2026-12-28T15:21:47.337Z",
+    "method": "browser"
+  },
+  "https://help.asana.com/s/article/ai-studio-admin": {
+    "slug": "asana",
+    "file": "asana/c63d04bdadc7859b.txt",
+    "hash": "0150581615610cdc40bbe81890a90e5720783e10b766f218e87505c168c7b8b9",
+    "firstSeen": "2026-12-28T15:21:54.832Z",
+    "lastChanged": "2026-12-28T15:21:54.832Z",
+    "lastChecked": "2026-12-28T15:21:54.832Z",
+    "method": "browser"
+  },
+  "https://help.asana.com/s/article/ai-add-on-beta-services": {
+    "slug": "asana",
+    "file": "asana/c1736e0859ee215f.txt",
+    "hash": "42ef115b4510c5a75251ba85477a951b35171ca9d28945531ca50603e8050d32",
+    "firstSeen": "2026-12-28T15:22:02.341Z",
+    "lastChanged": "2026-12-28T15:22:02.341Z",
+    "lastChecked": "2026-12-28T15:22:02.341Z",
+    "method": "browser"
+  },
+  "https://asana.com/terms/asana-product-specific-terms": {
+    "slug": "asana",
+    "file": "asana/dd164ebc88d682ff.txt",
+    "hash": "302380e5e5258ebfa34e98deab02db60cebfc746c9699279c9f18619cfd054e6",
+    "firstSeen": "2026-12-28T15:22:05.059Z",
+    "lastChanged": "2026-12-28T15:22:05.059Z",
+    "lastChecked": "2026-12-28T15:22:05.059Z",
+    "method": "fetch"
+  },
+  "https://asana.com/terms/subprocessors": {
+    "slug": "asana",
+    "file": "asana/1500425fbf1bbe6a.txt",
+    "hash": "1532c23966fd032cbfe10eeb1236d843e1f71f6531349612f625791ecd2ea9b9",
+    "firstSeen": "2026-12-28T15:22:07.726Z",
+    "lastChanged": "2026-12-28T15:22:07.726Z",
+    "lastChecked": "2026-12-28T15:22:07.726Z",
+    "method": "fetch"
+  },
+  "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/": {
+    "slug": "atlassian",
+    "file": "atlassian/78e53a84a0a49dfd.txt",
+    "hash": "10b18e4119e322348205405e89bf1275de626194b6381d22412db35496acbdc5",
+    "firstSeen": "2026-12-28T15:22:19.237Z",
+    "lastChanged": "2026-12-28T15:22:19.237Z",
+    "lastChecked": "2026-12-28T15:22:19.237Z",
+    "method": "fetch"
+  },
+  "https://www.atlassian.com/legal/ai-terms": {
+    "slug": "loom",
+    "file": "loom/e04be6897e5b914d.txt",
+    "hash": "5bdbe952f43b9e28b7292ab7c195f0c5011b889c8fb8a5ec7c47d14f7cdb1dd7",
+    "firstSeen": "2026-12-28T15:22:36.849Z",
+    "lastChanged": "2026-12-28T15:22:36.849Z",
+    "lastChecked": "2026-12-28T15:42:06.152Z",
+    "method": "fetch"
+  },
+  "https://support.atlassian.com/rovo/docs/rovo-data-privacy-and-usage-guidelines/": {
+    "slug": "atlassian",
+    "file": "atlassian/c50d92ceb194ef73.txt",
+    "hash": "e53eee03c0487960d78b96b60c0e99e522ba42dd863303175b7959ef7293e37e",
+    "firstSeen": "2026-12-28T15:22:39.416Z",
+    "lastChanged": "2026-12-28T15:22:39.416Z",
+    "lastChecked": "2026-12-28T15:22:39.416Z",
+    "method": "fetch"
+  },
+  "https://support.box.com/hc/en-us/articles/22166647877011": {
+    "slug": "box",
+    "file": "box/6e47090125e12495.txt",
+    "hash": "f4030f2648ec42e172c56b715f9153d492a2c481dc8d3fef078d23c254cfd0b4",
+    "firstSeen": "2026-12-28T15:22:42.298Z",
+    "lastChanged": "2026-12-28T15:22:42.298Z",
+    "lastChecked": "2026-12-28T15:22:42.298Z",
+    "method": "fetch"
+  },
+  "https://support.box.com/hc/en-us/articles/45720614801171": {
+    "slug": "box",
+    "file": "box/5fea28bee5294379.txt",
+    "hash": "84fd07fc71ef0970d4b671d9345f2f127654c86a8f7d18fdeedd4725839a8f3e",
+    "firstSeen": "2026-12-28T15:22:45.046Z",
+    "lastChanged": "2026-12-28T15:22:45.046Z",
+    "lastChecked": "2026-12-28T15:22:45.046Z",
+    "method": "fetch"
+  },
+  "https://support.box.com/hc/en-us/articles/54760227120787-Admin-model-controls-for-the-Box-Agent": {
+    "slug": "box",
+    "file": "box/d33d3486e84bdff9.txt",
+    "hash": "92ee3428d5e664098070cd76710a27df44d40b5e0c86497ba396e9ba64d1fe89",
+    "firstSeen": "2026-12-28T15:22:47.671Z",
+    "lastChanged": "2026-12-28T15:22:47.671Z",
+    "lastChecked": "2026-12-28T15:22:47.671Z",
+    "method": "fetch"
+  },
+  "https://support.box.com/hc/en-us/articles/54344125154067-ChatGPT-and-Claude-moving-to-Added-by-Default": {
+    "slug": "box",
+    "file": "box/9aae259f9c6a282b.txt",
+    "hash": "ec2c444531fb87bee13b2f54ce9572d3342c25d9113ba7f67a211339d4a6155b",
+    "firstSeen": "2026-12-28T15:22:50.336Z",
+    "lastChanged": "2026-12-28T15:22:50.336Z",
+    "lastChecked": "2026-12-28T15:22:50.336Z",
+    "method": "fetch"
+  },
+  "https://www.box.com/legal/boxaiprinciples": {
+    "slug": "box",
+    "file": "box/e79d5182e5683fd8.txt",
+    "lastAttempt": "2026-12-28T15:23:53.050Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.box.com/legal/boxaiprinciples\", waiting until \"networkidle\"\n"
+  },
+  "https://docs.box.com/docs/configuring-box-ai": {
+    "slug": "box",
+    "file": "box/d3684305ceaaf28a.txt",
+    "lastAttempt": "2026-12-28T15:23:59.011Z",
+    "lastError": "HTTP 404"
+  },
+  "https://docs.box.com/en/box-ai/using-box-ai": {
+    "slug": "box",
+    "file": "box/0a681fde1608bb64.txt",
+    "hash": "20bd88d01168ddf4c9b2f1290c6ff3bb9951bf146997cb02a3d62fad6b50bac0",
+    "firstSeen": "2026-12-28T15:24:01.684Z",
+    "lastChanged": "2026-12-28T15:24:01.684Z",
+    "lastChecked": "2026-12-28T15:24:01.684Z",
+    "method": "fetch"
+  },
+  "https://www.box.com/legal/subprocessors": {
+    "slug": "box",
+    "file": "box/8f2de625896493e0.txt",
+    "lastAttempt": "2026-12-28T15:25:04.365Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.box.com/legal/subprocessors\", waiting until \"networkidle\"\n"
+  },
+  "https://www.canva.com/help/magic-features-admin-controls/": {
+    "slug": "canva",
+    "file": "canva/102d6717ac05a6e8.txt",
+    "lastAttempt": "2026-12-28T15:26:07.171Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.canva.com/help/magic-features-admin-controls/\", waiting until \"networkidle\"\n"
+  },
+  "https://www.canva.com/help/manage-ai-features/": {
+    "slug": "canva",
+    "file": "canva/6550cb1ae3292246.txt",
+    "lastAttempt": "2026-12-28T15:27:09.859Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.canva.com/help/manage-ai-features/\", waiting until \"networkidle\"\n"
+  },
+  "https://www.canva.com/help/manage-privacy-settings/": {
+    "slug": "canva",
+    "file": "canva/db9b5e099fc8abe4.txt",
+    "lastAttempt": "2026-12-28T15:28:12.563Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.canva.com/help/manage-privacy-settings/\", waiting until \"networkidle\"\n"
+  },
+  "https://www.canva.com/trust/privacy/": {
+    "slug": "canva",
+    "file": "canva/e3c2c5106cd073f1.txt",
+    "hash": "d0181f538852b97db79068963236be5d5f60b59b0030e98fe7c4f090a9eb5a15",
+    "firstSeen": "2026-12-28T15:28:16.784Z",
+    "lastChanged": "2026-12-28T15:28:16.784Z",
+    "lastChecked": "2026-12-28T15:28:16.784Z",
+    "method": "browser"
+  },
+  "https://canva.com/newsroom/news/safe-ai-canva-shield": {
+    "slug": "canva",
+    "file": "canva/333602f89b0a722f.txt",
+    "hash": "19d4bcd31dd40fa710152dc55b66a9941c0c8887a72581d59c45bae76b0118ae",
+    "firstSeen": "2026-12-28T15:28:22.001Z",
+    "lastChanged": "2026-12-28T15:28:22.001Z",
+    "lastChecked": "2026-12-28T15:28:22.001Z",
+    "method": "browser"
+  },
+  "https://www.canva.com/policies/ai-product-terms/": {
+    "slug": "canva",
+    "file": "canva/967407644dc7f059.txt",
+    "hash": "548b18a16bb27697e0d6b6581add6b23cdd090497b87aae487a978c0ad0423b0",
+    "firstSeen": "2026-12-28T15:28:26.200Z",
+    "lastChanged": "2026-12-28T15:28:26.200Z",
+    "lastChecked": "2026-12-28T15:28:26.200Z",
+    "method": "browser"
+  },
+  "https://www.canva.com/policies/subprocessors/": {
+    "slug": "canva",
+    "file": "canva/06886d13a958bb51.txt",
+    "lastAttempt": "2026-12-28T15:28:30.223Z",
+    "lastError": "HTTP 403"
+  },
+  "https://help.clickup.com/hc/en-us/articles/15428419095831": {
+    "slug": "clickup",
+    "file": "clickup/1d46c21573adae58.txt",
+    "lastAttempt": "2026-12-28T15:29:32.980Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://help.clickup.com/hc/en-us/articles/15428419095831\", waiting until \"networkidle\"\n"
+  },
+  "https://help.clickup.com/hc/en-us/articles/13826034537623-ClickUp-AI-FAQ": {
+    "slug": "clickup",
+    "file": "clickup/e441ade92decf515.txt",
+    "lastAttempt": "2026-12-28T15:30:35.724Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://help.clickup.com/hc/en-us/articles/13826034537623-ClickUp-AI-FAQ\", waiting until \"networkidle\"\n"
+  },
+  "https://help.clickup.com/hc/en-us/articles/37837088720151": {
+    "slug": "clickup",
+    "file": "clickup/97a3d31e4f1637b4.txt",
+    "lastAttempt": "2026-12-28T15:31:38.419Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://help.clickup.com/hc/en-us/articles/37837088720151\", waiting until \"networkidle\"\n"
+  },
+  "https://help.clickup.com/hc/en-us/articles/42972527662359-New-plans-and-pricing-options": {
+    "slug": "clickup",
+    "file": "clickup/a6b3a9287fca08b7.txt",
+    "lastAttempt": "2026-12-28T15:32:41.089Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://help.clickup.com/hc/en-us/articles/42972527662359-New-plans-and-pricing-options\", waiting until \"networkidle\"\n"
+  },
+  "https://clickup.com/terms/ai": {
+    "slug": "clickup",
+    "file": "clickup/4914eba5980bb825.txt",
+    "hash": "000e54216fc425362bfdd5b6ee6226fcd0c214bde0d33e52c6e191867fd26d72",
+    "firstSeen": "2026-12-28T15:32:43.745Z",
+    "lastChanged": "2026-12-28T15:32:43.745Z",
+    "lastChecked": "2026-12-28T15:32:43.745Z",
+    "method": "fetch"
+  },
+  "https://clickup.com/ai": {
+    "slug": "clickup",
+    "file": "clickup/321b35951d7580a4.txt",
+    "hash": "5e0b120d587216fc3492f456a907164e11022d543ccd2b2b2d88ca0508cdb049",
+    "firstSeen": "2026-12-28T15:32:46.405Z",
+    "lastChanged": "2026-12-28T15:32:46.405Z",
+    "lastChecked": "2026-12-28T15:32:46.405Z",
+    "method": "fetch"
+  },
+  "https://clickup.com/terms/security-policy": {
+    "slug": "clickup",
+    "file": "clickup/7add3d5bc40e6c0e.txt",
+    "hash": "059d2d13bccfacb875e20aef0a885999e54789b85bbbb849097ee7e836513938",
+    "firstSeen": "2026-12-28T15:32:48.972Z",
+    "lastChanged": "2026-12-28T15:32:48.972Z",
+    "lastChecked": "2026-12-28T15:32:48.972Z",
+    "method": "fetch"
+  },
+  "https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people": {
+    "slug": "clickup",
+    "file": "clickup/ead41ffc8088c94c.txt",
+    "lastAttempt": "2026-12-28T15:33:51.713Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://help.clickup.com/hc/en-us/articles/44785311467671-Manage-ClickUp-AI-access-for-roles-and-people\", waiting until \"networkidle\"\n"
+  },
+  "https://clickup.com/subprocessors": {
+    "slug": "clickup",
+    "file": "clickup/3dde81d90b175fe7.txt",
+    "hash": "9e39c08f85966c98a6474d02d5dd53c4d60e1e46152f06bbc3f614ae65b994d9",
+    "firstSeen": "2026-12-28T15:33:57.684Z",
+    "lastChanged": "2026-12-28T15:33:57.684Z",
+    "lastChecked": "2026-12-28T15:33:57.684Z",
+    "method": "browser"
+  },
+  "https://www.docusign.com/legal/terms-and-conditions/ai-attachment-docusign-services": {
+    "slug": "docusign",
+    "file": "docusign/3d488282dfc0eef5.txt",
+    "hash": "39dd2c491bd977a26287b1a69b4bb8f74875dee3e712291ffe4dd050a11e9d0e",
+    "firstSeen": "2026-12-28T15:34:00.497Z",
+    "lastChanged": "2026-12-28T15:34:00.497Z",
+    "lastChecked": "2026-12-28T15:34:00.497Z",
+    "method": "fetch"
+  },
+  "https://www.docusign.com/trust/privacy/subprocessors": {
+    "slug": "docusign",
+    "file": "docusign/d360079573fe3716.txt",
+    "lastAttempt": "2026-12-28T15:34:06.649Z",
+    "lastError": "HTTP 404"
+  },
+  "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=uss1707173279973.html": {
+    "slug": "docusign",
+    "file": "docusign/a51f2bb88b6fdbe8.txt",
+    "lastAttempt": "2026-12-28T15:35:09.859Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=uss1707173279973.html\", waiting until \"networkidle\"\n"
+  },
+  "https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=dcs1708531444159.html": {
+    "slug": "docusign",
+    "file": "docusign/16614e6ce5bc156b.txt",
+    "lastAttempt": "2026-12-28T15:36:13.022Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://support.docusign.com/s/document-item?language=en_US&bundleId=fzd1707173174972&topicId=dcs1708531444159.html\", waiting until \"networkidle\"\n"
+  },
+  "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=task-5373.html": {
+    "slug": "docusign",
+    "file": "docusign/dbd7e119a4700cd6.txt",
+    "lastAttempt": "2026-12-28T15:37:16.177Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=task-5373.html\", waiting until \"networkidle\"\n"
+  },
+  "https://docusign.com/blog/ai-powered-future-customer-control": {
+    "slug": "docusign",
+    "file": "docusign/b236f4e70fc88a17.txt",
+    "hash": "8e9510f36705855b1690f3355adc00e64e319ff0f6dfa6bb5aafcb8045c7eccb",
+    "firstSeen": "2026-12-28T15:37:19.171Z",
+    "lastChanged": "2026-12-28T15:37:19.171Z",
+    "lastChecked": "2026-12-28T15:37:19.171Z",
+    "method": "fetch"
+  },
+  "https://learn.dropbox.com/self-guided-learning/new-dropbox-experience/manage-new-dropbox-experience": {
+    "slug": "dropbox",
+    "file": "dropbox/aa7c1b5d0f61d33e.txt",
+    "hash": "daa94e80aa3035b6ed774c2e7cfa21211246397b82dcb64c961cc3d970fc1397",
+    "firstSeen": "2026-12-28T15:37:21.904Z",
+    "lastChanged": "2026-12-28T15:37:21.904Z",
+    "lastChecked": "2026-12-28T15:37:21.904Z",
+    "method": "fetch"
+  },
+  "https://help.dropbox.com/installs/dropbox-new-experience": {
+    "slug": "dropbox",
+    "file": "dropbox/be69f1db0d6d3346.txt",
+    "hash": "144bb97067b9890346e5c2cb3c0d26acc2a659178e1f2689fcfca3cbb3ff539b",
+    "firstSeen": "2026-12-28T15:37:24.969Z",
+    "lastChanged": "2026-12-28T15:37:24.969Z",
+    "lastChecked": "2026-12-28T15:37:24.969Z",
+    "method": "fetch"
+  },
+  "https://help.dropbox.com/security/privacy-policy-faq": {
+    "slug": "dropbox",
+    "file": "dropbox/dbf1dc843baa9ce8.txt",
+    "hash": "947e5e76fc783508217fe3fc1694a94e4442941b2808f3964709a6cfebd1b42b",
+    "firstSeen": "2026-12-28T15:37:27.895Z",
+    "lastChanged": "2026-12-28T15:37:27.895Z",
+    "lastChecked": "2026-12-28T15:37:27.895Z",
+    "method": "fetch"
+  },
+  "https://www.dropbox.com/ai-principles": {
+    "slug": "dropbox",
+    "file": "dropbox/1676c135d4e03dfe.txt",
+    "hash": "cabaa28bbd7fe6edefee797838b2175b2260d867db7c3bae5e14fb9537fd2f71",
+    "firstSeen": "2026-12-28T15:37:30.937Z",
+    "lastChanged": "2026-12-28T15:37:30.937Z",
+    "lastChecked": "2026-12-28T15:37:30.937Z",
+    "method": "fetch"
+  },
+  "https://www.dropbox.com/privacy/subprocessor/dropbox": {
+    "slug": "dropbox",
+    "file": "dropbox/7d8633e9058c045d.txt",
+    "hash": "b2176368514d127613801d83af0007bff950d6baae582f2bd7ed6a21458abca7",
+    "firstSeen": "2026-12-28T15:37:38.584Z",
+    "lastChanged": "2026-12-28T15:37:38.584Z",
+    "lastChecked": "2026-12-28T15:37:38.584Z",
+    "method": "browser"
+  },
+  "https://help.dropbox.com/organize/team-stacks": {
+    "slug": "dropbox",
+    "file": "dropbox/31ee59f22d4193d3.txt",
+    "hash": "7063963d547f5201833fe32186483cab5d793d04d38cf262520012951cea4044",
+    "firstSeen": "2026-12-28T15:37:41.557Z",
+    "lastChanged": "2026-12-28T15:37:41.557Z",
+    "lastChecked": "2026-12-28T15:37:41.557Z",
+    "method": "fetch"
+  },
+  "https://www.figma.com/ai/our-approach/": {
+    "slug": "figma",
+    "file": "figma/bf11cedf6673fe77.txt",
+    "hash": "bb8fb3fa78d6d20bd1f4affdcff6d8f5a09b38d59fcc0099a620f2d5cc171735",
+    "firstSeen": "2026-12-28T15:37:44.719Z",
+    "lastChanged": "2026-12-28T15:37:44.719Z",
+    "lastChecked": "2026-12-28T15:37:44.719Z",
+    "method": "fetch"
+  },
+  "https://help.figma.com/hc/en-us/articles/17725942479127": {
+    "slug": "figma",
+    "file": "figma/2b11dbfb7db9b816.txt",
+    "hash": "b9eb00b0123ea1d7eb466eeae840cea53ea09dbe5f63048ece0c4067988e8adb",
+    "firstSeen": "2026-12-28T15:37:47.731Z",
+    "lastChanged": "2026-12-28T15:37:47.731Z",
+    "lastChecked": "2026-12-28T15:37:47.731Z",
+    "method": "fetch"
+  },
+  "https://www.figma.com/legal/ai-terms/": {
+    "slug": "figma",
+    "file": "figma/b45f5dacc79b1862.txt",
+    "hash": "905140daf97fdfa3119eb1dd8beb5dd47ec518f02767c7765b59a0350d648303",
+    "firstSeen": "2026-12-28T15:37:50.739Z",
+    "lastChanged": "2026-12-28T15:37:50.739Z",
+    "lastChecked": "2026-12-28T15:37:50.739Z",
+    "method": "fetch"
+  },
+  "https://help.figma.com/hc/en-us/articles/45181724424215-Manage-AI-hosting-controls": {
+    "slug": "figma",
+    "file": "figma/0a0500bb16856a19.txt",
+    "hash": "f9791136bb03f53b9d2fa4acd29a94823d31e19be84b1d0bbe672ee8f2dcc59e",
+    "firstSeen": "2026-12-28T15:37:53.450Z",
+    "lastChanged": "2026-12-28T15:37:53.450Z",
+    "lastChecked": "2026-12-28T15:37:53.450Z",
+    "method": "fetch"
+  },
+  "https://www.figma.com/sub-processors/": {
+    "slug": "figma",
+    "file": "figma/d1068fc30259770f.txt",
+    "hash": "4faa606762458296d96ae8ed3ddaca2eafb0379b71defa50c1408bd2e11ac035",
+    "firstSeen": "2026-12-28T15:37:56.526Z",
+    "lastChanged": "2026-12-28T15:37:56.526Z",
+    "lastChecked": "2026-12-28T15:37:56.526Z",
+    "method": "fetch"
+  },
+  "https://github.com/features/copilot/copilot-business": {
+    "slug": "github-copilot",
+    "file": "github-copilot/e2578314b99e23b2.txt",
+    "hash": "8c5265d66c418ee178bb0a0d4687e1807cff9cfcfdd652d67b36c48da847e7a2",
+    "firstSeen": "2026-12-28T15:37:59.296Z",
+    "lastChanged": "2026-12-28T15:37:59.296Z",
+    "lastChecked": "2026-12-28T15:37:59.296Z",
+    "method": "fetch"
+  },
+  "https://docs.github.com/en/copilot/concepts/enterprise/default-availability": {
+    "slug": "github-copilot",
+    "file": "github-copilot/355f9cbb2d8efa20.txt",
+    "hash": "28cae5fdfbd0d6cc059a2d3ec36a258784dedcefd23457493ac8a6dc95b515cc",
+    "firstSeen": "2026-12-28T15:38:02.194Z",
+    "lastChanged": "2026-12-28T15:38:02.194Z",
+    "lastChecked": "2026-12-28T15:38:02.194Z",
+    "method": "fetch"
+  },
+  "https://docs.github.com/en/copilot/reference/ai-models/model-hosting": {
+    "slug": "github-copilot",
+    "file": "github-copilot/ee2f39c2dc69d4f6.txt",
+    "hash": "7cbe4374e75e3414f8e199ae790c5bcdb0fb751002120ac2d31c9b0db62f44a3",
+    "firstSeen": "2026-12-28T15:38:05.070Z",
+    "lastChanged": "2026-12-28T15:38:05.070Z",
+    "lastChecked": "2026-12-28T15:38:05.070Z",
+    "method": "fetch"
+  },
+  "https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/enterprise/cloud-agent-access": {
+    "slug": "github-copilot",
+    "file": "github-copilot/edf501275f496654.txt",
+    "hash": "144e0f9537b3aa4f3b866f6b2815a1e50f866e9d535b3ca68976e81b0610b86c",
+    "firstSeen": "2026-12-28T15:38:08.068Z",
+    "lastChanged": "2026-12-28T15:38:08.068Z",
+    "lastChecked": "2026-12-28T15:38:08.068Z",
+    "method": "fetch"
+  },
+  "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service": {
+    "slug": "github-copilot",
+    "file": "github-copilot/bbe0468b35184e3c.txt",
+    "hash": "3bde4b201b22dbe47d1d6c160af9c401d8c418fff585cf8be4f41e73afe61701",
+    "firstSeen": "2026-12-28T15:38:10.964Z",
+    "lastChanged": "2026-12-28T15:38:10.964Z",
+    "lastChecked": "2026-12-28T15:38:10.964Z",
+    "method": "fetch"
+  },
+  "https://copilot.github.trust.page/faq": {
+    "slug": "github-copilot",
+    "file": "github-copilot/e19b41c0f34eae13.txt",
+    "lastAttempt": "2026-12-28T15:38:16.132Z",
+    "lastError": "HTTP 200"
+  },
+  "https://gong.io/platform/trust": {
+    "slug": "gong",
+    "file": "gong/8139bbf5c92fc91a.txt",
+    "hash": "d6e586546d048ce1b4799924e0019a9da0641954b9dd482971944d0ee21b2122",
+    "firstSeen": "2026-12-28T15:38:18.862Z",
+    "lastChanged": "2026-12-28T15:38:18.862Z",
+    "lastChecked": "2026-12-28T15:38:18.862Z",
+    "method": "fetch"
+  },
+  "https://www.gong.io/sub-processors/": {
+    "slug": "gong",
+    "file": "gong/56c511d373a8be72.txt",
+    "hash": "3f219b0200eab82926b84442ae9cc6eabf58ffa36d5295a1b1adc259345b8010",
+    "firstSeen": "2026-12-28T15:38:21.570Z",
+    "lastChanged": "2026-12-28T15:38:21.570Z",
+    "lastChecked": "2026-12-28T15:38:21.570Z",
+    "method": "fetch"
+  },
+  "https://www.gong.io/privacy-policy": {
+    "slug": "gong",
+    "file": "gong/444ca06a13e2b459.txt",
+    "hash": "6ce82cbc8fc35650c77979412a59c904ba405ba54a1346924b4cc24d39e3a1c6",
+    "firstSeen": "2026-12-28T15:38:24.246Z",
+    "lastChanged": "2026-12-28T15:38:24.246Z",
+    "lastChecked": "2026-12-28T15:38:24.246Z",
+    "method": "fetch"
+  },
+  "https://help.gong.io/docs/summary-of-security-features": {
+    "slug": "gong",
+    "file": "gong/c596e5fb6a391a49.txt",
+    "hash": "40e2881f9c4b24e4acf5f1fe88d86fd78577e685f691b9e6cb11613319477815",
+    "firstSeen": "2026-12-28T15:38:27.097Z",
+    "lastChanged": "2026-12-28T15:38:27.097Z",
+    "lastChecked": "2026-12-28T15:38:27.097Z",
+    "method": "fetch"
+  },
+  "https://help.gong.io/docs/data-retention-policy": {
+    "slug": "gong",
+    "file": "gong/1df7a5a926e1b32e.txt",
+    "hash": "cba9ebd1aa5ffbc05499c0aa44310c293e2ef0e80516bfa12f6bad848fed5e6e",
+    "firstSeen": "2026-12-28T15:38:29.744Z",
+    "lastChanged": "2026-12-28T15:38:29.744Z",
+    "lastChecked": "2026-12-28T15:38:29.744Z",
+    "method": "fetch"
+  },
+  "https://help.gong.io/docs/explainer-under-the-hood-of-deal-likelihood-scores": {
+    "slug": "gong",
+    "file": "gong/b49fe596cf8a7c9e.txt",
+    "hash": "2a7571072cb26c1fee9ddf71d574ffc432900e60d2dbfb886bb2cea69ccd9bff",
+    "firstSeen": "2026-12-28T15:38:32.430Z",
+    "lastChanged": "2026-12-28T15:38:32.430Z",
+    "lastChecked": "2026-12-28T15:38:32.430Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/generative-ai/workspace-intelligence/control-workspace-intelligence": {
+    "slug": "google-workspace",
+    "file": "google-workspace/308e9b3620f58c61.txt",
+    "hash": "e7f58bbfad8a1c978ef8af8f979bba03a429e82cac36dd796e40847db56e3f15",
+    "firstSeen": "2026-12-28T15:38:53.530Z",
+    "lastChanged": "2026-12-28T15:38:53.530Z",
+    "lastChecked": "2026-12-28T15:38:53.530Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/security/how-google-helps-protect-gemini-users-from-malicious-content-and-prompt-injections": {
+    "slug": "google-workspace",
+    "file": "google-workspace/5b4a114390efc5cf.txt",
+    "hash": "cea77e023b24b7cc07f958dbee37faef182aa21ee29410a013af283262fc4c5a",
+    "firstSeen": "2026-12-28T15:38:56.932Z",
+    "lastChanged": "2026-12-28T15:38:56.932Z",
+    "lastChecked": "2026-12-28T15:38:56.932Z",
+    "method": "fetch"
+  },
+  "https://support.google.com/a/users/answer/16813283?hl=en": {
+    "slug": "google-workspace",
+    "file": "google-workspace/5605c301fa59a028.txt",
+    "hash": "d146b15ab71a1cedc9e3780ee9ab254b39c8c6593f73eacd1d93a4d2c8a53fa0",
+    "firstSeen": "2026-12-28T15:38:59.734Z",
+    "lastChanged": "2026-12-28T15:38:59.734Z",
+    "lastChecked": "2026-12-28T15:38:59.734Z",
+    "method": "fetch"
+  },
+  "https://support.google.com/mail/answer/14355636?hl=en": {
+    "slug": "google-workspace",
+    "file": "google-workspace/c1a6514745eafd19.txt",
+    "hash": "c9baab9faf74edbbe277036bd1ae576a96d5fc357a1aceb9e8121c0f0f6a972c",
+    "firstSeen": "2026-12-28T15:39:02.559Z",
+    "lastChanged": "2026-12-28T15:39:02.559Z",
+    "lastChecked": "2026-12-28T15:39:02.559Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/security/indirect-prompt-injections-and-googles-layered-defense-strategy-for-gemini": {
+    "slug": "google-workspace",
+    "file": "google-workspace/a52087b872fadb1d.txt",
+    "hash": "156f8d0a765b128f801fe4ff669c146eba79fdec40a755fde3edf856a9809643",
+    "firstSeen": "2026-12-28T15:39:05.321Z",
+    "lastChanged": "2026-12-28T15:39:05.321Z",
+    "lastChecked": "2026-12-28T15:39:05.321Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-google-apps-in-gemini-on-or-off": {
+    "slug": "google-workspace",
+    "file": "google-workspace/97df39de68faac87.txt",
+    "hash": "d527e8e96ada90e2c8386ec57226fbcb5a7b84e068096700f132b3f79674c265",
+    "firstSeen": "2026-12-28T15:39:08.053Z",
+    "lastChanged": "2026-12-28T15:39:08.053Z",
+    "lastChecked": "2026-12-28T15:39:08.053Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub": {
+    "slug": "google-workspace",
+    "file": "google-workspace/1bd807a9c938875d.txt",
+    "hash": "73a86cedcd455b72c34363b690d7c5f9db1a2662ee35cfffdc3f8a3e0ac7fbc8",
+    "firstSeen": "2026-12-28T15:39:11.806Z",
+    "lastChanged": "2026-12-28T15:39:11.806Z",
+    "lastChecked": "2026-12-28T15:39:11.806Z",
+    "method": "fetch"
+  },
+  "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in-Google-Workspace.html": {
+    "slug": "google-workspace",
+    "file": "google-workspace/a3a4ba25cbe76529.txt",
+    "hash": "6c56735dd743a1e0b78f2bf8a4cf95b7aac559f8d8974b5710dcd261a327138d",
+    "firstSeen": "2026-12-28T15:39:14.602Z",
+    "lastChanged": "2026-12-28T15:39:14.602Z",
+    "lastChecked": "2026-12-28T15:39:14.602Z",
+    "method": "fetch"
+  },
+  "https://support.google.com/docs/answer/16796422?hl=en": {
+    "slug": "google-workspace",
+    "file": "google-workspace/c3dea4cebfdf637f.txt",
+    "hash": "6cf6dba9a800ada20eca13eb16a3b7df24bdc4d38bb3061540393cca9d5c709e",
+    "firstSeen": "2026-12-28T15:39:17.369Z",
+    "lastChanged": "2026-12-28T15:39:17.369Z",
+    "lastChecked": "2026-12-28T15:39:17.369Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/generative-ai/support-access-to-workspace-integrations": {
+    "slug": "google-workspace",
+    "file": "google-workspace/cf7d1dd83a7c0551.txt",
+    "hash": "9f90b036b42da38fa7510807b015d27519db93a94406cdc64289cacf09d431a8",
+    "firstSeen": "2026-12-28T15:39:20.133Z",
+    "lastChanged": "2026-12-28T15:39:20.133Z",
+    "lastChecked": "2026-12-28T15:39:20.133Z",
+    "method": "fetch"
+  },
+  "https://support.google.com/gemini/answer/14959807": {
+    "slug": "google-workspace",
+    "file": "google-workspace/95d2a4b3af1c3b42.txt",
+    "hash": "4673e4128334a372582362cd0c9b3870a33bf71b9212b8591c7eace28be0c243",
+    "firstSeen": "2026-12-28T15:39:22.922Z",
+    "lastChanged": "2026-12-28T15:39:22.922Z",
+    "lastChecked": "2026-12-28T15:39:22.922Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off": {
+    "slug": "google-workspace",
+    "file": "google-workspace/aa1d4195eab45b50.txt",
+    "hash": "2f9cc97ff75a0e4a8a8f76ce997cd7a178a1bf37d7b99f2bd9d1e4ec375d807e",
+    "firstSeen": "2026-12-28T15:39:25.713Z",
+    "lastChanged": "2026-12-28T15:39:25.713Z",
+    "lastChecked": "2026-12-28T15:39:25.713Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/generative-ai/gemini-notebook/turn-gemini-notebook-on-or-off-for-users": {
+    "slug": "google-workspace",
+    "file": "google-workspace/c3ecd5a08893c495.txt",
+    "hash": "763e202a09833ad949902e9beece8e8af09db1195628278023bbfa5ac7a6777f",
+    "firstSeen": "2026-12-28T15:39:28.471Z",
+    "lastChanged": "2026-12-28T15:39:28.471Z",
+    "lastChecked": "2026-12-28T15:39:28.471Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-gemini-for-business": {
+    "slug": "google-workspace",
+    "file": "google-workspace/c884785972334fa4.txt",
+    "hash": "a96643144c1ed8848bf73c109b7c52a7d58c2c8634acfe168cc0e31d02377711",
+    "firstSeen": "2026-12-28T15:39:31.298Z",
+    "lastChanged": "2026-12-28T15:39:31.298Z",
+    "lastChecked": "2026-12-28T15:39:31.298Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/turn-gemini-for-business-on-or-off-for-users": {
+    "slug": "google-workspace",
+    "file": "google-workspace/5bb5e4a6cec55bac.txt",
+    "hash": "3937860c14519004de99f60028e4f91faa57fe42281e54b0b97a552a273bdf60",
+    "firstSeen": "2026-12-28T15:39:34.105Z",
+    "lastChanged": "2026-12-28T15:39:34.105Z",
+    "lastChecked": "2026-12-28T15:39:34.105Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-the-gemini-admin-console": {
+    "slug": "google-workspace",
+    "file": "google-workspace/0d2368f8816524d3.txt",
+    "hash": "19a75c5609e118207f3b1ef73e7bd884bc3fb241ed5b1318ae5f3fde9681decd",
+    "firstSeen": "2026-12-28T15:39:36.916Z",
+    "lastChanged": "2026-12-28T15:39:36.916Z",
+    "lastChecked": "2026-12-28T15:39:36.916Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity": {
+    "slug": "google-workspace",
+    "file": "google-workspace/a0e3435180f7fa70.txt",
+    "hash": "cc431897fea6707aa1a44c0827829e65ac781d2b13686e5cb7affc7cacd0af7c",
+    "firstSeen": "2026-12-28T15:39:39.825Z",
+    "lastChanged": "2026-12-28T15:39:39.825Z",
+    "lastChecked": "2026-12-28T15:39:39.825Z",
+    "method": "fetch"
+  },
+  "https://knowledge.workspace.google.com/admin/users/access/turn-google-cloud-on-or-off-for-users": {
+    "slug": "google-workspace",
+    "file": "google-workspace/b83bdca79c7246fb.txt",
+    "hash": "514165e48a4ca2bb0ef07aedf5f5f61f473ba64f0dfb009a95d05d5e7a8c20d1",
+    "firstSeen": "2026-12-28T15:39:42.893Z",
+    "lastChanged": "2026-12-28T15:39:42.893Z",
+    "lastChecked": "2026-12-28T15:39:42.893Z",
+    "method": "fetch"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html": {
+    "slug": "google-workspace",
+    "file": "google-workspace/592d887a7025613d.txt",
+    "hash": "84c4860acd3284d10fe47a18015d6f51ca23c6d22252c0f912adb645342b1339",
+    "firstSeen": "2026-12-28T15:39:45.487Z",
+    "lastChanged": "2026-12-28T15:39:45.487Z",
+    "lastChecked": "2026-12-28T15:39:45.487Z",
+    "method": "fetch"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html": {
+    "slug": "google-workspace",
+    "file": "google-workspace/4e3b3cc6d206aed2.txt",
+    "hash": "59a0fad80c9524e3d654f826a76a0e46dcc1b12c16bfaf9fcc28c9b7eb3bfb6f",
+    "firstSeen": "2026-12-28T15:39:48.056Z",
+    "lastChanged": "2026-12-28T15:39:48.056Z",
+    "lastChecked": "2026-12-28T15:39:48.056Z",
+    "method": "fetch"
+  },
+  "https://superhuman.com/legal/subprocessors": {
+    "slug": "grammarly",
+    "file": "grammarly/e3f78186e83ed836.txt",
+    "hash": "1e045b8af381af705245d0a2319dcc807e04ebc0107b736ec686fd6df62db079",
+    "firstSeen": "2026-12-28T15:41:05.373Z",
+    "lastChanged": "2026-12-28T15:41:05.373Z",
+    "lastChecked": "2026-12-28T15:41:05.373Z",
+    "method": "fetch"
+  },
+  "https://support.grammarly.com/hc/en-us/articles/32752750261517-Manage-your-team-s-feature-access": {
+    "slug": "grammarly",
+    "file": "grammarly/d2cca41854e7f1cf.txt",
+    "hash": "509e048a0bbe85bed7f7dd8c6afcb680990c6bf9248ad91f8e7c4a812c1e2596",
+    "firstSeen": "2026-12-28T15:41:08.130Z",
+    "lastChanged": "2026-12-28T15:41:08.130Z",
+    "lastChecked": "2026-12-28T15:41:08.130Z",
+    "method": "fetch"
+  },
+  "https://support.grammarly.com/hc/en-us/articles/27895143707405-Bring-Your-Own-Key-FAQs": {
+    "slug": "grammarly",
+    "file": "grammarly/eba5d330af63effd.txt",
+    "hash": "cfca5d1ba71402880e745cfd13c262eb4d4dadf288b54a957490dd2d3019f633",
+    "firstSeen": "2026-12-28T15:41:10.884Z",
+    "lastChanged": "2026-12-28T15:41:10.884Z",
+    "lastChecked": "2026-12-28T15:41:10.884Z",
+    "method": "fetch"
+  },
+  "https://support.grammarly.com/hc/en-us/articles/29548735595405-Introducing-Authorship": {
+    "slug": "grammarly",
+    "file": "grammarly/24627f082f6e2bff.txt",
+    "hash": "172db9682f4cf7368985d2f9dee75aecd28e7575e97b0b9cf2053f6a324d927f",
+    "firstSeen": "2026-12-28T15:41:13.617Z",
+    "lastChanged": "2026-12-28T15:41:13.617Z",
+    "lastChecked": "2026-12-28T15:41:13.617Z",
+    "method": "fetch"
+  },
+  "https://legal.hubspot.com/product-specific-terms": {
+    "slug": "hubspot",
+    "file": "hubspot/6c6a1fecf2343d6c.txt",
+    "hash": "ef7c419396e7f813d35a50d6456aa7d3169d23fe682c3629a6ef4b495d863d2f",
+    "firstSeen": "2026-12-28T15:41:33.625Z",
+    "lastChanged": "2026-12-28T15:41:33.625Z",
+    "lastChecked": "2026-12-28T15:41:33.625Z",
+    "method": "fetch"
+  },
+  "https://www.intercom.com/help/en/articles/11993352-ai-model-training-and-fine-tuning": {
+    "slug": "intercom",
+    "file": "intercom/a9b41bbe504bd492.txt",
+    "hash": "fc781ba91a64a9b39a7818fbeb1343f46500ce3902c1d33dfbb523cde6602c6a",
+    "firstSeen": "2026-12-28T15:41:36.656Z",
+    "lastChanged": "2026-12-28T15:41:36.656Z",
+    "lastChecked": "2026-12-28T15:41:36.656Z",
+    "method": "fetch"
+  },
+  "https://www.intercom.com/help/en/articles/10213899-intercom-ai-products-a-guide-for-customer-legal-and-security-teams": {
+    "slug": "intercom",
+    "file": "intercom/5dd0804056dc4054.txt",
+    "hash": "fc316c53b9b41f7375031ee746c898163e09e21a6cce1f49cc7f90c83bf9fe8c",
+    "firstSeen": "2026-12-28T15:41:39.456Z",
+    "lastChanged": "2026-12-28T15:41:39.456Z",
+    "lastChecked": "2026-12-28T15:41:39.456Z",
+    "method": "fetch"
+  },
+  "https://www.intercom.com/legal/terms-and-policies/additional-product-terms": {
+    "slug": "intercom",
+    "file": "intercom/993ef2a7567dd7ea.txt",
+    "hash": "585d34ae4eaa579a0208a139b003a39c9482a04198ce04e6664207f08e349482",
+    "firstSeen": "2026-12-28T15:41:42.362Z",
+    "lastChanged": "2026-12-28T15:41:42.362Z",
+    "lastChecked": "2026-12-28T15:41:42.362Z",
+    "method": "fetch"
+  },
+  "https://www.intercom.com/legal/subprocessors-list": {
+    "slug": "intercom",
+    "file": "intercom/92268aa21aba3356.txt",
+    "hash": "4179cf0c215aee035f3b44c7fd335db0fc0b2318c8dca5c61455f13b55174d1c",
+    "firstSeen": "2026-12-28T15:41:45.172Z",
+    "lastChanged": "2026-12-28T15:41:45.172Z",
+    "lastChecked": "2026-12-28T15:41:45.172Z",
+    "method": "fetch"
+  },
+  "https://www.fin.ai/trust-reliability": {
+    "slug": "intercom",
+    "file": "intercom/737ae7b364382b4e.txt",
+    "hash": "4deb5251cb20b686e33b301f937ef8e3b36903938248703464493f9a2bcf9ebf",
+    "firstSeen": "2026-12-28T15:41:48.768Z",
+    "lastChanged": "2026-12-28T15:41:48.768Z",
+    "lastChecked": "2026-12-28T15:41:48.768Z",
+    "method": "fetch"
+  },
+  "https://www.intercom.com/help/en/articles/8699600-changes-to-your-eu-au-hosted-workspace": {
+    "slug": "intercom",
+    "file": "intercom/64161127ea0fadea.txt",
+    "hash": "7de1a7c5eed616f123778eabd41fbacb8eb6fdcd30d0c5d5ab90892d4435c9e5",
+    "firstSeen": "2026-12-28T15:41:51.750Z",
+    "lastChanged": "2026-12-28T15:41:51.750Z",
+    "lastChecked": "2026-12-28T15:41:51.750Z",
+    "method": "fetch"
+  },
+  "https://support.atlassian.com/loom/docs/turn-off-loom-ai-business-ai-and-enterprise/": {
+    "slug": "loom",
+    "file": "loom/146938bf5b44af66.txt",
+    "hash": "53bee9128d7cbef30d559679fda694fddda2b4e1984434543c3a4e8b095d1fff",
+    "firstSeen": "2026-12-28T15:41:54.595Z",
+    "lastChanged": "2026-12-28T15:41:54.595Z",
+    "lastChecked": "2026-12-28T15:41:54.595Z",
+    "method": "fetch"
+  },
+  "https://support.atlassian.com/loom/docs/loom-ai-features/": {
+    "slug": "loom",
+    "file": "loom/abe0e88c2e39b083.txt",
+    "hash": "1cd9a45efbf6db074eae143fcfb6d6b5425763b8d9d572334a7c9e3abcdfa427",
+    "firstSeen": "2026-12-28T15:41:57.459Z",
+    "lastChanged": "2026-12-28T15:41:57.459Z",
+    "lastChecked": "2026-12-28T15:41:57.459Z",
+    "method": "fetch"
+  },
+  "https://support.atlassian.com/security-and-access-policies/docs/data-contribution-settings-availability/": {
+    "slug": "loom",
+    "file": "loom/5b1a99e1452bd65a.txt",
+    "hash": "33600c85db9d35b35f25fa6fe37f850f4b3d5d2611db43a67d7e476fa18e32cb",
+    "firstSeen": "2026-12-28T15:42:00.396Z",
+    "lastChanged": "2026-12-28T15:42:00.396Z",
+    "lastChecked": "2026-12-28T15:42:00.396Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/bb6f8e108ce9dbfd.txt",
+    "hash": "68c0428820ec6b95b20aa92a01382e01500f3952a532ddc362b82c4cb5941baa",
+    "firstSeen": "2026-12-28T15:42:26.243Z",
+    "lastChanged": "2026-12-28T15:42:26.243Z",
+    "lastChecked": "2026-12-28T15:42:26.243Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/579688d55148e825.txt",
+    "hash": "b809339ce7c702c4c967e40c6ee4400fa7b7b4939f72771f7720f723b195d98f",
+    "firstSeen": "2026-12-28T15:42:37.809Z",
+    "lastChanged": "2026-12-28T15:42:37.809Z",
+    "lastChecked": "2026-12-28T15:42:37.809Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agents-overview": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/3c1b495c280886ec.txt",
+    "hash": "2e4f4304fc6d107fb239b806ca50254aad85380f34f83a1ab09da644129ff566",
+    "firstSeen": "2026-12-28T15:42:41.059Z",
+    "lastChanged": "2026-12-28T15:42:41.059Z",
+    "lastChecked": "2026-12-28T15:42:41.059Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/copilot/agents": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/9a8b7e2fdfa4e398.txt",
+    "hash": "b948951e8d75529e9b4d87b60a402666b34035aa0110b4668460eda49ada08bf",
+    "firstSeen": "2026-12-28T15:42:45.388Z",
+    "lastChanged": "2026-12-28T15:42:45.388Z",
+    "lastChecked": "2026-12-28T15:42:45.388Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/e5c09d19e5707e84.txt",
+    "hash": "45010159cfe4be27d9c5c1a853862815bedb1aeb821f1fdb633f9487e8505f88",
+    "firstSeen": "2026-12-28T15:42:48.690Z",
+    "lastChanged": "2026-12-28T15:42:48.690Z",
+    "lastChecked": "2026-12-28T15:42:48.690Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/copilot/microsoft-365/pin-copilot": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/0a7819a8f0195855.txt",
+    "hash": "fe3fcc3b3cdbcf9a2db6cf9dca04a47a0aba966ab12c3a482207c536cb339581",
+    "firstSeen": "2026-12-28T15:42:51.813Z",
+    "lastChanged": "2026-12-28T15:42:51.813Z",
+    "lastChecked": "2026-12-28T15:42:51.813Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/e5cc6ae4ecdd0a64.txt",
+    "hash": "8a5a24a70991b636c0dae851364de344587094c1a5a22085c7f85c2caf08222f",
+    "firstSeen": "2026-12-28T15:42:54.472Z",
+    "lastChanged": "2026-12-28T15:42:54.472Z",
+    "lastChecked": "2026-12-28T15:42:54.472Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/a224467f192b4cb1.txt",
+    "hash": "ca92c3b09431f8ff322c09479930cb2e9b5514a02ce4ac6d6fcf6543fed514cd",
+    "firstSeen": "2026-12-28T15:42:57.114Z",
+    "lastChanged": "2026-12-28T15:42:57.114Z",
+    "lastChecked": "2026-12-28T15:42:57.114Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/f521c18a63f6f9e4.txt",
+    "hash": "4582e6caae10dd64d7fa20404e7959cb537135f4bf6b5a73e9dddef5c97f359b",
+    "firstSeen": "2026-12-28T15:42:59.986Z",
+    "lastChanged": "2026-12-28T15:42:59.986Z",
+    "lastChecked": "2026-12-28T15:42:59.986Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-gb/copilot/implement/copilot-anthropic-apps": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/e0f199d3adacd31d.txt",
+    "hash": "141cca8331ef69d8bc69c80b56632026e051ca9f213d2d92514349d594b47c86",
+    "firstSeen": "2026-12-28T15:43:02.687Z",
+    "lastChanged": "2026-12-28T15:43:02.687Z",
+    "lastChecked": "2026-12-28T15:43:02.687Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/c6673929705ff2bf.txt",
+    "hash": "54ec72a45dac3e75db37fe3d0547be26a20adf347039125702e5d3771412c67c",
+    "firstSeen": "2026-12-28T15:43:05.263Z",
+    "lastChanged": "2026-12-28T15:43:05.263Z",
+    "lastChecked": "2026-12-28T15:43:05.263Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/6b0ffa748f405be4.txt",
+    "hash": "20b3fc3ff2b1cc68a5c08bae8b7e13a626e321ff2e8d3e22e208235e8ff725f1",
+    "firstSeen": "2026-12-28T15:43:07.833Z",
+    "lastChanged": "2026-12-28T15:43:07.833Z",
+    "lastChecked": "2026-12-28T15:43:07.833Z",
+    "method": "fetch"
+  },
+  "https://support.microsoft.com/en-us/microsoft-365-copilot/what-copilot-license-do-i-have": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/bb0107832ac5c1ae.txt",
+    "hash": "36b643866cc952505e272978d38a3554d41cf906cb32dd3289578adbf115f03a",
+    "firstSeen": "2026-12-28T15:43:10.400Z",
+    "lastChanged": "2026-12-28T15:43:10.400Z",
+    "lastChecked": "2026-12-28T15:43:10.400Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/microsoft-365-apps/privacy/manage-privacy-controls": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/f325b49c35563e28.txt",
+    "hash": "71fd77f0948bdc8ca0dddf70d95e6cb17c7e3354666068e1ecbd965b335e09e6",
+    "firstSeen": "2026-12-28T15:43:13.059Z",
+    "lastChanged": "2026-12-28T15:43:13.059Z",
+    "lastChecked": "2026-12-28T15:43:13.059Z",
+    "method": "fetch"
+  },
+  "https://learn.microsoft.com/en-us/copilot/implement/pin-copilot-chat-navbar": {
+    "slug": "microsoft-365",
+    "file": "microsoft-365/c7fcabd380bcdeab.txt",
+    "hash": "fe3fcc3b3cdbcf9a2db6cf9dca04a47a0aba966ab12c3a482207c536cb339581",
+    "firstSeen": "2026-12-28T15:43:15.668Z",
+    "lastChanged": "2026-12-28T15:43:15.668Z",
+    "lastChecked": "2026-12-28T15:43:15.668Z",
+    "method": "fetch"
+  },
+  "https://help.miro.com/hc/articles/11277533556626": {
+    "slug": "miro",
+    "file": "miro/18d0d2f3a5acb00d.txt",
+    "hash": "66eb676495989dce2ee119f02c8d4337f5b4942dc5ee313b0b0b0469801e8d83",
+    "firstSeen": "2026-12-28T15:43:20.545Z",
+    "lastChanged": "2026-12-28T15:43:20.545Z",
+    "lastChecked": "2026-12-28T15:43:20.545Z",
+    "method": "browser"
+  },
+  "https://help.miro.com/hc/articles/35932375411346": {
+    "slug": "miro",
+    "file": "miro/7dbb34fee4a6ac00.txt",
+    "hash": "5ad9dd1d9334c542d213244a5f4a5a2a1793bf98b40456c6efed4bbc38004e7b",
+    "firstSeen": "2026-12-28T15:43:24.871Z",
+    "lastChanged": "2026-12-28T15:43:24.871Z",
+    "lastChecked": "2026-12-28T15:43:24.871Z",
+    "method": "browser"
+  },
+  "https://help.miro.com/hc/articles/22874000865554": {
+    "slug": "miro",
+    "file": "miro/ab6146b92f27a1de.txt",
+    "hash": "742568282d386f5e36cb4ae1f8b65750683451193a631bd760cdad0dcdcbccf0",
+    "firstSeen": "2026-12-28T15:43:29.527Z",
+    "lastChanged": "2026-12-28T15:43:29.527Z",
+    "lastChecked": "2026-12-28T15:43:29.527Z",
+    "method": "browser"
+  },
+  "https://help.miro.com/hc/articles/32486862599442": {
+    "slug": "miro",
+    "file": "miro/76bc164c5130398c.txt",
+    "hash": "24b3f07e4d639a029d1e4cfa3162d937ed16b7cd1ef86f17a9344b3715c95ee3",
+    "firstSeen": "2026-12-28T15:43:33.801Z",
+    "lastChanged": "2026-12-28T15:43:33.801Z",
+    "lastChecked": "2026-12-28T15:43:33.801Z",
+    "method": "browser"
+  },
+  "https://help.miro.com/hc/en-us/articles/11277533556626-Miro-AI-Admin-security": {
+    "slug": "miro",
+    "file": "miro/b896fa3465af69a3.txt",
+    "hash": "66eb676495989dce2ee119f02c8d4337f5b4942dc5ee313b0b0b0469801e8d83",
+    "firstSeen": "2026-12-28T15:43:37.676Z",
+    "lastChanged": "2026-12-28T15:43:37.676Z",
+    "lastChecked": "2026-12-28T15:43:37.676Z",
+    "method": "browser"
+  },
+  "https://miro.com/legal/ai-features-addendum/": {
+    "slug": "miro",
+    "file": "miro/9b7ee9b39cd30826.txt",
+    "hash": "7d09f074f95eae37d5f9732cf2f6ff12789f4c8a36c3bffbf7abe7cf1c285cff",
+    "firstSeen": "2026-12-28T15:43:40.426Z",
+    "lastChanged": "2026-12-28T15:43:40.426Z",
+    "lastChecked": "2026-12-28T15:43:40.426Z",
+    "method": "fetch"
+  },
+  "https://miro.com/static/legal/Miro-Current-Subprocessors-List.pdf": {
+    "slug": "miro",
+    "file": "miro/4b77428277adf3be.txt",
+    "hash": "311d33d9e46b4516fa7e44eb469d96030ac476c724df68c3b20c8e4dd67c5b0d",
+    "firstSeen": "2026-12-28T15:43:42.970Z",
+    "lastChanged": "2026-12-28T15:43:42.970Z",
+    "lastChecked": "2026-12-28T15:43:42.970Z",
+    "method": "fetch"
+  },
+  "https://help.miro.com/hc/en-us/articles/20970362792210-Miro-AI-reference": {
+    "slug": "miro",
+    "file": "miro/2a9aa148fa63944a.txt",
+    "hash": "a6e3ecac453fbd1cbe0907d06084f65e0e6eb0a8273cfb1faa201c6d33051263",
+    "firstSeen": "2026-12-28T15:43:47.008Z",
+    "lastChanged": "2026-12-28T15:43:47.008Z",
+    "lastChecked": "2026-12-28T15:43:47.008Z",
+    "method": "browser"
+  },
+  "https://support.monday.com/hc/en-us/articles/30934592475410-AI-Permissions": {
+    "slug": "monday",
+    "file": "monday/111322524e6005b1.txt",
+    "hash": "4944f29a5615ddeb7af9c9a484da889e1142a503f34700acb93b291937632a19",
+    "firstSeen": "2026-12-28T15:43:54.956Z",
+    "lastChanged": "2026-12-28T15:43:54.956Z",
+    "lastChecked": "2026-12-28T15:43:54.956Z",
+    "method": "browser"
+  },
+  "https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs": {
+    "slug": "monday",
+    "file": "monday/9ee1fa3a42c7d397.txt",
+    "lastAttempt": "2026-12-28T15:44:57.653Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://support.monday.com/hc/en-us/articles/23227256685842-AI-FAQs\", waiting until \"networkidle\"\n"
+  },
+  "https://support.monday.com/hc/en-us/articles/35696101067154": {
+    "slug": "monday",
+    "file": "monday/e2eed5a6571b0a9a.txt",
+    "lastAttempt": "2026-12-28T15:46:00.395Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://support.monday.com/hc/en-us/articles/35696101067154\", waiting until \"networkidle\"\n"
+  },
+  "https://monday.com/l/legal/ai/": {
+    "slug": "monday",
+    "file": "monday/64725678cb7351ac.txt",
+    "hash": "29c7aaee64cd8038a6847c546c37a785da4208c3f9fc3973197f79e8e29342ce",
+    "firstSeen": "2026-12-28T15:46:03.315Z",
+    "lastChanged": "2026-12-28T15:46:03.315Z",
+    "lastChecked": "2026-12-28T15:46:03.315Z",
+    "method": "fetch"
+  },
+  "https://monday.com/w/ai-trust-center": {
+    "slug": "monday",
+    "file": "monday/f170906549e312f0.txt",
+    "hash": "c3bc233d692e59befa111da82ecac48ea61bd7f31c0e46c30eda9eefcb0b1e5b",
+    "firstSeen": "2026-12-28T15:46:06.007Z",
+    "lastChanged": "2026-12-28T15:46:06.007Z",
+    "lastChecked": "2026-12-28T15:46:06.007Z",
+    "method": "fetch"
+  },
+  "https://monday.com/l/privacy/subprocessors/": {
+    "slug": "monday",
+    "file": "monday/efb388f9a193b2c4.txt",
+    "hash": "cd31bbf3f3e8761a6088a694d0c8b13275241e7420782790b386189215420377",
+    "firstSeen": "2026-12-28T15:46:08.891Z",
+    "lastChanged": "2026-12-28T15:46:08.891Z",
+    "lastChecked": "2026-12-28T15:46:08.891Z",
+    "method": "fetch"
+  },
+  "https://www.notion.com/help/notion-agent": {
+    "slug": "notion",
+    "file": "notion/4d70e9e22a1892c1.txt",
+    "hash": "6f0d7d92fa74585a8b805076ffd0886f06940fb6e53580323ce7e9ed40cd0b0f",
+    "firstSeen": "2026-12-28T15:47:32.643Z",
+    "lastChanged": "2026-12-28T15:47:32.643Z",
+    "lastChecked": "2026-12-28T15:47:32.643Z",
+    "method": "fetch"
+  },
+  "https://www.notion.com/help/how-notion-protects-against-prompt-injection-risks": {
+    "slug": "notion",
+    "file": "notion/66c5046e93512622.txt",
+    "hash": "f5ef7b1c4728cfbc8bffcd62b39a5a98ce910570ce2f7ec89b4eb65bd774b6bd",
+    "firstSeen": "2026-12-28T15:47:35.582Z",
+    "lastChanged": "2026-12-28T15:47:35.582Z",
+    "lastChecked": "2026-12-28T15:47:35.582Z",
+    "method": "fetch"
+  },
+  "https://otter.ai/privacy-policy": {
+    "slug": "otter",
+    "file": "otter/9f6c1ead9cfb12b5.txt",
+    "hash": "b3fc41871b4fc103ffe759d207e4bbd0f7ce06bd32394dbb9a3d9825686c462f",
+    "firstSeen": "2026-12-28T15:47:38.632Z",
+    "lastChanged": "2026-12-28T15:47:38.632Z",
+    "lastChecked": "2026-12-28T15:47:38.632Z",
+    "method": "fetch"
+  },
+  "https://otter.ai/subprocessors": {
+    "slug": "otter",
+    "file": "otter/48ec2489caf9a37e.txt",
+    "hash": "6b4a9a4e929c8036c9afdecb18f49c9d4d686a2ee8557a4a097fa94b1b5750ad",
+    "firstSeen": "2026-12-28T15:47:41.278Z",
+    "lastChanged": "2026-12-28T15:47:41.278Z",
+    "lastChecked": "2026-12-28T15:47:41.278Z",
+    "method": "fetch"
+  },
+  "https://otter.ai/terms-of-service": {
+    "slug": "otter",
+    "file": "otter/923893335c15a19f.txt",
+    "hash": "0c5915ea1f084df899be95c5f24d5af9c3661a92d5349ae8612ac3ad7679c722",
+    "firstSeen": "2026-12-28T15:47:44.019Z",
+    "lastChanged": "2026-12-28T15:47:44.019Z",
+    "lastChecked": "2026-12-28T15:47:44.019Z",
+    "method": "fetch"
+  },
+  "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-Otter-Notetaker-from-automatically-joining-your-meetings": {
+    "slug": "otter",
+    "file": "otter/d94a9cf17877414f.txt",
+    "hash": "8c9748c3465b249314242b7842bec77b9d5030e1bb954608ab061ee85b8d58a5",
+    "firstSeen": "2026-12-28T15:47:49.386Z",
+    "lastChanged": "2026-12-28T15:47:49.386Z",
+    "lastChecked": "2026-12-28T15:47:49.386Z",
+    "method": "browser"
+  },
+  "https://help.otter.ai/hc/en-us/articles/13352505516695-Enterprise-Admin-Controls-Overview": {
+    "slug": "otter",
+    "file": "otter/4ba0a0cdd16d91d6.txt",
+    "lastAttempt": "2026-12-28T15:48:52.052Z",
+    "lastError": "browser fallback failed: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://help.otter.ai/hc/en-us/articles/13352505516695-Enterprise-Admin-Controls-Overview\", waiting until \"networkidle\"\n"
+  },
+  "https://help.otter.ai/hc/en-us/articles/16710185962775-Opt-out-of-Otter-AI-Chat": {
+    "slug": "otter",
+    "file": "otter/59d8673fffbebc92.txt",
+    "hash": "46ea393037fe5905c55d0d2548a5d13790ae14806327a1eff6af73fdf94411fc",
+    "firstSeen": "2026-12-28T15:48:57.385Z",
+    "lastChanged": "2026-12-28T15:48:57.385Z",
+    "lastChecked": "2026-12-28T15:48:57.385Z",
+    "method": "browser"
+  },
+  "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_auto_enable.htm&release=264&type=5": {
+    "slug": "salesforce",
+    "file": "salesforce/37dae3517f40f448.txt",
+    "hash": "56eb914a27805710574783b1266c09118c24bd7f331d8ba66150ea0661fd9b9d",
+    "firstSeen": "2026-12-28T15:49:14.477Z",
+    "lastChanged": "2026-12-28T15:49:14.477Z",
+    "lastChecked": "2026-12-28T15:49:14.477Z",
+    "method": "browser"
+  },
+  "https://help.salesforce.com/s/articleView?id=ai.generative_ai_enable.htm&type=5": {
+    "slug": "salesforce",
+    "file": "salesforce/89b21aab29f9c53a.txt",
+    "hash": "caefa064a3d3211b03de231a4fd66736ed9571ccde2b0583b38aaf3f5ffc3854",
+    "firstSeen": "2026-12-28T15:49:26.465Z",
+    "lastChanged": "2026-12-28T15:49:26.465Z",
+    "lastChecked": "2026-12-28T15:49:26.465Z",
+    "method": "browser"
+  },
+  "https://help.salesforce.com/s/articleView?id=ai.generative_ai_consent_optout.htm&type=5": {
+    "slug": "salesforce",
+    "file": "salesforce/c756d353f75cb735.txt",
+    "hash": "4249ee01daa39a82be2fb562078b6974677f76bdbf62cb8ee3e65626ad431b25",
+    "firstSeen": "2026-12-28T15:49:38.580Z",
+    "lastChanged": "2026-12-28T15:49:38.580Z",
+    "lastChecked": "2026-12-28T15:49:38.580Z",
+    "method": "browser"
+  },
+  "https://help.salesforce.com/s/articleView?id=ai.agent_execution_data.htm&type=5": {
+    "slug": "salesforce",
+    "file": "salesforce/2ff412771dc512d9.txt",
+    "hash": "b2e695addf8fff1fd3e47cf23f874610de12775423359a9e76b06bcebe2fd121",
+    "firstSeen": "2026-12-28T15:50:03.345Z",
+    "lastChanged": "2026-12-28T15:50:03.345Z",
+    "lastChecked": "2026-12-28T15:50:03.345Z",
+    "method": "browser"
+  },
+  "https://www.salesforce.com/agentforce/ai-software-development/": {
+    "slug": "salesforce",
+    "file": "salesforce/64dd6edceee965c3.txt",
+    "hash": "aba5c983fce9d91bd70891905e015033c56f1437c1f2f430db7bf8dd464747d3",
+    "firstSeen": "2026-12-28T15:50:06.668Z",
+    "lastChanged": "2026-12-28T15:50:06.668Z",
+    "lastChecked": "2026-12-28T15:50:06.668Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/39264531104275-Updates-to-feature-availability-and-pricing-for-Slack-plans": {
+    "slug": "slack",
+    "file": "slack/7fe1ff0917dd3927.txt",
+    "hash": "3b3ba948b8a39a53a443fc57081fd551db1c00217a4340587a8e8974569271b2",
+    "firstSeen": "2026-12-28T15:50:19.595Z",
+    "lastChanged": "2026-12-28T15:50:19.595Z",
+    "lastChecked": "2026-12-28T15:50:19.595Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/202026038-How-to-work-with-Slackbot": {
+    "slug": "slack",
+    "file": "slack/f7bda7cbf9d4f784.txt",
+    "hash": "6d2659d49ade5b8116ae1978c832171b1aba8c2ec810ea5601669fff91076784",
+    "firstSeen": "2026-12-28T15:50:45.378Z",
+    "lastChanged": "2026-12-28T15:50:45.378Z",
+    "lastChecked": "2026-12-28T15:50:45.378Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/52414744085139-Connect-Slackbot-to-other-apps-with-MCP": {
+    "slug": "slack",
+    "file": "slack/20e78cb3e6908488.txt",
+    "hash": "7a46631dc33ea073f2219a1b285403ff638cef6bcba73684cb2cef240278d1da",
+    "firstSeen": "2026-12-28T15:50:47.937Z",
+    "lastChanged": "2026-12-28T15:50:47.937Z",
+    "lastChecked": "2026-12-28T15:50:47.937Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/52462803708819-Use-Slackbot-to-work-with-other-apps-from-Slack": {
+    "slug": "slack",
+    "file": "slack/899d904a3e619191.txt",
+    "hash": "455f2bb1be5cc4a4fc5ab1946f7632b7b533f2153908eb122c5a729aa0b054bb",
+    "firstSeen": "2026-12-28T15:50:50.560Z",
+    "lastChanged": "2026-12-28T15:50:50.560Z",
+    "lastChecked": "2026-12-28T15:50:50.560Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/39044407124755-Set-up-and-manage-Slack-enterprise-search": {
+    "slug": "slack",
+    "file": "slack/2e8999c71ee7358e.txt",
+    "hash": "ddfd5d490ee5e1386dcc8f378a6d52f87ad1da22d9f206ded989c5454dff4b4f",
+    "firstSeen": "2026-12-28T15:50:53.130Z",
+    "lastChanged": "2026-12-28T15:50:53.130Z",
+    "lastChecked": "2026-12-28T15:50:53.130Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/31377193680019-Use-AI-to-take-huddle-notes-in-Slack": {
+    "slug": "slack",
+    "file": "slack/413864c81589e68a.txt",
+    "hash": "8d687c42089f5ea32242c3aaca22a3321597de8cc51a501f27e7d4ca5fb4793b",
+    "firstSeen": "2026-12-28T15:50:55.697Z",
+    "lastChanged": "2026-12-28T15:50:55.697Z",
+    "lastChecked": "2026-12-28T15:50:55.697Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/47554511515283-Manage-Slackbot-access-to-connected-Salesforce-organizations": {
+    "slug": "slack",
+    "file": "slack/6b2b1c36725b93ea.txt",
+    "hash": "7bdafd3dee3b56c36c8b24fa7c26b5dbbf9a2310195b031b690b8e50ced67f04",
+    "firstSeen": "2026-12-28T15:50:58.331Z",
+    "lastChanged": "2026-12-28T15:50:58.331Z",
+    "lastChecked": "2026-12-28T15:50:58.331Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/48855576908307-Guide-to-MCP-in-Slack": {
+    "slug": "slack",
+    "file": "slack/be58906d4f8e3a0e.txt",
+    "hash": "de23690a22b606214e4529d43544a5d6776af74a6fd955376ec9c67f2df62364",
+    "firstSeen": "2026-12-28T15:51:00.882Z",
+    "lastChanged": "2026-12-28T15:51:00.882Z",
+    "lastChecked": "2026-12-28T15:51:00.882Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/58774316908691-Automatically-authorize-apps-to-access-the-Slack-MCP-server": {
+    "slug": "slack",
+    "file": "slack/f905787cad23a6ba.txt",
+    "hash": "f52b8c9c964b00eec3da56faee2eae580d8aed1636c3f153965b003772bf3874",
+    "firstSeen": "2026-12-28T15:51:03.463Z",
+    "lastChanged": "2026-12-28T15:51:03.463Z",
+    "lastChecked": "2026-12-28T15:51:03.463Z",
+    "method": "fetch"
+  },
+  "https://docs.slack.dev/ai/slack-mcp-server/": {
+    "slug": "slack",
+    "file": "slack/6c5eedff751555c0.txt",
+    "hash": "a63aaec79264e963eab5c2b56756806e88ef6f31ee5a0a7a7f34a5fa3586dc7d",
+    "firstSeen": "2026-12-28T15:51:06.333Z",
+    "lastChanged": "2026-12-28T15:51:06.333Z",
+    "lastChecked": "2026-12-28T15:51:06.333Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/56644676445715-Automate-recurring-tasks-with-Slackbot": {
+    "slug": "slack",
+    "file": "slack/04224a83f5235de6.txt",
+    "hash": "0ef2a591f5ce0ef29450dbb0cb64cf23dded3d786c454e02f6a82dc0b2cd7814",
+    "firstSeen": "2026-12-28T15:51:08.902Z",
+    "lastChanged": "2026-12-28T15:51:08.902Z",
+    "lastChecked": "2026-12-28T15:51:08.902Z",
+    "method": "fetch"
+  },
+  "https://slack.com/help/articles/56414332905363-Set-up-regional-AI-inference-for-Slack": {
+    "slug": "slack",
+    "file": "slack/5ceed00e7cc20353.txt",
+    "hash": "79b3ebb8081ed9703b8046ba4e0bf7d006a83e8fc54fef3b2ba0acbc571f5b1a",
+    "firstSeen": "2026-12-28T15:51:11.458Z",
+    "lastChanged": "2026-12-28T15:51:11.458Z",
+    "lastChecked": "2026-12-28T15:51:11.458Z",
+    "method": "fetch"
+  },
+  "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf": {
+    "slug": "slack",
+    "file": "slack/11619d9af078724b.txt",
+    "hash": "9044f6ad661a6fad64cd41bb1f0f7b23dae4ea9083752854c8c6a469b6ca09a4",
+    "firstSeen": "2026-12-28T15:51:14.331Z",
+    "lastChanged": "2026-12-28T15:51:14.331Z",
+    "lastChecked": "2026-12-28T15:51:14.331Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy": {
+    "slug": "zendesk",
+    "file": "zendesk/40fc31a35ca9055c.txt",
+    "hash": "c4c72a6d4f6c52018adb433a8a0f3a2a1e14ba60168a719b59038475828134e9",
+    "firstSeen": "2026-12-28T15:51:28.535Z",
+    "lastChanged": "2026-12-28T15:51:28.535Z",
+    "lastChecked": "2026-12-28T15:51:28.535Z",
+    "method": "fetch"
+  },
+  "https://www.zendesk.com/company/agreements-and-terms/ai-services-addendum/": {
+    "slug": "zendesk",
+    "file": "zendesk/2e027bd563c3cfaa.txt",
+    "hash": "c9fe4f5da3b414ee7e7214a9fa5422822505f1871c6062d5862737ea9ae2823b",
+    "firstSeen": "2026-12-28T15:51:31.151Z",
+    "lastChanged": "2026-12-28T15:51:31.151Z",
+    "lastChecked": "2026-12-28T15:51:31.151Z",
+    "method": "fetch"
+  },
+  "https://www.zendesk.com/company/agreements-and-terms/main-services-agreement/": {
+    "slug": "zendesk",
+    "file": "zendesk/c5d92092910b4e39.txt",
+    "hash": "275801a93a1e31883623ebf6faf430c6963e3b470fac37f0c61322f3cd3c2777",
+    "firstSeen": "2026-12-28T15:51:33.774Z",
+    "lastChanged": "2026-12-28T15:51:33.774Z",
+    "lastChecked": "2026-12-28T15:51:33.774Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/9945148867866-About-auto-assist": {
+    "slug": "zendesk",
+    "file": "zendesk/3de1444ff8565718.txt",
+    "hash": "147e59c0ecf41797cf3ad3e1a2a2a1d08a6f595a34bd7a6b8b982352f35e7472",
+    "firstSeen": "2026-12-28T15:51:36.781Z",
+    "lastChanged": "2026-12-28T15:51:36.781Z",
+    "lastChecked": "2026-12-28T15:51:36.781Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/9174548349978-About-actions-for-auto-assist-and-action-flows": {
+    "slug": "zendesk",
+    "file": "zendesk/80eb9e3676471c8f.txt",
+    "hash": "3eae461368e6caa559e3183c400f98d923ae5f441a19fd1a64683057e0565eaf",
+    "firstSeen": "2026-12-28T15:51:39.455Z",
+    "lastChanged": "2026-12-28T15:51:39.455Z",
+    "lastChecked": "2026-12-28T15:51:39.455Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/11315355653274-Connecting-external-systems-to-action-builder-for-use-in-action-flows": {
+    "slug": "zendesk",
+    "file": "zendesk/0ce6cadd7fd3b375.txt",
+    "hash": "464a0a308ab23e8ee8d1ff814a20930805eedea474d5c1b31495913a40907096",
+    "firstSeen": "2026-12-28T15:51:42.268Z",
+    "lastChanged": "2026-12-28T15:51:42.268Z",
+    "lastChecked": "2026-12-28T15:51:42.268Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/8357749301658-Connecting-knowledge-sources-to-power-generative-replies-in-advanced-AI-agents": {
+    "slug": "zendesk",
+    "file": "zendesk/655dc6926c83ba01.txt",
+    "hash": "c71a707c45606d66a64d9fe34da48c77b7b34aa6b45f82646f0de47a3d85ec82",
+    "firstSeen": "2026-12-28T15:51:45.139Z",
+    "lastChanged": "2026-12-28T15:51:45.139Z",
+    "lastChecked": "2026-12-28T15:51:45.139Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/6970583409690-About-AI-agents": {
+    "slug": "zendesk",
+    "file": "zendesk/b4e5ee978092f2c4.txt",
+    "hash": "a4a0b45815f8ad4b57c7bb2fcdbd7108a71046d5e24a71700a9c97586c631a43",
+    "firstSeen": "2026-12-28T15:51:47.756Z",
+    "lastChanged": "2026-12-28T15:51:47.756Z",
+    "lastChecked": "2026-12-28T15:51:47.756Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/10783053154202-About-actions-in-AI-agents": {
+    "slug": "zendesk",
+    "file": "zendesk/325992f73fb1f1ee.txt",
+    "hash": "973d88fafb7bf9c7c2a8d08415008fb1424548faf9c6ef16b2d6af2ad5af18e6",
+    "firstSeen": "2026-12-28T15:51:50.413Z",
+    "lastChanged": "2026-12-28T15:51:50.413Z",
+    "lastChecked": "2026-12-28T15:51:50.413Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/4408831944730-Supplemental-terms-Zendesk-s-service-specific-terms": {
+    "slug": "zendesk",
+    "file": "zendesk/823bce69c168da50.txt",
+    "hash": "e6aa282a55fbb29214de364714e05363ae63939a4933d4688393c593f56e42a8",
+    "firstSeen": "2026-12-28T15:51:53.158Z",
+    "lastChanged": "2026-12-28T15:51:53.158Z",
+    "lastChecked": "2026-12-28T15:51:53.158Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/11560419101466-What-s-new-in-Zendesk-December-2026": {
+    "slug": "zendesk",
+    "file": "zendesk/9b7360f53cdf98d8.txt",
+    "hash": "ba4ffa05f8f32a40ec8c228116278772c3a7649ddb5eb1d3a6611335edd52f57",
+    "firstSeen": "2026-12-28T15:51:55.940Z",
+    "lastChanged": "2026-12-28T15:51:55.940Z",
+    "lastChecked": "2026-12-28T15:51:55.940Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/10724212443802-Understanding-custom-AI-agents-in-Zendesk": {
+    "slug": "zendesk",
+    "file": "zendesk/67be54e9cbb3fa60.txt",
+    "hash": "9327ab9f9f35c2fbf6010d4dffea0b38a6e4fe019e060716092cfc745f07d7b9",
+    "firstSeen": "2026-12-28T15:51:58.631Z",
+    "lastChanged": "2026-12-28T15:51:58.631Z",
+    "lastChecked": "2026-12-28T15:51:58.631Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/11374506224410-Announcement-Try-new-AI-features-free-for-a-limited-time": {
+    "slug": "zendesk",
+    "file": "zendesk/3ef4447b653d0e7e.txt",
+    "hash": "3efef86663c7bc56bbf5eb1cda6cd4a3121d3682efcb51ab1183890c50601d6e",
+    "firstSeen": "2026-12-28T15:52:01.261Z",
+    "lastChanged": "2026-12-28T15:52:01.261Z",
+    "lastChecked": "2026-12-28T15:52:01.261Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/8037565521946-Turning-on-and-configuring-AI-generated-ticket-summaries": {
+    "slug": "zendesk",
+    "file": "zendesk/69215c087534742d.txt",
+    "hash": "640fa4bee9e4191c98850b4c7837fea09d046a659a11a2959d5104ae206c82d2",
+    "firstSeen": "2026-12-28T15:52:04.012Z",
+    "lastChanged": "2026-12-28T15:52:04.012Z",
+    "lastChecked": "2026-12-28T15:52:04.012Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/11198435677210-Editing-and-managing-custom-AI-agents": {
+    "slug": "zendesk",
+    "file": "zendesk/c71ddd4052456149.txt",
+    "hash": "069222eb0ae9be6278a55a47a85331a402ec3979fe1a4dfb768131001eed498d",
+    "firstSeen": "2026-12-28T15:52:06.568Z",
+    "lastChanged": "2026-12-28T15:52:06.568Z",
+    "lastChecked": "2026-12-28T15:52:06.568Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/10724438136858-Creating-and-using-custom-AI-agents": {
+    "slug": "zendesk",
+    "file": "zendesk/18002b317976c194.txt",
+    "hash": "a5e5d159c14349d9032d5eb2702e0e9d5f0a8c7fd39b23b41fbf952499730d5a",
+    "firstSeen": "2026-12-28T15:52:09.379Z",
+    "lastChanged": "2026-12-28T15:52:09.379Z",
+    "lastChecked": "2026-12-28T15:52:09.379Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/11492973053466-Announcing-the-general-availability-of-custom-agents-in-Zendesk": {
+    "slug": "zendesk",
+    "file": "zendesk/a684032556dc2608.txt",
+    "hash": "91068dc6fe2bff4274d0dde0d437a7e5ce1d15c072159d3a5bd1b765ccef950e",
+    "firstSeen": "2026-12-28T15:52:12.096Z",
+    "lastChanged": "2026-12-28T15:52:12.096Z",
+    "lastChecked": "2026-12-28T15:52:12.096Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/11149728300186-Understanding-advanced-action-flows": {
+    "slug": "zendesk",
+    "file": "zendesk/6e25b512efff099b.txt",
+    "hash": "8050a4b8f048865e7e48b4c865850543fa6498b89c3efaa3f40250eafecd16e9",
+    "firstSeen": "2026-12-28T15:52:14.820Z",
+    "lastChanged": "2026-12-28T15:52:14.820Z",
+    "lastChecked": "2026-12-28T15:52:14.820Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/11149761264666-Creating-advanced-action-flows": {
+    "slug": "zendesk",
+    "file": "zendesk/d421cbe1fa1f556a.txt",
+    "hash": "2f6cfbd9764aff8e0380a9e365635b54becfd2855185db7367989bb6ead6ecfd",
+    "firstSeen": "2026-12-28T15:52:17.579Z",
+    "lastChanged": "2026-12-28T15:52:17.579Z",
+    "lastChecked": "2026-12-28T15:52:17.579Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/11149771554074-Editing-and-managing-advanced-action-flows": {
+    "slug": "zendesk",
+    "file": "zendesk/afb52f0e546aa324.txt",
+    "hash": "41b5838617f4b50e9e9825e914be91adfeb1d630a90c8fcf632e69ca744e1845",
+    "firstSeen": "2026-12-28T15:52:20.361Z",
+    "lastChanged": "2026-12-28T15:52:20.361Z",
+    "lastChecked": "2026-12-28T15:52:20.361Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/11212247844762-About-outcome-definitions-for-outcome-based-pricing-EAP": {
+    "slug": "zendesk",
+    "file": "zendesk/6deacc988c803dfc.txt",
+    "hash": "6024965c8fae9640bbdb38feded03ed2b26c86b58b7a80e86fe26df48832113a",
+    "firstSeen": "2026-12-28T15:52:23.055Z",
+    "lastChanged": "2026-12-28T15:52:23.055Z",
+    "lastChecked": "2026-12-28T15:52:23.055Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/10916658009498-Evaluating-your-customer-service-with-quality-scores": {
+    "slug": "zendesk",
+    "file": "zendesk/c6b7205e7344b324.txt",
+    "hash": "3d3e9f352cfea2a4487455a726b7539293e8ca992d76e3378eef1cde09887e39",
+    "firstSeen": "2026-12-28T15:52:25.704Z",
+    "lastChanged": "2026-12-28T15:52:25.704Z",
+    "lastChecked": "2026-12-28T15:52:25.704Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/11317771219994-Announcing-quality-score-for-human-agent-conversations": {
+    "slug": "zendesk",
+    "file": "zendesk/22601bf2b8d05fa4.txt",
+    "hash": "3bd723444b38a903cbd2e9025accc880b74310b636868ced8690a095f843b498",
+    "firstSeen": "2026-12-28T15:52:28.353Z",
+    "lastChanged": "2026-12-28T15:52:28.353Z",
+    "lastChecked": "2026-12-28T15:52:28.353Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/10468668848922-Configuring-access-to-agentic-analytics": {
+    "slug": "zendesk",
+    "file": "zendesk/038280b05a00e262.txt",
+    "hash": "d9b18686eed0a1b7a884910a789ff4284c9567dd9547e2032adbf6b8e2fce25f",
+    "firstSeen": "2026-12-28T15:52:31.060Z",
+    "lastChanged": "2026-12-28T15:52:31.060Z",
+    "lastChecked": "2026-12-28T15:52:31.060Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/10468673224474-About-agentic-analytics": {
+    "slug": "zendesk",
+    "file": "zendesk/801443fae73fd1a2.txt",
+    "hash": "01ab6a3a2b57cd49f2ab39cc71ac1671ccd96520471e3e0376efce0b498fd185",
+    "firstSeen": "2026-12-28T15:52:33.741Z",
+    "lastChanged": "2026-12-28T15:52:33.741Z",
+    "lastChecked": "2026-12-28T15:52:33.741Z",
+    "method": "fetch"
+  },
+  "https://support.zendesk.com/hc/en-us/articles/10487730059034-Announcing-expanded-access-to-AI-agent-capabilities-for-all-Zendesk-customers": {
+    "slug": "zendesk",
+    "file": "zendesk/5eaaa8272f6f623d.txt",
+    "hash": "073020b6b989bdb0213b8a777e74d6949652f63ffa848b965afdc647c1cf5ef1",
+    "firstSeen": "2026-12-28T15:52:36.445Z",
+    "lastChanged": "2026-12-28T15:52:36.445Z",
+    "lastChecked": "2026-12-28T15:52:36.445Z",
+    "method": "fetch"
+  },
+  "https://library.zoom.com/ai/ai-whitepaper": {
+    "slug": "zoom",
+    "file": "zoom/ed081b91a02ea267.txt",
+    "hash": "261d786c6cd256b18ee3f2d3d53051d735668e0657a3696e704112ef62763d4c",
+    "firstSeen": "2026-12-28T15:52:39.201Z",
+    "lastChanged": "2026-12-28T15:52:39.201Z",
+    "lastChecked": "2026-12-28T15:52:39.201Z",
+    "method": "fetch"
+  },
+  "https://library.zoom.com/ai/ai-whitepaper/feature-availability.md": {
+    "slug": "zoom",
+    "file": "zoom/bc807b5e663545e9.txt",
+    "hash": "db875a18769509a7d2c401a45ad68bcaaa82f9a18b8d37ac2dff87f90c5d6b32",
+    "firstSeen": "2026-12-28T15:52:46.930Z",
+    "lastChanged": "2026-12-28T15:52:46.930Z",
+    "lastChecked": "2026-12-28T15:52:46.930Z",
+    "method": "fetch"
+  },
+  "https://library.zoom.com/ai/ai-whitepaper/zoommate.md": {
+    "slug": "zoom",
+    "file": "zoom/eec0dd7b3901d819.txt",
+    "hash": "22d1f125ec46664aa0bb57d5e3a7b1f89fd89e074bdb737a1c4259e2e48fa25b",
+    "firstSeen": "2026-12-28T15:52:49.506Z",
+    "lastChanged": "2026-12-28T15:52:49.506Z",
+    "lastChecked": "2026-12-28T15:52:49.506Z",
+    "method": "fetch"
+  },
+  "https://library.zoom.com/ai/ai-whitepaper/my-notes.md": {
+    "slug": "zoom",
+    "file": "zoom/ce5aaf3e702a913f.txt",
+    "hash": "327554e0aba8442c32231166b1a9ce93eba655589abe1fa53929cf1f925fe874",
+    "firstSeen": "2026-12-28T15:52:52.094Z",
+    "lastChanged": "2026-12-28T15:52:52.094Z",
+    "lastChecked": "2026-12-28T15:52:52.094Z",
+    "method": "fetch"
+  },
+  "https://www.zoom.com/en/trust/terms/": {
+    "slug": "zoom",
+    "file": "zoom/e64676f40a56382d.txt",
+    "hash": "6052b583d7222ba0bc08d5fa0f4ad9051208dea4f9ddae265739d6100520ad61",
+    "firstSeen": "2026-12-28T15:52:57.808Z",
+    "lastChanged": "2026-12-28T15:52:57.808Z",
+    "lastChecked": "2026-12-28T15:52:57.808Z",
+    "method": "fetch"
+  },
+  "https://www.zoom.com/en/trust/privacy/privacy-statement/": {
+    "slug": "zoom",
+    "file": "zoom/b72aebf778ef7695.txt",
+    "hash": "7317d1baeffad3a5710ea517f59f9dfeefa31468cbe683a03b839cf6cf240773",
+    "firstSeen": "2026-12-28T15:53:00.530Z",
+    "lastChanged": "2026-12-28T15:53:00.530Z",
+    "lastChecked": "2026-12-28T15:53:00.530Z",
+    "method": "fetch"
+  },
+  "https://www.zoom.com/en/lp/zoom-ai-enhancement-whitepaper/": {
+    "slug": "zoom",
+    "file": "zoom/58d35879bdba8aac.txt",
+    "hash": "22f9bf460946ae2a17c22f90d232ef9351a63d32083396f0a0facc3bf5e068f9",
+    "firstSeen": "2026-12-28T15:53:03.615Z",
+    "lastChanged": "2026-12-28T15:53:03.615Z",
+    "lastChecked": "2026-12-28T15:53:03.615Z",
+    "method": "fetch"
+  },
+  "https://www.zoom.com/en/blog/zooms-term-service-ai/": {
+    "slug": "zoom",
+    "file": "zoom/4c8c9274e9742941.txt",
+    "hash": "715f68a98425e5e113e3ed8315db8dedde8395be0e5b1113b98c49b2f7fca618",
+    "firstSeen": "2026-12-28T15:53:06.506Z",
+    "lastChanged": "2026-12-28T15:53:06.506Z",
+    "lastChecked": "2026-12-28T15:53:06.506Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623": {
+    "slug": "zoom",
+    "file": "zoom/6fd975c37de8c71c.txt",
+    "hash": "9a459f7464aeb365624d7e9d8030b2e1544735972cbf32aaecbfa60482ca56ee",
+    "firstSeen": "2026-12-28T15:53:09.493Z",
+    "lastChanged": "2026-12-28T15:53:09.493Z",
+    "lastChecked": "2026-12-28T15:53:09.493Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057861": {
+    "slug": "zoom",
+    "file": "zoom/f87ee8ae10e20c70.txt",
+    "hash": "859461f229eb495957baffdae1ca6f72cdc228aedf3119a7d2398393412cb507",
+    "firstSeen": "2026-12-28T15:53:12.544Z",
+    "lastChanged": "2026-12-28T15:53:12.544Z",
+    "lastChecked": "2026-12-28T15:53:12.544Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0089183": {
+    "slug": "zoom",
+    "file": "zoom/7fa2a16bcb89f728.txt",
+    "hash": "14dc2d6aa78b2315b24293272f36166aa3c23d228fea992096b522a81821082e",
+    "firstSeen": "2026-12-28T15:53:15.244Z",
+    "lastChanged": "2026-12-28T15:53:15.244Z",
+    "lastChecked": "2026-12-28T15:53:15.244Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077464": {
+    "slug": "zoom",
+    "file": "zoom/e668a13d46159d41.txt",
+    "hash": "4c3420ec457fa3e46d6749db10d827a67474a7b62a6da5556dc368215a92d457",
+    "firstSeen": "2026-12-28T15:53:18.153Z",
+    "lastChanged": "2026-12-28T15:53:18.153Z",
+    "lastChecked": "2026-12-28T15:53:18.153Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057960": {
+    "slug": "zoom",
+    "file": "zoom/dc4061727efc0168.txt",
+    "hash": "3ca951e939cf0d5f84e0358c3ad845b487a0e69224c67c433a33e8c45a1ab500",
+    "firstSeen": "2026-12-28T15:53:21.170Z",
+    "lastChanged": "2026-12-28T15:53:21.170Z",
+    "lastChecked": "2026-12-28T15:53:21.170Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083850": {
+    "slug": "zoom",
+    "file": "zoom/20e08f363f8a79d6.txt",
+    "hash": "75b828131689d075533f6e697342dac3a906ebf781629d79905f38bbd64c94df",
+    "firstSeen": "2026-12-28T15:53:24.168Z",
+    "lastChanged": "2026-12-28T15:53:24.168Z",
+    "lastChecked": "2026-12-28T15:53:24.168Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085167": {
+    "slug": "zoom",
+    "file": "zoom/094dfd6f7f25a832.txt",
+    "hash": "9b9d11ffae86d3a32e23cd9f8b4dbfaab2e9b0c894ce2d13e6a446e77430a3bd",
+    "firstSeen": "2026-12-28T15:53:27.025Z",
+    "lastChanged": "2026-12-28T15:53:27.025Z",
+    "lastChecked": "2026-12-28T15:53:27.025Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085693": {
+    "slug": "zoom",
+    "file": "zoom/e43ff0e93e7aa52c.txt",
+    "hash": "73a123b498b96e4ec139721e651cbfcacfd5a71246136c776807568373a5a1b1",
+    "firstSeen": "2026-12-28T15:53:29.697Z",
+    "lastChanged": "2026-12-28T15:53:29.697Z",
+    "lastChecked": "2026-12-28T15:53:29.697Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085614": {
+    "slug": "zoom",
+    "file": "zoom/7e4384b00d5aa0cf.txt",
+    "hash": "0feb8ee011655b2dd1ce79fba1bde93c8ee34bc79c7cc977694f20a70e766004",
+    "firstSeen": "2026-12-28T15:53:32.597Z",
+    "lastChanged": "2026-12-28T15:53:32.597Z",
+    "lastChecked": "2026-12-28T15:53:32.597Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080363": {
+    "slug": "zoom",
+    "file": "zoom/1e78679df638533d.txt",
+    "hash": "e7e5945e465092f74a772e0921bdd71b55126fb2fae558d9b3d18828e1b055a0",
+    "firstSeen": "2026-12-28T15:53:35.538Z",
+    "lastChanged": "2026-12-28T15:53:35.538Z",
+    "lastChecked": "2026-12-28T15:53:35.538Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083515": {
+    "slug": "zoom",
+    "file": "zoom/9dea131e955b25d0.txt",
+    "hash": "67a950e427eb23cc939f95f007ef4e9d6af95e5ae6546af6ec5a1c0b7baf9efd",
+    "firstSeen": "2026-12-28T15:53:38.383Z",
+    "lastChanged": "2026-12-28T15:53:38.383Z",
+    "lastChecked": "2026-12-28T15:53:38.383Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062333": {
+    "slug": "zoom",
+    "file": "zoom/bdb1ce48752ca1a8.txt",
+    "hash": "a4546c02240e9352f0e707f7bf3aace3967d8891aad324074b4b68a3c678c2d2",
+    "firstSeen": "2026-12-28T15:53:41.374Z",
+    "lastChanged": "2026-12-28T15:53:41.374Z",
+    "lastChecked": "2026-12-28T15:53:41.374Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058013": {
+    "slug": "zoom",
+    "file": "zoom/f516504adcb49628.txt",
+    "hash": "d72c0a28d54ef4e5d4f3438fea70a0e7b95d0137464d7ff21c67d767f8c1f61d",
+    "firstSeen": "2026-12-28T15:53:44.370Z",
+    "lastChanged": "2026-12-28T15:53:44.370Z",
+    "lastChecked": "2026-12-28T15:53:44.370Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057749": {
+    "slug": "zoom",
+    "file": "zoom/8c0536732536e3e9.txt",
+    "hash": "12c324b6bb438a8edd2d0b67bf82e211a898f4a74a35d386194fc56ac0f406b9",
+    "firstSeen": "2026-12-28T15:53:47.095Z",
+    "lastChanged": "2026-12-28T15:53:47.095Z",
+    "lastChecked": "2026-12-28T15:53:47.095Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058511": {
+    "slug": "zoom",
+    "file": "zoom/e86e904942f3c57c.txt",
+    "hash": "9883618b6388e2fa1b91977d9f66e48ffd8c819be9e678829f1a2668f3a00701",
+    "firstSeen": "2026-12-28T15:53:49.800Z",
+    "lastChanged": "2026-12-28T15:53:49.800Z",
+    "lastChecked": "2026-12-28T15:53:49.800Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085675": {
+    "slug": "zoom",
+    "file": "zoom/f85878ca7f285304.txt",
+    "hash": "9b8eb221d0fa323721db351e9e6223e7b5f36e018a75a373d5c22ff3b0d59c0f",
+    "firstSeen": "2026-12-28T15:53:52.517Z",
+    "lastChanged": "2026-12-28T15:53:52.517Z",
+    "lastChecked": "2026-12-28T15:53:52.517Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060437": {
+    "slug": "zoom",
+    "file": "zoom/9aad56b0e19fdc4b.txt",
+    "hash": "6f2433796828f06ced98ad5b503bf431f6c3b644ff56970fe81bf3c730a5cc25",
+    "firstSeen": "2026-12-28T15:53:55.629Z",
+    "lastChanged": "2026-12-28T15:53:55.629Z",
+    "lastChecked": "2026-12-28T15:53:55.629Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0077463": {
+    "slug": "zoom",
+    "file": "zoom/c8493a124b97afc0.txt",
+    "hash": "b3ce3b6a65ee39cdc7ff850917cafa49548f36fee73ab0a33a0e7eb9cf147e57",
+    "firstSeen": "2026-12-28T15:53:58.539Z",
+    "lastChanged": "2026-12-28T15:53:58.539Z",
+    "lastChecked": "2026-12-28T15:53:58.539Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083738": {
+    "slug": "zoom",
+    "file": "zoom/27c894488d14b84a.txt",
+    "hash": "798d73e1ee622153638191b8b686e8632c2a8f4093a14bb31285b2ad8d5a1ee2",
+    "firstSeen": "2026-12-28T15:54:01.505Z",
+    "lastChanged": "2026-12-28T15:54:01.505Z",
+    "lastChecked": "2026-12-28T15:54:01.505Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085380": {
+    "slug": "zoom",
+    "file": "zoom/74c675837f2cf9da.txt",
+    "hash": "693269735d8334e62f5bd93a71d83e143e46e7d995c8ed5d4cc9417ffe5b2e70",
+    "firstSeen": "2026-12-28T15:54:04.638Z",
+    "lastChanged": "2026-12-28T15:54:04.638Z",
+    "lastChecked": "2026-12-28T15:54:04.638Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080354": {
+    "slug": "zoom",
+    "file": "zoom/b18c591be6eaf5b4.txt",
+    "hash": "043fb5d0ae11d0d1562b09dbc0550ae66d87a5591e72133d431b33bae4b177e9",
+    "firstSeen": "2026-12-28T15:54:07.354Z",
+    "lastChanged": "2026-12-28T15:54:07.354Z",
+    "lastChecked": "2026-12-28T15:54:07.354Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066432": {
+    "slug": "zoom",
+    "file": "zoom/eb153bfde234cc68.txt",
+    "hash": "98eef603d36c3568fed527a8a22764e6ee81f336d353dc861ea4fc68de307241",
+    "firstSeen": "2026-12-28T15:54:10.198Z",
+    "lastChanged": "2026-12-28T15:54:10.198Z",
+    "lastChecked": "2026-12-28T15:54:10.198Z",
+    "method": "fetch"
+  },
+  "https://news.zoom.com/zoom-agentic-ai/": {
+    "slug": "zoom",
+    "file": "zoom/f6f392761bb8d682.txt",
+    "hash": "14cd62fb501f87986d5aba8aa9f2a62a69a948934486c8945193d8d5c376a9dc",
+    "firstSeen": "2026-12-28T15:54:12.858Z",
+    "lastChanged": "2026-12-28T15:54:12.858Z",
+    "lastChecked": "2026-12-28T15:54:12.858Z",
+    "method": "fetch"
+  },
+  "https://www.zoom.com/en/compare/zoom-vs-other-ai-tools/?page=1": {
+    "slug": "zoom",
+    "file": "zoom/a8cd7ab9afd8fe15.txt",
+    "hash": "d8ad14d97e61a2c52649b8490f787ab32b7ddf15e27086de7a936178c33284ed",
+    "firstSeen": "2026-12-28T15:54:15.754Z",
+    "lastChanged": "2026-12-28T15:54:15.754Z",
+    "lastChecked": "2026-12-28T15:54:15.754Z",
+    "method": "fetch"
+  },
+  "https://www.zoom.com/en/products/ai-assistant/?usecase=you": {
+    "slug": "zoom",
+    "file": "zoom/5c3cba1daaeb8da8.txt",
+    "hash": "16d19ac76f80331892ac9f2acbcc6d1de8ffd8e96fc1e7b00b5b5854a7cd732f",
+    "firstSeen": "2026-12-28T15:54:18.715Z",
+    "lastChanged": "2026-12-28T15:54:18.715Z",
+    "lastChecked": "2026-12-28T15:54:18.715Z",
+    "method": "fetch"
+  },
+  "https://zoom.us/pricing/aic": {
+    "slug": "zoom",
+    "file": "zoom/c67af419a2f5a7f9.txt",
+    "hash": "31c49aa93648272c97ab2e77e11f92b88a804e1f48459a9694550e248b71e06b",
+    "firstSeen": "2026-12-28T15:54:21.784Z",
+    "lastChanged": "2026-12-28T15:54:21.784Z",
+    "lastChecked": "2026-12-28T15:54:21.784Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0076668": {
+    "slug": "zoom",
+    "file": "zoom/b7132c269c8414a5.txt",
+    "hash": "252c6a7937dd7155b8897e150e9e39d1083a4d276f23070652e07dbd42233f6b",
+    "firstSeen": "2026-12-28T15:54:24.567Z",
+    "lastChanged": "2026-12-28T15:54:24.567Z",
+    "lastChecked": "2026-12-28T15:54:24.567Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057620": {
+    "slug": "zoom",
+    "file": "zoom/efbe69569dfb0ef3.txt",
+    "hash": "6dfe3011baf172b2428fd59cadad558ed67f8b2e8783b858b81d7c06d8ba6b0e",
+    "firstSeen": "2026-12-28T15:54:27.247Z",
+    "lastChanged": "2026-12-28T15:54:27.247Z",
+    "lastChecked": "2026-12-28T15:54:27.247Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0079498": {
+    "slug": "zoom",
+    "file": "zoom/6418c2d0bc0b4eb9.txt",
+    "hash": "8888fa3f4b02d060564533c0f416af46ea9ded8851743d55c84242c8e03e7323",
+    "firstSeen": "2026-12-28T15:54:29.943Z",
+    "lastChanged": "2026-12-28T15:54:29.943Z",
+    "lastChecked": "2026-12-28T15:54:29.943Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0073651": {
+    "slug": "zoom",
+    "file": "zoom/c7d0e81eadfb2419.txt",
+    "hash": "70c4805d2fc8dfe6f29fb49d9c1525e0750d1f1ba0fbaf699e33a0ae18569ecb",
+    "firstSeen": "2026-12-28T15:54:32.851Z",
+    "lastChanged": "2026-12-28T15:54:32.851Z",
+    "lastChecked": "2026-12-28T15:54:32.851Z",
+    "method": "fetch"
+  },
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0074868": {
+    "slug": "zoom",
+    "file": "zoom/2b04ba710e4905fe.txt",
+    "hash": "3fe1b30ac05e597c3086d63d7e35a9ed183976630a5b517cbc1639c6f66ff7a0",
+    "firstSeen": "2026-12-28T15:54:35.619Z",
+    "lastChanged": "2026-12-28T15:54:35.619Z",
+    "lastChecked": "2026-12-28T15:54:35.619Z",
     "method": "fetch"
   }
 }

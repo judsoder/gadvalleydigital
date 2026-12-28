@@ -1,0 +1,6 @@
+As part of the Zoom AI Enhancement Program, Zoom account owners and admins can enable AI model training for Zoom products. Personal data will be redacted before training, allowing Zoom to use redacted data such as call recordings, chat transcripts, and logs from the account to improve and refine its AI models, helping deliver more accurate and effective experiences over time.
+Once enrolled, this setting will be enabled by default. When enabled, only Zoom Virtual Agent (ZVA) and Zoom Contact Center (ZCC) data can be used for training, and only at the customer's election during the sign-up or renewal process. Data will only be used to improve Zoom AI Models, not third-party models.
+Participation in the AI Enhancement Program is entirely voluntary. No ZCX customer data is collected or utilized for training purposes unless the customer chooses to participate.
+If you are not enrolled but would like to join the program, contact your account representative.
+Zoom is not training AI models on Zoom Workplace (including Meetings) data or data from Zoom for Government (ZfG) and Zoom for Defense (ZfD) Platforms.
+When enabled, data will be collected moving forward, not retroactively. Disabling this setting will not affect usage of the Zoom Contact Center or Zoom Virtual Agent product.

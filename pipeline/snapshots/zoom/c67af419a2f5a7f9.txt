@@ -1,0 +1,419 @@
+Accessibility Overview
+Plan Cards
+Basic
+Limited ZoomMate features included with Workplace Basic.
+AI features
+Meeting summaries (for 3 hosted meetings per month)
+In meeting questions (for 3 hosted meetings per month)
+AI note-taking (My Notes) for Zoom and third-party meeting platforms (3 uses per month)
+AI queries (20 per month)
+Agentic search (10 total files and 3 meetings)
+Workflows running in Zoom applications only (10 runs per month)
+Meetings
+40 minutes per meeting
+100 participants per meeting
+Team Chat
+Instant messaging
+Phone
+VoIP calling
+Scheduler
+1 personal booking page
+Whiteboard
+3 editable whiteboards
+Clips
+5 two-minute clips
+AI Productivity Suite
+Limited AI capabilities
+AI help me write (Canvas) (3 docs per month)
+Mail
+Connect Gmail/Outlook in Zoom
+Calendar
+Sync Google/Microsoft calendars
+Tasks
+Surface, manage, and complete tasks
+Hub
+One place for your Zoom files
+ZoomMate
+Your AI teammate.
+$20.00
+/user/month · billed monthly
+$16.67
+/user/month · billed annually
+USD
+AI work surface
+AI Credits to boost productivity
+2,200 credits /user/month
+Agentic capabilities to help you complete tasks like document creation and updates, slide generation, and more
+Complete post meeting deliverables automatically
+Unlimited AI note-taking
+Unlimited custom meeting summary templates
+Agents
+Custom agent builder with third-party app connections
+Knowledge bank for agent customization
+Pre-built agents for Sales, IT, Marketing, Finance, and more
+Agent library and channel deployment
+Agentic Search
+Web search, Zoom sources, and connected third-party data sources
+Deep research
+Workflows
+Workflows with access to Zoom and third-party applications, using advanced AI nodes and tools
+Workflow templates and personal library
+AI Productivity Suite
+Slides, Sheets, Paper, and Canvas
+Voice Translator
+Live audio translation for Meetings
+AI Credits
+AI actions and agentic capabilities consume AI credits.
+Comparison
+License Count
+Each plan has specific limits on how many users can be assigned meeting licenses or other user accounts.
+ZoomMate
+Agentic work surface designed to help you search, orchestrate, and complete work throughout your day
+AI credits
+basic: No credits
+AI queries on the web or the Zoom Workplace app
+basic: 20 per month
+Access to third-party applications, using advanced AI nodes
+basic: false
+Agents
+basic: false
+Agentic search
+basic: 10 total files with 10 MB/file plus 3 Zoom Meetings
+Deep research
+basic: false
+Index capacity
+basic: false
+Workflows
+basic: 10 per month
+Voice Translator
+basic: false
+My Notes
+AI note taker for Zoom, third-party, and in-person conversations
+Meeting summaries
+basic: 3 hosted meetings per month
+AI chat in meetings
+basic: 3 hosted meetings per month
+AI note-taking (My Notes)
+basic: 3 uses per month
+Create custom summary templates
+basic: false
+AI Productivity Suite
+AI-first suite that turns conversations into slides, sheets, docs, and more.
+Slides
+basic: Limited
+Sheets
+basic: Limited
+Paper
+basic: Limited
+Canvas (with AI help me write)
+basic: 3 docs
+Version History
+basic: 7 days
+Attachment Size
+basic: 10 MB
+Template sharing
+basic: false
+Template library
+basic: Limited
+Canvas rows per data table
+basic: 1,000
+APIs & integrations
+basic: Low rate limits See rates
+Advanced security
+basic: false
+Admin controls
+basic: Basic
+Meetings
+Simplified video conferencing and messaging across any device
+Meeting duration
+basic: 40 mins
+aiCompanion: 40 mins
+Participant capacity
+basic: 100
+aiCompanion: 100
+Recording
+basic: Local
+aiCompanion: Local
+Unlimited meetings
+basic: true
+aiCompanion: true
+Automated Captions
+basic: true
+aiCompanion: true
+Screen sharing
+basic: true
+aiCompanion: true
+Breakout rooms
+basic: true
+aiCompanion: true
+Virtual background
+basic: true
+aiCompanion: true
+Personal Meeting ID
+basic: true
+aiCompanion: true
+Host controls
+basic: true
+aiCompanion: true
+Co-Annotation on screen share
+basic: true
+aiCompanion: true
+Remote keyboard & mouse Control
+basic: true
+aiCompanion: true
+Multi-share
+basic: true
+aiCompanion: true
+Waiting room
+basic: true
+aiCompanion: true
+Built into Zoom for home devices
+basic: true
+aiCompanion: true
+Pin multiple people
+basic: true
+aiCompanion: true
+Spotlight multiple people
+basic: true
+aiCompanion: true
+Filters
+basic: true
+aiCompanion: true
+Avatars
+basic: true
+aiCompanion: true
+In-meeting reactions
+basic: true
+aiCompanion: true
+Appearance touch up
+basic: true
+aiCompanion: true
+Video Management
+Team Chat
+Chat allows you to easily send group text, files, screen captures, code snippets, voice messages and images. Text can be formatted and users can share GIFs and emojis as well. Presence displays whether chat participants are active on desktop or mobile devices, or busy in meetings.
+Persistent meeting chat
+basic: true
+aiCompanion: true
+Direct, Channel, or Group Chat
+basic: true
+aiCompanion: true
+Message and file history
+basic: true
+aiCompanion: true
+Find people, channels, and files in search
+basic: true
+aiCompanion: true
+Application Integrations
+basic: true
+aiCompanion: true
+Secure file sharing
+basic: true
+aiCompanion: true
+Phone
+VoIP calling
+basic: true
+aiCompanion: true
+Industry-leading HD call quality
+basic: true
+aiCompanion: true
+Scheduler
+Zoom Scheduler optimizes scheduling by sharing your availability for others to conveniently book appointments. Works seamlessly with your Zoom Meetings and Zoom Mail and Calendar, and integrates with Google and Microsoft 365.
+Whiteboard
+Number of editable boards
+basic: 3
+AI features
+basic: false
+Templates
+basic: true
+Custom templates
+basic: false
+Project folders
+basic: true
+Board exports
+basic: PNG and PDF exports
+Advanced search
+basic: true
+Layers
+basic: false
+Advanced diagramming shapes
+basic: false
+Embedded content
+basic: true
+Integration with Google Drive
+basic: true
+Integration with OneDrive
+basic: true
+Integration with Dropbox
+basic: true
+Integration with Jira
+basic: false
+Integration with Asana
+basic: false
+Integration with Azure DevOps
+basic: false
+Presentation mode
+basic: true
+Private mode
+basic: false
+Voting
+basic: true
+Timer
+basic: true
+Guests (authenticated external users)
+basic: true
+Visitors (unauthenticated users)
+basic: true
+Version history & activity log
+basic: Limited version history functionality
+Locking a board temporarily
+basic: false
+Clips (embed a Zoom Clips)
+basic: true
+Start Zoom Meeting
+basic: true
+Canvas
+Supercharge collaboration with AI-first Canvas docs that transform meeting content into actionable documents, wikis, and projects
+Clips
+Effortlessly create, edit, and share short videos. Stored clips are easily discoverable, boosting engagement.
+Custom Avatars
+basic: 1 minute per lifetime
+aiCompanion: 1 minute per lifetime
+Mail
+Client
+basic: true
+aiCompanion: true
+Calendar
+Client
+basic: true
+aiCompanion: true
+Tasks
+Stay on top of action items and complete them on time with an AI-first solution that provides task recommendations based on conversations and meeting summaries in Zoom Workplace.
+Workflow Automation
+Zoom Workflow Automation streamlines work, integrates with third-party apps, and leverages AI features to provide actionable insights. Enjoy unlimited runs for a limited time—pricing and terms are subject to change after the promotional period.
+Hub
+Stay organized and move faster with a centralized, AI-first hub for your Zoom files and productivity tools. Search smarter and get instant answers with AI Companion to access content across Canvas, Whiteboard, Clips, and more.
+Cloud Storage
+Technical Support
+Knowledge Base
+basic: true
+aiCompanion: true
+Zoom Community
+basic: true
+aiCompanion: true
+Zoom Virtual Agent for Chat and Phone
+basic: true
+aiCompanion: true
+Live Chat Support
+aiCompanion: Accounts with subscriptions over $10 USD/month
+Live Phone Support
+aiCompanion: Accounts with subscriptions over $200 USD/month
+Workplace Integrations
+Microsoft
+basic: true
+aiCompanion: true
+Google
+basic: true
+aiCompanion: true
+Salesforce
+basic: true
+aiCompanion: true
+ServiceNow
+basic: true
+aiCompanion: true
+Hubspot
+basic: true
+aiCompanion: true
+Security and Compliance
+End-to-end encryption for Zoom Meetings
+basic: true
+aiCompanion: true
+Enterprise-grade security features
+basic: true
+aiCompanion: true
+Encryption by Default
+basic: true
+aiCompanion: true
+GDPR control
+basic: true
+aiCompanion: true
+ZoomMate Pricing
+About
+Zoom Blog
+Customers
+Our Team
+Careers
+Integrations
+Partners
+Investors
+Press
+Sustainability & ESG
+Zoom Cares
+Media Kit
+How to Videos
+Developer Platform
+Zoom Ventures
+Zoom Merchandise Store
+Zoom Workplace App
+Zoom Rooms Client
+Browser Extension
+Outlook Plug-in
+Zoom Plugin for HCL Notes
+Zoom Plugin Admin Tool for HCL Notes
+Android App
+Zoom Virtual Backgrounds
+Sales
+1.888.799.9666
+Contact Sales
+Plans & Pricing
+Webinars and Events
+Zoom Experience Center
+Support
+Test Zoom
+Account
+Support Center
+Learning Center
+Zoom Community
+Contact Us
+Accessibility
+Developer support
+Privacy, Security, Legal Policies, and Modern Slavery Act Transparency Statement
+Language
+English
+English
+Español
+Deutsch
+简体中文
+繁體中文
+Français
+Português
+日本語
+Русский
+한국어
+Italiano
+Tiếng Việt
+Polski
+Türkçe
+Bahasa Indonesia
+Nederlands
+Svenska
+Dansk (udarbejdelse)
+Currency
+US Dollars $
+US Dollars $
+Zoom on Blog
+Zoom on LinkedIn
+Zoom on Twitter
+Zoom on Youtube
+Zoom on Facebook
+Zoom on Instagram
+Copyright ©2026 Zoom Communications, Inc. All rights reserved.Terms
+Privacy
+Trust Center
+Acceptable Use Guidelines
+Legal & Compliance
+Do Not Sell My Personal Information
+Upcoming Meetings
+Would you like to start this meeting?
+Would you like to start one of these meetings?
+View more...
+Start a New Meeting

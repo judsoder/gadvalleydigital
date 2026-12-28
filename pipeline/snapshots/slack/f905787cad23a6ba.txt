@@ -1,0 +1,42 @@
+NextPrevious
+Actions,activity,access logs,accessibility,add,add an app,Add members,Add to Slack,administrators,all passwords,analytics,android,announcement,announcements,App Directory,app icon,Apple Watch,approving apps,archive,Asana,Atlassian,Automation apps,badge,billing details,billing,Bitbucket,bot user,box,browse,calls,Calls:,cancel,changes,channels,channel instantly,channel management,channel notification,channel suggestions,claim domains,close,company culture,compliance exports,compose,computers,conversations,convert,connect,connected accounts,connection,connecting,copy messages,create,customization,customize,custom SAML,custom,customer support teams,data exports,data security,deactivate,default channels,delete,deletion,deploy slack,desktop,direct messages,directory,disable,discover and join,Discovery APIs,display name,DMs,Do Not Disturb,domain,domains,downgrade,dropbox,duplicate accounts,edit,editing,education,email address,email,emoji,emoticons,Enterprise Grid,Enterprise Mobility Management,executives,export,failed payments,Fair Billing,faqs,finding,format,formatting,framework for apps,free trials,general,getting started,giphy,github integration,github organization,github,glossary,google apps,google calendar,google drive,guests,highlights,hipchat,human resources,IFTTT,import,Incoming WebHooks,integrations,ios,invite,IT teams,JIRA,join,Keep up,keyboard layout,keyboard shortcuts,Keychain Access,keyword notifications,language,languages,leave,link previews,loading,limits,links,linux,mac,manage a workspace,manage apps,manage members,marketing,mention,merge,message actions,messages are displayed,message display,microsoft products,mobile,mobile push,move channels,moving workspaces,multiple,mute,name,names,noise,nonprofits,notify,OneDrive,onboard,owners,password,payment,payments,permissions,phones,pin,plan,plans,plus plan,polls,primary ownership,privacy policies,prioritize tasks,private,private channel,private notes and files,project management,public channel,purpose,Quick Switcher,quote,reactivate,read,recruitment,referrer information,reminder,remove,rename,retention,Request a new workspace,role,roles,RSS,sales,Salesforce,SAML,SCIM,SCIM provisioning,screen reader,search,send,session duration,share messages,share,shared channel,shared channels,sidebar,sign in,sign out,signup mode,single sign-on,Slack Day,Slack for Teams,Slack notifications,Save notes and files,Service Level Agreements,ServiceNow,sign up,slack status,slackbot,slash commands,snippet,snooze,software developers,star,statistics,Stride,sync,tablets,tax,threads,time zone,tips,to-do lists,topic,triage channels,Terms of Service,Trello,troubleshoot,trouble receiving,tour,twitter,two-factor authentication,unread messages,updates,upgrade,upload,username,user groups,URL,vacation,Vendor and remittance,video,voice call,voice,what is,what's important,whitelisting,windows phone,windows,working in,workspace apps,workspace creation requests,workspace discovery,workspace's settings,wunderlist,your actions,Zapier,zoom,features,#general,File storage,posts,dark mode,theme,Workflow Builder,Voice,video,screen sharing,workflows,Outlook Calendar,Invited members,Transfer ownership,Whitelist,Enterprise Key Management,Transport Layer Security,Strong customer authentication,CSV,text file,work hours,
+Search for "[term]"See [n]+ more results →
+Allow your members to connect your organization's data in Slack with trusted apps like Claude or ChatGPT by automatically authorizing them to the Slack MCP server.
+How it works
+Use app auto-auth to give members access to the Slack MCP server in Claude or ChatGPT without needing to authorize access individually.
+App auto-auth uses email addresses to identify which member an app is acting for, so only use app auto-auth for apps you trust to verify members' email addresses.
+Members' email addresses in another app must match the email address on their Slack account.
+Note: You'll need an Owner in Claude or ChatGPT to complete any setup steps in those apps.
+Step 1: Install your supported app to Slack
+From your desktop, click your organization name in the sidebar.
+Hover over Tools & settings, then click Organization - [organization name].
+Click Integrations in the left sidebar.
+Click Manage Apps in the top right, then select Install an app.
+Search for the app, then click Continue.
+Click Allow to give the app access to your org.
+Return to the admin dashboard. From the Integrations section, click Installed apps.
+Click the three dots icon next to the app, then select Add to more workspaces.
+Check the boxes next to the workspaces you want to add the app to, then click Next.
+Check the box next to I'm ready to add this app, then click Add App.
+Step 2: Copy the issuer URL in your supported app
+Open the supported app to find the issuer URL in Slack connector or Plugin settings. Keep this page open, and if you're asked for a tenant ID, enter your Slack org ID.
+Step 3: Enable app auto-auth in Slack
+From your desktop, click your organization name in the sidebar.
+Hover over Tools & settings, then click Organization - [organization name].
+Click Security in the left sidebar, then select App auto-auth.
+Click Add an App Auto-Auth.
+In the App field, search for and select your supported app.
+Paste the issuer URL from Step 2. Please note that you can't edit the issuer URL after you add it.
+Click Add.
+Step 4: Enable app auto-auth in your supported app
+To finish setup, follow the guidance for your preferred AI app below:
+Claude: Find setup steps in the Anthropic Help Center.
+ChatGPT: Find setup steps in the OpenAI Help Center.
+Who can use this feature?
+Org Owners
+Available on Enterprise plans
+Awesome!
+Thanks so much for your feedback!
+For questions or support, go to the Slack Help Center.
+For questions or support, go to the Slack Help Center.
+Oops! We're having trouble. Please try again later!

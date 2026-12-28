@@ -1,0 +1,40 @@
+NextPrevious
+Actions,activity,access logs,accessibility,add,add an app,Add members,Add to Slack,administrators,all passwords,analytics,android,announcement,announcements,App Directory,app icon,Apple Watch,approving apps,archive,Asana,Atlassian,Automation apps,badge,billing details,billing,Bitbucket,bot user,box,browse,calls,Calls:,cancel,changes,channels,channel instantly,channel management,channel notification,channel suggestions,claim domains,close,company culture,compliance exports,compose,computers,conversations,convert,connect,connected accounts,connection,connecting,copy messages,create,customization,customize,custom SAML,custom,customer support teams,data exports,data security,deactivate,default channels,delete,deletion,deploy slack,desktop,direct messages,directory,disable,discover and join,Discovery APIs,display name,DMs,Do Not Disturb,domain,domains,downgrade,dropbox,duplicate accounts,edit,editing,education,email address,email,emoji,emoticons,Enterprise Grid,Enterprise Mobility Management,executives,export,failed payments,Fair Billing,faqs,finding,format,formatting,framework for apps,free trials,general,getting started,giphy,github integration,github organization,github,glossary,google apps,google calendar,google drive,guests,highlights,hipchat,human resources,IFTTT,import,Incoming WebHooks,integrations,ios,invite,IT teams,JIRA,join,Keep up,keyboard layout,keyboard shortcuts,Keychain Access,keyword notifications,language,languages,leave,link previews,loading,limits,links,linux,mac,manage a workspace,manage apps,manage members,marketing,mention,merge,message actions,messages are displayed,message display,microsoft products,mobile,mobile push,move channels,moving workspaces,multiple,mute,name,names,noise,nonprofits,notify,OneDrive,onboard,owners,password,payment,payments,permissions,phones,pin,plan,plans,plus plan,polls,primary ownership,privacy policies,prioritize tasks,private,private channel,private notes and files,project management,public channel,purpose,Quick Switcher,quote,reactivate,read,recruitment,referrer information,reminder,remove,rename,retention,Request a new workspace,role,roles,RSS,sales,Salesforce,SAML,SCIM,SCIM provisioning,screen reader,search,send,session duration,share messages,share,shared channel,shared channels,sidebar,sign in,sign out,signup mode,single sign-on,Slack Day,Slack for Teams,Slack notifications,Save notes and files,Service Level Agreements,ServiceNow,sign up,slack status,slackbot,slash commands,snippet,snooze,software developers,star,statistics,Stride,sync,tablets,tax,threads,time zone,tips,to-do lists,topic,triage channels,Terms of Service,Trello,troubleshoot,trouble receiving,tour,twitter,two-factor authentication,unread messages,updates,upgrade,upload,username,user groups,URL,vacation,Vendor and remittance,video,voice call,voice,what is,what's important,whitelisting,windows phone,windows,working in,workspace apps,workspace creation requests,workspace discovery,workspace's settings,wunderlist,your actions,Zapier,zoom,features,#general,File storage,posts,dark mode,theme,Workflow Builder,Voice,video,screen sharing,workflows,Outlook Calendar,Invited members,Transfer ownership,Whitelist,Enterprise Key Management,Transport Layer Security,Strong customer authentication,CSV,text file,work hours,
+Search for "[term]"See [n]+ more results →
+Set up tasks for Slackbot to complete, like creating a meeting agenda or summarizing updates on a priority project.
+Create a task
+Describe a task to Slackbot so it can set it up for you, or create a task manually. Here's when Slackbot can run a task:
+At a specific time
+When someone joins a channel
+When someone posts a message in a channel
+When someone uses an emoji reaction in a channel
+When an item in a list is updated
+Desktop
+Mobile
+Click Slackbot in your sidebar. If you don't see Slackbot, click
+More to find it.
+Open the Tasks tab.
+Click Add Task and select Create with Slackbot.
+Describe the task you want Slackbot to do. Be sure to specify when it should run, how often, and when it should stop running (if applicable).
+Slackbot will generate a draft task for you to review. You can ask it to make changes, or click Create task to proceed.
+Tap Slackbot at the bottom of the screen.
+Describe the task you want Slackbot to do. Be sure to specify when it should run, how often, and when it should stop running (if applicable).
+Slackbot will generate a draft task for you to review. You can ask it to make changes, or tap Create task to proceed.
+Note: Your tasks can run automatically up to 15 times total. Tasks will stop running automatically once the daily limit is reached, but you can always run them manually if you need to.
+Review and approve actions
+If you configure your task to take certain actions (like updating a list or creating a canvas), Slackbot will request your permission before taking those actions when your task runs. When your task runs, select Yes to approve the action for this run only, Always for this task to also approve it for future runs, or No to prevent Slackbot from taking the action.
+Edit or delete a task
+Once you've created a task, you can change, pause, or delete it. When you pause a task, it won't run again unless you restart it.
+Desktop
+Mobile
+Click Slackbot at the top of your sidebar. If you don't see the Slackbot tab, click More to find it.
+Open the Tasks tab.
+Hover over a task and select Pause to stop it from running temporarily (like while you're on vacation or attending a conference and won't be checking Slack) or select Edit to make changes.
+Hover over a task and click the three dots icon to delete it.
+Tap Slackbot at the bottom of the screen.
+Ask Slackbot to update, pause, or delete a task.
+Awesome!
+Thanks so much for your feedback!
+For questions or support, go to the Slack Help Center.
+For questions or support, go to the Slack Help Center.
+Oops! We're having trouble. Please try again later!

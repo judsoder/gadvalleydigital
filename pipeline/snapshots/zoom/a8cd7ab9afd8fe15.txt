@@ -1,0 +1,53 @@
+Work smarter and save more time with the right AI tools
+Zoom Workplace comes with powerful AI features built in — and by adding ZoomMate, you get an agentic work surface that searches, orchestrates, and completes work on your behalf. See how Zoom's AI stacks up against the rest.
+What sets Zoom AI apart
+AI built into the tools you already use
+Core AI features — meeting summaries, chat compose, email drafting, and more — are built directly into Zoom Workplace. No separate vendor, no extra toggle. They're included with paid Zoom Workplace plans.
+Your content is yours
+We don't use customer content to train our AI models or third-party models used in our features. Learn more about responsible AI at Zoom.
+Get more done at a lower price point
+Zoom Workplace includes AI features at no extra cost with paid plans. For advanced AI completion like agentic search, advanced workflows, and polished document completion — ZoomMate is available starting at $20/user/month with included AI credits.
+Nancy Jozlol
+Founder, Couch + Cork
+Zoom vs. the competition
+ZoomMate: your ChatGPT alternative — built for work
+ZoomMate is a powerful alternative to ChatGPT because it's built on your actual work context — meetings, chats, emails, and documents across Zoom Workplace. Unlike a general-purpose chatbot, ZoomMate connects to your enterprise data, orchestrates workflows, and completes tasks on your behalf. Plus, core AI features like meeting summaries and chat compose are already included with Zoom Workplace.
+Core AI features included with paid Zoom Workplace plans starting at $14.16/user/month. ZoomMate (agentic search, workflows, completion) available starting at $20/user/month with included AI Credits*.
+$8 (with ads)–$200/user/month for individuals. $25 for Business plans.
+Leverages data across Zoom Workplace plus Google and Microsoft connectors. ZoomMate provides agentic search across your full enterprise context.
+Requires the Zoom MCP connector (IT/admin setup required); provides access to meeting summaries, transcripts, recordings, notes, action items, and My Notes. Agentic search across Salesforce, Workday, ServiceNow, and 10+ enterprise systems available when configured.
+Unlimited with higher tier plans (system file size limitations apply)
+Unlimited with paid upgrade
+(billed monthly or annually)
+Meeting summaries supported across Zoom, Microsoft Teams, and Google Meet via My Notes.
+No native cross-platform meeting support.
+ZoomMate enables automated workflows with third-party connections, triggered manually, by events, or on schedules. Complete tasks end-to-end without switching apps.
+Limited automation natively (scheduled tasks with paid plan). Workspace agents are available in research preview for higher tier plans.
+Feature and price comparisons based on publicly available information as of June 2026.
+*Zoom AI credits are required to access and use certain metered AI-powered capabilities in ZoomMate.
+My Notes vs. note taking tools
+My Notes for AI note taking vs. Otter, Fathom, and Granola
+Zoom Workplace includes AI-powered meeting summaries and My Notes — an AI note taking tool that works across Zoom Meetings, Microsoft Teams, and Google Meet. No separate app, no extra bot cluttering your meeting.
+Zoom Workplace + ZoomMate vs. Microsoft Copilot and Google Gemini
+Zoom gives you more AI for less. Core AI features — meeting summaries, chat compose, email drafting, scheduling assistance — are included with Zoom Workplace at no extra cost. And with ZoomMate at $20/user/month, you get agentic search, workflow automation, and polished deliverable outs that go beyond what Copilot offers at $30/user/month.
+Zoom Workplace Pro: $14.16/user/month (includes core AI features). ZoomMate: $20/user/month for agentic search, workflows, and completion with included AI Credits.*
+$28/user/month for Microsoft 365 Business Basic + Copilot add-on.
+$14/user/month for Workspace Business Standard (limited AI). Full Gemini capabilities require additional tiers.
+Meeting summaries, chat compose, email drafting, scheduling assistance, transcription, My Notes, whiteboard generation — all included with Workplace. No add-on required.
+Basic Workspace tools only. AI features require $30 Copilot add-on.
+Basic AI features included. Advanced capabilities gated behind higher tiers.
+ZoomMate: agentic search across enterprise data, automated workflows, task completion, third-party integrations via MCP.
+Copilot Agents with limited workflow automation.
+Gemini extensions (limited third-party support).
+Built on first-party meeting, chat, and phone data. Real-time context from live conversations. Cross-platform via My Notes (Teams, Google Meet).
+Relies on Teams meeting data only. No cross-platform meeting intelligence.
+Relies on Google Meet data only. No cross-platform meeting intelligence.
+Workplace AI features included. ZoomMate: consumption-based with scaleableAI credit system.
+Flat rate ($30/user/month). All-you-can-eat but higher base cost.
+Tiered pricing. Usage limits vary by plan.
+First-party conversational data (meetings, chat, phone, email) plus enterprise connectors (Google, Microsoft). No third-party intermediary.
+First-party Microsoft data. Third-party integrations via Graph connectors.
+First-party Google data. Limited third-party integrations.
+Each of the comparisons listed above show the features and capabilities available in the paid plans for each product. Free plans with limited capabilities are available across all products, including Zoom. Feature and price comparisons based on publicly available information as of June 2026.
+Zoom Workplace plans include core AI-powered features at no additional cost. ZoomMate is available as an add-on
+with consumption-based pricing for AI credits. May not be available for all regions or industry verticals.

@@ -1,0 +1,33 @@
+In this article, you'll learn more about the AI features.
+Record clearer, faster video messages with Loom AI that engage your audience, all without lifting a finger. Most Loom AI features are included on Business + AI and Enterprise plans. Auto titles are now available on all Loom plans, including Starter (Free), Business, and Education.
+Loom AI currently includes the following features
+Auto titles: A customized video title is automatically generated based on context from the video transcript. This is available on all plans.
+Auto summaries: A summary is automatically generated after recording and displayed in the description box below your video.
+Auto chapters: Chapters are automatically generated based on topics discussed in your video. The chapter breaks your video up into sections so viewers can navigate with ease.
+AI workflows: Transform your video into a text document, message, or bug report that you can submit directly to Jira.
+Auto call-to-actions: custom call-to-action buttons based on the webpages you recorded on are automatically created after recording so your audience knows where to go next.
+Filler Word Removal: Automatically trim out 'ums', 'ahs', rambles and repeats from your video's audio and transcript so you can sound more polished.
+Silence Removal: Extended moments of silence are automatically trimmed out of your video; saving you time editing.
+Edit by Transcript: Trim your video by selecting the word or sentence you would like to remove in your transcript.
+Overlays: Add text, arrows, and boxes to a video, making it easy to highlight specific elements effectively.
+Video Prompts: A specialized recording mode in Loom that turns your selected screen recordings into high-fidelity instructions for AI agents.
+Bug Reports: A specialized recording mode in Loom that captures device information, console, and network logs, and transforms your video into a rich bug report.
+How do I turn off AI features?
+Personal settings: If you want to turn AI features on or off for all videos in the future, you can do so by visiting the Settings tab in your video side panel. Then select Set Default at the bottom of the tab and toggle on and off settings as desired.
+If you want to turn AI features on or off for an individual video, you can do so by toggling settings in your editing side panel.
+Workspace settings: If you're an admin of a Business + AI or Enterprise workspace, you can turn AI settings on or off for all workspace members.
+Auto titles are now available on all plans for any new videos that you record. All other Loom AI features are available for videos recorded after purchasing Business + AI or Enterprise. AI summaries, titles, and chapters are supported on the Loom iOS app (Android app is not supported).
+Loom AI is now available for externally uploaded videos, in addition to recordings made within Loom. Upload videos from other tools or your device and automatically generate clear titles, concise summaries, chapters, transcripts, and more.
+FAQ
+What data do LLMs have access to?
+OpenAI receives transcript data as text files to generate titles, summaries, chapters, and text documents. OpenAI does not receive video or audio content. OpenAI does not receive any transcript data when Loom AI is not used. Google Gemini receives video and audio content to generate Action Plans for AI Agents. Neither OpenAI nor any other LLM provider retains your inputs and outputs.
+Which LLMs are being used?
+Loom uses Open AI's GPT and Google's Gemini series of models, as well as open-source self-hosted models such as Whisper and dedicated transcription providers such as Speechmatics. The LLM providers we use do not use your inputs and outputs to improve their services.
+Can I apply AI features to videos recorded before purchasing the AI suite?
+Auto titles are generated automatically on all plans for new recordings. Auto summaries, chapters, and tasks can only be applied to videos recorded after purchasing Business + AI or Enterprise. Filler word + silence removal and AI workflows can be applied to videos recorded before purchase.
+Is there a free trial for Loom AI?
+Yes, all customers start with a 14-day free trial of Loom's Business + AI plan, which includes the full Loom AI suite. An in-app notification will appear once your trial has ended. This trial is not provided to Education plans. Note that auto titles remain available on all plans even after a trial ends.
+What are Loom's practices for keeping AI data secure?
+Loom AI data is handled like all other Loom customer data. Please refer to Loom's SOC 2 report or Security Measures for information on how we handle customer data.
+Which customer terms apply to Loom AI?
+The Atlassian Customer Agreement applies to purchases of Loom. Additionally, the policies and terms incorporated by reference in the Atlassian Customer Agreement, including the Privacy Policy, Acceptable Use Policy, Data Processing Addendum, and the Loom Product-Specific Terms, govern your use of Loom and Loom AI.

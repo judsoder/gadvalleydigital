@@ -1,0 +1,1673 @@
+Zoom provides up-to-date release notes for Zoom Phone. This article contains information about recent changes to Zoom Phone, including new and enhanced features, updates to existing features, and bug fixes. In addition, you can find information about upcoming changes (if available) and see a full history of updates made in the last two years.
+Notes:
+API release notes only appear on the Zoom Marketplace website.
+Release notes for Zoom Phone Appliances are in a separate article.
+Table of Contents
+Upcoming release
+Released
+December 20, 2026
+December 18, 2026
+November 22, 2026
+November 15, 2026
+October 18, 2026
+September 20, 2026
+Previously released
+Upcoming release
+Released
+Note: The information in the past release notes may have been superseded by subsequent release notes. Please review all current release notes carefully.
+December 20, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Porting ticket creation for additional countries
+Users can now submit a number porting request within the "Numbers" section for additional countries. The request status can also be monitored within the portal as the porting request progresses.
+Web portal
+Web app
+New or enhanced feature
+Personalized disclaimers for SMS consent management
+Account owners and admins gain the ability to add personalization to the SMS sent during SMS consent collection. Instead of relying on a fixed message, admins can now include Sender Name, User Name, Caller ID, Campaign Name variables to personalize consent collection.
+Web portal
+New or enhanced feature
+Multi-call handling options added for Custom Group Rotating queues
+Account owners and admins can enable "Handle multiple incoming calls simultaneously" and "Receive calls while on a call" for call queues configured with Custom Group Rotating mode. These options were previously available only for Sequential, Rotating, and Longest Idle distribution modes. When enabled, members within custom groups can receive more than one incoming call at a time or be notified of additional incoming calls while already on an active call. This brings Custom Group Rotating into alignment with the configuration options available for other supported distribution modes. Simultaneous and standard Group Rotating modes are not affected by this change.Note: This feature will not be immediately available, as it is dependent on a backend server update currently scheduled for December 27, 2026.
+Web portal
+New or enhanced feature
+Manual call prioritization in call queues
+Authorized users can visualize and manually reorder callers within the Zoom Assistant interface for call queues. Call Queue Managers Admins can hover over caller bubbles to view identity information and immediately move VIP callers to the top of the queue. This Customer Engagement Pack-only feature provides role-based access controls that prevent regular agents from reordering calls while maintaining their visibility into queue health. The functionality to prioritize certain calls over others addresses scenarios where important calls receive priority attention beyond normal call waiting capabilities for call queues.
+Web portal
+New or enhanced feature
+Enhancements to spoof call blocking for unassigned and port-pending numbers
+Account owners and admins can enable or disable spoof call blocking logic for phone numbers that are unassigned. Previously, the spoof feature only blocked calls that originate from outside the network and appear to use Zoom phone native numbers. This enhancement extends that same blocking logic to cover unassigned Zoom native numbers. Admins control this behavior through a dedicated setting, allowing calls using these numbers to be blocked or allowed based on their preference. This gives admins more granular control over which numbers are protected from spoofed calls.
+Web portal
+New or enhanced feature
+Enhancements to desk phone web settings restrictions at the site level
+Account owners and admins can restrict the ability to change desk phone web settings within roles and permissions. With the new permissions that are being added, a Phone site admin or Phone system admin can now be restricted from making changes to the web settings for desk phones. For Phone site admins, this requires the new Phone site admin experience which is in the process of being rolled out to customers.
+Web portal
+AI features
+New or enhanced feature
+Phone call recording completed trigger for automated workflows
+Workflow creators can configure a workflow triggered when a Zoom Phone call recording has been completed, which fires when a recording file is fully processed and accessible via a download URL. The trigger payload includes the recording type (automatic or on-demand), call direction, participant details, extension type (user or call queue), and site ID. Workflow creators can use a Condition node immediately after the trigger to branch workflow logic based on recording type, call direction, or extension type. The workflow can be scoped at the account, site, or phone number level. This trigger fires independently of the AI Call Summary event, allowing workflows to act on recordings without waiting for AI processing to complete.
+Web portal
+New or enhanced feature
+Declined call trigger for AI workflows
+Workflow creators can create AI workflows triggered when an incoming phone call is declined. The trigger payload includes the caller's phone number, the called phone number, a timestamp, and other relevant details. Workflow creators can use a Condition node immediately after the trigger to branch workflow logic based on various input fields.
+Web portal
+New or enhanced feature
+Call history completed event added as a workflow trigger
+Workflow creators can configure a workflow triggered when a Zoom Phone call history record has been fully completed and is available for downstream processing. This trigger is distinct from the call ended event and fires only after the complete call history record, including call path, routing details, duration, result, and participant information, is finalized in the system. Both the caller perspective and callee perspective are supported, giving workflow creators the flexibility to scope workflows to either side of the call interaction. The trigger payload includes call direction, call type, call result, full routing path, participant details, and per-segment timing data, enabling precise post-call automation. Workflow creators can use a Condition node after the trigger to branch logic based on call result, direction, or routing path, and workflows can be scoped at the account, site, or phone number level.
+Web portal
+New or enhanced feature
+AI Receptionist available from Zoom Phone admin navigation
+Account owners and admins can access Zoom AI Receptionist directly from the admin portal > Zoom Phone, where a new top-level left-navigation item appears for accounts with an active Zoom AI Receptionist license. From this location, admins can manage their receptionist agents, settings, skills, and analytics without leaving the Zoom Phone admin experience. Receptionist analytics are dual-surfaced, rendering the same dashboard in both Zoom Phone and AI Studio so admins can view containment rates, transfer patterns, and top intents alongside their existing call data. The AI Studio > Virtual Agents path remains fully functional as a secondary access route, and all existing URLs continue to respond without redirection. Accounts that do not have a Zoom AI Receptionist license see an "AI Receptionist (available)" entry in the Zoom Phone nav with a trial sign-up destination.
+Web portal
+New or enhanced feature
+Access to ZRA AI Sales Assist from Phone
+Users calling through Zoom Phone can access AI Sales Assist without leaving the call, supporting both inbound and outbound calls. Starting AI Sales Assist requires call live transcription to be turned on and an active Zoom Revenue Accelerator Essential or Premium license. This brings the Sales assist experience already available in Zoom Meetings into the Zoom Phone calling experience.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for December 22, 2026
+Web app
+Windows
+macOS
+Linux
+VDI
+Analytics features
+New or enhanced feature
+Enhancements to the Team SMS historical report
+Admins can view a new member-level breakdown table showing per-agent metrics such as conversations claimed and completed, conversations transferred manual and timeout releases, messages sent, average first reply time, average handle time. The member table only includes members with SMS activity during the selected period. Admins can export the member-level table as a separate CSV file that reflects the report's date range, site, call queue, and department filters and view metrics and charts related to the specific member on drill down.
+Web portal
+New or enhanced feature
+Enhancements to the report and dashboard in subscription center
+Account owners and admins can access report subscriptions directly from Analytics & Reporting > Phone Analytics and from the Dashboard page, instead of navigating to Account Management. Super admins can subscribe to any report, while site admins can subscribe to reports that include site as a dimension, scoped to their own sites. Team SMS Historical reports and Recording reports are part of the subscribable report list. Any new report added to Analytics & Reporting is automatically available for subscription without requiring additional engineering setup. Existing subscriptions continue to deliver without disruption after the change.
+Web portal
+Auto Dialer features
+New or enhanced feature
+Enhancements to SMS outreach in the dialer workflow
+Zoom Auto Dialer licensed users can send SMS to prospects from within the dialer workflow, enabling multi-channel outreach from a single tool. In the U.S. and Canada, SMS is available only when an approved 10DLC campaign exists, and the same phone number is used for both SMS and calls. Outside the U.S. and Canada, the system validates SMS and voice capability independently per number, and SMS is available only from SMS-capable numbers in supported countries; BYOC numbers outside the U.S. are blocked from SMS. When using the local dial pool, the first SMS or call to a prospect shares the pool number across both channels so the prospect sees a consistent number. SMS from a Call Queue number requires Team SMS to be enabled, and the interface displays this requirement and state. A Zoom Auto Dialer license is sufficient to use this feature; a Customer Engagement Pack license is not required.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for December 22, 2026
+Web app
+Windows
+macOS
+Device features
+New or enhanced feature
+Yealink device support for peer-to-peer calling
+Users with Yealink T3, T4, and T5 series devices can make and receive peer-to-peer (P2P) calls through Zoom Phone. P2P calling enables direct communication between supported devices, providing an alternative call path that can reduce latency. This support extends across the T3, T4, and T5 Yealink device series, expanding the range of hardware compatible with P2P calling in Zoom Phone. Account owners and admins can configure P2P calling for these devices in the Zoom Phone admin settings.
+Desk phones
+New or enhanced feature
+Quickview App - AI call summaries for desk phones
+Users can access Zoom AI call summaries directly on their SIP desk phones through a new XML application named Quickview. After completing a call, users navigate to their recent call history, select a call, and view the AI-generated summary on the phone screen. From the summary detail screen, softkeys allow users to send the summary to to email, or callback, with all actions handled server-side without requiring additional authentication on the device. Admins or Account Owner must enable both Call Summary with AI and Quickview apps via account/site/user level policy. Access to the application requires the User to enter their PIN for access control to the call summary content. The Quickview application is initially supported on the following devices:
+Grandstream:
+GRP2612
+GRP2613
+GRP2614
+GRP2615
+GRP2616
+GRP2624
+GRP2624 Pro
+GRP2634
+GRP2670
+Yealink:
+T43U
+T44U
+T44W
+T46U
+T48U
+T53
+T53W
+T54W
+T57W
+T73U
+T73W
+T74U
+T74W
+T77U
+T85W
+T87W
+Desk phones
+New or enhanced feature
+Feature updates for Grandstream GXV34xx video phones
+New calling features for Grandstream GXV34xx series IP Phones can now be used for multiple workflows such a Boss/Admin and advanced users. Users assigned to Grandstream GXV34xx will benefit from expanded telephony features including multiparty conferencing, Multiple Line Appearances with configurable Outbound Caller ID and user experience updates.
+Desk phones
+Device management features
+New or enhanced feature
+Shared mobile device activation for iOS devices
+Account owners and admins can generate an enrollment token and configure their mobile device management solution to push it to iOS devices for Shared Mobile Device activation. The Zoom Phone iOS client uses the enrollment token to sign in to a Common Area, extending a capability previously available only on Android devices. Users of the Common Area can also view a list of available Common Areas and select the one they want to use. This removes a deployment blocker for organizations that rely on iOS devices and lack a mobile device management option for activation.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for December 22, 2026
+iOS
+iPad
+New or enhanced feature
+Firmware upgrade
+The following devices will receive normal new firmware upgrades. Devices will automatically reboot to upgrade the firmware:
+AudioCodes
+M500Li, MP-504, MP-508, MP-516, MP-524, and MP-532 will upgrade to firmware version 7.28A.356.396.
+Note: This is a manual upgrade only.
+MP-1288
+LTS will upgrade to firmware version 7.40A.607.088.
+Note: This is a manual upgrade only.
+405HD will upgrade to firmware version 2.2.16.761.
+C436HD will upgrade to firmware version 3.6.1.48.1.
+Cisco
+DP9841, DP9851, DP9861, and DP9871 will upgrade to firmware version 5.0(2).
+Grandstream
+GXV3450, GXV3470, and GXV3480 will upgrade to firmware version 1.92.5.48.
+Poly
+ATA-400 and ATA-402 will upgrade to firmware version 4.0.3.6839.
+Rove B1, B2, and B4 DECT base station will upgrade to firmware version 8.0.14.
+Rove 20, 30, and 40 DECT handset will upgrade to firmware version 8.0.14.
+Rove R8 DECT repeater will upgrade to firmware version 8.0.14.
+Ubiquiti
+G3 Touch Enterprise, G3 Touch Pro, and G3 Touch Wall will upgrade to firmware version 3.28.3.
+Yealink
+CP965 will upgrade to firmware version 143.87.3.3.
+T58W will upgrade to firmware version 150.86.3.13.
+T31G, T31P, T31W, T33G, and T34W will upgrade to firmware version 124.87.3.4.
+Note: Regarding firmware update rules, the currently available version 124.87.3.3 option will be directly replaced by version 124.87.3.4.
+T73U, T73W, T74U, T74W, T77U, T85W, and T87W will upgrade to firmware version 185.87.3.5.
+T88V and T88W will upgrade to firmware version 192.87.3.3.
+VP59 will upgrade to firmware version 91.86.3.8.
+Desk phones
+New or enhanced feature
+Firmware deprecation
+The following firmware versions will be deprecated on June 30, 2027:
+Firmware version 3.5.1 for Cisco DP9841, DP9851, DP9861, and DP9871.
+Firmware version 143.87.3.3 for Yealink CP965.
+Desk phones
+New or enhanced feature
+Danish language pack for Avaya J-series device management
+If a user sets their language preference to Dansk in their personal profile, their assigned Avaya J100 series phone will automatically provision in Danish. The Danish language pack localizes the entire device interface, including on-screen menus, prompts, and system settings.
+Desk phones
+New or enhanced feature
+Certified devices
+Zoom Phone supports the following IP phone devices. Account owners and admins can add these devices to the Zoom web portal as part of the provisioning process:
+AudioCodes
+425HD
+Grandstream
+GRP 2624 Pro
+Desk phones
+New or enhanced feature
+Automatic activation of hot desking and call control settings for assigned devices
+The feature toggles for hot-desking and remote call control can now be automatically enabled once a device is assigned to a user or a common area. Admins can manage the setting through the policy framework at the account and site levels.
+Desk phones
+New or enhanced feature
+AudioCodes 405HD Deskphone added back to certification list
+AudioCodes 405HD is now added back to the certification list for use with Zoom Phone. Devices are automatically configured to use the AudioCodes certificate renewal service. Affected devices are removed from the decertification process, allowing customers to continue using their AudioCodes 405HD devices without interruption. Note: Customers must allow their devices to have their firmware upgraded to 2.2.16.753 or later and allow their devices to communicate over the network to AudioCodes servers. Failing to do so may result in devices being offline and recovery difficult.
+Desk phones
+Number Management features
+New or enhanced feature
+Self-service number porting for the United Kingdom
+Admins can now port UK geographic (01/02) and non-geographic (03) numbers to Zoom directly from the web portal. In Number Management > Phone Numbers > Add number > Port numbers, they can submit up to 100 numbers per request. Zoom checks portability, and admins sign a pre-filled LOA online or upload a signed copy. Ported numbers are added as pending and activate automatically when the port completes. Admins can track or cancel orders and contact the porting team from Port History, and they get email updates at each status. 0345 and toll-free numbers can be submitted as assisted ports, while PCI Pal-enabled numbers and project ports still need a support ticket.
+Web portal
+New or enhanced feature
+Longer caller ID name for Canadian phone numbers
+Account owners and admins can enter a custom caller ID name (CNAM) longer than 15 characters, up to a maximum of 24 characters, for supported Canadian phone numbers at the account, site, group, or user level. When using a name longer than 15 characters, the caller name may still be truncated by intermediate carriers.
+Web portal
+New or enhanced feature
+Enhancements to SMS campaign registration with additional campaign types
+Account owners and admins can select new campaign types, when registering a campaign with The Campaign Registry (TCR). The campaign types available during registration are determined automatically based on the product and use case selected. Customers can review the campaign selection in the final review screen before submitting their campaign to TCR.
+Web portal
+New or enhanced feature
+Carrier diversity for phone numbers
+Account owners and admins can see a carrier label, such as A or B, on each phone number and get new numbers from more than one carrier, which helps keep critical call flows reachable if one carrier has an outage. Previously, Zoom chose the carrier for each new number, and admins couldn't tell which numbers shared a carrier. Carrier labels appear in Get Number search results and on the Phone Numbers page, where admins can also filter by carrier. When numbers are requested through a ticket, admins can specify how many numbers to request from each carrier. Carrier labels also appear when assigning numbers to call queues and auto receptionists, along with a message when all of the assigned numbers rely on a single carrier. Letters identify diverse carriers. This feature is available for new toll numbers in the United States, Canada, Australia, and New Zealand, toll-free numbers in Australia and New Zealand, and 050 numbers in Japan. It is not supported for porting numbers at this stage and only to net-new numbers.
+Web portal
+Online Fax features
+New or enhanced feature
+Online fax with group-level controls, tags, and resend
+Admins can also assign and force cover pages at the user, site, or group level, restrict access to fax features including compose, and add date and time to the fax page header alongside page count and sender number.
+Note: The ability to resend a fax from the outbox with the original file and recipients pre-filled in compose has been pulled from release and will be available in another upcoming release.
+Web portal
+Phone features
+New or enhanced feature
+Refreshed desktop app experience for Zoom Phone users
+The new Zoom Phone experience in the Zoom Workplace desktop app offers a refreshed look and more streamlined workflow. This feature is disabled by default. Account owners and admins can configure availability at the account, group, or user level using the Use updated Zoom Phone interface for desktop app setting. When enabled, admins can choose one of the following access options:
+Allow users to switch freely between classic and updated interfaces: Users can enable the updated experience at their own discretion and revert to the classic interface at any time.
+Move all users to the updated interface on their next sign-in: All users under the admin's scope are migrated to the updated experience without the option to revert.
+The updated interface includes the following changes:
+Navigation menu: Moved to a vertical top layout for a cleaner experience.
+Dial pad: Accessible as a pop-out window within the Phone tab or as a toggleable side panel.
+Speed dial: Accessible from the left sidebar of the main desktop app window, without opening Zoom Assistant.
+Starred contacts: Previously accessible as a dedicated tab, starred contacts are now accessible via a star icon next to the search field in the dial pad.
+Notes:
+This feature is available on Zoom Workplace app version 7.3.0 and higher.
+This feature will not be immediately available, as it is dependent on the client release currently scheduled for December 22, 2026
+Linux
+SMS features
+New or enhanced feature
+Automatic opt-in notice for new 1:1 SMS conversations
+When a user starts a new 1:1 SMS conversation, the system automatically sends the existing campaign-level opt-in and consent notice as the first message, then delivers the user's own message right after it. This removes the need for users to manually type or order the consent text before their intended message, since a single send action handles both.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for December 22, 2026
+Windows
+macOS
+iOS
+Android
+User features
+New or enhanced feature
+Send a problem report from the mobile client without signing in
+Users can send a Zoom problem report directly from the mobile client without first signing in. This option appears in scenarios where a user cannot log in, such as when the app was closed unexpectedly and the only available profile activation was not cleared properly, leaving no profile to select upon relaunch. This update helps capture diagnostic information for login and profile-related issues that would otherwise go unreported.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for December 22, 2026
+iOS
+iPad
+Android
+New or enhanced feature
+New option to control call behavior when computer locks
+Users can set a dedicated "Action when computer locks" option under calling preferences to define what happens to a phone call when their computer locks. By default, this option follows the existing Meetings setting for stopping audio and video when the computer locks, which previously caused phone calls to disconnect in this scenario. This new option lets users control call behavior independently from meeting behavior.
+Existing customers can continue to rely on their current "Mute when computer locks" behavior, which follows the existing MuteWhenLockScreen setting. This behavior only changes if the new MutePhoneWhenLockScreen property is explicitly configured. For customers who have never enabled or configured the existing setting, the default is disabled, so locking Windows will not automatically mute their Zoom Phone calls in this scenario.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for December 22, 2026
+Web App
+Windows
+macOS
+Linux
+VDI
+Windows features
+New or enhanced feature
+Updated Ctrl+P Hotkey Behavior on Windows for Canvas, Paper, Sheets, and Slides
+On Windows, Ctrl+P on a Canvas, Paper, Sheets, or Slides page triggers Print for that product instead of Phone. Previously, Phone registered Ctrl+P globally on Windows, which prevented these products from using the shortcut to print. This behavior is unchanged on Mac. When a user is not actively on one of these pages, Ctrl+P continues to invoke Phone's existing behavior.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for December 22, 2026
+Windows
+Resolved issues
+Description
+Platforms
+Resolved an issue where the Usage & Adoption dashboard report showed 0 calls for a specific day and site, even though the call was present in call logs and QoS metrics.
+Web portal
+Fixed an issue for Zoom Phone where a PATCH API call to update an auto receptionist's extension number returned a "Site does not exist" error when Multiple Sites was not enabled.
+API
+Fixed an issue where calls to Common Area Phones configured to route to voicemail on no answer or busy did not enter voicemail.
+Web portal
+Fixed an issue for Zoom Phone where reassigning a license to a recovered soft-deleted user triggered an incorrect "Users on invalid calling plan" email.
+Web portal
+Fixed an issue for Zoom Phone where device offline rate alert emails displayed a Warning(Null) value instead of the actual offline rate and threshold.
+Web portal
+December 18, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Phone features
+New or enhanced feature
+Refreshed desktop app experience for Zoom Phone users
+The new Zoom Phone experience in the Zoom Workplace desktop app offers a refreshed look and more streamlined workflow. This feature is disabled by default. Account owners and admins can configure availability at the account, group, or user level using the Use updated Zoom Phone interface for desktop app setting. When enabled, admins can choose one of the following access options:
+Allow users to switch freely between classic and updated interfaces: Users can enable the updated experience at their own discretion and revert to the classic interface at any time.
+Move all users to the updated interface on their next sign-in: All users under the admin's scope are migrated to the updated experience without the option to revert.
+The updated interface includes the following changes:
+Navigation menu: Moved to a vertical top layout for a cleaner experience.
+Dial pad: Accessible as a pop-out window within the Phone tab or as a toggleable side panel.
+Speed dial: Accessible from the left sidebar of the main desktop app window, without opening Zoom Assistant.
+Starred contacts: Previously accessible as a dedicated tab, starred contacts are now accessible via a star icon next to the search field in the dial pad.
+Note: This feature is available on Zoom Workplace app version 7.2.5 and higher.
+Windows
+macOS
+November 22, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Number Management features
+New or enhanced feature
+Enhancements to spoofed number blocking
+Account owners and admins can enable or disable Block Spoofed Numbers directly from Account Management > Account Settings > Zoom Phone. When the toggle is on, a suboption allows PSTN calls whose From number matches the From number of an in-progress Zoom-originated call, supporting legitimate callback scenarios; disabling the suboption applies standard spoof-block behavior to all such calls. Admins can maintain an Allow List of trusted numbers that are never blocked by spoof logic, regardless of the toggle or suboption state; invalid number formats are rejected and duplicate entries are de-duplicated automatically. A confirmation dialog appears when the toggle is changed, and all setting changes are auditable. Accounts previously configured with the backend flag have the toggle and suboption pre-checked after migration, preserving their existing protection with no action required.
+Web portal
+November 15, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Virtual streams for custom music on hold management
+Account owners and admins can create virtual streams in the Zoom Phone asset library to connect external music-on-hold streams to Zoom Phone extensions. Virtual streams act as an intermediary layer, so if an external stream is removed, it does not need to be manually reassigned across all affected extensions. Each virtual stream can be configured with a name, description, an external stream source, and a Zoom Phone music-on-hold source as a backup when the external stream is unavailable. Admins who already have external streams assigned directly to extensions can continue using those assignments and migrate to virtual streams at their own pace. Customers will be able to use Easy on hold as the first vendor for custom music on hold.
+Web portal
+New or enhanced feature
+Migrate Zoom Virtual Agent Receptionist to AI Receptionist extension
+Account owners and admins can view and manage all existing virtual agents from a dedicated list under Phone System Management > AI Receptionists in the admin web portal. Virtual agents previously embedded within Auto Receptionists, IVR menus, Call Queues, and Shared Line Groups are migrated into this standalone view as independent extensions. Each virtual agent inherits the site assignment from the Auto Receptionist, Call Queue, or Shared Line Group it was originally associated with. Virtual agents connected to Auto Receptionists are categorized as Classic, and their names match the corresponding agent names defined in AI Studio. Auto Receptionists retain their existing extensions and phone numbers following migration.
+Web portal
+New or enhanced feature
+Enhancements to dial by extension DTMF timer settings in auto receptionist
+Account owners and admins can configure a separate DTMF inter-digit timer for dial by extension on an Interactive Voice Response (IVR), which controls how long the system waits for additional digits after a caller presses the first digit. The timer accepts values from 1 to 10 seconds and defaults to 3 seconds, and is displayed only when Allow dial by extension is enabled. This timer operates independently of the Caller Takes No Action or Says Nothing After setting; once a caller presses a first digit, the dial by extension DTMF timer governs the wait for remaining digits rather than the no-action timeout. The Greeting Prompt DTMF timer is scoped to apply only when the auto receptionist routes to an IVR with dial by extension enabled. In all other configurations, the timer is not applied and the greeting routes the call immediately. The new timer is supported in Auto Receptionist and IVR phone setting templates and is exposed through the Auto Receptionist and IVR settings API.
+Web portal
+AI features
+New or enhanced feature
+Enhancements to the Zoom AI Receptionist skills library
+Setting up skills for Zoom AI Receptionist is designed to be approachable for business owners. The skills library shows the same skills offered in the setup wizard, presented in a guided, plain-language format instead of the technical configuration that was previously required. Users who skipped a skill during setup can launch the same experience from the library and enable it without technical configuration. This helps make receptionist capabilities more accessible to small business customers who may not have worked through the older format.
+Web portal
+New or enhanced feature
+Enhancements to onboarding for Zoom AI Receptionist, connecting checkout to setup in one flow
+Purchasing and setting up Zoom AI Receptionist follows one continuous flow. When users arrive from the AI Receptionist marketing pages, checkout and free trial both list Zoom AI Receptionist as the first cart item, followed by Zoom Phone. Completing checkout leads directly into the setup wizard, which collects company details (website, uploaded files, or manually entered information) and a voice selection. The receptionist greeting populates with the business name, and each voice preview plays that same greeting. Once setup is complete, the receptionist is created, and the agent admin page opens, where skills can be added and Zoom Phone connected.
+Web portal
+New or enhanced feature
+Enhancements to knowledge base setup for Zoom AI Receptionist
+Knowledge base setup for Zoom AI Receptionist is designed to help users get started faster. The website crawler extracts business information quickly, so users can move forward without a lengthy wait. Once the crawl finishes, the extracted information displays on screen for review. Users enter their website URL, confirm the extracted details are accurate, and continue to the next step in one sitting. Faster knowledge extraction helps the receptionist reflect the business sooner, reducing wait time so users can spend more time preparing to take calls.
+Web portal
+New or enhanced feature
+AI call summary event trigger for AI workflows
+Workflow creators can configure AI workflows that are triggered the moment Zoom's AI completes a summary from the real-time transcript of a finished Zoom Phone call, without requiring the call to have been recorded. The trigger payload surfaces the full AI-generated summary as an inline text blob alongside call metadata including call direction, call type, site ID, owner ID, owner type, and participant details, giving workflow creators the context needed to act immediately without additional API calls. Workflows can be scoped at the account, site, or phone number level, and additional conditions are made available at the trigger node to apply separate logic for different call scenarios. The trigger node is also extended to include AI summary content, summary generation timestamp, etc. that workflow creators may need for further processing and other downstream actions.
+Web portal
+Call queue features
+New or enhanced feature
+Manual call selection from call queue waiting list
+Operators and dispatchers with a Customer Engagement Pack license can view all waiting callers in a call queue or shared line group simultaneously and manually select which call to answer next, bypassing standard queue order. The waiting caller list displays each caller's phone number, caller name (CNAM), and wait time, allowing operators to identify and prioritize callers based on their own contextual knowledge. Selecting a caller from the list connects the operator to that call immediately, while the remaining callers continue waiting in the queue. This capability is available in Zoom Assistant and is restricted to trusted roles such as call queue managers and operators, preventing standard agents from overriding queue order. Admins can enable manual call selection for specific queues where operational workflows require it and have visibility into when manual prioritization occurs for auditing purposes.
+Note: This feature will not be immediately available, as it is dependent on a backend server update currently scheduled for November 20, 2026.
+Windows
+macOS
+Device features
+New or enhanced feature
+Enhancements to shared line support for Cisco MPP and 9800 series desk phones
+Shared Line Appearances and Shared Line Groups can now be configured directly by account owners and admins for Cisco Multiplatform Phone and 9800 Series desk phones, without the need to submit a service ticket request.
+Note that this feature may not be available in all regions. If it is unavailable in your region, the previous configuration process will remain in place.
+Desk phones
+Device management features
+New or enhanced feature
+Unmanaged device support for account administration
+Account owners and admins can add and manage unmanaged devices within their Zoom Phone environment through the admin web portal. Unmanaged devices are those that fall outside the catalog of Zoom-certified or provisioned hardware, and this feature makes them visible and configurable alongside standard managed devices. This expansion allows organizations that rely on a mixed device environment to consolidate device oversight within a single admin interface.
+Web portal
+New or enhanced feature
+Firmware upgrade
+The following devices will receive normal new firmware upgrades. Devices will automatically reboot to upgrade the firmware:
+Yealink
+T31G, T31P, T31W, T33G, and T34W are upgraded to 124.87.3.3.
+T43U, T44U, T44W, T46U, and T48U are upgraded to 108.87.3.2.
+T53, T53W, T54W, and T57W are upgraded to 96.87.3.3.
+W80DM is upgraded to 103.87.3.4.
+W90DM is upgraded to 130.87.3.4.
+Desk phones
+New or enhanced feature
+Firmware deprecation
+The following firmware versions will be deprecated on May 31, 2027:
+124.87.3.2 for Yealink T31G, T31P, T31W, T33G, and T34W
+108.87.3.1 for Yealink T43U, T44U, T44W, T46U, and T48U
+96.87.3.2 for Yealink T53, T53W, T54W, and T57W
+Desk phones
+New or enhanced feature
+Enhancements to emergency calling in deskphone call control mode
+Users in call control mode with a connected deskphone have emergency calls routed using the deskphone's address information. When connecting to a deskphone with an unknown or unresolvable address, users receive a prompt on the Phone in the Zoom Workplace app to set an emergency address. Emergency addresses configured for a deskphone are stored in the backend and persist across restarts of the Zoom Workplace app or deskphone. When a user disconnects from a deskphone, emergency calls revert to using Phone the in Zoom Workplace app's address. If the Zoom Workplace app's location is unknown at the time of disconnection, users are immediately prompted to set an emergency address without waiting for a client restart.
+Desk phones
+Integration features
+New or enhanced feature
+Improved call update reliability for Zoom Phone for Zendesk desk phone calls
+Calls answered on a desk phone now post one complete, accurate ticket update after the call ends, with no partial or duplicate updates.
+Integrations
+New or enhanced feature
+Enhancements to the "Related To" dropdown in the HubSpot integration
+Added Leads as a selectable option in the "Related To" dropdown for Zoom Phone HubSpot integration, enabling users to associate calls and SMS with HubSpot Lead records.
+Integrations
+User features
+New or enhanced feature
+Phone call ringing event trigger for workflows
+Workflow creators can build automated Zoom Phone workflows that fire the moment a call enters a ringing state, before it is answered, declined, or missed. The trigger applies to both inbound calls, when the called party's device begins ringing upon receiving a SIP INVITE, and outbound calls, when a 180 Ringing SIP response is received from the remote end. The trigger payload includes call direction (inbound or outbound), call type (direct, transferred, or queued), caller and called phone numbers, a ringing state timestamp, and the associated site, queue, or auto-receptionist where applicable. Workflow creators can use conditions available within the trigger node itself to branch logic based on call direction or type, scoping automation to specific call scenarios rather than firing on every ringing event across the account. This trigger supports pre-answer use cases such as surfacing customer records in a CRM, alerting supervisors, or logging outbound call attempts before the call is answered.
+Web portal
+New or enhanced feature
+Enhancements to call handling device ring settings
+Users can select which device categories ring for each call type, such as direct calls, call queue calls, shared line group calls, and shared line appearance calls, from a matrix on their web settings page. The available device categories are desk and IP phones, Zoom Phone Appliance, Zoom Phone on desktop, Zoom Phone web app, and Zoom Phone mobile apps. Users with sequential ring enabled can reorder their devices using a visible drag-and-reorder control in the web settings. Admins can view and configure these settings for any user from the admin portal. Users who have not configured these settings experience no change and all device categories ring for all call types by default.
+Web portal
+New or enhanced feature
+Call connected trigger for Zoom Phone workflows
+Workflow creators can build automated workflows triggered at the moment an incoming or outgoing Zoom Phone call connects between two parties. The trigger payload includes call direction (inbound or outbound), call type (direct call, transferred call, conference addition, or indirect call through an auto receptionist, call queue, or shared line group), connection timestamp, and the site, queue, or auto receptionist the call was routed through. This context allows workflow creators to use conditions within the trigger node to branch workflow logic based on call direction or type, scoping automation to specific call scenarios rather than every connected call. Workflows can be configured at the account, site, or phone number level, giving workflow creators control over where automation is applied.
+Web portal
+Resolved issues
+Description
+Platforms
+Fixed an issue for Zoom Phone for Outreach where calls were logged twice or stayed in Ringing status in Outreach after completion.
+Integrations
+Fixed an issue for Zoom Phone for Zendesk where the Zoom Phone panel did not open automatically on incoming calls.
+Integrations
+Fixed an issue with Zoom Phone for Zendesk where agents could not look up and link calls to existing Zendesk tickets.
+Integrations
+Fixed an issue for Zoom Phone for Bullhorn where AI call summaries were delayed and did not include Quick Recap and Next Steps after call completion.
+Integrations
+Fixed an issue for Zoom Phone for Zendesk where Zendesk tickets failed to appear when receiving inbound calls.
+Integrations
+Fixed an issue for Zoom Phone where Call Queue recordings could not be played back from Call Queue Analytics, with the Play option appearing grayed out.
+Web portal
+Fixed an issue for Zoom Phone where the Buy More button in Plan Details under Users & Rooms redirected admins to the Zoom Phone pricing page instead of allowing a direct license purchase.
+Web portal
+Fixed an issue for Zoom Phone where calls made using the Zoom Workplace for Intune client on Android and iOS devices did not appear under the corresponding Native Application OS filter in Dashboard > Phone > QoS > Calls > Devices, and instead appeared under All or IP Phone.
+Web portal
+Fixed an issue where active and waiting calls routed to a Call Queue via Auto Receptionist were not displayed in the Real-Time Analytics dashboard, appearing instead as Non CQ Calls.
+Web portal
+October 18, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Enhancements to site filtering for site admins
+Account owners and admins with targeted sites assigned to their role can only view those designated sites in the filter list across main management pages in Zoom Phone. Previously, site admins could see all sites in the filter regardless of their assigned access scope, creating a disparity in what they could browse versus manage. With this update, the filter list is automatically limited to the sites defined under the admin's targeted sites configuration. This applies to the Auto Receptionist, Call Queue, Shared Line Group, Users, and Call Analytics Impact pages.
+Web portal
+New or enhanced feature
+Enhancements to plan assignment via single sign-on
+Account owners and admins can assign additional Zoom Phone plans directly through single sign-on, including the Customer Engagement Pack, Zoom Auto Dialer, Zoom Auto Dialer regional variants, Zoom Phone International Calling Plan, Zoom Phone Mobile UK plans, Epic SKUs, and Zoom Phone for Microsoft Teams. Previously, these plans were not available for assignment through single sign-on, requiring separate provisioning workflows. Admins can also perform these assignments using the Zoom Phone API, providing greater flexibility in how plans are managed across an organization.
+Web portal
+New or enhanced feature
+Enhancements to contact search filters in Zoom clients
+Account owners and admins can enable a group policy setting to activate filters in Zoom Phone contact search. When enabled, admins can also turn on a "My site" filter option, which scopes contact search results to users within the same site. Admins can configure which filter is selected by default. This setting is supported across desktop, and mobile apps.
+Web portal
+New or enhanced feature
+Enhanced site admin controls for Zoom Phone management
+Site admins can access improved administrative capabilities for managing Zoom Phone environments, including Alerts and Notifications, Wallboard Management, and Subscription Center functionality. The enhanced interface provides granular control over communication types including Calls, SMS, Push to Talk, and Fax within the logs section, and supports enterprise deployment with more intuitive tools for streamlined administration. Admins with Zoom Phone Customer Engagement Pack permissions can also access comprehensive reports through the Reports section.
+Web portal
+Device features
+New or enhanced feature
+Primary line configuration for desk phones
+Account owners and admins can configure a primary line for desk phones in the Zoom web portal, establishing a default outbound line for users who manage multiple lines. The setting is available in the user and common area detail page and is supported on the Poly Edge-E series (minimum required firmware version: 8.6.1). When a primary line is set, all outbound calls from the device default to the designated line, providing consistent caller ID presentation.
+Desk phones
+New or enhanced feature
+Enhancements to local sign-in for common area phones with installer code
+Account owners and admins can generate an installer code at the account or site level through the web portal to deploy common area desk phones without matching MAC addresses to specific extensions. An admin must manually generate the code, which expires after 3 months. During installation, an authorized person can dial *90 from an unassigned device, enter the common area extension, and then enter the installer code to authenticate and apply the correct configuration to the device. This extends the existing local sign-in workflow to common area extensions, providing deployment parity with user accounts on desk phones.
+Desk phones
+New or enhanced feature
+Certified devices
+Zoom Phone supports the following IP phone devices. Account owners and admins can add these devices to the Zoom web portal as part of the provisioning process:
+AudioCodes
+C436HD
+Poly Edge
+V200
+V250
+V250 Plus
+V400
+V450
+V650
+V800
+V850
+Desk phones
+Device management features
+New or enhanced feature
+Firmware upgrade
+The following devices will receive normal new firmware upgrades. Devices will automatically reboot to upgrade the firmware:
+AudioCodes 405HD is upgraded to version 2.2.16.753.
+Poly Rove B1/B2/B4 DECT base station, 20/30/40 DECT handset, and R8 DECT repeater are upgraded to version 8.0.13.
+Desk phones
+Integration features
+New or enhanced feature
+Silent enterprise deployment support for the Microsoft Teams plugin
+IT admins can deploy the Zoom for Microsoft Teams plugin silently and without end-user interaction using enterprise distribution tools. Installation does not require end users to manually download or launch an executable, nor does it prompt for local administrator credentials or security approval. After deployment, the plugin is available to end users when they open Microsoft Teams. Admins can verify deployment success and identify failed installations through their distribution tooling, supporting enterprise-scale rollouts, upgrades, and failure reporting.
+Integrations
+New or enhanced feature
+Enhancements to Zendesk custom objects integration
+In continuation to the Zendesk announcement, all customers must immediately enable the new custom object toggle via Zoom App Marketplace > Zoom Phone for Zendesk > Manage > Configure app.
+Integrations
+New or enhanced feature
+Enhancements to the "Related To" dropdown in the HubSpot integration
+Added Leads as a selectable option in the Related To dropdown for Zoom Phone HubSpot integration, enabling users to associate calls and SMS with HubSpot Leads alongside Contacts, Companies, Deals, and Tickets.
+CTI connector
+New or enhanced feature
+Enhancements to Chrome extension compatibility with the Bullhorn Candidate List
+Zoom Phone Chrome extension supports Bullhorn's new Candidate List with click-to-call and call logging.
+CTI connector
+New or enhanced feature
+Enhancements to calling from Microsoft Teams without a pairing code
+Account owners and admins can configure the Zoom Phone Plug-in to allow users to make Zoom Phone calls from Microsoft Teams without entering a pairing code. This option appears as a nested setting under the existing Zoom Phone Plug-in configuration and applies to all users covered by the account-level plug-in settings. When enabled, the pairing-code prompt is suppressed after plug-in installation and after users sign out and back into Microsoft Teams. The setting is off by default and becomes unavailable when the parent Zoom Phone Plug-in setting is disabled.
+Integrations
+Number Management features
+New or enhanced feature
+Launch of Free Trial numbers for Zoom Phone (India and Japan)
+Account owners and admins can activate free trial phone numbers for India and Japan without requiring KYC verification. Accounts become eligible to add up to two free trial phone numbers depending on either or both of the following eligibility criteria, subject to Zoom's country-specific policies: provisioned free trial licenses or provisioned paid licenses. These numbers become operational immediately upon assignment to users, auto receptionists, or call queues.
+For India, assigning free trial licenses does not require a validated business address, and assigning free trial numbers to users does not trigger end-user KYC verification. To prevent misuse of unverified numbers, PSTN calling is restricted wherein free trial numbers can only call and receive calls from trusted external contacts added to the same account.
+Admins can add up to five trusted external contacts per country, each verified through a one-time password delivered via SMS or IVR. Free trial numbers are automatically revoked when the trial period ends.
+Web portal
+User features
+New or enhanced feature
+Spam warning integration for Movius identified spam calls
+Zoom Phone can display spam warnings for calls based on carrier-provided intelligence from Movius. When Movius provides a spam classification, Zoom Phone displays the corresponding warning to the user if auto-mark spam is enabled.
+Windows
+macOS
+Linux
+iOS
+iPad
+Android
+VDI
+Zoom Phone Appliances
+New or enhanced feature
+Contacts tab redesign with in-call tools available to Customer Engagement Pack users
+The redesigned Contacts experience is available to users with the Zoom Phone Customer Engagement Pack add-on. It transforms contact viewing and management with simplified navigation, a cleaner interface, new features, and improved terminology.
+You can search for contacts and select multiple to start engagements like group chats or meetings. Clicking a contact opens their profile card in a right panel, showing contact info and an organization chart.
+The left navigation includes All contacts, Starred, Contact requests, and Groups. Groups may include external contacts, your company directory, Zoom Rooms, and more. You can also create your own contact groups and sync contacts from a connected Google, Exchange, or Office 365 account.
+With the Customer Engagement Pack add-on, specialized in-call functionality is built in: while on a call, hovering over a contact in the Contacts tab surfaces actions such as call transfer and voicemail, so you can act without leaving the contact list.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for October 30, 2026
+Windows
+macOS
+Linux
+Resolved issues
+Description
+Platforms
+Resolved an issue where the Zoom Phone Usage Report > By Users displayed incorrect site assignments for users. When a call queue and its member belonged to different sites, calls to the call queue could record the wrong site for the call queue or user (e.g., the call queue's site showing as the user's site, or vice versa) in both manually generated and scheduled reports. Site assignments now reflect each user's current configuration in the Zoom admin portal.
+Web portal
+Note: The Manual call selection from call queue waiting list feature has been removed and will be available in a future release.
+September 20, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Changed feature
+Zoom Phone Corporate Directory credential rotation notice
+Zoom Phone periodically rotates credentials as part of ongoing security practices. Over the next three months, Zoom will conduct a scheduled credential rotation for Zoom Phone devices. Customers are advised to keep all devices with an assigned extension, including user and common area devices, online whenever possible.
+Desk phones
+Changed feature
+Poly Edge-E: EAP authentication deprecation notice (PVOS 8.6.1)
+Poly is deprecating several EAP authentication methods in Poly Edge-E (PVOS 8.6.1). This vendor-side change may impact 802.1X and/or Wi-Fi connectivity for Zoom Phone users on affected devices. Refer to Poly documentation for details and recommended actions before upgrading.
+Desk phones
+Admin features
+New or enhanced feature
+Remote sign-out for common area smartphones in the admin portal
+Account owners and admins can sign out one or multiple Shared Mobile Experience app devices remotely from the Zoom Web Portal, under Phone and Devices on the Smartphone tab. When a device's app is force-closed, reinstalled, or has its data cleared without a proper sign-out, the common area extension assignment can become locked and unavailable for reassignment. This remote sign-out capability allows admins to recover those locked assignments without physical access to the device. Bulk sign-out supports up to multiple selected smartphones in a single action, and each action requires confirmation before proceeding, as it cannot be reversed. This applies to devices running iOS, iPadOS, and Android.
+Web portal
+New or enhanced feature
+Outbound SMS policy for Zoom Virtual Agent Receptionist extensions
+Account owners and admins can send automated appointment reminders, booking confirmations, and follow-up messages to customers by enabling SMS within the Zoom Virtual Agent Receptionist onboarding wizard. When SMS is enabled, a new SMS/MMS policy is automatically applied to the phone number assigned to the Zoom Virtual Agent Receptionist extension on the Zoom Phone side, with no manual steps required in the Zoom Phone admin portal. The Zoom Phone admin portal surfaces this policy as read-only; standard Manage Rules sub-settings do not apply to receptionist extensions and are not displayed, as SMS content rules are controlled on the Zoom Virtual Agent side. Each outbound message sent by the receptionist appears as a conversation entry in the Zoom Phone SMS log and as a line item in the charge log, with international messages billed at the destination country rate. If a customer replies to the receptionist number, the message is visible in the SMS log but no automated response or routing occurs. This feature is available to US accounts only and requires a valid 10DLC campaign assigned to the receptionist number through Zoom Phone Number Management.
+Web portal
+New or enhanced feature
+Enhancements to SMS consent management
+Account owners and admins can view and manage 10-Digit Long Code (10DLC) consent policies directly within the SMS Compliance Management of the admin portal, which was previously called SMS Consent Management. Customers can now manage campaign opt-in and opt-out settings through the consent management section, and any phone numbers added to the campaign are reflected in the policy. Policies associated with 10DLC campaigns are labeled with a tag for quick identification, and admins can add or remove phone numbers from these policies, with a warning that removing a number will restrict SMS capabilities. Admins cannot add 10DLC numbers to non-10DLC policies, to prevent compliance mismatches. Admins cannot add 10DLC numbers to non-10DLC policies, to prevent compliance mismatches. The disclaimer functionality in consent management has also been updated; the previous auto-append behavior has been modified to align with the new disclaimer settings.
+Web portal
+New or enhanced feature
+Enhancements to routing rules for user and group-level assignment
+Account owners and admins can assign existing Routing Rule to one or more User Groups from the Routing Rules configuration page in the Zoom Phone admin portal, enabling differentiated dial plan behavior without modifying site-level or account-level configurations. Adding a user to a group with an assigned Routing Rule automatically applies that rule to the user. When a user belongs to multiple groups with conflicting Routing Rule assignments, the system applies the most recently assigned group's rule and surfaces a conflict warning to the admin. The rule detail view displays all assigned users and groups, and admins can remove assignments in bulk, reverting affected users or groups to site-level routing immediately without affecting the rule definition. Removing a group assignment does not affect individual user-level assignments within that group.
+Web portal
+New or enhanced feature
+Enhancements to business name field for emergency addresses
+Account owners and admins can add an optional business name to emergency address records in Zoom Phone, providing public safety answering point personnel with clearer caller identification during emergency calls. For US and Canada emergency calls, the entered business name populates the Caller name field for the PSAP personnel; when the field is left blank, the current behavior remains unchanged. This field has no effect on addresses provisioned through Zoom Phone native carriers in non-US and non-Canada countries, where the existing carrier KYC process already captures business identification. Users who are members of the internal safety response team will see the business name displayed above the emergency address in the Zoom Workplace app when receiving an incoming call notification.
+Web portal
+New or enhanced feature
+Centralized email domain restriction for phone notifications
+Account owners and admins can enable a new "Restrict access to ZP assets by email domain" toggle under Account Settings Zoom Phone Email Notification to limit email recipient selection across all Zoom Phone email notification types to addresses from the account's verified domains. When the toggle is enabled, any email address that does not match a verified domain immediately stops receiving notifications and is flagged as non-compliant in the configuration interface, without being deleted. Admins must manually re-select compliant addresses to restore delivery, and a warning is surfaced at the time of enabling if no verified domains are configured on the account. End users with personal notification addresses outside verified domains are similarly restricted and cannot add new non-compliant addresses. When the toggle is disabled, previously blocked addresses resume receiving notifications without requiring re-configuration. Contact Zoom Support to enable this feature. This feature must be enabled by Zoom.
+Web portal
+AI features
+New or enhanced feature
+Personal and sensitive data redaction for call summaries
+Account owners and admins can configure automated redaction of personal and sensitive data within AI call summaries and transcriptions. The feature provides administrative controls to select specific Personal and Sensitive Data Groups that will be applied across multiple communication channels including recordings, voicemail, videomail, SMS, MMS, and summary content. Redacted information appears in call history with data group identifiers replacing the original sensitive content. Admins can customize which data categories to redact based on their organization's privacy requirements. This functionality helps organizations protect confidential information while maintaining the utility of AI-generated call insights.
+Web portal
+New or enhanced feature
+Natural language phone settings management through ZoomMate
+Users can manage their personal Zoom Phone configuration directly from ZoomMate without navigating the Zoom web portal or Zoom Workplace app settings separately. By typing a natural language request, users can change or check settings across call forwarding, business hours, voicemail, call queue membership, delegation, intercom, desk phone preferences, ringtones, calling preferences, and tab visibility. ZoomMate applies the change through a Model Context Protocol and confirms the new state in plain language, or returns the current setting value when the user asks a question. If a request is ambiguous, ZoomMate asks a clarifying question before applying any change, and surfaces a clear message if a setting is controlled by an admin. Checking or querying a setting is free; applying a configuration change requires ZoomMate credits.
+Windows
+macOS
+iOS
+iPad
+Android
+Call queue features
+New or enhanced feature
+Self-service Call Queue discovery for frontline and retail deployments
+Account owners and admins can enable Call Queue discovery, allowing users and Common Areas to find and join Public Call Queues for their Zoom Phone site directly from the desktop or mobile app, without being pre-assigned as members through the admin web portal. Call Queues must be explicitly marked as Public by an admin before they appear to users, and only licensed users on the same site as the Call Queue can discover and join them. Users and Common Areas can join multiple Call Queues simultaneously and leave at any time, with membership changes reflected immediately in the admin web portal's member list. All join and leave events are captured in an audit log, giving admins visibility into worker participation across Call Queues.
+Windows
+macOS
+iOS
+Android
+Device features
+New or enhanced feature
+Zero touch provisioning support for Ubiquiti IP phones
+Account owners and admins can provision Ubiquiti/Unifi IP phones using zero-touch provisioning through the admin web portal. The feature supports three certified models: G3 Touch Enterprise, G3 Touch Pro, and G3 Touch Wall. Admins can select these Ubiquiti/Unifi devices from a dropdown menu during the provisioning process. The supported devices provide single-line functionality with basic call features, Cloud Failover, and Nomadic E911 (LLDP approach). This enhancement simplifies the deployment of these IP phone models within Zoom Phone environments.
+Desk phones
+New or enhanced feature
+Multiple calling features for Cisco MPP series and 9800
+With expanded calling capabilities, Cisco MPP and 9800 series IP phones can now support advanced telephony workflows, including Prem-to-Cloud environments and multi-line team configurations. Users assigned to Cisco MPP or 9800 series IP phones will benefit from enhanced call handling features that optimize the device for complex enterprise workflows, such as shared line management and call park scenarios. This update introduces the following enhancements to improve call control and daily communication:
+Multiple-line appearance support: Enables users to manage and monitor multiple line appearances on a single device, supporting advanced workflows such as shared line and Boss/Admin configurations.
+Shared Line Appearance (SLA) / Shared Line Group (SLG) private hold: Allows users on SLA and SLG configurations to place a call on private hold, ensuring the held call cannot be retrieved by other members sharing the line. Contact Zoom Support to enable this feature.
+Aimed Call Park support: Introduces targeted call parking, allowing users to park a call to a specific extension or slot for directed retrieval.
+Group Call Pickup support (Prem to Cloud): Enables users to answer calls ringing on other extensions within their pickup group, aligned with the BroadSoft/BroadWorks definition to streamline team call handling.
+Desk phones
+New or enhanced feature
+Firmware upgrade
+The following devices will receive normal new firmware upgrades. Devices will automatically reboot to upgrade the firmware:
+Audiocodes
+445HD and C450HD are upgraded to version 3.5.7.10.3.
+Grandstream
+GXV3450, GXV3470, and GXV3480 are upgraded to version 1.0.5.35.
+Poly
+Edge-E100, Edge-E220, Edge-E300, Edge-E320, Edge-E350, Edge-E400, Edge-E450, Edge-E500, and Edge-E550 are upgraded to version 8.6.1.0067 via an available firmware update rule only.
+Desk phones
+Changed feature
+Firmware deprecation
+The following firmware versions will be deprecated on March 31, 2027:
+3.5.0.139 for AudioCodes 445HD and C450HD
+3.5.1.89 for AudioCodes 445HD and C450HD
+8.4.1.0068 for Poly Edge-E100, Edge-E220, Edge-E300, Edge-E320, Edge-E350, Edge-E400, Edge-E450, Edge-E500, and Edge-E550
+After this date, the firmware version will no longer be supported. Customers are advised to upgrade to a supported firmware version to continue receiving updates, security fixes, and full Zoom Phone functionality.
+Desk phones
+New or enhanced feature
+Enhancements to silent alarm behavior for desk phones
+Account owners and admins can use silent alarm functionality on desk phones with updated call behavior. When a silent alarm is triggered, no ringback audio is played to the person pressing the button, allowing the alarm to remain discreet. If the silent alarm call fails, the system does not automatically failover to 911 or 933. This functionality is only available on the following devices:
+Cisco
+CP7841
+CP8851
+CP8861
+Yealink
+T33G
+T46U
+T54W
+Desk phones
+New or enhanced feature
+Enhancements to decertification awareness in the add device workflow
+Account owners and admins will see a warning label when adding a device that is targeted for decertification in Zoom Phone. The label appears inline during the add device workflow, alerting admins before the device is added to their account. This tag is consistent with the existing decertification indicators displayed in the phones and devices list view, providing a uniform experience across the admin portal. Admins can use this information to make informed decisions about which devices to deploy within their organization.
+Desk phones
+New or enhanced feature
+Certified devices
+Zoom Phone supports the following IP phone devices. Account owners and admins can add these devices to the Zoom web portal as part of the provisioning process:
+Ubiquiti/Unifi
+G3 Touch Enterprise
+G3 Touch Pro
+G3 Touch Wall
+Desk phones
+Integration features
+New or enhanced feature
+Enhancements to Zoom Phone for HubSpot manual call assignment for matched inbound calls
+Zoom Phone for HubSpot now includes two new fields in notes section. Assigned To: Shows which HubSpot Contact the call is logged to. Editable for unknown numbers. Related To: Helps you to link calls to extra Deals, Tickets, or Companies (if admin-enabled).
+Integrations
+New or enhanced feature
+Enhancements to WhatsApp messaging in the CRM widget
+Users can log WhatsApp Business messages from Zoom Phone to HubSpot. This enhancement allows WhatsApp Business messaging activity to be captured in HubSpot, providing users with a more complete history of customer interactions within the CRM. WhatsApp messaging requires Zoom Workplace; the CRM Zoom Phone widget does not support sending or receiving messages.
+Integrations
+New or enhanced feature
+Cross-Tab Data Sync for HubSpot Zoom Phone Widget
+When users have multiple tabs open, clicking Save in the HubSpot Zoom Phone widget on one tab automatically syncs the outcome, type, comments to the backend and when they open another tab HubSpot Zoom Phone widget, they will see those updates. The data from whichever tab saved last by user will be saved in HubSpot.
+Integrations
+Number Management features
+New or enhanced feature
+Alphanumeric sender ID registration for Australian SMS numbers
+Account owners and admins in Australia can register one or more Alphanumeric Sender IDs (AID) through the Zoom admin portal under SMS Setup. AID is a way to show a company or brand name on outbound SMS messages, customers can either use AID or number to generate sms and sender ID will be reflected as AID or number basis how the sms is generated. Registration requires business verification, a declared usage purpose (transactional or promotional), sample message submission, and a signed Letter of Authorization for carrier review. Each alphanumeric sender ID supports up to 11 alphanumeric characters with at least one letter and no spaces or special characters, and enters a pending status until carrier approval is granted. Approved sender IDs must be explicitly assigned to specific users or SMS-capable entities. End users with an assigned AID and Number can toggle between their Australian mobile number and the alphanumeric sender ID when composing SMS. Alphanumeric sender IDs are one-way; recipients cannot reply directly to the sender name.
+Web portal
+Online Fax features
+New or enhanced feature
+Enhancements to fax support in Workflow Automation
+Users can set up automated workflows in Zoom Workflow Automation that trigger when a fax is received on Zoom Phone. Available actions include sending an email, sending a personal chat message, sending an SMS from a Zoom Phone direct inward dialing number, making a phone call from a Zoom Phone direct inward dialing number, or downloading the fax file to a configured third-party storage service. This allows users to receive timely notifications and automatically store incoming faxes without manual intervention. When Workflow Automation initiates a phone call or SMS as part of a workflow, the corresponding call and SMS logs reflect that the action was performed by Workflow Automation rather than the user.
+Windows
+macOS
+iOS
+Android
+Shared line group features
+New or enhanced feature
+Enhancements to caller ID selection for shared line groups
+Account owners and admins can select a specific phone number, including the main auto receptionist number, as the outbound caller ID for phones configured in a shared line group. The expanded caller ID options are available via account/site/shared line group policy settings. This gives admins greater flexibility to assign the correct outbound caller ID, where phones require a number that reflects the appropriate location or department.
+Web portal
+SMS features
+New or enhanced feature
+Enhancements to SMS message visibility and delivery status
+Users can view individual message timestamps on mobile, bringing the experience in line with the existing desktop behavior where timestamps are accessible on hover. Transient failures trigger an automatic retry before surfacing an error to the user and queues pending messages for delivery once connectivity recovers. Sent and received messages are now visually distinguished by left and right alignment, consistent with standard SMS conventions across both desktop and mobile apps.
+iOS
+Android
+User features
+New or enhanced feature
+Enhancements to summary with post-call transcript retention
+Post-call transcript retention is an extension of the summary admin policy toggle, thus no new admin control is introduced, and applies automatically when the toggle is enabled at the account, site, group, or phone user level. Transcript retention follows the same retention period as the call summary, and both records are deleted simultaneously when the policy expires or the record is removed. Customers can access users' transcript through API.
+API
+Zoom Virtual Agent features
+New or enhanced feature
+Enhancements to virtual agent management with standalone extension support
+Account owners and admins can view and manage all existing virtual agents from a dedicated list under Phone System Management > Agents in the admin web portal. Virtual agents previously embedded within Auto Receptionists, IVR menus, Call Queues, and Shared Line Groups are migrated into this standalone view as independent extensions. Each virtual agent inherits the site assignment from the Auto Receptionist, Call Queue, or Shared Line Group it was originally associated with. Virtual agents connected to Auto Receptionists are categorized as Classic, and their names match the corresponding agent names defined in AI Studio. Auto Receptionists retain their existing extensions and phone numbers following migration.
+Web portal
+Resolved issues
+Description
+Platforms
+Fixed an issue where outgoing calls in the Bullhorn integration did not display contact names in call history, while incoming calls from the same number correctly showed the contact. Contact names now properly sync for both incoming and outgoing calls.
+Integrations
+Fixed an issue in the Dynamics integration where the Relate To field could not distinguish between contacts with duplicate names. The dropdown now displays mobile numbers next to contact names for accurate identification and activity assignment.
+Integrations
+Resolved an issue where receiving a new SMS message would automatically scroll the conversation list to the newest message, interrupting users who were viewing older conversations
+Windows
+Resolved an issue where the caller's name appeared as garbled text on the incoming call screen when a call was transferred from Zoom Virtual Agent to Zoom Phone
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue causing the desktop app to crash when attempting to dial out using Zoom Phone on Ubuntu 22.04 and 24.04 systems
+Linux
+Resolved an issue where a contact's mobile phone number would not display on the first search, requiring users to search a second time before the number became available
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue where the copy function was not working as expected for longer Zoom Phone live transcriptions
+Windows
+Resolved an issue where calls were being automatically answered from the call queue
+macOS
+Resolved an issue where the AI chat panel automatically opened during calls, blocking the proximity sensor and leading to accidental button presses
+Android
+Android (Intune)
+Resolved an issue where Zoom Phone search suggestions displayed outdated extension information
+iOS
+iOS (Intune)
+Resolved an issue preventing users from uploading files from their local drive to Online Fax
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue where users received a transfer failure message with call failure code 4102701 on the initial warm transfer attempt
+Windows
+Fixed an issue where Click-to-Call failed for certain phone numbers in the Zoom Phone Bullhorn integration, returning an HTTP 500 error. The integration now correctly validates and processes all phone numbers through the PBX Web service.
+Integrations
+Fixed an issue where calls initiated through HubSpot "Call" Tasks would auto-dial immediately even when "Disable Click to Call" was enabled. The Zoom Phone widget now properly respects the Click to Call setting for task-based calls.
+Integrations
+Note: The Separate audio settings for Zoom Phone and Zoom Meetings and Spam warning integration for Movius identified spam calls in the admin portal features were rolled back and will be available in an upcoming release.
+August 16, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Changed feature
+Firmware deprecation
+The following firmware versions will be deprecated on March 31, 2027:
+Firmware version 6.4.6 for Poly VVX101, VVX150, VVX201, VVX250, VVX301, VVX311, VVX350, VVX401, VVX411, VVX450, VVX501, and VVX601.
+Firmware version 6.4.7 for Poly VVX101, VVX150, VVX201, VVX250, VVX301, VVX311, VVX350, VVX401, VVX411, VVX450, VVX501, and VVX601.
+After this date, these firmware versions will no longer be supported. Customers are advised to upgrade to a supported firmware version to continue receiving updates, security fixes, and full Zoom Phone functionality.
+Desk phones
+Admin features
+New or enhanced feature
+Enhancements to auto call recording access control settings
+Account owners and admins can manage access privileges for Auto Call Recording using checkboxes rather than manually adding users to an access member list. This update aligns the Auto Call Recording access control model with the existing ad hoc recording framework, making privilege assignment more straightforward. For new accounts, access, download, and delete permissions are enabled by default. Existing account data is automatically migrated to the updated framework.
+Web portal
+AI features
+New or enhanced feature
+Voicemail escalation workflows with AI
+Account owners and admins can create Agentic Workflows for Zoom Phone that trigger automatically when a voicemail is received and remains unheard past a configurable time threshold. The recommended workflow pattern includes a delay node, a Get Voicemail Status node, and a condition node that checks the real-time status of the voicemail before any escalation action is taken. If the voicemail was listened to or deleted during the delay window, the escalation is suppressed. If the voicemail remains unheard, the workflow proceeds with one or more escalation actions, including forwarding the voicemail, sending a Zoom chat message, sending an SMS, sending an email, or creating a ticket in a downstream system. Voicemail metadata such as caller number, timestamp, and duration is available as dynamic tokens in escalation message templates. The workflow can be applied at the account, site, or individual phone number level.
+Web portal
+New or enhanced feature
+Post-call structured summary workflow templates
+Account owners and admins can create and access Agentic Workflow templates that convert Zoom Phone call transcripts into consistent, structured summaries and log them directly into downstream systems after every call ends. Each such template includes a call-ended trigger, an AI Reasoning node with customizable headings, and one or more action nodes that write output to platforms such as Salesforce, ServiceNow, or Confluence. The headings within the AI Reasoning node prompt are fully editable, allowing admins to adapt the template to their organization's specific reporting and documentation needs. Each workflow can be enabled or disabled independently of other Agentic Workflows.
+Web portal
+Analytics features
+New or enhanced feature
+Enhancements to Team SMS report First Reply Time and Handling Time calculations
+Account owners and admins will see First Reply Time and Handling Time in the Team SMS report calculated using business hours only, excluding weekends and after-hours intervals from both metrics. The calculation references the business hours already configured on the receiving Call Queue or Auto Receptionist, so no additional setup is required. A thread where an inbound SMS arrives Friday evening and the first agent reply occurs Monday morning reflects only the elapsed business hours, not the full weekend interval. If a Call Queue or Auto Receptionist has no business hours configured, both metrics continue to use wall-clock time. Historical First Reply Time and Handling Time records are recalculated retroactively to reflect the corrected logic. The Team SMS report and its CSV export include an inline description indicating that both metrics are based on business hours from the Call Queue or Auto Receptionist configuration. Contact Zoom Support to enable the flag sms_first_reply_time_business_hour_config. This feature must be enabled by Zoom.
+Web portal
+Device features
+New or enhanced feature
+Shared line call hold and retrieval on Yealink DECT devices
+Account owners and admins can set up shared line groups on Yealink DECT devices so that incoming calls ring multiple handsets at the same time, and any worker in the group can answer the call. Workers can place an active call on hold, and all other handsets in the group display a visual indicator showing which lines are active, ringing, or on hold, without requiring workers to navigate deep into device menus. This allows workers to verbally communicate or visually identify a specific held line position and retrieve the call from any device in the group. Multiple simultaneous held calls are supported, making the feature suited for high-call-volume environments such as retail stores, small businesses, and front-line worker settings.
+Desk phones
+Device management features
+New or enhanced feature
+Firmware upgrade
+The following devices will receive normal new firmware upgrades. Devices will automatically reboot to upgrade the firmware:
+Poly
+Note: These devices will upgrade to firmware version 6.4.8.0731.
+VVX101
+VVX150
+VVX201
+VVX250
+VVX301
+VVX311
+VVX350
+VVX401
+VVX411
+VVX450
+VVX501
+VVX601
+Yealink
+T5X series
+Note: The firmware upgrade to version 96.87.3.2 will be released on a Canary Release cadence (starting from August). The new version will also be available via new firmware rule options.
+T53
+T53W
+T54W
+T57W
+DECT models
+Note: These devices will upgrade to the following firmware versions:
+W70B (146.87.3.6)
+W53H (88.87.3.3)
+W56H (61.87.3.3)
+W57R (118.87.3.3)
+W59R (115.87.3.3)
+W59R Pro (121.87.3.2)
+W73H (116.87.3.3)
+W78H (16.87.3.3)
+Desk phones
+New or enhanced feature
+Enhancements to firmware update rules for Yealink T5 conference phones
+Account owners and admins can manage V87 firmware upgrades for Yealink T5 conference phones directly from the Firmware Update Rule section of the admin portal at the account or site level. V87 includes critical security fixes that address vulnerabilities present in earlier firmware versions. Once a Yealink T5 device is upgraded to V87, the firmware cannot be downgraded by any method, including firmware rules or local provisioning configurations. The firmware update control is disabled by default, giving admins the opportunity to review deployment readiness before proceeding.
+Desk phones
+New or enhanced feature
+Enhancements to common area phone business and closed hours settings
+Account owners and admins can configure how Common Area phones handle inbound calls when busy on another call, for both Business Hours and Closed Hours. When a call arrives while the Common Area phone is in use, admins can choose between enabling call waiting (the default) or returning a busy signal to the caller. This update addresses scenarios such as fax machines connected via an ATA, where a busy signal is required so the originating device can retry the fax. These settings are also available in Common Area templates and through the REST API for add and update operations.
+Desk phones
+New or enhanced feature
+Option to disable desk phone LLDP packets on PC port for Poly Edge E devices
+Poly Edge E desk phones now support the option to disable LLDP packets on the PC port. By default, these phones continue to forward LLDP packets to the PC port, maintaining the same behavior as current production. When disabled, the Zoom Workplace desktop app receives LLDP information only from the upstream switch, resulting in more accurate location data. Contact Zoom Support to disable LLDP packets on the PC port.
+Desk phones
+Integration features
+New or enhanced feature
+WhatsApp Business message logging in Microsoft Dynamics
+Users can log WhatsApp Business messages from Zoom Phone to Microsoft Dynamics. This enhancement allows WhatsApp Business messaging activity to be captured in Microsoft Dynamics, providing users with a more complete history of customer interactions within the CRM. WhatsApp messaging requires Zoom Workplace; the CRM Zoom Phone widget does not support sending or receiving messages.
+Integrations
+New or enhanced feature
+Team SMS synchronization and activity logging for Microsoft Dynamics call queue numbers
+Users can synchronize Team SMS messages associated with Zoom Phone call queue numbers to Microsoft Dynamics. Team SMS conversations for supported call queue numbers are logged as activities in Microsoft Dynamics, providing users with a more complete record of customer communications within the CRM.
+Integrations
+New or enhanced feature
+Support for multiple MMS image attachments in the HubSpot integration
+Users can send multiple images in an MMS message from the Zoom Phone widget in HubSpot, including when the combined attachments exceed 1 MB. This enhancement provides greater flexibility when sharing multiple images with contacts directly from the Zoom Phone integration.
+Integrations
+New or enhanced feature
+Plugin-based Zoom Phone app for Microsoft Teams
+Account owners and admins can enable a new plugin-based Zoom Phone experience within Microsoft Teams using a new setting under the Microsoft Teams integration section. The plugin-based app supports core Zoom Phone capabilities directly within Teams, including making and receiving calls, and advanced call controls. The setting is disabled by default, and existing customers remain on the current Workplace app-dependent experience unless the setting is explicitly enabled.
+Integrations
+New or enhanced feature
+Enhancements to fax support in the Zoom Phone widget for Microsoft Teams
+Users working within Microsoft Teams can send faxes, receive and view inbound faxes, and check fax history and delivery status directly from the Zoom Phone App inside Teams.
+Integrations
+New or enhanced feature
+Enhanced Zoom Phone directory search for dialing and call transfers in Microsoft Dynamics
+Users can search for Zoom Phone directory users when dialing a number or transferring a call from the Zoom Phone integration in Microsoft Dynamics. Search results include matching Zoom Phone directory users, making it easier to find and connect with internal contacts directly from the CRM integration.
+Integrations
+New or enhanced feature
+Enhanced recording control behavior when recording is restricted for Zoom Phone CRM
+When a recording policy prevents users from stopping a call recording, the Stop Recording control is disabled and appears greyed out. This enhancement provides users with a clear visual indication that recording cannot be stopped due to the configured recording policy.
+Integrations
+New or enhanced feature
+Direct access to Zoom Phone SMS conversations from the HubSpot activity timeline
+Users can select an SMS activity in the HubSpot timeline to open the corresponding full message thread in the Zoom Phone widget. This enhancement allows users to quickly move from a logged SMS activity to the complete conversation without manually locating the thread in the Zoom Phone integration.
+Integrations
+Resolved issues
+Description
+Platforms
+Resolved an issue where exported Call Queue Analytics .csv reports incorrectly appended "(Deleted)" to all user names in column A, despite the names displaying correctly in the admin portal.
+Web portal
+Note: The Separate audio settings for Zoom Phone and Zoom Meetings and Remote sign-out for common area smartphones in the admin portal features were rolled back and will be available in an upcoming release.
+August 5, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+SMS features
+New or enhanced feature
+A2P SMS registration and messaging support for Japan
+Account owners and admins can enable A2P SMS messaging on Japan-based numbers by completing the required SMS registration process. This process requires providing the purpose of use, consent methods, message content, usage hours, and estimated monthly sending volumes. The SMS feature works with both native and BYOC (Bring Your Own Carrier) numbers. For BYOC numbers, customers must provide documentation demonstrating their authority to use the applicable number to enable SMS capabilities. All SMS activity is tracked through comprehensive logs and reports that capture SMS-related fields with filtering capabilities similar to those available for voice calls.
+Web portal
+July 20, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Number Management features
+New or enhanced feature
+Introducing Zoom for Microsoft Operator Connect
+Zoom for Microsoft Operator Connect allows customers to provision eligible Zoom-managed phone numbers for use with Microsoft Teams through the supported Operator Connect integration. Administrators can manage eligible numbers from the Zoom web portal and, where supported, move numbers between Zoom Phone and Microsoft Teams without onsite hardware.
+Web portal
+July 19, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Changed feature
+Transition to new call history system
+As part of an ongoing transition, Zoom Phone's legacy call history system will be gradually phased out. Users must upgrade to the latest client to use the new call history; all existing features remain available. Admins should note that the Classic view in admin call log will be deprecated. Developers still using the call log API should upgrade to the new call history API.
+Web portal
+Device management features
+New or enhanced feature
+Firmware upgrade
+The following devices will receive normal new firmware upgrades. Devices will automatically reboot to upgrade the firmware:
+Cisco:
+CP6821, CP6851, CP6861, CP6871, CP7811, CP7821, CP7832, CP7841, CP7861, CP8811, CP8832, CP8841, CP8851, and CP8861. For the firmware rule, the previous 12.0(7) version will be replaced directly with 12.0(7)SR5.
+CP8845 and CP8865. For the firmware rule, the previous 12.0(7) version will be replaced directly with 12.0(7)SR2.
+DP9841, DP9851, DP9861, and DP9871 are upgraded to version 4.1(1)SR1.
+Poly
+Trio 8500 and Trio 8800. For the firmware rule, the previous 7.2.8.0090 version will be replaced directly with 7.2.8.0096.
+Yealink
+Note: The Yealink firmware updates are released on a Canary Release cadence starting in July, with the new versions also available as firmware rule options.
+T31G, T31P, T31W, T33G, and T34W models receive version 124.87.3.2.
+T43U, T44U, T44W, T46U, and T48U models receive version 108.87.3.1.
+Desk phones
+New or enhanced feature
+Firmware deprecation
+Firmware version 3.4.1 for Cisco DP9841, DP9851, DP9861, and DP9871 will be deprecated on January 31, 2027. After this date, the firmware version will no longer be supported. Customers are advised to upgrade to a supported firmware version to continue receiving updates, security fixes, and full Zoom Phone functionality.
+Desk phones
+New or enhanced feature
+Enhancements to Yealink T3 and T4 conference phone firmware version management
+Account owners and admins can upgrade Yealink T3 and T4 conference phones to V87 firmware through the Firmware Update Rule section of the admin portal, configurable at both the account and site level. V87 firmware contains critical security fixes required for Yealink T3 and T4 devices. This feature will be available on a Canary Release cadence starting in July.
+Note: Once a device is upgraded to V87, it cannot be downgraded to any previous firmware version by any means, including firmware rules or local provisioning.
+Desk phones
+New or enhanced feature
+Enhancements to Quality of Service reporting for Poly Edge E series phones
+Account owners and admins can view Quality of Service data on the Zoom Phone dashboard when calls are made using Poly Edge E series phones with the Opus codec. Previously, MOS CQ and MOS LQ scores were only reported when calls used the G.711 or G.722 codec, leaving dashboard data incomplete for Opus codec calls. With this update, Poly Edge E series phones send the required MOS CQ and MOS LQ parameters for Opus codec calls, populating the dashboard with accurate call quality metrics. This feature is enabled by default. Device provisioning configuration is required for the phones to send the Quality of Service interval data.
+Web portal
+New or enhanced feature
+Certified devices
+Zoom Phone now supports the Yealink W59R Pro DECT handset. To provision this device, add a supported DECT base station to the Zoom web portal, then connect the W59R Pro to it.
+Web portal
+Desk phones
+Number Management features
+New or enhanced feature
+Outbound caller line identification support for cloud peering numbers
+Account owners and admins can enable Bring Your Own Carrier - Cloud numbers for outbound caller line identification, allowing these numbers to be shared across products for outbound calls. This applies to all number types and countries, and covers assigned Bring Your Own Carrier - Cloud numbers. Assigned numbers span all use cases, including users, call queues, auto receptionists, call answering rules, and shared line groups. Numbers must be tagged to support multiple concurrent calls, sharing across products for outbound caller line identification, and outbound functionality to be eligible.
+Web portal
+Online Fax features
+New or enhanced feature
+Email body content support for email to fax
+Zoom Phone users with Online Fax enabled can send fax content directly within email bodies using HTML or plain text formatting, expanding beyond the previous attachment-only limitation. Additionally, email-to-fax functionality becomes available to all Zoom users rather than being limited to specific user groups.
+Note: The ability to send plain text and HTML emails (without attachments) will be deployed the weekend of July 26, 2026.
+Windows
+macOS
+Linux
+iOS
+iPad
+Android
+VDI
+Phone features
+New or enhanced feature
+Enhancements to incoming call caller ID name display
+Users receiving incoming calls on Zoom Phone see the caller's phone number instead of generic caller ID name labels such as "Wireless Caller," "Verified," or "Location" when no contact name is available. For internal extension-to-extension calls, the caller ID name is sourced from the company directory and displays the caller's extension name and extension number. For external incoming PSTN calls, the client resolves the caller ID name using a priority order "from VIP contact at the highest priority down to third-party caller ID name at the lowest" applied consistently across all platforms including desktop, mobile, Zoom Phone Appliances, and desk phones.The fixed priority order is documented in Zoom Phone support documentation for admin reference and is not configurable in the admin portal or by users. These changes apply to accounts with the Manage Caller ID operator flag enabled. This feature must be enabled by Zoom.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for July 20, 2026
+Web app
+Windows
+macOS
+Linux
+iOS
+iPad
+Android
+VDI
+Zoom Phone Appliances
+Desk phones
+Zoom Virtual Agent features
+New or enhanced feature
+Dedicated extension identity for the Zoom Virtual Agent Receptionist in Phone System Management
+Account owners and admins can manage the Zoom Virtual Agent Receptionist (ZVAR) as a standalone extension within Zoom Phone System Management, similar to a human agent user. Each virtual agent extension supports directly assignable phone policies, including automatic call recording and transfer descriptions for dynamic call routing to Zoom Phone using metadata. Recording access is limited to account admins, with recordings stored on the Zoom Virtual Agent side and subject to configurable data retention periods for both recordings and transcriptions. A traffic-splitting option allows admins to gradually route a portion of inbound calls to the virtual agent alongside existing call routes, providing a lower-risk adoption path. Traffic splitting option only applies to calls directly to ZVAR. If the call routes from a call queue, shared line group, or auto receptionist to ZVAR, it will still fully route to ZVAR. Existing deployments are migrated automatically, and auto receptionists previously configured with a virtual agent routing option appear directly in their classic lists within Phone System Management. If the Zoom Virtual Agent voice license expires, affected routing options are disabled until the license is renewed.
+Web portal
+Resolved issues
+Description
+Platforms
+Resolved an issue where users with the Phone Super Admin custom role received a permission error when setting up emergency routing using temporary numbers from the local number pool. This occurred due to a backend permission configuration.
+Web portal
+Note: The Real-time transcription and note capture during phone calls feature was rolled back and will be available in an upcoming release.
+June 22, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+AI features
+New or enhanced feature
+Retirement of the "AI Companion" name
+The AI Companion name has been retired and will no longer be in use. The AI features previously available under the AI Companion brand (Meeting Summaries, Chat Compose, Scheduling Assistance, Smart Recording, etc.) will remain available throughout Zoom Workplace. As a part of this change, the AI Companion settings page has been renamed to AI.
+Web portal
+Web app
+Windows
+macOS
+Linux
+iOS
+iPad
+Android
+June 21, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Changed feature
+Decertification of certain IP Phone models
+Starting in June 2026 the hardware models listed below will enter a decertification process due to security requirements. Account owners and admins receive web portal banner notices and email notifications identifying devices in their account that are operating on SHA1-only encryption cipher sets, which no longer meet current security requirements. The communications will outline the impact and recommended actions. Additionally, models in the decertification scope will no longer appear in the phone model drop-down menu, so account owners and admins will be unable to add new devices using these model profiles.
+AudioCodes IP phones (405HD, 450HD and RX50)
+AudioCodes MP-1xx ATA gateways
+Poly VVXD230 and legacy OBi 300/500 ATA gateways
+Web portal
+Admin features
+New or enhanced feature
+Virtual agent management within phone system administration
+Admins can create and configure Virtual Agents as independent phone system entities with dedicated extension numbers and optional phone numbers assigned to specific sites. The management interface supports adding Virtual Agents through onboarding wizard and fractional traffic to control % of traffic go to ZVAR. Policy controls include recording settings with configurable data retention for recordings and transcriptions. This comprehensive management system provides administrators with centralized control over Virtual Agent deployment and functionality.When an organization has a ZVA license, the transfer information option becomes available across all extensions — including CSV upload and download. This allows large deployments with many auto receptionists to define how ZVA routes calls back to Zoom Phone, using the transfer information as a routing reference.
+Web portal
+New or enhanced feature
+Simplified call routing with custom agent group distribution in call queues
+Account owners and admins can use the new Group Rotating (Custom Groups) call distribution method to define custom agent groups with configurable membership directly within a single Zoom Phone Call Queue. Calls are distributed sequentially across groups in order, moving to the next group if the call is not answered within the configured interval, reusing existing Group Rotating settings such as ring duration, overflow routing, and hold settings. This eliminates the need to chain multiple call queues together to simulate escalation logic, reducing the total number of queues required in large deployments. Admins can add or remove groups and assign agents through both the admin web portal and the Zoom Phone provisioning APIs. This is particularly useful for large enterprises managing distributed call centers across multiple branches or product lines.
+Web portal
+New or enhanced feature
+Issued end-of-life for Cisco 6800 series and certain Audiocodes certified devices
+Several device models are issued end-of-life (EOL) notices in the Zoom web portal. The EOL status will be displayed in the table view when attempting to add the device and on the device detail page. These device models include:
+Cisco
+6821
+6851
+AudioCodes
+MP112
+MP114
+MP124
+RX50
+Desk phones
+New or enhanced feature
+In-Portal Toll-Free porting and expanded International number pool access
+Account owners and admins can access, via the web portal, a new toll-free number porting experience and expanded number pool inventory access for international markets.
+Web portal
+New or enhanced feature
+Enhancements to SMS campaign registration with guided question flow
+Account owners and admins registering an SMS campaign in the Web Admin Portal are presented with a guided question flow that pre-fills three sections of the Campaign Registration form: Campaign Description, Consent to SMS Messaging, and Sample Messages. Before accessing the Campaign Description field, admins select one or more use cases from a set of options such as Customer Notifications, Appointment Reminders, and Marketing Promotions, which generates a structured, carrier-compliant description. A second question prompts customers to select from available consent collection modes; based on their selections, additional options are presented, and the consent message is auto-generated accordingly. The auto-generated consent message cannot be edited directly — changes can only be made by updating the previous consent selections. Sample messages are pre-filled with use-case-specific templates that include the account's brand name and opt-out language, and an inline warning appears if either element is removed during editing. Sample messages fields remain fully editable, guided answers persist in draft state. This feature applies to US and Canada campaign registrations only.
+Web portal
+New or enhanced feature
+Enhancements to keyword search on the Phone and Devices page
+Account owners and admins can perform faster and more targeted searches on the Phone and Devices page through a updated search experience that organizes lookup criteria into distinct device-specific and user-specific categories. Device attribute searches, including MAC address and IP address, are set as the default for all accounts. Admins can switch to user attribute searches, such as by extension or Common Area name, via a dropdown menu. The system remembers each admin's last selected search category, reducing repetitive navigation steps across sessions.
+Web portal
+New or enhanced feature
+Enhancements to device management restrictions for Zoom Phone
+Account owners and admins can restrict Zoom Phone content access on desktop and mobile to managed devices only, using Zoom Device Management (ZDM). Managed devices are defined by the entries listed under Device Management in the device list. When a user logs in from an unmanaged device, access to recordings, call summaries, SMS/MMS attachments, and voicemail is restricted, similar to IP access control behavior. This control applies across Mac, Windows, Linux, VDI, iOS, iPadOS, and Android platforms. The feature is disabled by default. This feature must be enabled by Zoom.
+Web portal
+New or enhanced feature
+Enhanced call management with country-based blocking and approved contact lists
+Account owners and admins can whitelist specific phone numbers and restrict calls by country when using the block external calls feature. Admins can create approved contact lists at the account level, so important calls reach designated Zoom Phone users even when external call blocking is enabled. The feature also allows administrators to block calls from multiple countries while permitting calls from designated regions. This feature also allows customers to block calls from certain internal extensions. This feature will also allow customers to mark a call as threat which will allow them to define a specific call handling destination for those calls. Admins can also restrict users from being able to use blocked lists. Blocked calls are displayed in call logs for monitoring and audit purposes. This enhancement provides granular control over incoming communications while maintaining connectivity with essential contacts.
+Web portal
+AI features
+New or enhanced feature
+IP address range restriction for call summaries
+Account owners and admins can configure trusted IP address ranges to control whether users can access AI Call Summaries when using the Zoom web portal, desktop and mobile apps, and admin portal. The system detects the user's current IP address and, if it falls outside the admin-defined range, suppresses call summary content in the call log and blocks access to the summary detail view. Users operating within a trusted IP range are subject to the standard admin-defined permissions governing viewing, editing, sharing, and downloading of summaries. This feature is available across desktop, mobile, web, and desk phone platforms.
+Web portal
+New or enhanced feature
+Enhanced Phone AI panel dismissal options
+Users can select the Do not show again option when closing the Phone AI Panel during active calls. When users choose this option, the panel will not automatically appear in future calls, regardless of their summary settings, and the preference is saved at the user level across all platforms. Users who opt out can still manually access the Call Question Panel through call controls or menus when needed. This enhancement reduces interruptions for users who prefer not to see the panel during active calls.
+iOS
+Android
+New or enhanced feature
+AI-powered captions and summaries for Zoom Push to Talk
+Account owners and admins can enable AI-powered features for Zoom Push to Talk channels, including caption support and automated summary reporting. Users can view captions in English for conversations. The AI summary functionality allows users to receive summaries of channel activity via email. Admins can configure daily or weekly summary reports that analyze channel activity, operational issues, customer concerns, and overall team sentiment, with customizable delivery schedules and recipient lists.
+Web portal
+Analytics features
+New or enhanced feature
+Enhanced real-time member availability tracking with calling details
+Account owners and admins with Customer Engagement Pack can access improved member availability reports that provide comprehensive real-time insights into agent performance and call queue activity. The enhanced reports show which specific Call Queue an agent is handling calls for, along with the calling number details when agents are actively on phone calls. Admins can filter the view to display only available members and see aggregated opt-in and opt-out member statistics across selected call queues. The system preserves date and time selections when admins transition between Call Queue Analytics real-time time and Member Performance views, and includes detailed agent metrics within the member availability interface. These enhancements enable better oversight of call queue operations and agent productivity.
+Web portal
+Device features
+New or enhanced feature
+Grandstream GXV34xx series certification for Zoom Phone
+Zoom Phone supports the following devices. Account owners and admins can add this phone to the Zoom web portal as part of the provisioning process.
+Grandstream
+GXV3450
+GXV3470
+GXV3480
+Notes:
+Basic SIP calling features are available across all three certified models.
+Cloud failover is outside the scope of this certification.
+There is a known limitation where the device does not accept an empty line in a key slot; Grandstream has indicated this behavior may be addressed in a future update.
+Web portal
+Desk phones
+Device management features
+New or enhanced feature
+Firmware upgrade
+The following devices will receive normal new firmware upgrades. Devices will automatically reboot to upgrade the firmware:
+Grandstream
+Note: These devices will upgrade to firmware version 1.0.5.29.
+GXV3450
+GXV3470
+GXV3480
+Note: These devices will upgrade to firmware version 1.0.7.64.
+GRP2601
+GRP2602
+GRP260
+GRP2604
+Yealink
+Note: These devices will upgrade to firmware version 192.87.3.2.
+T88V
+T88W
+Note: This device will upgrade to firmware version 91.86.3.7.
+VP59
+Note: Firmware version 143.87.3.2 will be added to the drop-down list of available firmware rules for this device.
+CP965
+Web portal
+New or enhanced feature
+Certified devices
+Zoom Phone supports the following IP phone devices. Account owners and admins can add these devices to the Zoom web portal as part of the provisioning process:
+Grandstream
+GXV3450
+GXV3470
+GXV3480
+Yealink
+T88V
+T88W
+Yealink SIP Phone T88V/W series expansion module
+EXP55
+Web portal
+Desk phones
+Integration features
+New or enhanced feature
+ServiceNow Australia: Zoom Phone works without legacy CTI dependency
+Zoom Phone for ServiceNow has been validated for the ServiceNow Australia release using OpenFrame, without requiring the legacy CTI Softphone plugin, CTI demo setup, or /cti.do flow. New and upgraded customers can continue using sign-in, inbound/outbound calls, screen pop, call logs, call history, voicemail, recordings, SMS, and click-to-dial.
+Integrations
+New or enhanced feature
+Multiple contact selection for Microsoft Dynamics integration inbound calls
+When an inbound Zoom Phone caller matches multiple CRM contacts, Dynamics can show a list of matching contacts instead of opening none. Agents can review the matches and open the right CRM record when selection is available. Requires Incoming or outbound Call popup enabled. If Auto Log Calls is enabled, configure Inbound call logging when multiple contacts match as Log to selected contact or Log to all contacts.
+Integrations
+New or enhanced feature
+Microsoft Dynamics: display call times in local timezone
+Admins can now choose whether Zoom Phone call start and end times are written in UTC or the configured local timezone. Use Display call times in local timezone. Default is Off, which keeps today's UTC behavior. Turn it On to write local time with timezone details, such as BST, GMT, or UTC offset, including daylight saving time handling.
+Integrations
+New or enhanced feature
+Hands-free voice calling for Zoom Phone on iOS
+Users can initiate and accept Zoom Phone calls using voice commands through Siri on iOS without interacting with the device screen. Supported commands include phrases such as "Call John Smith on Zoom Phone," and incoming calls can be accepted or declined entirely by voice. Calls are routed through Zoom Phone when the feature is enabled, providing consistent and predictable behavior separate from Zoom Meetings routing. The feature is compatible with Apple CarPlay, supporting hands-free calling scenarios while driving. Account owners and admins can configure default routing behavior and enable or disable the feature to align with organizational requirements. Hands-free calling with Android Auto will be released later.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for June 22, 2026
+iOS
+Integrations
+New or enhanced feature
+Enhancements to ServiceNow integration certification and regional support
+Zoom Phone integration now supports ServiceNow Australia release.
+Integrations
+New or enhanced feature
+Enhancements to call queue logging behavior for Microsoft Dynamics integration
+Admins can now choose whether inbound Zoom Phone Call Queue/SLA/SLG calls create CRM logs for every queue contact or only the agent who answered. Go to marketplace.zoom.us > Manage > Added Apps > Microsoft Dynamics > Configure App. Turn Auto Log Call on, then set Log Calls to to All CQ/SLA/SLG contacts or Answered Contact only. Default remains All CQ/SLA/SLG contacts.
+Integrations
+New or enhanced feature
+Enhancements to Apple CarPlay calling experience
+Users can make Zoom Phone calls directly from Apple CarPlay using voice commands, speed dial, or recent call history. Incoming calls are displayed within the in-vehicle interface, where users can accept or decline them using steering wheel controls, touch input, or voice commands via Siri. Missed calls appear in the recent calls list, allowing users to return calls without handling their mobile device. In-call controls including mute, unmute, and end call are supported through the in-vehicle interface. Zoom Phone integration with Android Auto will be released later.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for June 22, 2026
+iOS
+Integrations
+Phone features
+New or enhanced feature
+Self-service channel creation and discovery capabilities for Push to Talk
+Account owners and admins can configure public and hidden channel types for Push to Talk, reducing manual provisioning requirements. Users can discover and join public channels directly from their Zoom Workplace mobile app without admin pre-assignment, while hidden channels remain accessible to users who know the exact channel name. Users with appropriate permissions can create channels from the Zoom app, with channels automatically set to public by default. The feature supports monitoring up to 5 active channels simultaneously and allows users to leave channels they joined independently.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for June 22, 2026
+iOS
+iPad
+Android
+New or enhanced feature
+Phone-only mobile client experience for focused user workflows
+Account owners and admins can enable a phone-only user interface on the Zoom Phone mobile client for eligible users, removing all non-phone elements such as Home, Chat, Mail, Calendar, Docs, and Meetings from the client. Only Zoom Phone functions are displayed, including the keypad, call history, lines, voicemail, SMS, Push to Talk, fax, and contacts. This setting is managed through the account-level operator flag, which is disabled by default, and is configured at the group level using Zoom Phone-specific group settings to support large-scale provisioning. Admins can also designate a secondary focus — SMS or Push to Talk — to surface that function prominently in the bottom navigation bar. The phone-only experience applies only to paid Zoom Phone Pro, Metered, or Unlimited users and supports all existing sign-in methods, including SSO. Certain workflows incompatible with this mode, such as escalating a call to a meeting, are disabled. This feature must be enabled by Zoom.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for June 22, 2026
+iOS
+Android
+New or enhanced feature
+Multiple calling features for Grandstream GRP260x Series
+With many new calling features, the GRP260x deskphones can now be used for multiple workflows such a Boss/Admin and advanced users. Users assigned to Grandstream GRP260x series IP phones will benefit from expanded telephony capabilities that optimize the device for multiple advanced workflows, such as Boss/Admin configurations. This update introduces the following enhancements to streamline device management and daily communication:
+Time zone support: Automatically synchronizes the device time zone with the user profile or common area to eliminate manual setup.
+Hot-desk support: Enables flexible workspace management by allowing users to securely log into any device.
+Shared line support & Monitoring (shared line support): Enhances team visibility and collaboration with comprehensive shared line capabilities.
+Public & Private call park support: Maximizes call routing flexibility with both global and restricted parking options.
+Aim call park support: Introduces targeted call parking to streamline specific queue workflows.
+Outbound called name display support: Provides immediate access to contact names directly on the screen during outbound dialing.
+Last caller (forward/transfer) information display support: Delivers critical caller context by showing historical information for forwarded or transferred calls.
+Note: With the introduction of the these new features, the Grandstream Feature Codes option will automatically be disabled on the devices so Zoom feature codes will take precedence. Any local configuration for line keys may be replaced by Zoom Web Portal configuration changes.
+Desk phones
+New or enhanced feature
+Enhancements to contact search filters in Zoom Phone
+Zoom Phone users will now have an option to use contact search filters. Users can filter contact search results by three categories: All, Company Contacts, and My Contacts. The Company Contacts filter surfaces internal users with phone numbers, Zoom Phone extensions across all sites, and external contacts based on admin-configured visibility settings. These filters are available across desktop, mobile, and web clients during pre-call, active call, and transfer scenarios. When a search returns no results in the selected filter, results from other filters are displayed automatically.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for June 22, 2026
+Web app
+Windows
+macOS
+Linux
+iOS
+iPad
+Android
+VDI
+Zoom Phone Appliances
+New or enhanced feature
+Enhancements to common area call queue opt-in and opt-out
+Users on shared Common Area devices, including IP phones, Zoom Phone Appliances, and devices enrolled in the Shared Mobile Experience, can opt in and out of Call Queues by dialing the existing DTMF code *85 followed by the Call Queue extension. This extends the opt-in/out capability that was previously available only to individual licensed users. This feature applies to Common Areas assigned a Pro or equivalent paid calling plan with a Call Queue assignment.
+Desk phones
+New or enhanced feature
+Broadcast channels for Push to Talk
+Account owners and admins can enable a broadcast channel type for Push to Talk, allowing authorized users such as store managers and supervisors to send one-way audio messages to multiple channels simultaneously. Broadcast messages take precedence over other active transmissions across those channels. This channel type is disabled by default and can be enabled through the admin web portal and API. Admins can assign broadcast permissions to specific users within the account.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for June 22, 2026
+iOS
+iPad
+Android
+User features
+New or enhanced feature
+Enhancements to number porting experience for users
+Clearer porting status messages, ability to edit in-progress ports and ports with errors, and improved wording in porting flow.
+Web portal
+New or enhanced feature
+Cellular companion billing integration
+Users can enable Cellular Companion to route incoming Zoom Phone calls to their mobile devices, with calls charged according to Pay As You Go rates. The feature requires Pay As You Go billing to be enabled on the account before activation. When calls are directed to cellular numbers in countries where billing is not supported, the system automatically routes them to voicemail and logs the activity for administrative review. An onboarding wizard in the Zoom Workplace desktop and mobile apps helps users discover and configure this functionality, extending Zoom Phone accessibility across multiple devices.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for June 22, 2026
+Windows
+macOS
+Linux
+iOS
+iPad
+Android
+VDI
+Zoom Virtual Agent features
+New or enhanced feature
+ZVA Receptionist Variables display in Zoom Phone pop-up windows and incoming notification window
+Users can view variables captured during Zoom Virtual Agent (ZVA) interactions when calls are transferred to Zoom Phone through pop-up windows or incoming notifications. When users have Launch an external app or URL for incoming calls enabled, the pop-up displays both static contact information and variables collected during the ZVA call flow. Zoom Virtual Agent admins can control which specific variables are shared with Zoom Phone users. This enhancement provides users with comprehensive call context and dynamic information beyond basic caller identification.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for June 22, 2026
+Windows
+macOS
+Linux
+iOS
+iPad
+Android
+New or enhanced feature
+Call summaries and notifications for missed Zoom Virtual Agent calls
+Users who rely on Zoom Virtual Agent for after-hours call handling can view missed call notifications with summarized descriptions of caller inquiries. When filtering call history by Summary, users can identify missed calls from Zoom Virtual Agent and review concise explanations of what callers were seeking. The feature is available on the desktop app. Users can quickly determine whether calls are from new customers seeking services or existing customers with issues requiring follow-up. This visibility into missed call context reduces delays and improves callback efficiency.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for June 22, 2026
+Web app
+Windows
+macOS
+Linux
+Note: The Enhanced Phone AI panel dismissal options feature is only available on Android and iOS at this time. It will be available on Windows, macOS, and Linux in an upcoming release.
+June 1, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+AI features
+New or enhanced feature
+Enhanced AI-powered assistance and retrieval capabilities
+Users can ask questions and receive answers directly through the AI panel for their Zoom Phone services. AI understands phone features, including calls, voicemails, and SMS functions. Additionally, AI can also analyze events from call logs to provide contextual information. Users can request call summaries, identify missed calls by line type, and access relevant support articles. This expanded AIC capability provides personalized assistance for phone service management and call analysis.
+Zoom Workplace app
+May 17, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+Changed feature
+Enhancements to warm transfer tracking in call history
+Account owners and admins and users can access enhanced call history that differentiates between connected and unconnected outbound calls while providing comprehensive warm transfer information. The improved call logs track the complete transfer process, showing call origins, transfer completion status, and recipient response details across multiple call scenarios. Users receive appropriate caller identification based on transfer completion status, with additional transfer context displayed in call details. Admin views include complete call flow tracking from initial connection through transfer events, with clear result categorization for each call leg. These enhancements deliver better call tracking accuracy and improved visibility into call outcomes for both routine calls and complex transfer scenarios.
+Web portal
+New or enhanced feature
+Enhanced call anonymization for dashboard views
+Account owners and admins can apply call anonymization settings to dashboard displays, extending the existing anonymization feature beyond its current scope. When calls are placed by extensions, these calls are completely removed from the extension tab rather than simply anonymized. The anonymization also prevents caller information from being accessible through APIs and webhooks. This enhancement provides more comprehensive privacy control across all administrative interfaces and data access points.
+Web portal
+New or enhanced feature
+Enhanced alert system for holiday hours management
+Admins can create alerts and notifications for holiday hours updates and creation through the Alerts and notifications section. The alert functionality extends beyond deletion to include comprehensive monitoring of holiday schedule changes. The feature is available with a default disabled state, allowing admins to enable notifications based on their operational needs. This enhancement provides better visibility and control over holiday schedule management.
+Web portal
+AI Companion
+New or enhanced feature
+Customizable DTMF code for AI call summary on IP phones
+Account owners and admins can customize the DTMF code for AI Call Summary functionality on IP phones through account-level Phone settings. The default DTMF code is set to *24 but can be changed to resolve conflicts with existing custom codes. The system performs validation checks to prevent conflicts with other existing codes during configuration. The feature is labeled Desk Phone Call Summary in the admin web portal. This customization ensures all customers can access AI-powered call summaries on hardware phones without disrupting their existing DTMF workflows.
+Desk phones
+Device features
+New or enhanced feature
+Enhanced emergency location tracking via BSSID for Grandstream WiFi phones
+Users with supported Grandstream WiFi phones can experience improved emergency location services through BSSID detection technology. When their device connects to a different network location, the system automatically identifies the change and presents a confirmation prompt to verify the new emergency address. This functionality is currently available for non-DECT Grandstream WiFi phones, specifically WP836.
+Desk phones
+New or enhanced feature
+Call forwarding synchronization for Poly Edge E series IP phones
+Users can synchronize call-forwarding settings between their Zoom Workplace app and Poly Edge E-series IP phones. When call forwarding sync is enabled, the IP phone's local call forwarding is disabled, and only the Always forward option remains available, while Busy and No answer options are hidden. The feature applies to all user lines when multiple DIDs are configured, with only the primary line's forwarding number editable and others view-only. Call forwarding status is indicated on both the delegator's and delegate's phones in shared line arrangements, though delegates cannot edit the delegator's settings.Notes:
+Known issue, on Poly Edge E devices, although the call forwarding number can be edited and saved, the number is not updated on some lines. This will be resolved in a future release.
+If one line on the device is set for call forwarding sync, all lines will lose call forwarding no answer/busy options.
+In the scenario where two executives with one assistant, the server falsely sends a forward status display to the executive who does not enable the call forward sync. Once the executive enabled call forward sync, the assistant line will also disable the busy/noAnswer for the local forward. This will limit to a corner case when the executive sets up a call forward sync and the assistant also needs to set up local call forward with busy/no answer option simultaneously
+Desk phones
+Device management features
+New or enhanced feature
+Firmware upgrade
+The following devices will receive normal new firmware upgrades. Devices will automatically reboot to upgrade the firmware:
+AudioCodes
+Note: These devices will upgrade to firmware version 7.40A.604.077 (LTS), manual upgrade only.
+MP-1288
+Yealink
+Note: These devices will upgrade to firmware version 180.87.3.3.
+AX83H
+AX86R
+Desk phones
+Emergency calling features
+New or enhanced feature
+Improved emergency location management with shared ELIN support and enhanced search capabilities
+Account owners and admins can configure emergency services with enhanced location management capabilities across US and Canadian sites. The system supports sharing ELIN numbers between multiple locations within these regions, reducing administrative overhead and improving resource utilization. Search functionality has been refined to deliver more reliable results when looking up cities and emergency service locations. Admins can include switchport and LLDP information during location setup through the API, matching capabilities available in batch location operations. Role-based access has been updated to allow Phone Super Admins to manage emergency alerts and notifications without requiring additional system management permissions.
+Web portal
+General features
+New or enhanced feature
+Enhanced call redaction capabilities for sensitive destinations
+Users and admins benefit from automatic call log redaction when dialing specific Australian support helplines, including services for domestic violence, family counseling, and youth support. The system automatically removes call destinations from reporting modules, administrative dashboards, and individual call histories across devices and applications. Standard call charges apply according to existing rate models, but destinations remain hidden from organizational visibility. This capability provides privacy protection for individuals accessing confidential support services.
+Web portal
+Integration features
+New or enhanced feature
+Fax functionality in Zoom Phone widget for Smart Embed & some CRM integrations
+Users with fax-enabled Zoom Phone accounts can send outbound faxes, receive inbound faxes, and view fax history directly from the Zoom Phone widget in Smart Embed, events for fax coming soon.The Fax tab has now been added to phone widget in ServiceNow and Dynamics.
+Integrations
+New or enhanced feature
+Enhancements to HubSpot activity compatibility with Auto Dialer Notes
+Zoom Phone for HubSpot now supports Zoom Auto Dialer Notes in both HubSpot activity bodies and Zoom Phone HubSpot widget comments. Auto Dialer Notes are clearly separated using standard start/end markers and can coexist with Zoom Phone metadata, manual comments, Zoom Revenue Accelerator (ZRA) Insights, and AI Companion (AIC) Call Summary. Repeated updates replace the existing notes block instead of creating duplicates.
+Integrations
+New or enhanced feature
+Assign to and relates to for unknown inbound calls in the HubSpot integration
+Zoom Phone for HubSpot now lets users assign unknown inbound call logs to an existing or new HubSpot Contact when Auto Contact Create is OFF and no match is found. Admins can enable the new Related To option to associate the call with a Contact or Company. The setting is OFF by default, preserving existing call logging behavior unless enabled.
+Integrations
+Resolved issues
+Description
+Platforms
+Fixed an issue affecting Zoom Phone Smart Embed users sending zp-input-sms events.
+Web portal
+April 19, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Changed feature
+Usage-based billing implementation for SMS messaging services
+All new customers using SMS with a US/CA metered plan or BYOC number will be charged on a per-message basis, similar to how voice minutes are metered. Any usage driven by API with the underlying extension having a BYOC number or a metered plan will be subject to the same metered policy. Customers using SMS with the US/CA unlimited calling plan will continue to use unlimited SMS, subject to the fair usage policy. Existing customers will not be impacted during the contract term. Changes for existing customers will take effect at the next contract cycle.
+Web portal
+Changed feature
+Removal of Session Border Controller license alerts
+Account owners and admins will no longer receive Session Border Controller certificate expiration alerts in their notifications. The system temporarily removes these alerts to address feedback from enterprise customers who found them confusing. Admins can continue managing their Session Border Controller configurations through the standard administrative interface.
+Web portal
+AI Companion
+New or enhanced feature
+Enhanced AI-powered assistance and retrieval capabilities
+Users can ask questions and receive answers directly through the AI Companion (AIC) panel for their Zoom Phone services. The panel understands phone features, including calls, voicemails, SMS, fax, and dialer functions. Additionally, this can also analyze events from call logs to provide contextual information. Users can request call summaries, identify missed calls by line type, and access relevant support articles. This expanded AI capability provides personalized assistance for phone service management and call analysis.
+Zoom Workplace app
+Device features
+New or enhanced feature
+Shared line support for Cisco MPP and 9800 series IP phones
+Account owners and admins can configure Shared Line Appearance (SLA) and Shared Line Group (SLG) features on Cisco Multi-Platform Phone (MPP) and 9800 series devices. The feature adopts Cisco SIP messaging protocols to provide functionality comparable to Poly and Yealink devices without requiring Cisco MPP firmware updates. Admins can set up shared lines that allow multiple users to monitor and handle calls on the same line extension. The implementation provides compatibility with the latest MPP and PhoneOS versions. This enhancement enables customers to maintain their existing Cisco phone investments while accessing advanced shared line capabilities.
+Note: This feature must be enabled by Zoom.
+Desk phones
+Device management features
+New or enhanced feature
+Issued end-of-life for Poly certified devices
+Several device models are issued end-of-life (EOL) notices in the Zoom web portal. The EOL status will be displayed in the table view when attempting to add the device and on the device detail page. These device models include:
+ATA adapters:
+OBi 300/302
+OBi 504/508
+Conference phones:
+Trio 8800
+Trio 8500
+VVX 250
+VVX 350
+VVX450
+VVX EM50 Expansion Module
+VVX 101
+VVX 201
+VVX 301/311
+VVX 401/411
+VVX 501
+VVX 601
+VVX 150
+VVX Gen 1 (VVX 300/310/400/410/500/600)
+VVX D230
+Edge-B10
+Edge-B20
+Edge-B30
+Desk phones
+New or enhanced feature
+Firmware upgrade
+The following devices will receive normal new firmware upgrades. Devices will automatically reboot to upgrade the firmware:
+AudioCodes
+Note: Users must manually install firmware 7.28A.356.277.
+M500Li
+MP-504/MP-508
+Cisco
+Note: These devices will upgrade to firmware version 11.3(2).
+ATA-191/ATA-192
+Poly
+Note: These devices will upgrade to firmware version 8.5.0.1491.
+Edge-E100
+Edge-E220
+Edge-E300
+Edge-E320
+Edge-E350
+Edge-E400
+Edge-E450
+Edge-E500
+Edge-E550
+Poly
+Note: These devices will upgrade to firmware version 9.4.0.1491.
+TrioC60
+CCX400
+CCX500
+CCX505
+CCX600
+CCX700
+Yealink
+Note: These base station devices will upgrade to the following firmware versions:
+Yealink W70B (146.87.3.5)
+Yealink W80DM (103.87.3.3)
+Yealink W90DM (130.87.3.3)
+Note: These handset devices will upgrade to the following firmware versions:
+Yealink W53H (88.87.3.2)
+Yealink W56H (61.87.3.2)
+Yealink W57R (118.87.3.2)
+Yealink W59R (115.87.3.2)
+Yealink W73H (116.87.3.2)
+Yealink W78H (16.87.3.2)
+Note: Older PVOS firmware versions 8.3.1.0614 and 9.2.0.15437 for Poly devices will be deprecated on October 31, 2026.
+Web portal
+New or enhanced feature
+Certified devices
+Zoom Phone supports the following IP phone devices. Account owners and admins can add these devices to the Zoom web portal as part of the provisioning process:
+Yealink
+T87W
+T85W
+T77U
+T74W
+T74U
+T73W
+T73U
+Yealink SIP PhoneT7/T8 series expansion module
+EXP55
+Desk phones
+Integration features
+New or enhanced feature
+SMS automation triggers and actions through Zapier integration
+Zoom Phone's Zapier integration supports two-way SMS:
+Use incoming Zoom Phone SMS as a Zap trigger to update external apps or send emails
+Send Zoom Phone SMS as a Zap action based on triggers from external apps
+Integrations
+New or enhanced feature
+New Zapier integration actions for AI summaries and contact management
+Users can leverage two new Zapier actions that expand Zoom Phone's integration capabilities with external systems. The Get AI Summary action uses a Call ID to retrieve AI-generated summaries with topics, keywords, call duration, and timestamps from completed phone calls. The Push External Contacts action accepts contact fields, including names, phone numbers, emails, company information, and tags to add or update external contacts in Zoom Phone's database. Both actions handle errors gracefully, manage duplicate contacts, and return confirmation messages or contact IDs upon successful completion. The integration uses OAuth authentication to maintain secure API connections and includes comprehensive documentation with sample payloads and use cases. These enhancements improve productivity by automating post-call processing and maintaining consistent contact directories across multiple platforms.
+Integrations
+New or enhanced feature
+Enhanced contact matching for inbound calls in the Bullhorn integration
+Agents using the Bullhorn integration can resolve multiple contact matches through an interactive selection pop-up during inbound Zoom Phone calls. Previously, when multiple contact records existed for an incoming caller's number, no contact information would appear. The new pop-up displays all matching contacts in a scrollable list that does not block call controls, allowing agents to answer, decline, or manage calls normally. When agents select a contact from the list, the system opens the corresponding CRM record and logs the call to that specific contact. The feature activates only when the Contact popup setting is enabled and maintains existing behavior for single matches and no matches.
+Integrations
+New or enhanced feature
+Automated Zendesk ticket creation for system voicemails
+Agents and supervisors receive automatic Zendesk ticket creation for voicemails left in auto receptionist (AR) and call queue (CQ) mailboxes, extending the existing agent-level voicemail ticketing capability. Each generated ticket includes comprehensive metadata such as caller details, timestamps, available transcriptions, and direct links to voicemail recordings. The feature applies distinctive tags to help users distinguish between different voicemail sources and filter tickets accordingly. Account owners and admins control the feature through dedicated configuration options in the App Marketplace settings, allowing separate activation for AR and CQ voicemails.
+Web portal
+New or enhanced feature
+Automated Zendesk ticket creation for Auto Receptionist and Call Queue voicemails
+Agents and supervisors receive automatic Zendesk tickets when voicemails are left in Auto Receptionist or Call Queue mailboxes, extending existing agent-level voicemail ticketing capabilities. Each ticket includes comprehensive voicemail details such as caller information, timestamps, available transcriptions, and direct recording links, mirroring the format of current agent voicemail tickets. Account owners and admins control this functionality through dedicated configuration options in the Zoom Phone for Zendesk app settings, with separate controls for Auto Receptionist and Call Queue voicemails. The system applies specific tags to these tickets since they cannot be assigned to individual agents, enabling efficient filtering and identification.
+Integrations
+Online Fax features
+New or enhanced feature
+Advanced fax cover page management and template deployment capabilities
+Users can manage custom cover pages that automatically synchronize across all their clients, and they have access to an expanded compose interface for better document preparation. Admins gain comprehensive control over cover page branding through custom logo uploads and selective field configuration for cover sheets. The feature includes intelligent sender number detection that automatically populates the correct fax number rather than requiring manual entry during template creation. Email-to-fax users benefit from automatic conversion of email body content to cover page templates with full HTML support.
+Zoom Workplace app
+SMS features
+New or enhanced feature
+PDF attachment support for SMS messages
+Users can send small PDF files as MMS attachments through Zoom Phone and Zoom Contact Center. This enhancement enables business users to share invoices, receipts, and other documents via SMS. File sizes of less than 500KB are recommended for best delivery success. Users will be limited to sending PDF files of size less than 1 MB.
+Zoom Workplace app
+Zoom Virtual Agent features
+New or enhanced feature
+Dynamic call routing from Zoom Virtual Agent with metadata-driven decisions
+Account owners and admins can configure intelligent call routing that uses contextual metadata to automatically direct calls to appropriate call queues, auto receptionists, or extensions without manual setup for each routing variation from Zoom Virtual Agent. Zoom Phone synchronizes instance information, including names, site details, and phone numbers, with Zoom Virtual Agent, creating system variables that contain caller data, dialed numbers, business hours status, and site information. When organizational structures change, the system automatically updates routing data without requiring admin intervention. Zoom Virtual Agent uses transfer descriptions and routing intents to determine the correct destination, whether to call queues, auto receptionists, or a shared line group. Zoom Phone introduces transfer description fields for all extensions that auto-generate routing intents based on language, site scope, and caller priority, which sync to Zoom Virtual Agent before call provisioning.
+Web portal
+Resolved issues
+Description
+Platforms
+Fixed an issue where Call Queue subscription reports displayed data from two days prior instead of the expected "previous day." This occurred due to a backend property.
+Web portal
+Resolved an issue where users could not download the CSV sample from the Update the default holidays for each site section. In some cases, clicking the CSV sample button made it unresponsive without initiating a download. This was due to an incorrect localization error. The translation issue has been corrected, restoring normal CSV sample download functionality.
+Web portal
+Resolved an issue causing time discrepancies between daily Call Queue Analytics subscription reports and manually exported reports. In some cases, calls involving overflow between call queues had their timestamps incorrectly calculated due to the timezone offset being applied twice, resulting in mismatched report times. This issue was isolated to subscription reports and did not affect the underlying call data. The timezone calculation has been corrected to apply the offset only once, ensuring consistency between subscription and manually exported reports.
+Web portal
+Note: The A2P SMS registration and messaging support for Japan feature has been pulled from release due to issues with deployment and will be available in another upcoming release.
+March 22, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Voicemail access from phones for Auto Receptionists and Call Queues
+Account owners and admins can enable voicemail access from phones for auto receptionists, shared line groups, and call queues without requiring the Zoom app or web portal. Admins can set PIN codes for auto receptionist and call queues to secure voicemail access when dialing from phones. A voicemail access number can be configured to allow users to dial an extension and receive the same menu options as dialing *86, with an option to assign a PSTN number for external voicemail checking. Security policies include locking voicemail boxes for 30 minutes after five unsuccessful login attempts, with policies limited by SIP zone. Users can skip and delete messages during playback and change business hours greetings through phone access.
+Web portal
+New or enhanced feature
+Virtual phone number support for additional countries
+Account owners and admins can provision virtual phone numbers in Kenya, Hong Kong, Indonesia, Malaysia, and the Philippines for their Zoom Phone and Zoom Contact Centre services. Depending on the country, numbers support inbound and/or outbound calling. Each number is billed monthly, with additional per-minute charges for inbound and outbound calls. This expansion allows multinational organisations to establish a local presence and receive calls in high-growth markets without setting up physical operations.
+Web portal
+New or enhanced feature
+Proactive certificate monitoring for Session Border Controllers
+Account owners and admins can set up Session Border Controller (SBC) certificate expiration alerts within Account Management under Alerts & Notifications for Zoom Phone. The alert system provides warning and critical notifications when certificates are set to expire within a specified number of days. Admins can configure alerts at the account level and customize the advance notice timeframe. SBCs can stop functioning if certificates expire without warning, making these alerts essential for maintaining service continuity.
+Web portal
+New or enhanced feature
+Customizable audio notifications for conference participation
+Account owners and admins can disable conference join tones at the account level for Zoom Phone conferences. When users join conferences, tones will no longer play if this setting is disabled. The feature is enabled by default, allowing admins to maintain the current experience or customize it based on their organization's preferences. This enhancement provides greater control over the audio experience during conference calls.
+Web portal
+AI Companion
+New or enhanced feature
+Email-only call summary notifications for enhanced security
+Account owners and admins can configure call summary settings to deliver notifications exclusively via email. This email notification only option removes call summaries from the client call history and web portal, eliminating the ability for users to copy, paste, edit, or share sensitive call information externally. Users receive call summary content through secure email delivery without any editing capabilities, ensuring the integrity of the original content. The feature includes granular controls for client and web portal access, allowing admins to customize visibility.
+Web portal
+New or enhanced feature
+Customizable call summary output using AI companion
+Account owners and admins can integrate Zoom Phone call summaries with Custom AI Companion to meet business-specific formatting needs. The feature includes predefined templates for different call types such as general recap, one-on-one discussions, project updates, and customer success calls. Admins can manage custom dictionaries to improve transcription accuracy across all Zoom Phone communications, including call summaries, transcripts, voicemail transcriptions, and call recordings. Users with a Workplace Pro bundle or above can select from predefined summary templates or use custom templates created by admins through AI Studio.
+Web portal
+New or enhanced feature
+AI call summary initiation from IP phones
+Users can initiate AI call summaries directly from their hardware IP phones during important calls by entering a DTMF code. When activated, all call participants hear an audio notification that the call is being summarized. The user can pause and resume the summary by reentering the DTMF code. The AI-generated summary includes participant information and call details, leveraging the existing Zoom Phone (ZP) AI call summary framework. Summaries are delivered directly to users' email addresses as configured in their profiles, supporting any email provider, including Outlook, Office 365, Google, or Zoom. This feature works universally across all certified hardware phones, eliminating the need for vendor-specific firmware updates and bringing AI productivity capabilities to traditional phone users.
+Note: This feature is compatible with any hardware phone configured for Zoom Phone service.
+Desk phones
+Analytics features
+New or enhanced feature
+Enhanced filtering and reporting capabilities for Call Queue analytics
+Account owners and admins can access improved Call Queue Analytics with expanded wallboard widgets and refined data filtering options. The overview section includes overflow breakdowns showing call destinations such as Zoom Contact Center, shared line groups, and phone numbers, while the calls section displays relevant event and result filters with final call outcomes. Real-time reports feature member availability filtering and opt-in/opt-out aggregation across call queues. Additional wallboard enhancements include callback and abandoned call widgets for comprehensive monitoring. Admins can also view more recent data within shorter timeframes and maintain consistent date filtering when navigating between pages.
+Web portal
+Call queue features
+New or enhanced feature
+Enhancements to call queue callback with estimated wait time
+Callers in a call queue receive estimated wait time information when callback offers are presented. The feature uses an ongoing algorithm that calculates running averages of call answer times for each queue, providing realistic wait time estimates rounded to the nearest minute. Admins gain two configuration options per queue: enabling estimated wait time inclusion in callback offers and setting threshold values for immediate callback offers when callers enter the queue. Callers can hear their estimated wait time prepended to callback offer prompts, giving them clear information about expected delays. This intelligent enhancement transforms the callback experience by providing transparency and helping callers make better-informed waiting decisions.
+Web portal
+New or enhanced feature
+Enhancements to call queue callback offers and number formatting
+Callers can receive callback offers regardless of their position in the call queue, including those waiting in the first position. The system presents callback offers after the initial defined wait time and during subsequent periodic intervals to all callers in the queue. Additionally, callers in non-US geographies can enter and confirm callback numbers in their local country format, such as Japanese format 050-1234-5678 or 03-1234-5678, while the system automatically converts these to E.164 format internally. Callers hear their callback number confirmation in the same local format they entered.
+Web portal
+Contact Center Features
+New or enhanced feature
+Caller data sharing and display between Zoom Phone and Zoom Contact Center
+Account owners and admins can configure what caller information is shared when transferring calls from Zoom Phone to Zoom Contact Center through the Transferring Call Data policy. The configurable data includes original caller information, transfer initiator details, and conversation summaries. Zoom Contact Center agents can view detailed caller information when receiving transferred calls from Zoom Phone users, queues, auto receptionists, or shared line groups. Zoom Contact Center agents receive this enriched information on incoming engagement notifications, active engagements, and completed engagement records. By default, all available data is shared with Zoom Contact Center.
+Web portal
+Device features
+New or enhanced feature
+Advanced telephony features for Mitel OpenScape CPx00 series devices
+Account owners and admins can provision Mitel OpenScape CPx00 series IP phones with an expanded collection of advanced telephony capabilities. The supported features include: Lightweight Directory Access Protocol (LDAP) integration, Nomadic Enhanced 911 (e911) services, and local call forwarding support. Additional functionality encompasses feature parity on non-primary lines, shared line appearance (SLA), shared line group (SLG), call park with aim call park and private call park options, and call monitoring BMW support for SLG and SLA configurations. Users can also access privacy mode for shared lines, multi-party calling with Zoom Cloud conferencing integration, group pickup capabilities, original caller line identification (CLID) for transferred calls, and call flip functionality. These comprehensive telephony features enhance communication flexibility and operational efficiency for organizations using Mitel OpenScape CPx00 series devices.
+Desk phones
+Device management features
+New or enhanced feature
+Firmware upgrade
+The following devices will receive normal new firmware upgrades. Devices will automatically reboot to upgrade the firmware:
+Mitel
+Note: These devices will upgrade to firmware version 6.6.0.60.
+6905
+6910
+6915
+6915 V2
+6920
+6920W
+6930
+6930W
+6940
+6940W
+6970
+Note: These devices will upgrade to firmware version V1 R12.3.0.
+CP100
+CP200
+CP205
+CP400
+CP600
+CP600E
+CP700
+CP700X
+Desk phones
+New or enhanced feature
+Enhancements to automatic device model detection and correction capabilities
+Account owners and admins can rely on comprehensive auto-detection and correction of device model information across all hardware addition workflows. When devices are provisioned through various methods, including web portal interfaces, API integrations, or bulk CSV imports, the system automatically verifies and corrects model discrepancies to provide accurate device records. This final implementation phase includes support for high-volume device models and extends coverage to all deskphone models in the catalog. The enhanced detection capability reduces manual intervention and maintains consistent device management across enterprise deployments.
+Desk phones
+Emergency calling features
+New or enhanced feature
+Improved emergency service compliance monitoring and user alerts for Australia
+Account owners and admins receive email and chat notifications when users without a Direct Inward Dialing (DID) number or Emergency Location Identification Number (ELIN) pool attempt to call 000, Australia's emergency number. A banner appears on Australian sites that lack an ELIN pool or have users without DID numbers to alert admins to configuration gaps. Users without proper emergency service configuration hear a prompt indicating emergency calls are unavailable and see an SOS icon in the Zoom Phone client interface. These notifications and visual indicators are designed to support customer configuration and operational processes related to Australian emergency service requirements.
+Web portal
+Integration features
+New or enhanced feature
+Integrate feature release controls for Zoom Phone-HubSpot contact search data restriction
+The Contact Search Data Privacy admin toggle is added to restrict manual contact search results in the Zoom Phone widget to HubSpot contacts owned by the user performing the search. This is disabled by default.
+Integrations
+New or enhanced feature
+Automatically create contacts in HubSpot for internal callers
+The Auto Create Contact admin configuration, with the options to create contacts for all calls (default) or external calls only, has been updated to prevent creating HubSpot contacts from internal extension-to-extension calls while still auto-creating for unknown external numbers.
+Integrations
+New or enhanced feature
+AI call summaries in Bullhorn record
+AI-generated Zoom Phone call summaries are written to the Bullhorn call log record so agents can review the conversation context in Bullhorn without manually typing notes.
+Integrations
+New or enhanced feature
+Add Send Message workflow action for bi-directional SMS in HubSpot
+Workflows sent from the contact owner's SMS-enabled number (or a queue number if needed) log all messages to HubSpot activities, show the full conversation in the HubSpot widget, and route replies/notifications to the assigned advisor. This includes the SMS Reply Received trigger to start new workflows.
+Integrations
+Number Management features
+Changed feature
+Enhanced Remediation and Registration reporting
+Account owners and admins can view and manage all phone number reputation information through a unified Number Reputation hub within Number Management. The hub consolidates Enterprise Spam Registration and Spam Remediation monitoring interfaces, allowing admins to see registration status, spam status, and active services for each number in a single location. Admins can access detailed reputation history for individual numbers, easily initiate registration workflows, and enroll in premium monitoring services through an improved workflow.
+Web portal
+New or enhanced feature
+Enhanced cloud peering provider controls and number management
+Account owners and admins can define configurable attributes and values for cloud peering providers, enabling more flexible control over number usage through policy management. BYOC-C numbers support outbound CLI functionality across products when properly tagged for multiple concurrent calls and cross-product sharing. The interface includes bulk number removal through CSV upload, consolidated export capabilities with detailed account information including SIP trunk names and billing references, and automated export generation through the notification framework.
+Web portal
+New or enhanced feature
+Call authentication management improvements
+There are enhancements to First Orion's Call Authentication integration, which allows account owners and admins to better enable and manage phone numbers and branding programs. Phone numbers set up within First Orion's portal will also sync with Zoom's interface.
+Note: Existing numbers set up with First Orion's integration will need to be reconfigured to function properly.
+Web portal
+Online Fax features
+New or enhanced feature
+Enhanced fax functionality with improved transmission reporting and sending options
+Admins can enable customer-managed key encryption for faxes similar to recordings and voicemails, with automatic fallback protection to ensure transmission reliability. Users benefit from consolidated upload and confirmation dialogs, multi-language support for transmission reports, and the ability to cancel active fax transmissions with detailed progress feedback. The platform supports cover-page-only transmissions and enforces a 50-fax concurrent sending limit across all channels.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for March 23, 2026.
+Windows
+macOS
+Linux
+iOS
+iPad
+Android
+SMS features
+New or enhanced feature
+Inbound SMS attachment virus screening
+Account owners and admins can enable virus scanning for inbound MMS messages to protect users from infected files. When enabled, the system automatically scans attachments in MMS messages for viruses. If it contains a virus, users will see a warning and will be unable to access the file.
+Web portal
+New or enhanced feature
+Improved 10DLC registration form with real-time validation
+Users can access comprehensive validation tools during the 10DLC campaign setup that automatically verify consent descriptions include all carrier-required disclosure elements. The system validates privacy policy URLs for proper accessibility, requires mandatory screenshots showing non-sharing statements, and provides recommended privacy policy language for easy copying. Enhanced consent method sections include editable verbal script templates with validation checklists, while other consent methods receive comprehensive disclosure validation for brand names, message types, and opt-out instructions.
+Web portal
+User features
+New or enhanced feature
+Tab shortcuts for mobile devices
+Users can configure shortcuts within the Zoom Phone mobile app to quickly access specific functions like Phone, History, Lines, Voicemail, Fax, Keypad, and New SMS. iOS users can set up Quick actions similar to the existing Android functionality, while admins can deploy shortcuts across their organization using Mobile Device Management with deeplink URLs and web clips for iOS or pinned shortcuts for Android. The feature supports managed app configurations and allows MDM admins to use web clips, managed shortcuts, and Android intent URIs for deployment.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for March 23, 2026.
+iOS
+iPad
+Android
+New or enhanced feature
+Comprehensive Turkish audio prompt integration for all Zoom Phone features
+Users can access Turkish language audio prompts throughout the Zoom Phone platform, complementing the existing Turkish language support in the Zoom app and web interfaces. Account owners and admins can select Turkish as the audio prompt language across user profiles and all system features, including Auto Receptionist, Call Queue, Shared Line Group, and Call Answering services. The feature provides complete Turkish prompt sets that work seamlessly across desktop applications, mobile devices, Zoom Phone Appliances, progressive web applications, and certified desk phones.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for March 23, 2026.
+Web portal
+Web app
+Windows
+macOS
+Linux
+iOS
+iPad
+Android
+VDI
+Zoom Phone Appliances
+Desk phones
+Zoom Virtual Agent features
+New or enhanced feature
+Enhanced call history with Zoom Virtual Agent summary integration
+Users can view call summaries from Zoom Virtual Agent transfers in their call history, allowing them to quickly recall topics discussed during phone calls. The system links Zoom Virtual Agent call summaries to corresponding Zoom Phone call IDs for clear identification. Admins can view these call summaries when checking user logs and use a Summary filter in the call log view to distinguish calls with and without summaries.
+Web portal
+Resolved issues
+Description
+Platforms
+Fixed an issue where the AI Companion button could reappear in Zoom apps for some accounts after it had previously been disabled.
+Web portal
+Fixed an issue in the Subscription Center where users subscribing to certain Zoom Phone reports, such as Call Queue reports, could not confirm their email address. After clicking Confirm Email Address in the confirmation email, users were redirected to a blank page in the Zoom web portal, and the confirmation action was not completed. This issue has been resolved so that the confirmation link correctly redirects users and completes the email confirmation process.
+Web portal

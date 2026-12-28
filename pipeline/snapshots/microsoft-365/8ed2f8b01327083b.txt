@@ -24,4 +24,4 @@ When you're using agents in Microsoft Copilot, check the privacy statement and t
 Footnotes
 [1] The specific controls will vary depending on a customer's Microsoft subscription plans.
 [2] Microsoft Copilot and Microsoft Copilot Chat support HIPAA compliance for properly configured implementations. HIPAA compliance doesn't apply to web search queries as they aren't covered by the DPA and Business Associate Agreement (BAA).
-[3] The EU Data Boundary doesn't apply to web search queries. In addition, Claude models from Anthropic are currently excluded from the EU Data Boundary and when applicable, in-country processing commitments. Learn more about how Claude models from Anthropic work with Microsoft Copilot.
+[3] The EU Data Boundary doesn't apply to web search queries. Supported Claude models from Anthropic are included in the EU Data Boundary. Claude models are currently excluded from in-country processing commitments when applicable. Learn more about how Claude models from Anthropic work with Microsoft Copilot.

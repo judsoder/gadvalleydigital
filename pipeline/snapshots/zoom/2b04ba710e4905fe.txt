@@ -1,0 +1,140 @@
+When Call summary with AI is enabled, Zoom Phone users can generate AI-powered summaries of their phone conversations both during and after a call. This feature uses AI technology, which may include third-party models, to capture key discussion points, names, dates, and next steps. At the end of the call, these summaries are automatically accessible to each person through the call history logs within the Zoom Workplace desktop or mobile app, the web portal, or Zoom-certified SIP desk phones and can be edited, shared, or exported to Zoom Canvas. Users can view a condensed or complete version of the summary based on their preference.
+During an active call, users can also open the AI chat panel to get real-time summaries and ask questions based on the live transcription. Pre-built prompts such as "Summarize this call so far" and "What are the action items?" are available, along with the option to type custom questions. When the feature is initiated, participants hear a disclaimer and a visual indicator confirms the call is being transcribed. Phone calls, questions, and responses are supported in more than 30 languages.
+Learn more about other Zoom AI features and how Zoom AI features handle your data.
+For language availability, review the supported languages for Zoom AI features.
+Requirements for using Call summary with AI
+Zoom Workplace Pro, Zoom Phone, Zoom Workplace Business, or Zoom Workplace Enterprise account
+Call summary with AI enabled
+For call summary task generation:
+Automatically generate tasks from phone call summary enabled
+For real-time call summaries:
+Zoom desktop app for Windows, macOS, or Linux: 6.4.0 or higher
+Zoom mobile app for Android or iOS: 6.4.0 or higher
+For post-call summaries:
+Zoom desktop app for Windows, macOS, or Linux: Global minimum version or higher
+Zoom mobile app for Android or iOS: Global minimum version or higher
+Note: Zoom AI features may not be available for select verticals and select regional customers.
+Using phone call summaries with AI has the following limitations:
+Real-time questions can only be answered if the content was discussed while the feature is active in the current phone call.
+The real-time call summary setting is controlled by the primary setting, AI chat panel in Zoom Workplace, and follows its status. It is enabled by default when available, but admins can turn it off manually. If AI chat panel in Zoom Workplace is disabled, this setting will also be disabled automatically.
+Table of Contents
+How to generate a phone call summary
+How to get real-time call summaries with AI
+How to start a new conversation with AI during a phone call
+How to stop real-time call summaries with AI during a phone call
+How to access your call summary
+How to manage and generate tasks for Call Summary with AI
+View auto-generated recommended tasks based on your call summary
+Manually create a task
+View auto-generated recommended tasks based on your call summary
+Manually create a task
+How to request admin enablement for Call Summary with AI
+How to generate a phone call summary
+Make or receive calls.
+While on a call, in the phone dialer, click Summarize to initiate a summary.
+A dialog box will appear, letting you and your participants know Call Summary with AI is enabled for the call.
+Click Stop summary to stop the summary.
+How to get real-time call summaries with AI
+This section provides step-by-step instructions for accessing and using real-time call summaries with AI during an active phone call. Follow the steps to start the AI feature, ask questions, and interact with AI-generated responses.
+Windows | macOS
+Sign in to the Zoom Workplace desktop app.
+Make or receive calls.
+While on a call, on the phone keypad, click the AI button to initiate the feature.
+A panel will appear. Additionally, a disclaimer will play, letting you and your participants know that the feature is enabled for the call.
+Note: If this is the first time opening the feature in the current phone call, some typical preset prompts are provided. Any subsequent views of the panel for the current phone call will have your questions and responses thus far shown instead.
+Click a provided question, or click the text compose box at the bottom of the panel to enter a custom question.
+The AI feature will provide a generated response based on what it has heard and properly analyzed thus far in the meeting.
+(Optional) Click either thumbs up or thumbs down to rate the generated response.
+(Optional) Click the copy icon to copy the response.
+(Optional) Click the regenerate icon to regenerate a new response.
+(Optional) Click the save message icon to save the response to Zoom Canvas.
+A pop-up window showing the Zoom Canvas link will shortly appear.
+At the bottom of the panel, enter another custom question, or click Show suggested prompts to view additional preset prompts.
+(Optional) On the phone keypad, click the AI button again to close the AI chat panel.
+Android | iOS
+Sign in to the Zoom Workplace mobile app.
+Make or receive calls.
+While on a call, on the phone keypad, tap the AI button to initiate the feature.
+A panel will appear. Additionally, a disclaimer will play, letting you and your participants know that the feature is enabled for the call.
+Note: If this is the first time opening the feature in the current phone call, some typical preset prompts are provided. Any subsequent views of the panel for the current phone call will have your questions and responses thus far shown instead.
+Tap a provided question, or click the text compose box at the bottom of the panel to enter a custom question.
+The AI feature will provide a generated response based on what it has heard and properly analyzed thus far in the meeting.
+(Optional) Tap either thumbs up or thumbs down to rate the generated response.
+(Optional) Tap the copy icon to copy the response.
+(Optional) Tap the more icon then tap Create Task to create a task.
+A pop-up window will appear which lets you create the task. Tap Create to save the task or tap Cancel to go back to the AI panel.
+At the bottom of the panel, enter another custom question.
+(Optional) On the phone keypad, tap the AI button again to close the AI chat panel.
+The phone call conversation will be displayed in the Zoom Phone History tab once the call is over, with the AI indicator . The call will contain a Quick recap and Next steps, where you can View full summary. You can also copy specific sections of call summaries individually, such as Key Points, Summary, and Next Steps under Call summary with AI.
+How to start a new conversation with AI during a phone call
+How to stop real-time call summaries with AI during a phone call
+When both Zoom Phone users are on the same call, a clear indicator shows which user has call summary with AI enabled. Users can send requests to other participants to turn off the feature and delete conversation assets during a call.
+How to access your call summary
+Windows | macOS | Linux
+Sign in to the Zoom Workplace desktop app.
+Click the Phone tab .
+Note: If you don't see the Phone tab, click More then click Phone.
+Click the History tab.
+At the top of the page, click the Filter call history icon, then select Summary.
+Click the entry you want to view, identify the call summary you need, then click View full summary.
+A pop-up window will appear with a quick recap, next steps, and summary.
+Click one of the following icons as necessary:
+Android | iOS
+Sign in to the Zoom Workplace mobile app.
+Tap the Phone tab .
+Note: If you don't see the Phone tab, tap More then tap Phone.
+Tap the History tab.
+At the top of the page, tap the Filter call history icon, then select Summarized.
+Tap the entry you want to view, identify the call summary you need, then tap View full summary.
+Tap one of the following icons as necessary:
+Web
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click My account.
+In the side menu, click Zoom Phone.
+Click the History tab.
+To the right of your summarized call, under the Summary column, click View more to view the summary, then click one of the following as necessary:
+How to manage and generate tasks for Call Summary with AI
+When Automatically generate tasks from phone call summary is enabled, you can receive AI-generated task recommendations based on your call summaries and can create tasks manually using a dedicated button that opens the task creation dialog. The feature includes right-click functionality on calls for direct task creation and displays all generated tasks when viewing call history. Call participants can be automatically added as task collaborators based on admin configuration.
+Notes:
+Self-created tasks will not have a hyperlink.
+Edited next steps will not sync over Tasks content.
+Windows | macOS | Linux
+View auto-generated recommended tasks based on your call summary
+Access the call summary you want to manage.
+The Next steps from the call summary will be displayed as hyperlinks.
+Click a Next steps hyperlink.
+A pop-up window will appear.
+In the window, view the recommended task and edit its details as needed.
+Click Accept.
+The task will be created.
+(Optional) In the recommended task panel, click View in Tasks to manage your task.
+Manually create a task
+Access the call summary you want to manage.
+Hover your cursor over the call summary, click the ellipsis , then click Create task.
+A pop-up window will appear.
+In the window, edit the task details as needed.
+Click Create.
+The task will be created.
+(Optional) In the recommended task panel, click View in Tasks to manage your task.
+Android | iOS
+View auto-generated recommended tasks based on your call summary
+Access the call summary you want to manage.
+The Next steps from the call summary will be displayed as hyperlinks.
+Tap a Next steps hyperlink.
+A pop-up window will appear.
+In the window, view the recommended task and edit its details as needed.
+Tap Accept.
+The task will be created, and a success message will appear.
+(Optional) In the success message, tap Open in Tasks to manage your task.
+Manually create a task
+Access the call summary you want to manage.
+Long-press the call summary, then tap Create task.
+A pop-up window will appear.
+In the window, edit the task details as needed.
+Tap Create.
+The task will be created, and a success message will appear.
+(Optional) In the success message, tap Open in Tasks to manage your task.
+How to request admin enablement for Call Summary with AI
+Depending on your admin's settings for Call Summary with AI (and whether the feature is shown in Zoom Phone), you may be able to request that an admin enable Call Summary with AI.
+If your admin has hidden Call Summary with AI in Zoom Phone, the request button will not appear.
+As of June 22, 2026, the name "AI Companion" has been retired. While the name is no longer in use, the AI features previously available under the AI Companion brand remain available throughout Zoom Workplace.

@@ -1,0 +1,221 @@
+Overview
+Guides
+Documentation
+Community
+Support
+Google Workspace with Gemini
+Language support
+Manage generative AI features
+Gemini in Workspace apps
+About AI usage limits
+Manage access to Gemini features in Workspace services
+Manage Gemini in Workspace conversation history settings
+Turn access to Beta features on or off
+About the beta: Personal and coworker agent features of Gemini in Workspace
+Let users participate in surveys and user experience studies
+Turn Google Research on or off for users
+Gemini App
+Turn the Gemini App on or off
+Control Gemini App access to Workspace services
+Turn conversation sharing on or off
+Control temporary chats and chat deletion
+Gemini App firewall settings
+Gemini for business
+About Gemini for business
+About the Gemini Admin console
+Add & set up a standalone team plan in Gemini for business subscription
+Set up Google Antigravity
+Turn Gemini for business on or off for users
+Add & assign Gemini for business licenses to users
+Manage your team plan in Gemini for business subscription
+Control access to Gemini agents
+Manage Gemini agents for Workspace users
+Set up Agent Gateway for Workspace MCP ingress
+Cancel your Gemini for business subscription
+Get support
+Add-ons & billing
+AI Expanded Access
+AI Pro for Education
+Privacy & compliance
+Generative AI in Google Workspace Privacy Hub
+Explore the AI control center
+Support access to Workspace Integrations
+Set up Google Antigravity
+Supported editions for this feature: Business Starter,
+Business Standard, Business Plus,
+Enterprise Standard, and Enterprise Plus. Compare
+your edition
+Note: Google Cloud customers who bought a team plan in Gemini for business without
+a Google Workspace subscription also get Google Antigravity. Go to the
+Gemini for business administrator
+guide.
+You can set up Google Antigravity so developers in your organization can use
+AI coding tools across the desktop app, command-line interface, and code
+editor extensions. To unlock more usage beyond the starter quota, buy
+Team Standard or Team Premium seats for a
+team plan in Gemini for business in the Google Admin console. You can also turn on
+Google AI prepaid pay-as-you-go credits in the Gemini Admin console.
+If you use both, prepaid credits cover usage beyond your seat quota.
+Turn Antigravity on or off in the Google Admin console, and
+manage prepaid credits and organization-wide Antigravity
+settings in the Gemini Admin console.
+Before you begin
+Eligible Google Workspace Business and Enterprise organizations can use
+Google Antigravity and turn on Google AI pay-as-you-go billing. For
+pay-as-you-go billing, your organization must have signed up on the
+Google Workspace website and pay automatically by card or bank account.
+Eligible organizations without paid Antigravity quota or
+pay-as-you-go credits get Antigravity Starter Quota unless an
+administrator turns Antigravity off in the
+Google Admin console.
+Antigravity, a standalone team plan in Gemini for business, and
+pay-as-you-go credits are available with email-verified accounts. You aren't
+required to verify your organization's domain.
+Review these eligibility limits for Google Antigravity and pay-as-you-go
+billing:
+Invoiced accounts: Organizations that pay Google by monthly invoice
+instead of paying automatically by card or bank account aren't eligible for
+pay-as-you-go billing. These organizations can still buy paid
+Team Standard or Team Premium seats through
+Google sales or a reseller.
+Accounts managed by a reseller: If your organization bought
+Google Workspace through a reseller, you can't turn on pay-as-you-go
+billing. Contact your reseller to ask about future availability. You can
+still buy paid Team Standard or Team Premium
+seats through Google sales or a reseller.
+Unsupported editions: Education, Frontline, Essentials, and
+Nonprofits editions aren't eligible.
+Existing Gemini Enterprise plans: If your organization has
+a Gemini Enterprise Standard, Plus, or Pay-as-you-go plan, you
+can't use Google Workspace pay-as-you-go billing. You also can't buy
+Team Standard or Team Premium seats. Manage
+billing and Google Antigravity with your Gemini Enterprise
+plan in the Gemini Admin console.
+Google Workspace free trials: Google Workspace free trials
+aren't eligible for pay-as-you-go billing. For Google Antigravity, trial
+users have access to Antigravity Starter Quota unless an
+administrator turns off Google Cloud Platform or AI developer tools
+settings in the Google Admin console.
+Regulated accounts: Organizations requiring
+HIPAA Business Associate Amendments,
+Data Regions,
+Assured Controls,
+ISO or SOC certifications,
+or
+FedRAMP
+aren't supported for Google Antigravity or pay-as-you-go billing.
+Single-user @gmail.com accounts: Single-user
+Google Workspace accounts that use an @gmail.com address
+aren't eligible. Users with @gmail.com accounts can check
+personal Google One plans on the
+Google Antigravity pricing
+page.
+Unsupported countries and regions: Google Antigravity and
+team plan subscriptions in Gemini for business
+aren't available in the
+countries and regions where Google Workspace is unavailable.
+For supported Antigravity countries and regions, go to the
+Google Antigravity FAQ.
+For details and troubleshooting, go to:
+Terms of service and limitations
+Pay-as-you-go eligibility
+Workspace access for Antigravity
+User requests for Antigravity
+Why do users have
+Antigravity Starter Quota?
+Confirm Antigravity access for your organization:
+Google Antigravity is on by default for eligible organizations. Check
+these settings only if an administrator previously restricted access or you
+want to turn Antigravity off:
+If your organization manages Google Workspace settings in the
+Google Admin console, check
+Google Cloud Platform and AI developer tools settings.
+Confirm both settings are on for the users, organizational units, or
+groups that need access. The AI developer tools settings option
+controls both starter-quota and paid team plan in Gemini for business or
+pay-as-you-go access to Antigravity. For details, go to
+Turn Google Cloud Platform on or off for
+users.
+When a super administrator opens the
+Gemini Admin console,
+the status banner at the top of the page shows whether
+Antigravity is on. Organization-wide settings stay
+locked while Antigravity is off. If
+Antigravity is off, click the banner link to turn it on
+in the Google Admin console, then refresh the
+Gemini Admin console page to unlock the settings. If the
+banner says access status isn't available, ask an administrator with
+the Service Settings privilege to confirm access in the
+Google Admin console.
+Buy paid team plan seats and assign licenses: Give
+users higher quotas without pay-as-you-go billing. Buy
+Team Standard or Team Premium seats and assign
+licenses in the Google Admin console:
+Turn on pay-as-you-go and add prepaid credits: Cover usage beyond your
+included quota. Turn on pay-as-you-go billing
+and buy Google AI prepaid credits in the
+Gemini Admin console. Pay-as-you-go billing also gives you access
+to third-party models.
+For instructions and eligibility details, go to:
+Manage pay-as-you-go usage above
+quota
+Manage prepaid credits and
+auto-reload
+Configure organization-wide Antigravity settings: Use
+the Gemini Admin console to
+configure security, model availability, and app settings. For instructions,
+go to Google Antigravity enterprise
+documentation.
+Note: Your organization must have a team plan in Gemini for business or active
+pay-as-you-go billing for Security, Model availability, and other
+Gemini Admin console policies to apply. Without either, those
+policies don't apply to starter-quota users, and you control their access
+with Google Cloud Platform and AI developer tools settings in the
+Google Admin console. For details, go to Turn Google Cloud Platform
+on or off for users.
+Terms of service and limitations
+Review these terms, privacy protections, and limitations for
+Google Antigravity:
+Additional Google Service and terms: Google Antigravity is an
+Additional Google Service rather than a Google Workspace core service.
+It's governed by the Google Antigravity Additional Terms of
+Service and the
+Google Privacy Policy, which individual
+users accept when using Google Antigravity. Turning on Google AI
+pay-as-you-go credits also requires confirming age eligibility and accepting
+Vertex AI Express Mode terms and applicable
+Google Cloud billing terms.
+Data privacy and telemetry: Google doesn't use your organization's code,
+prompts, or data to train Google generative AI models.
+Antigravity usage and diagnostic data collection is turned
+off by default for work accounts.
+Compliance and logging limitations: For Google Workspace
+organizations, Google Antigravity isn't covered by these compliance
+controls:
+Google Workspace HIPAA Business Associate Amendments
+Data Regions
+Assured Controls
+ISO or SOC certifications
+FedRAMP
+Google Workspace organizations also don't get these logging or
+security features for Antigravity:
+* Administrator prompt, response, and metadata logs
+* Admin console audit logs
+* Google Vault, data loss prevention (DLP), and Context-Aware Access
+Accounts and apps: Work accounts can't use personal @gmail.com
+accounts or personal Google One AI plans to access
+Antigravity. Users can use the desktop
+app, command-line
+interface, and code editor
+extensions.
+Quotas and billing: Available third-party models require pay-as-you-go
+billing to be turned on. You can check pay-as-you-go spend in the
+Gemini Admin console.
+Pay-as-you-go credits draw from one shared prepaid balance with no per-user
+spend caps and are billed on a separate invoice.
+For details on Workspace AI compliance, go to Terms of service, security, and
+compliance.
+About the Gemini Admin console
+Google Antigravity enterprise documentation
+Need to tell us more?
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-22 UTC."],[],[]]

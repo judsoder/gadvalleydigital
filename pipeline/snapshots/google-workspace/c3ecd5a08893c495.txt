@@ -1,0 +1,310 @@
+Overview
+Guides
+Documentation
+Community
+Support
+Google Workspace with Gemini
+Language support
+Manage generative AI features
+Gemini in Workspace apps
+About AI usage limits
+Manage access to Gemini features in Workspace services
+Manage Gemini in Workspace conversation history settings
+Turn access to Beta features on or off
+About the beta: Personal and coworker agent features of Gemini in Workspace
+Let users participate in surveys and user experience studies
+Turn Google Research on or off for users
+Gemini App
+Turn the Gemini App on or off
+Control Gemini App access to Workspace services
+Turn conversation sharing on or off
+Control temporary chats and chat deletion
+Gemini App firewall settings
+Gemini for business
+About Gemini for business
+About the Gemini Admin console
+Add & set up a standalone team plan in Gemini for business subscription
+Set up Google Antigravity
+Turn Gemini for business on or off for users
+Add & assign Gemini for business licenses to users
+Manage your team plan in Gemini for business subscription
+Control access to Gemini agents
+Manage Gemini agents for Workspace users
+Set up Agent Gateway for Workspace MCP ingress
+Cancel your Gemini for business subscription
+Get support
+Add-ons & billing
+AI Expanded Access
+AI Pro for Education
+Privacy & compliance
+Generative AI in Google Workspace Privacy Hub
+Explore the AI control center
+Support access to Workspace Integrations
+Turn Gemini Notebook on or off for users
+Let your users interact with source content using language models
+As an administrator, you can control who uses Gemini Notebook in your organization.
+Gemini Notebook is an AI-powered research assistant designed to help you refine and
+organize your ideas. With Gemini Notebook, you can:
+Easily upload PDFs, websites, YouTube videos, audio files, Google Docs, or
+Google Slides or discover new sources.
+Experience Gemini's advanced reasoning and interaction capabilities across
+different ways of communication like text, graphs, images, audio, and in
+many languages.
+Chat with your notebook to get grounded information based on your sources
+with clear inline citations for accuracy, transparency, and trust.
+Transform your sources into approachable formats such as study guides,
+briefings, audio overviews, mind maps, and more.
+New to Gemini Notebook? Learn
+more. Get started with Gemini Notebook.
+Gemini Notebook features by Workspace edition
+Standard access to features
+Standard access to features with enterprise-grade security & privacy
+More access to features with enterprise-grade security & privacy
+Higher level access to features with enterprise-grade security & privacy
+Expanded Level access to features with enterprise-grade security & privacy
+Highest level access to features with enterprise-grade security & privacy
+Editions:
+Gemini Notebook as an additional service with:
+Business Base
+Essentials Starter
+Workspace Individual
+G Suite
+Cloud Identity
+Chrome Enterprise
+Android Enterprise
+Gemini Notebook as a core service with:
+Business Starter
+Enterprise Starter
+Enterprise Essentials
+Enterprise Essentials Plus
+Frontline Starter
+Frontline Standard
+Frontline Plus
+Nonprofits
+Education Fundamentals
+Education Standard
+Gemini Notebook as a core service with:
+Education Plus
+Teaching and Learning add-on
+Gemini Notebook as a core service with:
+Business Plus
+Business Standard
+Enterprise Plus
+Enterprise Standard
+Gemini for Business /Enterprise (no longer available for purchase)
+Google AI Pro for Education
+Gemini Notebook as an add on with:
+AI Expanded Access
+Gemini Notebook as an add on with:
+AI Ultra Access
+Features and Usage Limits
+See the usage limits table for a detailed breakdown.
+Limits
+Standard Access
+Standard Access
+More Access
+Higher Level Access
+Expanded Level Access
+Highest Level Access
+Applicable Terms of Services & Data Handling
+Terms of Service
+Google Terms of Service
+Education editions: Google Workspace for Education Terms of Service
+Workspace editions: Google Cloud Terms of Service
+Education editions: Google Workspace for Education Terms of Service
+Education editions: Google Workspace for Education Terms of Service
+Workspace editions: Google Cloud Terms of Service
+Workspace editions: Google Cloud Terms of Service
+Workspace editions: Google Cloud Terms of Service
+Data Protections
+Your data is protected, and is not used to train Gemini Notebook unless you provide feedback. When you share feedback to help us improve, we may review the full context of that interaction, including your queries, uploads, and the model's responses. Learn more.
+To ensure safety and reliability, we may process your data to prevent fraud, abuse, and technical issues.
+Enterprise-grade security and privacy:
+Your uploaded files, chats and model outputs won't be reviewed by human reviewers or used to improve generative AI models.
+Workspace: Our Privacy Policy describes how Google Cloud handles your data when you interact with Gemini Notebook.
+Education: The Google Workspace for Education Privacy Notice describes how Google Cloud handles your data when you interact with Gemini Notebook. Learn more at the Google Workspace for Education Privacy Center.
+Usage Limits Breakdown
+Usage Limits (Subject to Change)
+Standard Access
+More Access
+Higher Level Access
+Expanded Level Access
+Highest Level Access
+Notebooks
+100/user
+200/user
+500/user
+500/user
+500/user
+Sources
+50/notebook
+100/notebook
+300/notebook
+400/Notebook
+600/notebook
+Chats
+50/day
+200/day
+500/day
+1,000/day
+5,000/day
+Audio Overviews
+3/day
+6/day
+20/day
+40/day
+200/day
+Video Overviews
+3/day
+6/day
+20 /day
+Cinematic Video Overviews:
+2/day
+40/day
+Cinematic Video Overviews:
+4/day
+200 /day
+Cinematic Video Overviews:
+20/day
+Reports
+10/day
+20/day
+100/day
+200/day
+1,000/day
+Flashcards
+10/day
+20/day
+100/day
+200/day
+1,000/day
+Quizzes
+10/day
+20/day
+100/day
+200/day
+1,000/day
+Mind Maps
+10/day
+20/day
+100/day
+200/day
+1,000/day
+Deep Research
+10/month
+3/day
+20/day
+30/day
+200/day
+Data Tables
+Limited
+More Limits
+Higher Limits
+Expanded Limits
+Highest Limits
+Infographics
+Limited
+More Limits
+Higher limits
+Expanded Limits
+Highest limits
+Slide Decks and Revisions
+Limited
+More Limits
+Higher limits
+Expanded Limits
+Highest limits (with length controls)
+Premium Features
+Custom Chat, Analytics, Advanced Sharing
+Advanced sharing available to paid users. Custom chat and analytics are available to everyone.
+Gemini Model
+Access to Gemini models
+Access to Gemini models
+Higher access to Gemini models
+Higher access to Gemini models
+Highest access to Gemini models
+Earlier Access to Key Features
+Standard
+Early
+Priority
+Priority
+Priority
+Watermark Removal
+No
+No
+No
+Yes
+Yes, for Infographics and Slide Decks
+Gemini Notebook features & access by age
+Feature
+Users under 18
+Users 18 and over
+Gemini Notebook access
+Audio Overviews
+Interactive Mode in
+Audio Overviews
+Flashcards
+Quizzes
+Reports
+Sources
+Video Overviews
+Cinematic Video Overviews
+Short Video Overviews
+Chat
+Deep Research
+Infographics
+Slides
+For more details on age-based access, go to Control access to Google services
+by
+age.
+How Gemini Notebook stores your data
+Drive files added to Gemini Notebook will be autosynced. Your organization's existing
+sharing settings apply, meaning only users with at least "view" access to the
+original Drive file can use it as a source. Gemini Notebook caches Drive files to
+improve performance. Your organization's data
+region settings don't apply to
+data processed and cached by Gemini Notebook.
+Gemini Notebook availability & compliance
+Users in your organization with a Google Workspace account have access to
+Gemini Notebook. For Workspace for Education users, Gemini Notebook is available to users
+of all ages with a few exceptions. For more details, go to Gemini Notebook features
+& access by age on this page.
+Learn more about using Gemini Notebook with a school or work account.
+To use Gemini Notebook, users must be signed in to Gemini Notebook with a Google Workspace
+account or a Google Workspace for Education account.
+Gemini Notebook supports over 80 languages, allowing for widespread, multilingual
+usage for research and content generation.
+Gemini Notebook supports the following compliance certifications:
+SOC 1, SOC 2, SOC 3
+ISO / IEC 27001, ISO 27017, ISO 27018, ISO 27701, ISO 9001
+BSI C5:2020
+MTCS
+OSPAR
+ISMAP
+Before you begin: To turn a service on or off for certain users, put their accounts in an organizational unit (to control access by department) or add them to an access group (to allow access for users across or within departments).
+In the Google Admin console, go to Menu
+AI and agents
+Settings
+Gemini Notebook.
+Requires having the Service Settings administrator privilege to turn the service on or off, or the Gemini Notebook Sharing Setting privilege (or being signed in as a super administrator) to manage sharing settings.
+Click Service status.
+To turn a service on or off for everyone in your organization, click On for everyone or Off for everyone, and then click Save.
+(Optional) To turn a service on or off for an organizational unit:
+At the left, select the organizational unit.
+To change the Service status, select On or Off.
+Choose one:
+If the Service status is set to Inherited and you want to keep the updated setting, even if the parent setting changes, click Override.
+If the Service status is set to Overridden, either click Inherit to revert to the same setting as its parent, or click Save to keep the new setting, even if the parent setting changes.
+Learn more about organizational structure.
+(Optional) To turn on a service for a set of users across or within organizational units, select an access group. For details, go to Customize service access using access groups.
+Click Save.
+Can't turn on Gemini Notebook? There might be restrictions against using that
+service in your area. For details, go to Unable to turn on a
+service.
+Next steps
+Get started with
+Gemini Notebook.
+Manage Gemini Notebook sharing settings
+Control access to Google services by age
+Need to tell us more?
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-17 UTC."],[],[]]

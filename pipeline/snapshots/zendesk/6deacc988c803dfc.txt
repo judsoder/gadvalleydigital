@@ -1,0 +1,515 @@
+To set OBP pricing, Zendesk uses the outcomes described in this article to
+charge your account. For the price charged for each of these outcomes, contact
+yourZendesk Sales representative.
+What's my plan?
+ZenAI Unlimited
+Essentials, Business, Enterprise, or Enterprise Plus
+All Suites
+Growth, Professional, Enterprise, or Enterprise Plus
+Summary: ◀▼
+Learn how outcome-based pricing uses your outcome budget for conversational
+resolutions and operational AI work, including custom agent runs, analytics,
+QA ticket syncs, and data preparation. See which activities are included
+or excluded, when voice resolutions add a charge, and how the separate
+voice budget and generative search allowance are metered. Contact Sales
+for outcome rates and EAP access.
+ZenAI Unlimited plans
+that include
+outcome-based pricing (OBP) are currently in an Early Access Program
+(EAP).
+Contact
+Zendesk Sales
+to sign up for the
+EAP.
+To set OBP pricing, Zendesk uses the outcomes described in this article
+to
+charge your account. For the price charged for each of these outcomes,
+contact your
+Zendesk Sales representative.
+This article contains these sections:
+ZenAI Unlimited plans with outcome-based pricing (OBP) at a glance
+Conversational definitions
+Operational definitions
+Outcome budget consumption scenarios
+Voice budget
+Other allowance types
+Related articles
+About ZenAI Unlimited plans
+About the voice budget
+ZenAI Unlimited plans with outcome-based pricing (OBP) at a glance
+Customers pay for Zendesk's AI products on
+ZenAI Unlimited plans
+with the
+outcome budget, which is set in the customer's contracted currency.
+Customers use Zendesk's products to deliver conversational and operational
+outcomes, which consume the outcome budget at defined rates as shown
+on
+their contracts. Business, Enterprise and Enterprise Plus plan tiers
+include
+some outcome budget and customers can purchase additional outcome
+budget.
+Central to Unlimited plans is the
+rate card,
+which describes how
+customers are charged for different outcomes. For more information
+about
+outcome rates, contact
+Zendesk Sales.
+Outcome type
+Consumption rate item
+Product outcomes
+Conversational
+Conversational outcome
+Resolution
+Outcome add-on: Voice channel
+Voice resolution
+Conversational outcome contribution
+($0)
+Additional included value from
+foundational AI features including intelligent
+triage, copilot, basic QA, and custom
+agents.
+Operational
+Operational AI outcome, Tier 1
+Custom agent execution
+Agentic advanced action flow
+execution
+Advanced QA synced ticket
+Operational AI outcome, Tier 2
+Analyst copilot report or
+analysis
+Trending topics summary
+Anomaly detection
+Custom data modeling
+Data preparation
+Operational AI outcome contribution
+($0)
+Additional included value from
+foundational AI features including admin copilot,
+agentic analytics reporting and advanced QA
+features.
+The outcome budget covers most consumption from Zendesk products,
+there are some exceptions. For example:
+Voice telephony usage is metered separately against its own
+voice budget. The two budgets cannot be pooled.
+Generative search is metered separately against its own
+generative search allowance. See
+Other allowance types.
+Conversational definitions
+Conversational outcomes
+A conversational outcome occurs when a request or issue is resolved
+and the ticket is subsequently closed.
+Resolutions
+A resolution occurs when a customer's query is resolved by a human
+agent, an AI agent or both, and the ticket is subsequently closed
+according
+to the customer's settings. Specifically a resolution charge is applied
+when
+any of the following occurs:
+An AI Agent resolves a request or issue and the system setting
+closes the ticket
+An AI Agent escalates to a human agent, or a human agent takes
+over from an AI agent, the human agent resolves the request or
+issue
+and the system setting closes the ticket
+A human agent resolves the request or issue and the system
+setting closes the ticket
+A ticket can fall under one of the following categories:
+All channels where an end user can create a ticket
+Email
+Talk
+Text, SMS
+Chat
+Webform
+Help Center
+Web Widget
+Messaging
+Social channels
+Customer proactive tickets
+API created or closed tickets
+Parent-child tickets (side conversations, tasks, approvals,
+problem incident)
+Business process tickets
+Follow up tickets once initial ticket is closed
+Tickets shared across instances
+A resolution will not be charged to the customer if one or more of
+the following events have been detected:
+The ticket was the source in a ticket merge (not the "winning"
+target ticket).
+The ticket was created as verified sample data.
+The ticket was created as verified test or training data.
+The ticket was detected as spam.
+The ticket was imported from an external system directly in a
+closed state.
+The ticket has been permanently deleted before closure.
+Voice resolution
+The voice outcome add-on charge is applied when the resolution of
+request or issue is via phone call using the Voice product. Essentially,
+ticket created and subsequently resolved via the voice channel will
+incur
+the voice resolution charge in addition to the conversational outcome
+charge. Voice tickets can be created via the following ways:
+Voice channel tickets where a human agent joined the call
+Voice channel tickets where an AI agent joined the call
+Voicemail tickets
+The voice outcome add-on charge will not get applied to voice tickets
+for the following events:
+Tickets involving abandoned calls only, for example
+Abandoned in IVR
+Abandoned in queue
+Abandoned in voicemail greeting
+Abandoned when placed on-hold
+Tickets involving non-answered calls only. For example, calls
+that expire in queue or callback requests that expire and don't
+get
+actioned.
+Tickets involving calls that overflow to external phone
+numbers only. For example, overflow to external call center or
+external voice AI agent.
+Conversational outcome contribution
+Zendesk outcome-based pricing includes unlimited use of AI capabilities
+such as
+AI agents, intelligent triage, copilot, custom agents and advanced
+action
+flows to support eligible conversations, with no separate outcome
+budget
+charge for those capabilities. The conversational outcome itself
+may still
+draw from your outcome budget.
+Operational definitions
+Operational outcomes
+Operational outcomes are the result of work delivered through the
+platform
+outside end-user conversations, including agentic analysis, custom
+data
+preparation, and other workflows.
+Operational AI outcome, Tier 1
+These outcomes cover automated workflows as outline below:
+Custom agent execution: Occurs
+whenever a custom agent
+carries out a process based on admin-configured instructions
+and steps
+and reaches completion. An execution that fails before completion
+does
+not count, and no charge is deducted from the outcome budget.
+A custom
+agent execution is not charged when a custom
+agent automates a
+step or interaction on a ticket as part of an AI agent or copilot
+workflow.
+Examples of when a custom agent charge applies:
+Ticket enrichment through an action flow: a custom
+agent reads a ticket, updates its fields and completes
+its
+run.
+Several agents in one action flow: a
+classification agent and an enrichment agent both complete
+their runs. This counts as two executions, even when
+both
+work on the same ticket. If one run fails before
+completion, only the completed run counts.
+Agentic advanced action flow execution:
+An advanced
+action flow execution is classified as "agentic" when it executes
+at
+least one step in its admin-created flow that uses AI. The flow
+can be
+triggered by events such as ticket creation or asset creation,
+or run
+on demand. An agentic advanced action flow is not charged when
+it is
+part of an AI agent or copilot workflow.
+Advanced QA synced ticket: A ticket
+is synced when its
+conversation data is imported into Zendesk QA due to an admin's
+configuration and is available for automated scoring or manual
+review.
+The first billable sync for each ticket draws from your outcome
+budget, even if the ticket is not yet reviewed. Later syncs,
+reviews,
+and analyses on the same ticket add no charge. Admins can use
+help
+desk connection filters to control which tickets sync.
+Operational AI outcome, Tier 2
+These outcomes cover key reporting and analytical workflows where
+AI
+is used to help an admin, including generating reports, summarizing
+trending
+topics, and detecting unusual activity in data and reporting.
+Analyst copilot report or analysis:
+Occurs when an
+admin generates an automated AI-powered summary report or analysis.
+This includes: asking a question, executing a suggestion, generating
+memory or using natural language options in report builder such
+as
+increment, compare, and narrate to build a report.
+Trending topics summary: Occurs
+when an admin uses AI
+to generate a summary of key trends across end-user interactions.
+Anomaly detection: After admin
+configuration, this
+occurs each time the system flags an unusual event in data and
+reporting.
+An operational AI outcome, Tier 2 will not be charged if one or more
+of the following events have been detected:
+A workflow fails before completion and returns no result is
+not a completed outcome. However, if the workflow successfully
+completes, but displays an answer, a result of 0 or NULL, it
+is
+recorded and counts towards the outcome budget.
+Generating or viewing suggestions. Suggestions refer to
+suggested questions or suggested analysis to execute, and not
+recommendations that are produced within a generated report or
+analysis.
+Custom data modeling
+These outcomes occur when rows in a dataset are successfully processed
+through
+agentic analytics.
+Data preparation: Custom data preparation
+supports
+reporting on custom objects and sophisticated custom fields.
+Priced
+per 1M rows processed.
+A custom data modeling outcome will not be charged if one or more
+of
+the following events have been detected:
+An error in processing a custom dataset will not count toward
+your rows processed.
+If a refresh of a custom dataset is skipped, whether it be due
+to no new updates since the last time it was refreshed will not
+count
+as rows processed.
+A newly created custom dataset that is scheduled to be
+processed, but has not been processed.
+Zendesk created dataset refreshes do not count, as they are
+included in your plan refresh rates.
+Operational AI Outcome contribution
+Capabilities that support workflows without incurring any additional
+charges,
+including some admin copilot and agentic analytics reporting features.
+Outcome budget consumption scenarios
+The table below outlines a range of scenarios that customers can
+encounter and how their outcome budget will be charged.
+Scenario
+Outcome type
+Consumption rate item
+Pricing
+AI agent answers and resolves a request
+or issue.
+Conversational
+Conversational outcome
+Chargeable
+AI agent escalates to a human agent who
+resolves the customer's issue.
+Conversational
+Conversational outcome
+Chargeable
+One request or issue spans multiple
+messages, sessions, agents, or channels before it's
+resolved.
+Conversational
+Conversational outcome
+Chargeable, only charged once.
+An AI agent conversation creates a
+ticket about an existing issue for which a ticket
+already exists in Zendesk Support, a duplicate
+ticket. The admin merges the tickets.
+Conversational
+Conversational outcome
+Chargeable, only charged once
+Agent copilot auto-suggests a reply,
+summarizes the ticket, or suggests a macro while
+human works on a ticket.
+Conversational
+Agent copilot assist
+Included
+Intelligent triage automatically
+classifies or triages an incoming ticket.
+Conversational
+Intelligent triage outcome
+contribution
+Included
+A custom agent runs inside a conversation
+(triggered by an AI agent or copilot) to contribute
+to a resolution.
+Conversational
+Custom agent outcome contribution
+Included
+A ticket is detected as spam.
+Not eligible
+No charge
+A ticket is merged into another.
+Not eligible
+No charge
+10
+A ticket is created and resolved as
+verified sample, test, or training data.
+Not eligible
+No charge
+11
+A ticket is imported from an external
+system directly in a closed state.
+Not eligible
+No charge
+12
+A ticket is permanently deleted before it
+reaches closure.
+Not eligible
+No charge
+13
+A child ticket is created as a side
+conversation off a parent ticket.
+Conversational
+Chargeable
+14
+A custom agent triggered by an action
+flow that is not part of an AI agent or copilot
+conversational workflow.
+Operational
+Operational AI outcome, Tier 1
+Chargeable
+15
+A ticket is synced to Advanced QA based
+on an admin's configuration to be made available
+for
+advanced evaluations.
+Operational
+Operational AI outcome, Tier 1
+Chargeable per ticket synced, further
+evaluation on that ticket is then free
+16
+An admin uses agentic analytics to
+generate an analyst copilot report,analysis,
+trending topics summary, or perform anomaly
+detection.
+Operational
+Operational AI outcome, Tier 2
+Chargeable
+17
+Admin copilot assists an admin
+(recommendation accepted or object created, updated,
+or deleted).
+Operational
+Operational AI outcome
+contribution
+Included
+18
+A ticket receives its automatic quality
+score or basic AI agent QA evaluation (not advanced
+QA).
+Operational
+Operational AI outcome contribution
+Included
+Voice budget
+The voice budget is a separate consumption allowance, independent
+of
+the outcome budget, that meters Zendesk Voice product usage: calls,
+call
+recording, transcription, phone numbers, text messages, and translation.
+The
+voice budget exists because voice infrastructure consumption (which
+tracks
+underlying telephony costs) is metered and priced differently from
+AI
+conversational or operational outcomes and rates may vary by component.
+For
+details, see
+About voice budgets for outcome-based
+pricing (EAP).
+Outcome type
+Consumption rate item
+Product outcomes
+Voice usage
+Voice usage conversion
+rate
+Call
+Call recording
+Transcription
+Phone number
+Text message
+Translation
+Voice usage type
+Voice usage is any usage that is incurred when using Zendesk
+Voice and is drawn from the voice budget. The rates vary per
+unit
+type.
+Call: Each phone call placed
+or received through
+Zendesk Voice.
+Call recording: Each call recording
+stored for a
+voice interaction, metered separately from the call itself.
+Transcription: Each call transcribed
+to text,
+metered separately from the call itself.
+Phone number: The recurring
+monthly charge for
+each phone number provisioned.
+Text message: Each SMS or text
+message sent or
+received through voice.
+Translation: Each translation
+performed on voice
+content (for example, call transcript translation), is metered
+separately from the call itself.
+Other allowance types
+The following types of allowances for metering usage that do not
+consume from the outcome budget or voice budget:
+Generative search: Generative
+search delivers instant
+answers at the top of the search results page, leveraging
+the
+power of generative AI. Generative search meters the usage
+of
+AI-summarised answers at the top of search results in the
+help
+center or internal Agent Workspace. For more information,
+refer
+to the
+Generative search help
+center article.
+Article Q&A
+Click to view
+How does the outcome budget work on ZenAI Unlimited plans?
+Conversational and operational outcomes consume the outcome budget
+at rates listed on your contract. Business, Enterprise, and Enterprise
+Plus plans include some budget, and you can purchase more. Outcome
+rates vary; contact your Zendesk Sales representative for pricing.
+Voice usage and generative search use separate allowances, not the
+outcome budget.
+When does a ticket count as a chargeable conversational outcome?
+A conversational outcome is charged when a human agent, an AI agent,
+or both resolve a request and the ticket is subsequently closed according
+to your settings. An issue that spans multiple messages, sessions,
+agents, or channels is charged only once. Tickets detected as spam,
+verified sample or test data, imported directly in a closed state,
+or permanently deleted before closure aren't charged. A ticket that
+is the source of a merge also isn't charged.
+Which operational activities consume my outcome budget?
+Chargeable operational outcomes include completed custom agent executions,
+agentic advanced action flow executions, the first billable sync
+of a ticket to Advanced QA, and Tier 2 AI reporting or analysis such
+as analyst copilot reports, trending-topic summaries, and anomaly
+detection. Custom data preparation is priced per million rows processed.
+Incomplete custom agent runs and workflows that fail before completion
+and return no result aren't charged; later QA syncs, reviews, and
+analyses of the same ticket add no charge. Custom agents and action
+flows used within an AI agent or copilot workflow aren't charged
+as separate operational executions.
+How are voice resolutions and other Zendesk Voice usage billed?
+A request resolved by phone through Zendesk Voice incurs a voice
+resolution charge in addition to the conversational outcome charge.
+Voice usage is drawn from a separate voice budget that can't be pooled
+with the outcome budget; it meters calls, recordings, transcriptions,
+phone numbers, text messages, and translations. The voice resolution
+add-on doesn't apply to tickets involving only abandoned calls, unanswered
+calls, or calls that overflow to external phone numbers.
+Which AI capabilities are included without a separate outcome-budget charge, and what uses another allowance?
+For eligible conversations, AI agents, intelligent triage, copilot,
+custom agents, and advanced action flows can be used without a separate
+charge for those capabilities; the conversational outcome itself
+may still consume budget. Some admin copilot, agentic analytics reporting,
+and advanced QA features are also included as operational outcome
+contributions. Generative search uses its own allowance, separate
+from both the outcome and voice budgets.
+Powered by Zendesk

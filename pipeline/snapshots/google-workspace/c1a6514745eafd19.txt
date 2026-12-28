@@ -1,0 +1,241 @@
+With Gemini in Gmail, you get a collaborative inbox assistant that can help you do things like:
+Summarize: Synthesize long email threads into concise bullet points.
+Draft: Create new emails or refine existing drafts for tone and clarity.
+Organize: Ask Gemini to do things like delete multiple emails or add labels.
+Search: Find specific details, like flight times or package tracking.
+Schedule: Propose meeting times based on your availability in Google Calendar.
+Feature availability
+This feature requires an eligible Google Workspace or Google AI plan. Learn about Gemini features and plans.
+Learn about supported languages for Google Workspace with Gemini.
+This feature is available in Google Workspace Experiments, a trusted tester program for users with personal accounts to try new AI features. Learn how to get started with Google Workspace Experiments.
+In this article, learn how to:
+Find Gemini in Gmail
+Access Gemini in Gmail settings
+Things to ask Gemini in Gmail
+Find Gemini in Gmail
+On your computer, open Gmail.
+At the top right, click Ask Gemini .
+On the right, use the Gemini in Gmail interface to manage your emails:
+Access Gemini in Gmail settings
+Main panel
+Action
+Description
+Add source
+Add sources like Google Drive files to get more relevant responses. Learn how to use sources with Google Workspace with Gemini.
+Close
+Exit Gemini in Gmail.
+Copy
+Copy a response from Gemini in Gmail.
+More options
+Access history, Gems, and settings.
+Submit
+Send your prompt to Gemini.
+Tools
+Access advanced features, like the ability to generate images.
+View
+Switch between Side and Wide layouts for the panel.
+Good response
+Give positive feedback about a response from Gemini in Gmail.
+Bad response
+Report an issue with a response from Gemini in Gmail.
+"More options" menu
+Action
+Description
+History
+To review previous conversations with Gemini in Gmail, click View all. Learn how to find and manage your Gemini in Workspace conversation history.
+More suggestions
+To explore additional ways Gemini can help in Gmail, click View all.
+Gems
+To access custom AI experts designed for specific roles or tasks, click View all.
+Settings
+Manage your preferences, such as personalization settings for Gemini in Gmail.
+Send feedback
+Share your thoughts on Gemini in Gmail with Google.
+Report
+Flag inaccurate or inappropriate responses. Learn how to report abuse in Gemini in Workspace apps.
+Things to ask Gemini in Gmail
+Ask questions from the web
+Important: To get answers from the web, make sure to include phrases like "Use Google Search" or "Using web search" in your prompt.
+"Write a paragraph describing the weather today in Mountain View, California using web search."
+"Help me write a paragraph explaining if lightning can strike the same place twice using only information from the web."
+Draft an email or chat message
+You can use Gemini in Gmail to draft email or chat responses.
+On your computer, open Gmail.
+At the top right, click Ask Gemini .
+Enter a prompt. For example:
+"Draft an email to Kevin summarizing our progress on Project Clover."
+"Refine this chat message I am sending to Lori: 'We are good to start Project Clover.' Make sure it's professional and concise."
+Click Submit .
+Find information from previous emails
+Gemini can get information on reservations, flights, packages, and other emails sent to your inbox. For example:
+"When is my package arriving?"
+"What time is my next flight?"
+Generate a Google Docs document
+You can ask Gemini in Gmail to create a Google Docs document.
+On your computer, open Gmail.
+At the top right, click Ask Gemini .
+Enter a prompt, for example:
+"Create a meeting notes agenda."
+"Generate a draft with a response to this email."
+"Create a quick project coordination doc with a 30/60/90 plan section."
+Click Submit .
+Generate a Google Sheets spreadsheet
+You can ask Gemini in Gmail to create a Google Sheets spreadsheet.
+On your computer, open Gmail.
+At the top right, click Ask Gemini .
+Enter a prompt, for example:
+"Create a sheet to track my monthly expenses with columns for date, category, amount, and notes."
+"Create a table for a project tracker in Google Sheets with columns for task, assignee, deadline, and status."
+"Create a 10-day itinerary for a first-time visitor covering Tokyo, Kyoto, and Osaka."
+"Create a visual dashboard in Sheets of this sales data."
+Click Submit .
+Generate a Google Slides presentation
+You can ask Gemini in Gmail to create a slide in Google Slides with a single prompt.
+On your computer, open Gmail.
+At the top right, click Ask Gemini .
+Enter a prompt. For example:
+"Create a slide on quantum computing for a general audience with a modern design."
+Optional:
+To give your presentation the same style as an existing slide deck, you can use @<presentation name> to reference it. For example: "Create a presentation based on @old_project".
+Click Submit .
+Keep the tab open until Gemini generates your presentation.
+This may take up to several minutes.
+You can switch to other tabs or windows, but do not close the existing tab.
+Once the presentation is generated, you can open it in Google Slides to view and edit. Learn more about how to generate presentations with Gemini in Google Slides.
+Generate images
+You can ask Gemini in Gmail to generate images.
+On your computer, open Gmail.
+At the top right, click Ask Gemini .
+At the bottom, type your prompt.
+Example: "Create an image of a dog with glasses."
+You can also:
+Get help with Gmail
+"Where can I edit my email filters?"
+"How can I create a label?"
+Get information about your events
+Important: Gemini in Gmail can only give you information about events on your primary calendar.
+"What's my first meeting tomorrow?"
+"When's the next time I'll meet with Lori?"
+Tip: To specify Google Calendar in your request, at the beginning of your prompt, add "@Calendar."
+Manage Drive files
+You can ask Gemini in Gmail to move, rename, share, and copy files in Drive.
+On your computer, open Gmail.
+At the top right, click Ask Gemini .
+In the message field, enter a prompt. For example:
+"Copy Q2 Operational Plan and name it Q2 Operational Plan v2."
+"Save the attachment from this email to my Prospects folder."
+"Share the @Q3 Marketing Plan with @dougm as commenter."
+"Who is my Quarterly Review document shared with?"
+"Create a new folder called Working Drafts and add @December Brainstorming to it."
+Select Submit.
+Tip: Review suggested file management actions before confirmation.
+Manage tasks & show suggested to-dos
+You can ask Gemini in Gmail to create and manage tasks and ask questions about your tasks, including suggested to-dos from chats and emails that need your attention.
+On your computer, open Gmail.
+At the top right, click Ask Gemini .
+Enter a prompt. For example:
+"What tasks do I need to do today?"
+"Add a task to complete the project proposal today."
+"Change the date of that task to tomorrow instead."
+"Mark the Friday workout task as complete."
+"Delete that last task."
+Click Submit .
+Organize your inbox
+You can use Gemini in Gmail to:
+Archive your emails
+Delete your emails
+Label your emails
+Mark or unmark your emails as read
+Star your emails
+On your computer, open Gmail.
+At the top right, click Ask Gemini .
+Enter a prompt for your specific request.
+Click Submit .
+Review the confirmation card or the matching emails presented by Gemini to ensure they match your criteria.
+Click the confirmation button or reply with an affirmative text response to process the request.
+Examples
+Archive
+"Archive all emails from John Ryan."
+"Move all emails from John Ryan to Archive."
+"Archive emails from John Ryan that are older than 30 days."
+Delete
+"Delete all emails from Eva Smith."
+"Delete emails from Eva Smith received in the last week."
+"Remove all messages from Eva Smith that contain 'invoice' in the subject."
+Label
+"Label emails from Luciano Reyes as Important."
+"Apply the label Important to all messages from Luciano Reyes."
+"Move all messages from Luciano Reyes to Important."
+Mark read or unread
+"Mark all unread emails from Alberta Ilagan as read."
+"Mark all messages from Alberta Ilagan as unread."
+"Mark emails from Alberta Ilagan that contain 'update' as read."
+Star emails
+"Star all emails from Sullivan Lui."
+"Remove stars from emails labeled Important."
+Learn how Gemini manages your emails
+Your emails are never deleted, archived, labeled, or marked read or unread until you explicitly confirm to Gemini that you want to process the action.
+When an action is confirmed, you have 60 seconds to undo it. If you submit a new prompt to Gemini, or more than 60 seconds has passed, you won't be able to undo your request.
+If you delete multiple emails and you can no longer undo it, you can manually recover your emails from Trash. After 30 days in your Trash, your emails are permanently deleted.
+You can only add labels that exist in your account. You can't create new Gmail labels with Gemini.
+If there are more than 10,000 email threads that match your criteria, the request is not processed by Gemini.
+You can't ask Gemini to mark multiple emails as spam.
+Tip: If you accidentally deleted multiple emails, learn how to move your emails from Trash back into your inbox.
+Reference other files to edit or refine content
+You can ask Gemini in Gmail to use specific files to write, edit, or refine content. For example: "Update the project timeline based on the latest updates from our meeting notes doc."
+At the bottom, click Add sources Add from Drive.
+Or, you can type "@" and then search and select from the menu.
+Select one or more files.
+Click Add.
+Select where Gemini can search for information
+You can select the locations where Gemini can proactively search for content related to your prompt. Learn how to use sources with Google Workspace with Gemini.
+Schedule, manage, or find events
+Important: You can only create events on your primary calendar.
+You can use Gemini in Gmail to schedule events, reschedule or delete existing events, find open time slots, or check calendars for availability.
+On your computer, open Gmail.
+At the top right, click Ask Gemini .
+Enter a prompt. For example:
+"Create a 30 minute meeting with Kevin this week."
+"Schedule 1 hour of focus time for me this week."
+"Reschedule meeting with Lori to next week."
+Click Submit .
+Tip: If Gemini in Gmail detects information about events in an email, an Add to calendar button appears above the email. When you click Add to calendar, Gemini in Gmail extracts the relevant information from the email and adds it to your calendar. Gemini in Gmail also asks for confirmation if there are multiple events found.
+Search for certain types of emails
+Gemini can search for your emails that are unread, from a specific date range and from specific people. Gemini will load the results in a Gmail search. For example:
+"Show my unread emails."
+"Emails from [person] sent last week."
+"Show unread emails from this week."
+Summarize an email thread
+You can ask for a summary from Gemini in Gmail. For example:
+"Create a list of action items for me based on this email."
+"Explain this email to me like I'm 5 years old."
+Use a Gem
+Use a skill
+Important: To use a skill in Gmail, create the skill and turn it on in Workspace Studio.
+You can use skills in your conversation with Ask Gemini in Gmail to analyze emails or draft responses with custom instructions.
+On your computer, open Gmail.
+At the top right, click Ask Gemini .
+On the right, in the Ask Gemini side panel, enter your prompt.
+To use a skill, in your prompt, enter: @.
+Select the desired skill from the auto-complete list.
+Click Submit .
+Tip: To refine email response drafts and match specific brand tones or guidelines, add a "Client Communication" skill.
+Give feedback on generated output
+Google Workspace with Gemini is constantly learning and may not be able to support your request.
+If you get a suggestion that's inaccurate or that you feel is unsafe, you can submit feedback.
+Below the generated output, click Good suggestion or Bad suggestion .
+If you click Bad suggestion , you can select the issue you found and enter additional feedback.
+Click Submit.
+To provide general feedback on this feature, at the top, go to Help Send feedback to Google.
+To report a legal issue, create a request.
+Learn about Gemini feature suggestions
+Gemini feature suggestions don't represent Google's views, and should not be attributed to Google.
+Don't rely on Gemini features as medical, legal, financial or other professional advice.
+Gemini features may suggest inaccurate or inappropriate information. Your feedback makes Gemini more helpful and safe.
+Enterprise end users can submit feedback about their experience using this feature. End users are informed before they submit feedback that the feedback data shouldn't contain personal, sensitive, or confidential information.
+Your conversations with Gemini in Gmail are not saved to Gemini History. When you delete your Gemini in Gmail conversation history, it doesn't delete any information that is saved to your Gemini history. Learn how to delete your Gemini history.
+Related resources
+Collaborate with Gemini in Google Docs
+Collaborate with Gemini in Google Sheets
+Collaborate with Gemini in Google Slides
+Collaborate with Gemini in Google Drive

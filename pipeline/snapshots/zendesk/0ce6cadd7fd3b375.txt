@@ -1,0 +1,1661 @@
+This article describes how to connect action builder to the supported external systems so their actions can be used in your action flows and their events can trigger those flows.
+What's my plan?
+All Suites
+Growth, Professional, Enterprise, or Enterprise Plus
+Support
+Team, Professional, or Enterprise
+Summary: ◀▼
+Connect external systems to action builder to use their actions in automated action flows, alongside built-in actions. This guide covers authentication requirements and setup for supported connectors, including MCP servers, and explains how to review permissions and protect credentials. Use dedicated service accounts where possible, since actions are attributed to the account that connected the system.
+Location: Admin Center > Apps and integrations > Actions > Action flows
+This article describes how to connect action builder to the supported external systems so
+their actions can be used in your action flows and their events can trigger those flows.
+An action flow is a user-defined automated workflow. Each
+action flow consists of an action flow trigger, which initiates the flow, and one or
+more actions. Action flows can run in response to their configured trigger or be
+initiated by agents using agent copilot auto assist, and can consist of a combination of
+Zendesk actions and connector actions for multiple connected systems.
+After you connect action builder to an external system, you can use its actions in your action flows and, where available, start flows from its events. The connector reference articles list supported triggers and actions, including connector-specific trigger inputs and outputs:
+Action flow connector triggers and actions reference
+(A-M)
+Action flow connector triggers and actions reference
+(N-Z)
+When connecting to external systems for use in action flows, following best practices are
+recommended:
+All external actions performed by an action flow are attributed to the user who
+connected the external system. Therefore, it's a best practice to use a
+dedicated service account rather than personal credentials when connecting to
+each external system.
+All integrations request access to necessary scopes. However, it's important
+that you review and validate the scopes before authorizing the connection to the
+external system.
+When managing credentials for API key-based tools, such as OpenAI, it's best to
+store keys in a secure vault or credential manager.
+Connecting action builder to external systems uses the external system's authentication
+process and requirements. Those requirements and processes vary by connector. For
+specific steps for each connector, expand the sections below.
+Adyen
+The Adyen connection requires an API key with the following configuration:
+API key generated in Customer Area under Developers > API credentials (Payments tab)
+Environment set to test or live
+Live URL prefix, required for live environment and found in API credential server settings
+Default merchant account (optional, can be overridden per action)
+Important: Use a dedicated API credential rather than a personal one. Review the credential permissions carefully before authorizing the connection.
+To connect action builder to Adyen
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Adyen.
+Click Connect.
+Enter your Adyen API key, select your environment (test or live), and provide your live URL prefix if using the live environment. Then complete the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Adyen.
+AfterShip
+The AfterShip connection requires an API key with appropriate permissions. You can
+generate an API key in your AfterShip account settings. Ensure the API key has the
+necessary scopes to perform the actions you intend to use.
+Important: Review the API key permissions carefully
+before authorizing the connection. These permissions allow action flows to perform
+operations on your behalf.
+To connect action builder to AfterShip
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click AfterShip.
+Click Connect.
+Follow AfterShip's prompts to enter your AfterShip API key and complete the
+connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+AfterShip.
+Airtable
+Connecting the action builder to Airtable requires you to generate a personal access
+token, which is then used to authenticate the connection.
+To create a personal access token
+The Airtable connection requires a personal access token (PAT) for authentication.
+See the Airtable documentation for details.
+Create a personal access token at https://airtable.com/create/tokens.
+Grant the token access to the specific bases you want to use.
+Ensure the token has the following scopes: data.records:read,
+data.records:write, data.recordComments:read,
+data.recordComments:write,schema.bases:read
+Save the token or keep the window open so you can copy and paste it into
+Zendesk. You'll need it when connecting Airtable to action
+builder.
+To connect action builder to Airtable
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Airtable.
+Click Connect.
+Follow Airtable's prompts to enter your Airtable access token and complete
+the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Airtable.
+Asana
+To connect action builder to Asana
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Asana.
+Click Connect.
+Follow Asana's prompts to authenticate and complete the connection.The
+Asana connection uses OAuth 2.0 with the authorization code grant type.
+When you authorize the connection, you'll be redirected to Asana to
+grant permissions to your Zendesk account.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Asana.
+BambooHR
+To connect action builder to BambooHR
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click BambooHR.
+Click Connect.
+Follow BambooHR's prompts to authenticate and complete the connection.The
+following scopes are required: Claims - read,
+Employee - read/write, Time Off -
+read/write, Reports - read,
+Company - read, Miscellaneous - read meta
+data.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+BambooHR.
+Calendly
+To connect action builder to Calendly
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Calendly.
+Click Connect.
+Follow the Calendly prompts to authenticate and complete the
+connection.The Calendly connection uses OAuth 2.0 authentication with
+the authorization code grant type. When you connect Calendly to action
+builder, you will be redirected to Calendly to authorize the connection.
+The connector will receive an access token that allows action flows to
+perform operations on your behalf.
+Review the requested
+permissions carefully before authorizing the connection. Calendly will
+use the default scopes configured for API integrations, which typically
+include read and write access to your event types, scheduled events, and
+user information.
+Additionally, for Calendly action flow triggers,
+webhook verification must be configured. Calendly signs webhook
+deliveries, and the connector verifies each signature before it starts a
+flow. The Invitee marked as no-show trigger watches events across the
+organization.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Calendly.
+Chargebee
+To connect action builder to Chargebee
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Chargebee.
+Click Connect.
+Follow the Chargebee prompts to authenticate and complete the connection.
+The Chargebee connection requires an API key for authentication.
+You'll need to provide:
+Chargebee Site Name: Your Chargebee subdomain (for example, "acme"
+for acme.chargebee.com)
+API key: Found in your Chargebee dashboard under Settings
+> Configure Chargebee > API Keys.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Chargebee.
+Claude
+Connecting action builder to Claude requires you to generate a new API key, which is
+then used to authenticate the connection.
+To create a new API key from the Anthropic Console
+Open the Claude Console.
+Navigate to the API Keys section.
+Create a new API key with the appropriate permissions.
+Save the API key or keep the window open so you can copy and paste it into
+Zendesk. You'll need it when connecting Claude to action builder.
+Important: Keep your API key secure and do
+not share it. The API key grants access to your Anthropic account and will be
+used for all Claude actions in your action flows. For detailed information about
+creating API keys and getting started with the Anthropic API, see the Anthropic documentation.
+To connect action builder to Claude
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Claude.
+Click Connect.
+Follow the prompts to enter your Anthropic API key and complete the
+connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Claude.
+ClickUp
+To connect action builder to ClickUp
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click ClickUp.
+Click Connect.
+Follow ClickUp's prompts to enter your ClickUp access token and complete the
+connection.The ClickUp connection uses OAuth2 authorization code flow
+to authenticate securely with your ClickUp account. When you connect,
+you will be redirected to ClickUp to authorize access. The connection
+automatically refreshes tokens as needed to maintain
+access.
+Review the permissions requested during the OAuth
+authorization process. These permissions allow action flows to perform
+operations on your behalf in ClickUp.
+Additionally, each ClickUp
+action flow trigger requires a Workspace ID (team ID). For task events,
+you have the option to limit the webhook to a List ID. For List created
+events, you can limit it to a Space ID. If you leave the optional ID
+values blank, the trigger watches the whole workspace.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+ClickUp.
+Confluence
+To connect action builder to Confluence
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Confluence.
+Click Connect.
+Follow Atlassian's prompts to authenticate and complete the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Confluence.
+Freshdesk
+The Freshdesk connection uses API key authentication. When you connect, you must
+provide:
+Freshdesk subdomain: The subdomain part of your Freshdesk URL (for
+example, "acme" for acme.freshdesk.com).
+API key: Your Freshdesk API key. You can generate an API key in your
+Freshdesk account under Profile Settings > API Key.
+Important: The API key grants full read and write
+access to your Freshdesk account through the Freshdesk API, so review the actions it provides before authorizing the
+connection.
+To connect action builder to Freshdesk
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Freshdesk.
+Click Connect.
+Follow Freshdesk's prompts to enter your Freshdesk API key and complete the
+connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Freshdesk.
+Front
+The Front connection requires a Front API token.
+To create a Front API token
+In Front, go to Settings > Developers > API
+Tokens and create a new API token. You must be a Front admin to
+create an API token.
+Grant the token the Access resources feature and the
+Global and Shared (all shared
+workspaces) namespaces.
+Grant the token these permissions: Conversations read,
+Events read, Knowledge Bases read,
+Teammates read, Channels read,
+Tags read, and Messages read and
+send.
+Copy the API token to paste into the connection form in action builder.
+To connect action builder to Front
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Front.
+Click Connect.
+Follow Front's prompts to enter your Front API token and complete the
+connection.
+Review the token permissions carefully before connecting. These permissions
+allow action flows to read and send messages in your Front workspace on your
+behalf.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Front.
+GitHub
+To connect action builder to GitHub
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click GitHub.
+Click Connect.
+Follow GitHub's prompts to authenticate and complete the connection.The
+GitHub connection uses OAuth 2.0 authentication with the authorization
+code grant type. When you connect GitHub to action builder, you will be
+redirected to GitHub to authorize the connection. The connector will
+receive an access token that allows action flows to perform operations
+on your behalf.
+Review the requested permissions carefully before
+authorizing the connection. The connector will request access to your
+repositories, issues, and pull requests based on your account
+permissions.
+Additionally, each GitHub action flow trigger requires a repository in
+owner/repository format. Configuring a GitHub trigger adds a webhook to
+that repository, so the connected GitHub account must be allowed to
+manage repository webhooks. Deliveries are checked using the webhook
+signing secret.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+GitHub.
+Gmail
+To connect action builder to Gmail
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Gmail.
+Click Connect.
+Follow Gmail's prompts to authenticate and complete the connection.You'll
+log into a Google Workspace or Gmail account, and admin approval might
+be required in managed environments.
+The following scope is
+required for the account you authenticate with:
+https://www.googleapis.com/auth/gmail.send.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Gmail.
+Google Calendar
+To connect action builder to Google Calendar
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Google Calendar.
+Click Connect.
+Follow Google Calendar's prompts to authenticate and complete the
+connection.The
+https://www.googleapis.com/auth/calendar scope must
+be authorized during the connection process.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Google Calendar.
+Google Drive
+To connect action builder to Google Drive
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Google Drive.
+Click Connect.
+Follow Gmail's prompts to authenticate and complete the connection.You'll
+log into a Google Workspace or Google Drive account, and admin approval
+might be required in managed environments.
+The following scope is
+required for the account you authenticate with:
+https://www.googleapis.com/auth/drive.file.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Google Drive.
+Google Gemini
+To connect action builder to Google Gemini
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Google Gemini.
+Click Connect.
+Use an API key to authenticate your account.
+Note: The
+connection isn't confirmed until you test or use an action flow with a
+Google Gemini step.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Gemini.
+Google Forms
+To connect action builder to Google Forms
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Google Forms.
+Click Connect.
+Follow Google Form's prompts to authenticate and complete the
+connection.The forms.body.readonly,
+forms.responses.readonly, and
+drive scopes must be authorized during the
+connection process.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Google Forms.
+Google Sheets
+To connect action builder to Google Sheets
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Google Sheets.
+Click Connect.
+Follow Google's prompts to authenticate and complete the
+connection.You'll log into a Google Workspace or Gmail account, and
+admin approval might be required in managed environments.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Google Sheets.
+Gorgias
+The Gorgias connection uses HTTP Basic authentication with your Gorgias
+account email and an API key. When connecting, provide the following:
+Gorgias subdomain: The subdomain of your Gorgias account
+(for example, "acme" if your Gorgias URL is acme.gorgias.com)
+Email address: The email address of the Gorgias user who
+created the API key
+API key: The API key generated in your Gorgias account
+You can generate an API key in your Gorgias account under Settings
+> REST API. The API key grants access to your Gorgias data based on the
+permissions of the user who created it, so keep it confidential and use credentials
+from a dedicated service account.
+Important: Review the permissions carefully before
+authorizing the connection. The access token allows action flows to perform
+operations on your behalf.
+To connect action builder to Gorgias
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Gorgias.
+Click Connect.
+Follow Gorgias's prompts to enter your Gorgias API key and complete the
+connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Gorgias.
+HaloCRM
+The HaloCRM connection uses a Halo API application key. The key is sent as
+the X-Halo-Api-Key header and carries the permissions configured on
+your Halo API application. The application needs permissions that allow action flows
+to:
+Read knowledge base articles and FAQ lists
+Read tickets and their timeline actions
+Read agents, teams, clients, users, and related reference
+data
+Create tickets (including custom fields, if you use them)
+You can create an API application and generate its API key in HaloCRM under
+Configuration > Integrations > Halo API.
+Important: Review the permissions on the HaloCRM
+application carefully before authorizing the connection. The access token allows
+action flows to perform operations on your behalf.
+To connect action builder to HaloCRM
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click HaloCRM.
+Click Connect.
+Follow HaloCRM's prompts to enter your HaloCRM API key and complete the
+connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+HaloCRM.
+HiBob
+The HiBob connection requires the following authentication credentials:
+Service user ID: Your HiBob service account username.
+Service token: Your HiBob service account API token.Store
+your service token securely. It provides access to your HiBob data and
+should be treated like a password.
+You can generate service account credentials in your HiBob account settings under
+Integrations. The service account should have appropriate permissions to perform the
+actions you intend to use in your workflows.
+To connect action builder to HiBob
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click HiBob.
+Enter your HiBob Service user ID and Service token when prompted.
+Click Connect.
+Follow HiBob's prompts to authenticate and complete the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+HiBob.
+HubSpot
+To connect action builder to HubSpot
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click HubSpot.
+Click Connect.
+Follow HubSpot's prompts to authenticate and complete the connection.The
+HubSpot connection uses OAuth 2.0 for secure authentication. You'll be
+redirected to HubSpot to authorize access to your account. The connector
+automatically handles token refresh when needed.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+HubSpot.
+incident.io
+Connecting action builder to incident.io requires you to generate a new API key,
+which is then used to authenticate the connection.
+To generate an API token for authentication
+Sign in to your incident.io account.
+Go to Settings.
+Navigate to API tokens.
+Create a new API token with the necessary permissions.
+Save the API token or keep the window open so you can copy and paste it into
+Zendesk. You'll need it when connecting incident.io to action builder.
+Important: Keep your API token secure and
+don't share it. The token grants access to your incident.io account and allows
+action flows to perform operations on your behalf.
+To connect action builder to incident.io
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click incident.io.
+Click Connect.
+Follow incident.io's prompts to authenticate and complete the
+connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+incident.io.
+Intercom
+The Intercom connection requires an access token with the following permissions: Read
+and write access to contacts, conversations, tickets, companies, and admins in your
+Intercom workspace.
+You can generate an access token in your Intercom account by going to Developer
+Hub > your app > Authentication > Access
+Token.
+Important: Review the permissions carefully before
+authorizing the connection. The access token allows action flows to perform
+operations on your behalf.
+To connect action builder to Intercom
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Intercom.
+Click Connect.
+Follow Intercom's prompts to authenticate and complete the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Intercom.
+Iterable
+The Iterable connection requires a server-side API key from your Iterable project.
+Read-only API keys will not work. Ensure you create a server-side API key with
+appropriate write permissions.
+To create an API key
+Log in to your Iterable account.
+Navigate to Integrations > API Keys.
+Create a new server-side API key.
+Save the key or keep the window open so you can copy and paste it into
+Zendesk. You'll need it when connecting Iterable to action
+builder.
+To connect action builder to Iterable
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Iterable.
+Click Connect.
+Follow Iterable's prompts to authenticate and complete the connection:
+Enter your Iterable server-side API key.
+Specify your data center region (US or EU). If your Iterable
+account is hosted in the European Union data center, you must
+specify "EU" as the data center. If left empty, the connection
+defaults to the US data center (api.iterable.com). Using the
+wrong data center will cause authentication failures.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Iterable.
+Jamf Pro
+There are two parts to connecting Jamf Pro to action builder:
+Creating a Jamf Pro role and client.
+Connecting action builder to the Jamf Pro client, which can be done from action
+builder or the ITAM Overview page.
+To create a Jamf Pro client for use with action builder
+In Jamf Pro, create a role with the following
+permissions:
+Assign users to computers
+Assign users to mobile devices
+Read accounts
+Read computers
+Read computer inventory collection
+Read mobile devices
+Read mobile device inventory collection
+Read user
+Update computers
+Update computer inventory collection
+Send computer remote lock command
+Send computer remote wipe command
+Send computer restart command
+Send mobile device lost mode command
+Send mobile device restart device command
+View MDM command information in Jamf Pro API
+In Jamf Pro, create an API client and assign it
+to the role with the listed permissions.
+In Jamf Pro, generate a client secret.
+Connect the Jamf Pro client to the action builder either from the ITAM
+overview page or directly within action builder.
+To connect action builder to your Jamf Pro client from the ITAM
+Overview page
+In Admin Center, click
+IT assets in the sidebar, then select Assets > IT asset management.
+Click Sync computer details from Jamf Pro or Sync mobile info from
+Jamf Pro.An authentication modal opens.
+Enter the Jamf Pro client's Jamf Pro server URL, Client ID,
+and Client secret.
+Click Allow connection.
+To connect action builder to your Jamf Pro client from within action
+builder
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Jamf Pro.
+Click Connect.
+Use Jamf Pro to authenticate the account. Use the Jamf URL, client ID,
+and the generated client secret to authenticate.
+Jira
+To connect Jira to action builder
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Jira.
+Click Connect.
+Follow Atlassian's prompts to authenticate and complete the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Jira.
+Jira Service Management
+The Jira Service Management connection uses OAuth 2.0 with the authorization code
+grant type through Atlassian. You must provide the Jira Service Management subdomain
+(the part before .atlassian.net in your Jira URL, for example,
+acme for acme.atlassian.net).
+The connection requests offline access so action flows can keep running when you
+aren't actively logged in and automatically refreshes its access token when needed.
+The connector doesn't request additional OAuth scopes. Operations performed by
+action flows are limited by the Jira Service Management permissions of the user who
+connected the account.
+To connect Jira Service Management to action builder
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Jira Service Management.
+Click Connect.
+Follow Atlassian's prompts to authenticate and complete the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Jira Service Management.
+Klaviyo
+The Klaviyo connection requires an API key for authentication. For detailed
+instructions, see the Klaviyo API credentials documentation.
+Important: Keep your API key secure and do not share
+it. The key grants access to your Klaviyo account and allows action flows to
+perform operations on your behalf.
+To create an API key
+Log in to your Klaviyo account.
+Go to Settings > API Keys.
+Copy the key in the format: Klaviyo-API-Key {your_key}
+Save the API key or keep the window open so you can copy and paste it into
+Zendesk. You'll need it when connecting Klaviyo to action
+builder.
+To connect action builder to Klaviyo
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Klaviyo.
+Click Connect.
+Follow the prompts to enter your Klaviyo API key and complete the
+connection. Paste the full key, including the prefix.When you authorize
+the connection, you'll be redirected to Klaviyo to grant permissions to
+your Zendesk account.
+The Klaviyo connection uses OAuth 2.0 with
+the authorization code grant type. Review the permissions carefully
+before authorizing the connection. These permissions allow action flows
+to create and modify pages, add comments, manage database items, and
+update content in your Klaviyo workspace on your behalf.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Klaviyo.
+Kustomer
+The Kustomer connection requires an API key. You can generate an API key in Kustomer
+under Settings > Security > API Keys. Use an API key with
+a role that covers the actions you plan to use (for example, org.admin). The API key
+is sent as a bearer token in the Authorization header of each request to
+api.kustomerapp.com.
+To connect action builder to Kustomer
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Kustomer.
+Click Connect.
+Follow Kustomer's prompts to enter your Kustomer API key and complete the
+connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Kustomer.
+Linear
+To connect action builder to Linear
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Linear.
+Click Connect.
+Follow Linear's prompts to authenticate and complete the connection.The
+Linear connection uses OAuth 2.0 with the authorization code grant type.
+When you authorize the connection, you'll be redirected to Linear to
+grant permissions to your Zendesk account.
+Additionally, Linear action flow triggers require a workspace-admin
+connection with the admin scope. Each event creates a webhook that
+listens across public teams in the workspace. Issue status changed fires
+only when workflow state changes; Issue comment created applies to
+comments on issues.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Linear.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Linear.
+Magento 2
+The Magento 2 connection requires the following authentication
+information:
+Magento 2 host: Your Magento 2 or Adobe Commerce domain (for
+example, mystore.com). Enter only the domain without the
+https:// prefix or trailing path.
+Store code (optional): The store view code used in API URLs.
+Use "default" for a single-store setup. This is configured in Magento 2 Admin
+under Stores > All Stores.
+Integration access token: The access token issued to a Magento 2
+integration. This token is sent as a Bearer token in API requests.
+To create an integration token
+Ensure your Magento 2 integration has permissions for all resources you plan to
+access through action flows.
+In Magento 2 Admin, navigate to System >
+Integrations.
+Create a new integration or activate an existing one.
+Ensure the integration has the required resource scopes for
+Customers, Orders, Products, Invoices, and Shipments.
+Copy the access token provided after activation.
+To connect action builder to Magento 2
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Magento 2.
+Click Connect.
+Follow Magento 2's prompts to enter your Magento 2 integration token and
+complete the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Magento 2.
+Mailchimp
+To connect action builder to Mailchimp
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Mailchimp.
+Click Connect.
+Follow Mailchimp's prompts to authenticate and complete the
+connection.The Mailchimp connection uses OAuth 2.0 with the
+authorization code grant type. When you authorize the connection, you'll
+be redirected to Mailchimp to grant permissions to your Zendesk
+account.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Mailchimp.
+MCP tools
+The Model Context Protocol (MCP) lets admins connect Zendesk to external MCP servers,
+discover the tools those servers provide, and use those tools as steps in action
+flows. This extends your Zendesk workflows to interact with third-party systems—such
+as project management tools, e-commerce platforms, or internal knowledge
+systems—without building custom API integrations.
+MCP server connections are created and managed in Admin Center. After you create a
+connection, Zendesk retrieves the available MCP tools from that server and displays
+them in the action builder so you can use them in action flows and, optionally,
+surface those flows through auto assist, AI agents, or custom agents.
+For more information, see Connecting to MCP servers and using MCP tools in
+action flows.
+Microsoft Azure DevOps actions
+To connect action builder to Microsoft Azure DevOps
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Microsoft Azure DevOps.
+Click Connect.
+Follow Microsoft Azure DevOps's prompts to authenticate and complete the
+connection.The Microsoft Azure DevOps connection uses OAuth 2.0 for
+secure authentication. You'll be redirected to Microsoft to authorize
+access to your Azure DevOps organization. The connector automatically
+handles token refresh when needed.
+Ensure the authenticating user
+has appropriate permissions in your Azure DevOps organization for the
+operations you plan to perform through action flows.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Microsoft Azure DevOps.
+Microsoft Calendar actions
+To connect Microsoft Calendar to action builder
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Microsoft Calendar.
+Click Connect.
+Use Microsoft to authenticate the account. You must use a service account
+when connecting to Microsoft Calendar because it uses User Scopes.
+Authenticating with a personal account won't work properly.
+The
+following scopes are required: offline_access,
+User.Read, Calendars.Read,
+Calendars.ReadWrite,
+MailboxSettings.Read,
+MailboxSettings.ReadWrite.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Jira.
+Microsoft Dynamics 365 Business Central
+The Microsoft Dynamics 365 Business Central connection uses OAuth 2.0 authentication
+with the following required configuration:
+Azure Tenant ID: Your Azure Active Directory Tenant ID in GUID
+format.You can find your Azure tenant ID under Azure Active Directory
+> Properties.
+Company ID: Your Business Central company ID in GUID format.You
+can find your Company ID by navigating to your company settings or by
+examining the URL when logged in to Business Central.
+Environment: Optional environment name (production or sandbox).
+Defaults to production if not specified.
+Important: Ensure the service account has
+appropriate permissions in Business Central to perform the actions you intend to
+use in your workflows. The account should have read/write access to customers,
+sales invoices, vendors, and purchase invoices as needed.
+To connect action builder to Microsoft Dynamics 365 Business Central
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Microsoft Dynamics 365 Business
+Central.
+Click Connect.
+Follow Microsoft Dynamics 365 Business Central's prompts to authenticate and
+authorize the connection.
+Note: All external actions
+performed by an action flow are attributed to the user who connected the
+external system. Therefore, it is a best practice to use a dedicated
+service account rather than personal credentials when connecting to each
+external system.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Microsoft Dynamics 365 Business Central.
+Microsoft Dynamics 365 Sales
+To connect action builder to Microsoft Dynamics 365 Sales
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Microsoft Dynamics 365
+Sales.
+Click Connect.
+Follow Microsoft Dynamics 365 Sales's prompts to authenticate and complete
+the connection.The Microsoft Dynamics 365 Sales connection uses OAuth 2.0
+authentication to securely access your Dynamics 365 CRM instance. You'll
+be redirected to Microsoft Dynamics 365 Sales to authorize access to
+your account.
+You must provide your Dynamics 365 Sales
+domain during setup. If your Dynamics 365 Sales URL is
+https://abc.crm.dynamics.com, enter
+abc.crm.dynamics.com as the
+domain.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Microsoft Dynamics 365 Sales.
+Microsoft Entra ID
+To connect action builder to Microsoft Entra ID
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Microsoft Entra.
+Click Connect.
+Use Microsoft to authenticate the account.The following Microsoft Graph
+API scopes and permissions must be authorized during the OAuth
+connection process: User.Read.All,
+Group.Read.All,
+GroupMember.Read.All,
+GroupMember.ReadWrite.All.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Microsoft Entra ID.
+Important: Use the Microsoft Entra ID connector with
+caution, as it interacts directly with your Identity and Access Management system
+and handles sensitive authentication and authorization information. Misconfiguration
+or improper use can lead to unauthorized access, breaches, or compromise of your
+platform security. Follow best security practices, including the principle of least
+privilege and secure credential management.
+Microsoft Excel
+To connect Microsoft Excel to action builder
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Microsoft Excel.
+Click Connect.
+Use Microsoft to authenticate the account. Depending on your
+organization's policies, you might need to authorize device or app
+access.
+Note: To ensure the connection is
+successful, you must have a Microsoft tenant admin add the connector
+first.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Microsoft Excel.
+Microsoft Intune
+After you connect to the system, you'll see an indicator showing the connection
+status, details about the connection, and the actions available for Microsoft
+Intune.
+Note: All external actions performed by an action
+flow are attributed to the user who connected the external system. Therefore,
+it's a best practice to use a dedicated service account rather than personal
+credentials when connecting to each external system.
+To connect action builder to Microsoft Intune from the ITAM Overview page
+In Admin Center, click
+IT assets in the sidebar, then select Assets > IT asset management.
+Click Sync data from Microsoft Intune.An authentication modal
+opens.
+Click Allow connection.
+Use Microsoft to authenticate the account with the email address for your
+tenant.
+To connect action builder to Microsoft Intune in action builder
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Microsoft Intune.
+Click Connect.
+Use Microsoft to authenticate the account. The service account used to
+connect to Microsoft Intune must be either:
+A global admin in Microsoft Intune
+A Microsoft Intune admin who has been assigned to the Microsoft
+Intune action flow connection by a global admin. To do this, a
+global admin must first authenticate the account in action
+builder, then disconnect, and re-authenticate with the Microsoft
+Intune admin account.
+Microsoft OneDrive
+To connect action builder to OneDrive
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click OneDrive.
+Click Connect.
+Follow OneDrive's prompts to authenticate and complete the connection.The
+https://graph.microsoft.com/Files.ReadWrite scope
+must be authorized during the connection process.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+OneDrive.
+Microsoft Outlook
+To connect Microsoft Outlook to action builder
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Microsoft Outlook.
+Click Connect.
+Use Microsoft to authenticate the account. Ensure the account used for
+authentication has the necessary permissions to send and read emails.
+The following scopes are required: Mail.Send and
+Mail.Read,
+Mail.ReadWrite.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Microsoft Outlook.
+Microsoft Planner
+To connect action builder to Microsoft Planner
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Microsoft Planner.
+Click Connect.
+Follow Microsoft Planner's prompts to authenticate and complete the
+connection.The authenticated user must have appropriate permissions
+in Microsoft Planner to create, view, and modify tasks and plans. The
+Microsoft Planner connection uses OAuth 2.0 authentication through
+Microsoft Graph API to securely access your Microsoft 365 organization's
+plans and tasks.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Microsoft Planner.
+Microsoft SharePoint
+To connect action builder to SharePoint
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Microsoft SharePoint.
+Click Connect.
+Follow SharePoint's prompts to authenticate and complete the
+connection.The Microsoft SharePoint connection uses OAuth 2.0 with
+the authorization code grant type. When you authorize the connection,
+you'll be redirected to Microsoft to grant permissions to your Zendesk
+account. The connection uses the Microsoft Graph API
+(graph.microsoft.com) to interact with
+SharePoint.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+SharePoint.
+Microsoft Teams
+To connect Microsoft Teams to action builder
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Microsoft Teams.
+Click Connect.
+Use Microsoft to authenticate the account. You must use a service account
+when connecting to Microsoft Teams because it uses User Scopes.
+Authenticating with a personal account won't work properly.
+The
+following scopes are required: ChannelMessage.Send,
+Chat.ReadWrite,
+ChannelMessage.Read.All,
+User.ReadBasic.All, User.Read.All,
+offline_access.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Microsoft Teams.
+monday.com
+The monday.com connection requires an API token for authentication. Keep your API
+token secure and never share it publicly. Treat it like a password.
+To generate your API token
+Go to your profile picture in monday.com.
+Click Developers.
+Navigate to API Token.
+Generate a new token.
+Save the token or keep the window open so you can copy and paste it into
+Zendesk. You'll need it when connecting monday.com to action
+builder.
+You can also visit https://[your-account].monday.com/apps/manage/tokens to
+manage your tokens. See the monday.com authentication documentation
+for details.
+To connect action builder to monday.com
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click monday.com.
+Click Connect.
+Follow monday.com's prompts to enter your monday.com API token and complete
+the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+monday.com.
+New Relic
+The New Relic connection uses API key authentication. You will need to provide a User
+API key from your New Relic account. This key is used for querying data and managing
+configurations. The API key must have appropriate permissions to access the New
+Relic APIs for the actions you plan to use.
+See the New Relic documentation for more
+information on New Relic API keys.
+Important: Keep
+your API key secure. Do not share it or commit it to version control. Use a
+dedicated service account API key for production workflows.
+To create a User API key in New Relic
+Go to the New Relic user menu.
+Select API Keys.
+Create a new API key.
+Save the API key or keep the window open so you can copy and paste it into
+Zendesk. You'll need it when connecting New Relic to action
+builder.
+To connect action builder to New Relic
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click New Relic.
+Click Connect.
+Follow New Relic's prompts to enter your New Relic API key and complete the
+connection.
+Important: All external
+actions performed by an action flow are attributed to the user who
+connected the external system. Therefore, it is a best practice to use a
+dedicated service account rather than personal credentials when
+connecting to each external system.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+New Relic.
+Notion
+To connect action builder to Notion
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Notion.
+Click Connect.
+Follow Notion's prompts to authenticate and complete the connection.When
+you authorize the connection, you'll be redirected to Notion to grant
+permissions to your Zendesk account.
+The Notion connection uses
+OAuth 2.0 with the authorization code grant type. Review the permissions
+carefully before authorizing the connection. These permissions allow
+action flows to create and modify pages, add comments, manage database
+items, and update content in your Notion workspace on your behalf.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Notion.
+Okta
+Step 1: Create an OAuth Application in Okta
+Sign in to your Okta Admin Console as an administrator.
+Navigate to Applications > Applications.
+Click Create App Integration.
+Select OIDC - OpenID Connect, then Web Application.
+Configure the application:
+App integration name: Enter a meaningful name (for example:
+"Zendesk Action Flow Connector").
+Grant type: Select Authorization Code.
+Sign-in redirect URI: Enter
+https://zis.zendesk.com/api/services/zis/connections/oauth/callback.
+Sign-out redirect URI: Enter
+https://zis.zendesk.com/api/services/zis/connections/oauth/callback.
+Controlled access: Assign the appropriate users and
+groups.
+Click Save.
+After saving, securely record the following generated values:
+Client ID
+Client Secret
+Navigate to Security > API > Authorization Servers to view and
+record your Okta domain URL.
+Step 2: Configure the Okta connector in Admin Center
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Okta.
+Click Connect.
+Enter these values in their respective fields:
+Client ID
+Client Secret
+Base URL (your Okta domain, for example:
+https://your-domain.okta.com)
+Follow Okta's prompts to authenticate and complete the connection.The
+following scopes must be authorized during the OAuth connection process:
+openid, okta.users.read,
+okta.users.manage,
+okta.groups.read,
+okta.groups.manage.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Okta.
+Additionally, using an Okta action flow trigger register an event hook through the Okta admin API and requires sufficient admin API access. After activating the flow, use the Okta Admin Console to check the hook under Workflow > Event Hooks and complete Okta's verification challenge if prompted. Deliveries are signature-verified. Unused hooks are removed when the flow stops using the trigger.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Okta.
+Important: Use the Okta connector with caution, as it
+interacts directly with your Identity and Access Management system and handles
+sensitive authentication and authorization information. Misconfiguration or improper
+use can lead to unauthorized access, breaches, or compromise of your platform
+security. Follow best security practices, including the principle of least privilege
+and secure credential management.
+OpenAI
+To connect action builder to OpenAI
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click OpenAI.
+Click Connect.
+Use an API key to authenticate the account.
+Note: The connection isn't confirmed until you test or
+use an action flow with OpenAI steps.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+OpenAI.
+PayPal
+The PayPal connection uses OAuth 2.0 with the client credentials grant type. You must
+provide the following:
+Client ID: Your PayPal REST application client ID
+Client secret: Your PayPal REST application client secret
+PayPal API host: api-m.paypal.com for live payments
+or api-m.sandbox.paypal.com for sandbox testing
+You can obtain the client ID and secret by creating a REST API app in the PayPal
+Developer Portal. Enable the products you need on the same app, such as Invoicing,
+Transaction Search, and Subscriptions. The access token is refreshed automatically
+when it expires. Sandbox credentials don't work against live and vice versa.
+Important: Review the permissions carefully before
+authorizing the connection. These permissions allow action flows to perform
+operations on your PayPal account on your behalf.
+To connect action builder to PayPal
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click PayPal.
+Click Connect.
+Follow the PayPal prompts to authenticate and complete the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+PayPal.
+PagerDuty
+To connect action builder to PagerDuty
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click PagerDuty.
+Click Connect.
+Follow PagerDuty's prompts to authenticate and complete the
+connection.The PagerDuty connection uses the OAuth 2.0 authorization
+code flow to securely access your PagerDuty account. Review the
+permissions carefully before authorizing the connection. These
+permissions allow action flows to manage incidents and users in your
+PagerDuty account on your behalf. When you connect PagerDuty, you will
+be redirected to PagerDuty to authorize access.
+The From
+Email field is required for certain PagerDuty token types.
+If your integration requires it, provide the email address of the user
+performing the action.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+PagerDuty.
+Quickbooks Online
+The QuickBooks Online connection uses OAuth 2.0 with the authorization code grant
+type. You must provide the following:
+OAuth Client ID: The client ID from your Intuit QuickBooks
+Online OAuth app. Create or select an app in the Intuit Developer Portal and
+use production keys.
+OAuth Client Secret: The client secret from your Intuit
+QuickBooks Online OAuth app. Copy it from the Intuit Developer Portal
+immediately after it's generated.
+Company ID: The QuickBooks Online company (realm) ID for
+the company you want to connect. For example, "1234567890123456". The
+company's environment (production or sandbox) is detected automatically when
+the connection is created, so the same company ID works for both.
+To connect action builder to Quickbooks Online
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Quickbooks Online.
+Click Connect.
+Follow Quickbooks Online's prompts to authenticate and complete the
+connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Quickbooks Online.
+Recurly
+To locate your Recurly domain and API key
+The Recurly connection requires an API key for authentication. You'll need to
+provide:
+Recurly subdomain: The subdomain portion of your Recurly URL (for example,
+"yourcompany" from yourcompany.recurly.com).
+API Key: Your Recurly private API key, found in Recurly under
+Integrations > API Credentials > Private API
+Key.
+See the Recurly
+documentation for more information.
+To connect action builder to Recurly
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Recurly.
+Click Connect.
+Follow Recurly's prompts to enter your Recurly API key and complete the
+connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Recurly.
+Salesforce
+To connect action builder to Salesforce
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Salesforce.
+Click Connect.
+Use Salesforce to authenticate the account.
+After you've connected to the system, you'll see an indicator thatmic it's connected
+and details about the instance you're connected to, as well as the actions available
+for Salesforce.
+ServiceNow
+Before connecting, you must register an OAuth application in ServiceNow.
+The ServiceNow connection requires the useraccount OAuth scope,
+which enables read and write access to ServiceNow user accounts, incidents, cases,
+and related records. Review the scope carefully before authorizing the connection.
+This permission allows action flows to create and modify ServiceNow records on your
+behalf.
+To set up OAuth in ServiceNow
+Log into your ServiceNow instance as an admin.
+Navigate to System OAuth > Application
+Registry.
+Click New > Create an OAuth API endpoint for external
+clients.
+Enter a name for your application (for example, "Zendesk Action
+Flows").
+Set the Redirect URL to the value provided in the Zendesk
+connection dialog.
+Copy the Client ID and Client Secret values.
+Save the application registry entry.
+To connect action builder to ServiceNow
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click ServiceNow.
+Click Connect.
+Enter your ServiceNow instance subdomain (for example, "dev12345" from
+dev12345.service-now.com).
+Enter your OAuth Client ID and OAuth Client Secret from your ServiceNow
+application registry.
+Follow ServiceNow's prompts to authenticate and complete the
+connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+ServiceNow.
+ShipStation
+The ShipStation connection requires an API key with appropriate permissions. You can
+generate an API key in your ShipStation account settings. Ensure the API key has the
+necessary scopes to perform the actions you intend to use.
+Important: Review the API key permissions carefully
+before authorizing the connection. These permissions allow action flows to perform
+operations on your behalf.
+To connect action builder to ShipStation
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click ShipStation.
+Click Connect.
+Follow ShipStation's prompts to enter your ShipStation API key and complete
+the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+ShipStation.
+Shopify
+To connect action builder to Shopify
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Shopify.
+Click Connect.
+Use the Shopify OAuth system to authenticate the account.Shopify action
+flow triggers subscribe to webhooks through the connected Shopify app,
+which must retain webhook-management permissions. Webhook deliveries are
+HMAC-verified. Only one subscription per topic can point to the trigger
+URL, so remove a duplicate subscription before subscribing. Use the
+original store connection to unsubscribe.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Shopify.
+Slack
+To connect action builder to Slack
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Slack.
+Click Connect.
+Use Slack to authenticate the account. To complete authentication, you
+must invite the Zendesk connector app: /invite @Zendesk
+Connector.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Slack.
+SmartSheet
+To create an API access token
+The Smartsheet connection requires an API access token for authentication.
+The access token is generated under Account > Personal Settings
+> API Access.
+The token must have access to the sheets and workspaces you want
+to use in action flows.
+For Gov and EU regions, a separate access token is required and
+the Region field must be set accordingly.
+To connect action builder to Smartsheet
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Smartsheet.
+Click Connect.
+Follow Smartsheet's prompts to enter your Smartsheet access token and
+complete the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Smartsheet.
+Snowflake
+The Snowflake connection uses OAuth 2.0 authentication with the
+authorization code grant type. You will need to provide three pieces of
+information:
+Account Identifier: Your Snowflake account identifier
+(for example, APAC_DEV.AWS_AP_NORTHEAST_1)
+OAuth Client ID: OAuth client ID from your Snowflake
+security integration
+OAuth Client Secret: OAuth client secret from your
+Snowflake security integration
+To set up OAuth authentication in Snowflake
+Create a security integration in Snowflake with OAuth settings.
+Generate the client ID and client secret credentials.
+Configure the appropriate redirect URIs for action flows.
+To connect action builder to Snowflake
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Snowflake.
+Click Connect.
+Follow Snowflake's prompts to authenticate and complete the connection.The connector uses the refresh_token scope
+during authentication. Role and warehouse are specified per action at
+execution time, providing flexibility to choose appropriate resources
+based on workload needs.
+Review the requested
+permissions carefully before authorizing the connection. Keep your
+client secret secure and do not share it or commit it to version
+control.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Snowflake.
+Stripe
+To create an API key
+The Stripe connection uses an API key for authentication. You can generate an API key
+in your Stripe Dashboard under Developers > API keys. See the Stripe
+documentation for details.
+Important: Use restricted API keys with only the
+permissions needed for your workflows. Stripe provides both test and live API
+keys — use test keys during development and live keys only in production.
+To connect action builder to Stripe
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Stripe.
+Click Connect.
+Follow Stripe's prompts to enter your Stripe access token and complete the
+connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Stripe.
+SurveyMonkey
+To connect action builder to SurveyMonkey
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click SurveyMonkey.
+Click Connect.
+Follow SurveyMonkey's prompts to authenticate and complete the
+connection.The Surveys_read,
+Collectors_read, Collectors_write,
+and contacts_write scopes must be authorized during the
+connection process.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+SurveyMonkey.
+Trello
+The connection uses OAuth 2.0 (authorization code). The connector does not request a
+fixed scope list. Trello grants access to the boards and cards the authorized
+account can reach, and expired access tokens are refreshed automatically.
+To connect action builder to Trello
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Trello.
+Click Connect.
+Follow Trello's prompts to authenticate and complete the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Trello.
+WooCommerce
+To connect action builder to WooCommerce
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click WooCommerce.
+Click Connect.
+Follow WooCommerce's prompts to authenticate and complete the
+connection.The WooCommerce connection requires the following
+credentials:
+WooCommerce store URL: The WooCommerce store domain (for
+example, mystore.com). Enter only the domain; don't enter a
+https:// prefix or trailing path.
+Consumer key: The Consumer Key from WooCommerce Settings,
+Advanced, REST API. Ensure the key has Read/Write
+permissions.
+Consumer secret: The Consumer Secret generated alongside
+the Consumer Key. Keep this value confidential.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+WooCommerce.
+Workday
+To connect Workday to the action builder
+Create an OAuth client in Workday.
+Use the OAuth client to connect Workday to the action builder.After
+you've connected to the system, you'll see an indicator that it's
+connected and details about the instance you're connected to, as well as
+the actions available for Workday.
+(Optional) Configure Workday to allow contact information to be updated
+through REST API requests.
+To set up an OAuth 2.0 client in Workday
+Sign into your Workday account as an administrator.
+In the Workday search bar, type Edit Tenant Setup - Security, then select the matching option from the search results list.
+Scroll down to the OAuth 2.0 Settings section and turn on the OAuth 2.0 configuration.
+Configure the API client:
+Search: Select Register API Client.
+Client Name: Enter a meaningful name for your client, such as Zendesk
+connection.
+Client Grant Type: Choose Authorization Code. See OAuth 2.0 Security Best Current Practice for more information about grant types.
+Client Redirect URL: Enter
+https://zis.zendesk.com/api/services/zis/connections/oauth/callback
+Use the API scopes field to specify the following permissions for the app to access Workday data:
+System
+Staffing
+Time off and leave
+Home Contact Information
+Work Contact Information
+Click Save.
+After saving, securely save the following generated values that appear in Workday. These are required for connection, authentication, and token generation.
+Client ID
+Client Secret
+Note: The Client Secret displays only once. Copy and save it in a secure
+location, such as a password manager.
+Token Endpoint URL
+Authorization Endpoint URL
+Workday REST API URL
+Note: If an Admin changes the password in Workday, the OAuth2 client stops functioning. When this happens, you must remove the existing connection and set it up again.
+To connect action builder to Workday
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Workday.
+Click Connect.
+Enter the following values from the Workday OAuth client in the
+corresponding fields:
+Client ID
+Client Secret
+Token Endpoint URL
+Authorization Endpoint URL
+Workday REST API URL
+Follow Workday's prompts to authenticate and complete the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Workday.
+Xero
+The Xero connection uses OAuth 2.0 with the authorization code grant type. You must
+provide the OAuth Client ID and OAuth Client Secret from your Xero OAuth app. The
+connection requests the following scopes:
+offline_access: Keep the connection authorized so
+action flows can continue to run when you are not actively logged in.
+accounting.transactions: Create, update, and read
+invoices, credit notes, payments, and quotes.
+accounting.contacts: Read and manage
+contacts.
+accounting.settings: Read chart of accounts, tax rates, and
+currency settings.
+openid, profile, email:
+Identify the connecting user during authorization.
+To connect action builder to Xero
+In Admin Center, click
+Apps and integrations in the sidebar, then select Actions > Action
+flows.
+Create or edit an action flow.
+Open the step sidebar.
+Under External actions, click Xero.
+Click Connect.
+Follow Xero's prompts to authenticate and complete the connection.
+After you've connected to the system, you'll see an indicator that it's connected and
+details about the instance you're connected to, as well as the actions available for
+Xero.
+Article Q&A
+Click to view
+How do I connect an external system to action builder for an action flow?
+In Admin Center, go to Apps and integrations > Actions > Action flows, create or edit an action flow, and open the step sidebar. Under External actions, select the system and click Connect, then follow that connector's authentication steps. The required credentials and setup vary by connector.
+How can I use connected systems in my action flows?
+After connecting a system, you can add its available connector actions to action flows alongside Zendesk actions. Flows can run from their configured trigger or be initiated by agents using agent copilot auto assist.
+What security precautions should I take when connecting an external system?
+External actions are attributed to the user who connected the system, so use a dedicated service account rather than personal credentials. Review and validate requested scopes before authorizing, and store API keys securely, such as in a vault or credential manager.
+Why isn't my Google Gemini or OpenAI connection confirmed after I connect it?
+For Google Gemini and OpenAI, the connection is not confirmed until you test or use an action flow that includes a step for that system.
+Can I use tools from an external MCP server in action flows?
+Yes. Create and manage MCP server connections in Admin Center. Zendesk retrieves the server's available tools and displays them in action builder so you can use them as action-flow steps; you can also optionally surface those flows through auto assist, AI agents, or custom agents.
+Powered by Zendesk

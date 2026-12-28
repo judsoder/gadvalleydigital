@@ -1,0 +1,31 @@
+December 16, 2026
+Admin console
+Gemini
+Google Workspace
+Other
+We're now including Gemini for business, Google's AI assistant and agent for multi-step work with business privacy and admin controls, in eligible Google Workspace Business plans. Gemini for business gives access to the Gemini agent across a new web and mobile experience and in Workspace apps, allowing teams to turn Gmail threads and Drive files into reports, run Deep Research, and build reusable skills. You can learn more about the Gemini agent and how it integrates into the apps you use every day in our blog post.
+What is included in Google Workspace Business plans:
+Business Standard and Business Plus: Gemini for business on web and mobile with higher built-in usage limits. The same Gemini agent works inside Gmail, Docs, Drive, Calendar, Chat 1:1 direct messages, and Workspace Studio. It carries shared context across apps, runs multi-step and scheduled tasks, and uses admin-approved connectors under one policy set.
+Business Starter: Gemini for business on web and mobile.
+Admins stay in control
+Keep existing work intact: Opted-in accounts retain access to the existing Gemini app, preserving past chats and Gems.
+Predictable billing and usage: Per-user Gemini usage limits are included to get started and scale based on your Workspace edition, with options to expand capacity through a higher Business edition, a Gemini for business Team plan, or prepaid pay-as-you-go credits. Third-party models and prepaid pay-as-you-go credits stay OFF by default for all organizations, and eligible billing accounts require explicit admin enablement.
+Privacy and terms: Your Workspace content is not reviewed by humans or used to train Google generative AI models without your permission. Gemini for business is offered as an additional Google service under the Google Cloud Platform Terms of Service. Google Vault, Data Regions, and self-serve Google Takeout do not apply at launch, though Google Workspace Support handles manual exports. Super administrators should review terms before opting in.
+Getting started
+Admins: Sign in as a super administrator at admin.google.com and go to AI and agents > Settings > Gemini for business. Seeing the opt-in option means your domain is ready; Manage service means access is active. If neither appears, the rollout has not reached your domain yet, or your domain is not eligible.
+New direct self-serve Business customers: Access turns ON by default as the rollout reaches your domain.
+Existing direct self-serve Business customers: Access stays OFF by default until you complete the one-time admin opt-in. Opting in enables org-wide access with no separate licenses; adjust by organizational unit or group afterward.
+Admin console for Gemini: Manage connectors, usage, spending limits, and admin approval policies at gemini.admin.google.com (Note: You must first opt in using the steps above to access this page). Visit the Help Center to learn more about setting up Gemini for business, usage limits, pay-as-you-go billing eligibility, and terms and compliance.
+End users: Once your admin has enabled Gemini for business for your organization, open the Gemini agent from the Google apps menu. You will see the option to start using Gemini for business. Opted-in accounts keep access to the existing Gemini app for past chats and Gems.
+The Gemini agent is built directly into your Workspace apps so it can take action across them, like drafting replies, scheduling meetings, and organizing files. If you need help, contact your administrator or visit the Help Center to learn more about getting started with Gemini for business.
+Rollout and eligibility
+This update follows a phased rollout. For eligible Google Workspace Business edition customers, the rollout follows an extended rollout schedule—potentially longer than 15 days for feature visibility:
+New Google Workspace customers with a Business Starter, Standard, or Plus plan: Gradual rollout began December 11, 2026, and expands through January 2027.
+Existing Google Workspace customers with a Business Starter, Standard, or Plus plan: Rollout via admin opt-in begins December 16, 2026, and expands through January 2027.
+Visit the Help Center to learn more about eligible editions and exclusions.
+Resources
+Google Workspace Admin Help: About Gemini for business
+Google Workspace Admin Help: About the Gemini Admin console
+Google Workspace Admin Help: Turn Gemini for business on or off for users
+Google Help: Get started with Gemini for business
+Google Workspace Blog: Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace

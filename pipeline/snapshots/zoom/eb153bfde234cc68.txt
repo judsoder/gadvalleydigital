@@ -1,0 +1,877 @@
+Zoom provides up-to-date release notes for the Zoom Web App. This article contains information about recent changes, including new and enhanced features, updates to existing features, and bug fixes. Scheduled Web App releases will occur every quarter's first and third months. Web App hotfixes and patches will continue to be released as needed.
+Table of Contents
+Upcoming Release
+Released
+December 21, 2026
+November 16, 2026
+September 21, 2026
+July 20, 2026
+May 25, 2026
+March 30, 2026
+January 12, 2026
+Previous dates
+Upcoming Release
+Details about upcoming releases will be posted as they become available.
+Released
+Note: The information in the past release notes may have been superseded by subsequent release notes. Please review all current release notes carefully.
+December 21, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+In-meeting features
+New or enhanced feature
+In-meeting settings window updated to match desktop app
+The in-meeting settings window in Zoom Web App has a new layout that matches the Zoom desktop app. Settings are grouped into categories in a left navigation pane, so users can find and change meeting settings the same way they do on desktop app.
+Web App
+Meeting features
+New or enhanced feature
+Participant roster and chat for interop direct guest join
+Zoom Web App supports viewing the participant roster and chat on interop direct guest join devices. This allows guests joining from these devices to see who is in the meeting and participate in the meeting chat.
+Web App
+New or enhanced feature
+My Notes support for third-party meetings
+Zoom Web App supports My Notes for third-party meetings, allowing you to take notes during meetings hosted on other platforms. Notes are captured in the same location as notes from Zoom meetings, which reduces the need for a separate note-taking tool.
+Web App
+New or enhanced feature
+DeepFake detection support
+Zoom Web App supports DeepFake detection. The feature analyzes meeting video to identify synthetic or manipulated media, which helps participants assess the authenticity of video content.
+Web App
+New or enhanced feature
+AI Productivity asset collaboration in meetings
+Zoom Web App supports collaborating on an AI Productivity asset (Zoom Slides, Sheets, Paper, or Canvas) shared during a meeting. Participants can view and edit the asset within the meeting session, which reduces the need to open the asset in a separate window.
+Web App
+New or enhanced feature
+Advanced audio and video feature support
+Zoom Web App supports advanced audio and video features, such as Touch up my appearance. These features apply video processing in the Web App, which provides parity with the Zoom desktop and mobile apps.
+Web App
+Webinar features
+New or enhanced feature
+Added Webinar, Webinar Plus, Events tabs
+Zoom Web App includes new Webinar, Webinar Plus, and Events tabs. These tabs provide access to webinar and event content within Zoom Web App.
+Web App
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Web App
+Resolved an issue where clicking the test speaker and microphone option in the Zoom Web App meeting waiting room did not open the audio settings popup as it does in the desktop app.
+Web App
+November 16, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Report issue and give feedback options added to the Web App profile menu
+Users can report an issue or submit feedback directly from the Web App profile menu by navigating to Help and selecting Report issue or Give feedback. These options are available in the Web App's common header component, consistent with the desktop app experience.When submitting a report or feedback, the Product field is prefilled based on the page the user is currently on. For example, if the user is on whiteboard.zoom.us, the product area defaults to Whiteboard.
+Web App
+New or enhanced feature
+My Notes transcription support in the Zoom Web App
+My Notes in the Zoom Web App has been updated to support the same settings and features available in the Zoom desktop and mobile apps. Participants and panelists can use My Notes to transcribe meetings and webinars. Hosts can manage transcription access for participants within their organization or for all participants, with default values aligned to user settings. When My Notes transcription is disabled in web settings, users can enable it directly from the My Notes header. Attendees can also send a request to the host to enable My Notes transcription.
+Web App
+New or enhanced feature
+Improved offline experience for Zoom Web App on Chromebook
+Users who open the Zoom Web App on a Chromebook without an internet connection see an informative message instead of a blank screen. The app displays a clear notification indicating no internet connection and giving users visibility regarding their connection state before using the app.
+Web App
+In-meeting features
+New or enhanced feature
+Updated host tools design in the Zoom Web App
+The in-meeting host tools in the Zoom Web App have been updated with a new design, aligning the host tools interface with the desktop app experience.
+Web App
+New or enhanced feature
+Design Improvements to the in-meeting reactions picker
+The in-meeting reactions picker has been updated with design improvements. The skin tone selector correctly clears the highlight on the previously selected swatch when a new skin tone is applied. Additionally, the reactions picker displays correctly when opened during an active feedback session, without being overlapped by the feedback panel.
+Web App
+Meeting & Webinar features
+New or enhanced feature
+Guest user My Notes save option in the Zoom Web App
+Guest users attending a meeting or webinar through the Zoom Web App can sign in to save their My Notes when the host ends the meeting or removes them. The dialog displayed at the end of the session includes a sign-in option to allow users to save their notes before exiting.
+Web App
+New or enhanced feature
+Explicit consent disclaimer in Zoom Web App
+If a meeting or webinar has features enabled that require consent for sharing content, users see a Consent required to join screen before entering the session. This screen displays notices created by the account admin for applicable features, such as ZoomMate archiving and recording, informing users that these features are enabled and require consent to share their video, audio, and other content.Users must select the I consent to sharing my video, audio and other content with these features and services checkbox to activate the Continue button and join the session. If a user does not consent, they can select Watch as guest to join without full participation.
+Web App
+New or enhanced feature
+Auto-start My Notes for account users in the Zoom Web App
+Admins can enable auto-start for My Notes for users in their account. When enabled, My Notes opens automatically when a user joins a meeting or webinar in the Zoom Web App. Users can also join a session with My Notes open by including mynotes=on in the meeting link URL. Changes made to the My Notes setting during a meeting sync to the user's web settings.
+Web App
+Meeting features
+New or enhanced feature
+My Notes continuity during meeting transfers in Zoom Web App
+When transferring a meeting between apps, the My Notes panel preserves notes exactly as written, ensuring a consistent note-taking experience throughout the transfer.
+Web App
+New or enhanced feature
+Enhanced meeting invitation card layout in Zoom Web App
+The meeting invitation card in the Zoom Web App features an updated layout that aligns with the visual design of the Zoom desktop app, providing a more consistent experience across platforms.
+Web App
+New or enhanced feature
+Broadcasting talkback audio support in the Zoom Web App
+When a host is broadcasting privately to a participant in the Zoom Web App, the participant receives a notification indicating who is speaking to them. The notification identifies the host by name when one host is speaking, and groups names when two or more hosts are speaking at the same time.
+Web App
+Resolved issues
+Description
+Platforms
+Resolved an issue where SEO metadata for app.zoom.us and pwa.zoom.us was not displaying correctly.
+Web App
+Resolved an issue where branding configurations were not retained when redirecting from the Zoom Web App to the external scheduling page for accounts without Calendar integration enabled.
+Web App
+Resolved an issue where the hand raise reaction skin tone in a breakout room did not match the skin tone set in the main meeting.
+Web App
+Resolved an issue where the audio settings dialog would open unintentionally on Safari.
+Web App
+September 21, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Zoom Web App design and navigation improvements
+The Zoom Web App is now the default landing page after signing in to zoom.us or zoom.com. Communication apps are accessible from the left navigation panel in a single tab, while non-communication apps including Canvas, Sheets, Slides, Whiteboard, and more are available from the waffle menu in the top right corner and open in a new browser tab. Additionally, an Admin Center entry has been added to the top right of the home header for quick access to admin-related settings such as user management and phone setup.
+Web App
+New or enhanced feature
+Search integration for the Zoom Web App
+Global search is now available on the Zoom Web App, providing the same search experience as the Zoom Workplace desktop and mobile apps. Users can search across messages, chats and channels, contacts, files, past meetings, Zoom Phone call history, SMS messages, Zoom Docs, Zoom Mail, and whiteboards directly from a browser.
+Web App
+New or enhanced feature
+Participants panel improvements for the Zoom Web App
+The participants panel in the Zoom Web App has been updated to align with the Zoom Workplace desktop app. Updates include consistent avatar sizing, font styles, title formatting, participant name display, cloud recording indicator, and host action menus. Additional visual refinements address layout spacing and border styling throughout the panel.
+Web App
+New or enhanced feature
+Draggable annotation button for the Zoom Web App
+The annotation button in the Zoom Web App can be dragged to a different position on the screen, preventing it from covering the audio button during a meeting. This aligns the Zoom Web App with the existing behavior in the Zoom Workplace desktop app.
+Web App
+New or enhanced feature
+Activity Center for the Zoom Web App
+The Activity Center is now available on the Zoom Web App, providing the same experience as the Zoom Workplace desktop and mobile apps. Users can access a centralized view of recent notifications and activity across their Zoom account directly from a browser.
+Web App
+In-meeting features
+New or enhanced feature
+Tooltips for the in-meeting widget
+Users can view tooltips for the pop-in button in the in-meeting widget, making it easier to identify and use the control during a meeting.
+Web App
+New or enhanced feature
+Sensitivity label support for the Zoom Web App
+The Zoom Web App now displays sensitivity labels during meetings, aligning with the Zoom Workplace desktop and mobile apps. When a meeting has a sensitivity label such as Highly confidential, the label appears in the meeting header next to the meeting title and in the meeting info panel. If a participant attempts to use a feature restricted by the sensitivity label, such as cloud recording or Zoom AI, a notification explains that the action is restricted due to the meeting's sensitivity label.
+Web App
+New or enhanced feature
+My Notes support for the Zoom Web App
+Users can access My Notes from the Zoom Web App, allowing them to create, view, and manage their personal notes directly from a browser without needing the Zoom Workplace desktop app. During a meeting, users can open My Notes by selecting the meeting info button, which opens a panel where they can view the meeting transcript, add manual notes, and pause, resume, or stop note-taking at any time.
+Web App
+New or enhanced feature
+In-meeting toolbar parity for the Zoom Web App
+The Zoom Web App has been updated to more closely match the look and feel of the Zoom Workplace desktop app. Navigation bar icons and chat message icons now align with the Zoom Workplace desktop app. The share icon no longer displays green highlighting, and the chat message popup now includes avatars with a consistent style. The meeting caption display no longer overlaps with chat messages, and the clinical note icon size has been updated.
+Web App
+New or enhanced feature
+In-meeting layout improvements for the Zoom Web App
+The Zoom Web App in-meeting layout has been updated to more closely align with the Zoom Workplace desktop app. The leave button has been moved to the bottom right of the screen, and the chat and participants buttons are now displayed in the bottom toolbar instead of the More menu. The meeting title now displays the complete title, and the More button and AI icon positions have been updated to match the Zoom Workplace desktop app.
+Web App
+New or enhanced feature
+Copy meeting link from the meeting info dialog
+Users can copy the meeting link directly from the meeting info dialog using a new copy button, making it easier to share the link without leaving the meeting.
+Web App
+Mail and Calendar features
+New or enhanced feature
+Web Calendar integration for the Zoom Web App
+The Web Calendar is now available in the Zoom Web App, allowing users to view and manage their calendar directly from a browser without needing to switch to another client or platform.
+Web App
+Meeting features
+New or enhanced feature
+Waiting room improvements for the Zoom Web App
+The waiting room on the Zoom Web App includes an explicit leave button, making it easier to exit the waiting room without relying on the close button. The waiting room loading page has also been updated to align with the Zoom Workplace desktop app.
+Web App
+New or enhanced feature
+Simplified AI features in the Zoom Web App
+The AI features interface during meetings in the Zoom Web App has been streamlined to align with the Zoom Workplace desktop app. AI-powered options such as virtual backgrounds, avatars, and visual effects are now accessible from a single entry point in the meeting toolbar, reducing the number of steps needed to enable or adjust AI features during a meeting.
+Web App
+New or enhanced feature
+Screen sharing support from share.zoom.us on the Zoom Web App
+Users can share their screen directly from share.zoom.us on the Zoom Web App, making it easier to present content without needing the Zoom Workplace desktop app.
+Web App
+New or enhanced feature
+Improved join meeting experience for the Zoom Web App
+The join meeting page in the Zoom Web App has been updated to display as a modal, providing a more streamlined experience that aligns with the Zoom Workplace desktop app.
+Web App
+New or enhanced feature
+Host tools improvements for the Zoom Web App
+The host tools interface in the Zoom Web App has been updated to align with the Zoom Workplace desktop app, providing a consistent experience for hosts managing meeting controls and settings during a meeting.
+Web App
+New or enhanced feature
+Automatic audio unmute after granting permission in the Zoom Web App
+When users grant audio permission in the Zoom Web App, the audio is automatically unmuted, aligning the behavior with the Zoom Workplace desktop app. This removes the need to manually unmute after granting browser audio access when joining a meeting.
+Web App
+New or enhanced feature
+Audio transcript support for meeting archiving in the Zoom Web App
+The Zoom Web App supports audio transcript archiving during meetings, aligning with the Zoom Workplace desktop app. When an admin enables audio transcript archiving, a notification is displayed to meeting participants indicating that the audio transcript is being archived. If audio transcript archiving is the only archiving option enabled, the archive popup is not shown.
+Web App
+Networking & Chat features
+New or enhanced feature
+Mixed message and file display support for the Zoom Web App
+The Zoom Web App supports mixed messages and file messages sent from the Zoom Workplace desktop app. Both message types now render correctly, ensuring a consistent messaging experience across clients.
+Web App
+Webinar features
+New or enhanced feature
+Simulive session support for Zoom Web App on mobile
+Attendees can now join and watch Simulive (Simulated Live) sessions directly from the Zoom Web App on iOS and Android mobile devices without needing to download the Zoom app. The session opens in the Zoom Web App with synchronized playback, so attendees joining after the session has started see the content at the current point in the presentation. Viewer controls match the experience available for regular live webinars.
+Web App
+New or enhanced feature
+Reaction restrictions for hosts and panelists in webinars
+Organizers can choose whether reactions are available to all participants or restricted to hosts and panelists only. When restricted, attendees do not see the reactions control during the session, while hosts and panelists can continue to send and view reactions. By default, reactions remain available to all participants. This setting is configurable at the session level by hosts and co-hosts.
+Web App
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Web App
+July 20, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+Changed feature
+Require solving a CAPTCHA for guest users enablement
+The Require solving a CAPTCHA for guest users (users who are not signed in) sub-setting uses bot-detection technology to evaluate users who join meetings or webinars through the Zoom Web App without signing in to a Zoom account. Starting July 22, this setting will start to be enabled for all accounts in a phased rollout taking place over the coming months. Once enabled, it will no longer appear in the web portal. Guest users flagged by the invisible CAPTCHA will be prompted to sign in to join.
+Web App
+General features
+New or enhanced feature
+Video layout icon update
+The Video layout icon in the Zoom Web App has been updated to match the design used in the Zoom desktop app. The View label has been removed, providing a cleaner and more consistent interface across platforms.
+Web App
+New or enhanced feature
+Green border display during screen sharing in the Zoom Web App
+Users viewing a shared screen through the Zoom Web App can see a consistent screen sharing experience that follows the same green border display settings as other Zoom apps. Previously, the green border appeared around the shared screen on the Zoom Web App even when it was not displayed on other apps. When a participant is sharing their screen, the Zoom Web App shows or hides the green border according to the user's settings, matching the behavior seen on the Zoom desktop app.
+Web App
+New or enhanced feature
+Dedicated home domain for the Zoom Web App
+Users can access the Zoom Web App home experience directly through a dedicated domain at home.zoom.us. The new domain provides a clean, standalone home surface that renders the same Zoom homepage experience.
+Web App
+New or enhanced feature
+Dark and light mode support in the Zoom Web App
+The Zoom Web App now aligns dark/light mode to the system settings, automatically matching your device's display preference for a more comfortable viewing experience.
+Web App
+New or enhanced feature
+Clinical notes support in the Zoom Web App
+Users can use clinical notes when joining a meeting through the Zoom Web App. Clinicians can start, pause, resume, and stop clinical notes directly from the meeting toolbar, and add or edit patient details from a dedicated panel. Hosts can stop clinical notes at any time, and participants can request the host to turn it off if needed.
+Web App
+New or enhanced feature
+Calendar widget support for Tesla in the Zoom Web App
+Users accessing the Zoom Web App on Tesla's in-car browser can use the Calendar widget to view and manage their upcoming meetings and events directly from their vehicle.
+Web App
+Meeting features
+New or enhanced feature
+Virtual background support for WebRTC Redirection in the Zoom Web App
+Users joining a meeting through the Zoom Web App in a WebRTC Redirection environment can apply a virtual background during their meeting. Instead of the feature being unavailable, users can select to blur their background or choose from four default virtual background images. When a virtual background image is selected, it is applied seamlessly within the WebRTC Redirection session.
+Web App
+New or enhanced feature
+Video carrot toggle for video effects in the Zoom Web App
+Users can access video effects more easily through the new carrot (˅) toggle next to the Video icon in the Zoom Web App. This menu lets users quickly adjust camera settings, blur their background, enable auto-framing, show an avatar, or open video & effects settings.
+Web App
+New or enhanced feature
+Ultrasound signal playback and detection for My Notes recording restrictions
+When you join a meeting with My Notes or recording restrictions enabled, the Zoom Web App plays an ultrasound signal through your device. The Zoom desktop app on the same device detects this signal from your system audio and applies the corresponding My Notes restriction, preventing transcription from occurring. The signal is only played when recording restrictions are active in the meeting and does not trigger in unrestricted meetings. This allows recording restrictions to be enforced automatically across both apps on the same device without requiring additional configuration.
+Web App
+New or enhanced feature
+Stop Incoming Video setting enforcement in the Zoom Web App
+Users joining a meeting through the Zoom Web App will no longer see or be able to use the Stop Incoming Video option when it has been disabled and locked by an admin at the account level.
+Web App
+New or enhanced feature
+Meeting info support in the Zoom Web App
+Users can view meeting details in a redesigned Meeting info layout when joining a meeting through the Zoom Web App. The updated layout provides clearer access to key information such as the meeting ID, passcode, host name, and invite link, all within a streamlined interface.
+Web App
+New or enhanced feature
+Enhancements to waiting room audio testing
+Users in the waiting room of the Zoom Web App can test their speaker and microphone before joining a meeting. Clicking the Test Speaker and Mic button opens the Audio Settings popup, allowing users to verify and adjust their audio devices prior to entering a session. This reduces audio-related disruptions at the start of meetings.
+Web App
+New or enhanced feature
+Encryption details and copy button in the Meeting info dialog
+Users can view encryption details and easily copy the meeting link directly from the Meeting info dialog in the Zoom Web App. The dialog displays the meeting's encryption status and includes a new Copy button for quickly sharing the meeting link.
+Web App
+Resolved issues
+Description
+Platforms
+Resolved an issue where phone numbers retrieved from the Zoom Phone extension could not be edited
+Web App
+Resolved an issue where attendees using the Zoom Web App could not join a Zoom Events meeting after being invited by the host
+Web App
+Resolved an issue where mobile presence status was displayed inconsistently between the Zoom Web App and the desktop app.
+Web App
+Resolved an issue where the received screen share appeared black on iOS after switching to speaker view.
+Web App
+Resolved an issue where the annotation toolbar was incorrectly displayed when joining a breakout room without screen sharing.
+Web App
+Resolved an issue where polls could not be received on the Zoom Web App on mobile.
+Web App
+Resolved an issue where attendees on Tesla could only subscribe to one video stream, causing other videos to appear black.
+Web App
+Resolved an issue where a ringtone did not play after receiving a SIP 180 message when invited via Zoom Phone.
+Web App
+May 25, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Enhancements to meeting window multitasking behavior
+Users joining a meeting through the Zoom Web App can multitask more efficiently within the same browser tab. Instead of occupying the entire page, the meeting is displayed within the Zoom Web App interface. When users navigate to other areas of the app, such as Chat or Canvas, the meeting automatically minimizes, enabling them to switch between tasks without leaving the tab or disrupting their meeting experience. This functionality is available in the Zoom Web App, including on Chromebooks, and is not supported in the standalone web experience.
+Web App
+In-meeting features
+New or enhanced feature
+Dark theme now available across all in-meeting panels on Zoom Web App
+The Zoom Web App now supports dark mode for the participant list, in-meeting chat, invite dialog, Q&A, polling, interpreter, and breakout room panels. This update delivers a consistent dark theme experience across all major in-meeting UI panels, aligning the Web App with the desktop app's existing dark/light mode toggle.
+Web App
+Meeting & Webinar features
+New or enhanced feature
+Switch to Zoom App from the Zoom Web App during meetings and webinars
+Users who join a meeting or webinar through the Zoom Web App can switch to the Zoom desktop app during an active session using the new Switch to Zoom App option. If the desktop app is not already installed, the transition is completed only after the app has been downloaded and the user has successfully joined the session through the desktop app. During this process, the user remains connected to the web session and is not removed until the app join is confirmed. This behavior aligns with the existing Switch Device functionality and mirrors the experience currently available in Zoom Events on the web.
+Web App
+Meeting features
+New or enhanced feature
+Enhancements to the mobile web launcher
+Users joining a meeting from a mobile browser are guided more seamlessly toward opening the Zoom Workplace app. The updated launcher prioritizes the app experience while still displaying a join in browser option for users who prefer or require it. The flow reduces friction in the transition from the mobile browser to the native app, resulting in a faster path to joining meetings.
+Web App
+Webinar features
+New or enhanced feature
+Raise hand, poll, and Q&A support for mobile webinars on Zoom Web App
+Webinar attendees and panelists using the Zoom Web App on mobile devices now have access to Raise Hand, Poll, and Q&A features during webinars. These interactive capabilities, previously available only on the desktop web client, bring full webinar participation support to mobile web users.
+Web App
+March 30, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Waffle menu enhancements with personalized product access
+Users can access a redesigned waffle menu that displays only the products they are entitled to use. Products appear in the same order as in the standard desktop app and open in new browser tabs for seamless navigation. The menu automatically hides disabled or deactivated products while still preserving access to related assets, such as recordings, through the hub until they are deleted in accordance with Zoom's retention policies. Users can also reorder products within the menu and access three common meeting shortcuts for quick actions. This personalized experience provides users see only relevant products and can navigate more efficiently across Zoom. Note: This feature is being rolled out gradually and is currently available to selected users only.
+Web App
+New or enhanced feature
+Introducing new Zoom Web App home page
+Users can access a redesigned home page in Zoom Web App that features full page AI Companion (AIC) integration, embedded calendar functionality, and commonly used meeting and sharing buttons. Users can quickly access their calendar, initiate meetings, and leverage AI Companion features without navigating between different sections of the app. This streamlined home page design enhances productivity by providing immediate access to the most frequently used Zoom Web App features.
+Web App
+New or enhanced feature
+Enhancements to profile and settings menu
+Users can access an updated Profile and Settings menu in the Zoom Web App that closely aligns with the desktop app experience. The new popup includes integrated download flows, allowing users to easily access Zoom desktop and mobile app installation options directly from the web interface. By matching the desktop app's design and functionality, the updated menu enables seamless navigation between web and desktop environments. This alignment delivers a more consistent and intuitive experience across Zoom platforms while providing quick access to app downloads. Note: This feature is being rolled out gradually and is currently available to selected users only.
+Web App
+New or enhanced feature
+App store listings aligned for consistent screenshots and descriptions across platforms
+App store listings are being standardized to provide consistency across all platforms. The listing on Chromebooks, available through the Google Play Store and powered by the Zoom Web App, has been updated. This includes refreshed screenshots, revised descriptions, and aligned branding to match other store listings. The update addresses previously outdated content and supports a cohesive user experience across devices and platforms.
+Web App
+Meeting features
+New or enhanced feature
+Enhancements to responsive popup display
+Zoom Web App users can access popups that automatically adjust to their screen size during meetings and interactions. The popups feature dynamic width settings that scale to 90% of the screen width with a maximum width of 1000 pixels. This responsive design provides popups remain properly sized across different platforms and browser windows. The enhanced popup functionality provides optimal viewing experiences regardless of screen dimensions.
+Web App
+New or enhanced feature
+Default video mirroring with customizable settings
+Users in Zoom Web App meetings have their video mirrored by default, matching the experience of the desktop app. The mirror video setting can be toggled on or off through the app settings menu. This functionality applies to both the user's own video view and how they appear to themselves during meetings. The feature provides consistent video presentation across all Zoom platforms while giving users control over their preferred viewing experience.
+Web App
+January 12, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Multi-tab session support
+Users can access Zoom Web App across multiple browser tabs simultaneously without experiencing automatic sign-outs. This enhancement allows users to keep Team Chat open in one tab while accessing Zoom Docs or other features in separate tabs. Previously, users were limited to a single active session, which required switching between features within the same tab. Users can multitask more effectively and maintain continuous access to multiple Zoom Web App features.
+Web App
+Meeting features
+New or enhanced feature
+Enhanced join options on meeting link pages
+Users visiting meeting link pages can see a more prominent secondary call-to-action button that allows them to join meetings directly from their browser. This improved placement makes the browser-based option easier to find, especially for users who prefer not to download the desktop app. With clearer visibility, users can quickly identify and select the web-based join option without confusion. This enhancement streamlines the meeting entry process and reduces barriers to participation across different devices and environments.
+Web App
+New or enhanced feature
+Direct meeting join for Chrome OS users
+Chrome OS users accessing Zoom meeting join links are automatically redirected to the Zoom Web App (ZWA) without displaying an intermediate page. The system recognizes that Chrome OS devices do not support a desktop app and eliminates the unnecessary Launch Meeting step. When ZWA is installed on Chrome OS, the app automatically opens using the meeting link. This streamlined process reduces the number of clicks required to join meetings and provides faster access to Zoom sessions.
+Web App
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Web App
+Resolved an issue where joining a meeting in Zoom Web App triggered a browser save password prompt.
+Web App
+Resolved an issue where the Zoom Web App did not match the profile time format (12 vs. 24 hr) in the meetings list
+Web App
+Note: The default video mirroring with customizable settings and Enhancements to responsive popup display features have been pulled from the release and will be available in another upcoming release.
+December 1, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Slow and fast update modes in Zoom Web App
+Account owners and admins can now choose how quickly users receive Zoom Web App updates with new Slow and Fast update modes. Fast mode gives users the newest features right away, while Slow mode provides features from two releases earlier for a more stable experience. During meetings, all participants see the features based on the host account's update mode, ensuring consistency for everyone.
+Web App
+New or enhanced feature
+Add CPU usage monitoring in Quality of Service API
+Account owners and admins can view CPU pressure levels for ZWA users through improved Quality of Service (QoS) reporting. This update adds CPU pressure metrics, collected through the browser's Compute Pressure API to help show how a participant's system is performing during meetings and webinars. Participants using Chrome or Edge will report minimum, average, and maximum CPU pressure levels based on four performance states. These metrics appear in existing QoS APIs, QSS events, and dashboard views, giving teams clearer insight into performance issues and system resource limits.
+Web App
+General features
+New or enhanced feature
+Remember selected video facing mode on Zoom Web App mobile
+Zoom Web App mobile users retain their selected video facing mode across page refreshes and failovers, ensuring a consistent and seamless camera experience.
+Web App
+New or enhanced feature
+Option to disable desktop screen sharing for Zoom Web App
+Zoom Web App users can disable the desktop screen sharing feature. This enhancement provides greater control over screen sharing permissions and improves overall security.
+Web App
+Meeting features
+New or enhanced feature
+Improved sharing indicator bar for switching views
+The sharing indicator bar adjusts seamlessly when switching views, providing clearer visibility and a more consistent sharing experience.
+Web App
+New or enhanced feature
+Device list hidden on preview page in small window sizes
+When using the preview page in a smaller window size, the device list is automatically hidden to provide a cleaner layout and an improved user experience.
+Web App
+Resolved issues
+Description
+Platforms
+Resolved an issue where virtual backgrounds could not be enabled when SharedArrayBuffer was disabled.
+Web App
+Resolved an issue where mobile self video was deformed when a meeting watermark was enabled.
+Web App
+November 24, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Phone features
+New or enhanced feature
+Support for Zoom Phone call monitoring
+Zoom Web App users can monitor Zoom Phone calls through a variety of call monitoring features. Admins or designated users can set up call monitoring for individual calls or shared line groups.
+Listen: Hear a call without the participants knowing.
+Whisper : Speak to a phone user without the other parties hearing.
+Barge: Join the call and speak to all participants, creating a 3-way conversation.
+Take over: Assume control of a call from another Zoom Phone user.
+Conference barge: Join a shared line group call with up to 10 members, allowing multiple users to participate regardless of who answered first.
+Note: Conference barge is only available for shared line group calls and cannot be combined with other call monitoring features.
+Web App
+Resolved issues
+Description
+Platforms
+Resolved an issue where clicking to call from Google search results failed to initiate the call.
+Web App
+October 20, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+AI Companion
+New or enhanced feature
+Add stop/request to stop AI Companion (AIC) in Tesla
+Zoom Web App users in Tesla can stop or request to stop the AI Companion (AIC) after it has been started. Hosts can directly stop AIC, while attendees can request the host to do so. When an attendee submits a request, the existing Tesla waiting room modal is shown with updated wording specific to the stop request, and the View button is replaced with Stop AIC. Hosts can choose to ignore the request by simply closing the modal.
+Web App
+General features
+New or enhanced feature
+Request media access on demand
+Zoom Web App users can benefit from automatic media access requests when mesh is enabled and access has not yet been granted. This enhancement provides smoother call setup and improved media performance.
+Web App
+New or enhanced feature
+Prioritized load balance algorithm for WebRTC and Wasm options
+The Zoom Web App implements a prioritized load balancing algorithm for WebRTC and Wasm options. This enhancement optimizes resource distribution, minimizes the risk of mixed traffic, and expands WebRTC capacity to provide more stable and efficient performance.
+Web App
+New or enhanced feature
+Per-participant media statistics for WebRTC
+Zoom Web App users can access in-depth media performance data for each participant in a call. This update provides detailed per-participant audio and video send/receive statistics in WebRTC calls, enhancing visibility into individual media performance and overall call quality.
+Web App
+Meeting features
+New or enhanced feature
+Virtual background selector in preview and waiting room
+The Zoom Web App includes a virtual background selector in the preview and waiting room screens, aligning the experience with the desktop app. This enhancement allows users to choose or adjust their virtual background before joining a meeting, providing greater flexibility and consistency across platforms.
+Web App
+New or enhanced feature
+Support drag and resize for AI Companion side panel
+Zoom Web App users can drag and resize the AI Companion (AIC) side panel, allowing them to adjust its position and size for a more flexible and personalized meeting experience.
+Web App
+New or enhanced feature
+Private mode status display on Zoom Web App
+Users can easily identify whether they are in a private mode (Zoom Meeting Hybrid) meeting or a regular cloud meeting. A new house icon has been added around the existing green security shield to indicate an on-premises private mode meeting. The icon is available in both checkmark and lock versions, while cloud and hybrid meeting icons remain unchanged.The Security dialog has also been updated to display clearer connection information:
+Cloud meeting: You are connected to Zoom Global Network via data centers in the U.S.
+Hybrid meeting: You are connected to Zoom Global Network in the U.S. via a data center controlled by xxx.zoomonprem.com
+Private mode meeting: You are connected to the data center controlled by xxx.zoomonprem.com
+Web App
+New or enhanced feature
+Host controls for captions
+The Zoom Web App allows hosts to control who can enable captions in meetings. With the new Allow only the following users to enable captions in this meeting setting, hosts can choose whether only the host or both the host and co-hosts can turn on captions. Participants requesting captions will notify the host for approval, after which captions become available for all participants to enable as needed.
+Web App
+New or enhanced feature
+Modify A/V status in preview
+Zoom Web App users can experience an updated strategy for how their audio and video settings are applied when opening the preview page. The preview page will only follow the Stop my video when joining and Mute my microphone when joining a meeting options set in the in-meeting session panel. Additionally, the initial video state will now also reflect the meeting option configured by the host in the meeting scheduler.
+Web App
+Phone features
+New or enhanced feature
+Support for sharing call details in Zoom Phone
+Zoom Web App users can share Zoom Phone call details, bringing the experience closer to feature parity with the desktop app. This enhancement allows users to quickly share call information such as contact name, number, and call date/time, from their call history.
+Web App
+Resolved issues
+Description
+Platforms
+Resolved an issue where denoise switching did not function properly during calls.
+Web App
+Resolved a video capture issue that occurred on Firefox when specific constraints were applied.
+Web App
+Resolved an issue where video appeared scattered when rendering with the GPU disabled.
+Web App
+Resolved an issue where WebRTC audio failed to play in the background while another participant was speaking.
+Web App
+Resolved an exception that occurred in the sharing processor during content sharing.
+Web App
+Resolved an issue where video playback became stuck when switching between active speakers in WebRTC.
+Web App
+Resolved an issue causing audio delays with original sound enabled in Wasm when packet loss reached 15%.
+Web App
+Resolved an issue that caused reduced video quality scores (VMAF) during playback.
+Web App
+September 15, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Chat features
+New or enhanced feature
+New Team Chat Experience in the Zoom Web App
+Team Chat has been revamped in the Zoom Web App with an all new chat experience, introducing support for modern workflows, enhanced functionality, and a consistent experience across the desktop app, mobile app, and web.With the new Team Chat Web App, users gain access to:
+Pinned tabs and resources in chat
+Continuous meeting chats
+Enhanced experiences with Zoom productivity tools, such as Zoom Clips, Whiteboard, Tasks, and Docs
+Support for third-party apps such as Jira, Confluence, and GitHub, with more to come soon
+Shared spaces and folders in the sidebar
+Redesigned sidebar tools, including Mentions, Reminders, and more
+AI Companion chat features, including chat compose and thread summary
+Note: The new experience will be released to all free accounts on September 15 and will gradually roll out to all paid users over the next month.
+Web App
+August 25, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+AI Companion
+New or enhanced feature
+Add unread indicator to AIC icon when notification arrives
+The Web App has introduced a visual notification indicator for the AIC (AI Companion) icon within the global navigation. When new, unacknowledged notifications are received, the AIC icon will now display an unread indicator, such as a red dot, signaling the user to take action. This enhancement provides users are promptly alerted to new activity within the AI Companion.
+Web App
+General features
+New or enhanced feature
+Web App support redirect from .com domain
+Zoom Web App (ZWA) supports access via the .com domain. Previously, navigating to https://app.zoom.com/wc resulted in a 404 error. With this update, users can seamlessly access the Web App using either https://app.zoom.us/wc or https://app.zoom.com/wc . This enhancement improves accessibility and provides consistent user experience across both domain extensions.
+Web App
+New or enhanced feature
+Web App mobile browser watermark support
+The Zoom Web App supports watermark functionality on mobile browsers. This enhancement provides that watermarks are consistently displayed across both desktop and mobile browsers, strengthening content protection and maintaining visual integrity across all platforms.
+Web App
+Meeting features
+New or enhanced feature
+Zoom in/out of screenshare support
+The Zoom Web App supports zooming in and out of shared screens during meetings. This feature aligns the web experience with the Zoom desktop app. Users can zoom in to view detailed content more clearly or zoom out for a broader view of the shared screen. This enhancement improves accessibility and usability, especially when viewing complex or small-screen content during a screen share.
+Web App
+New or enhanced feature
+Automatic picture-in-picture (PiP) when changing tabs
+The Zoom Web App supports automatic picture-in-picture (PiP) mode when users switch tabs during a meeting. Previously, PiP had to be manually enabled before navigating away from the meeting tab. With this update, the meeting video will automatically transition to PiP mode when a user switches to another browser tab, allowing continued visibility of the meeting. When the user returns to the Zoom Meeting tab, the video will seamlessly revert to the standard in-meeting view. This enhancement improves multitasking and provides a more seamless user experience.
+Web App
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Web App
+Resolved several iOS 18 audio-related issues, including problems with HID devices, Bluetooth headsets, and bugs triggered by device changes.
+Web App
+Resolved an issue where video would freeze when using a specific camera model.
+Web App
+Resolved an issue causing high GPU and CPU usage when a watermark is enabled.
+Web App
+Resolved an audio/video synchronization issue that occurred when audio was muted.
+Web App
+Resolved a blank screen issue that could occur when WebRTC bandwidth was extremely low.
+Web App
+July 7, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+AI Companion
+New or enhanced feature
+AI Companion for Web App
+Users can access AI Companion directly from the Web App (ZWA) through a persistent icon located in the top-right corner of the interface. The AI Companion icon remains accessible across all ZWA tabs, including Whiteboard, enabling seamless access to AI assistance throughout the web experience. This integration matches the functionality available in the Zoom desktop app, providing users with consistent AI support capabilities across platforms.
+Web App
+Contact Center Features
+New or enhanced feature
+Show Assigned by label for ZCC incoming engagement
+The incoming engagement pop-up in ZCC displays an Assigned by label, providing clearer context on who assigned the engagement. This enhancement improves transparency and helps users quickly understand the source of the assignment during live interactions.
+Web App
+New or enhanced feature
+Dynamic sizing for incoming engagement dialog
+The Zoom Web App can dynamically adjust the size of the ZCC incoming engagement dialog based on its content. This improvement brings the notification dimensions in line with those on the desktop/mobile app, ensuring a consistent and polished user experience across platforms.
+Web App
+General features
+New or enhanced feature
+WebRTC audio support for interpretation in Media SDK
+The Media SDK has been enhanced to support interpretation features when using WebRTC audio. This update enables users to access language interpretation functionality even when their audio is transmitted through WebRTC.
+Web App
+New or enhanced feature
+Web annotation enhancement
+The annotation tools have been enhanced with additional features to provide users with more options for marking up content. This update improves the overall annotation experience by offering a wider range of tools, making it easier collaborate effectively. Note: This feature is not available to all users yet and will be rolled out gradually.
+Web App
+New or enhanced feature
+Support for Samsung internet browser
+The Zoom Web App supports the Samsung internet browser. Users on Samsung devices can use Zoom more smoothly and reliably through their built-in browser. This update makes it easier for even more people to join meetings on mobile.
+Web App
+New or enhanced feature
+Support for emoji reactions and chat emojis on Web App
+The Zoom Web App supports emoji reactions and chat emojis, aligning its features with the desktop and mobile apps. This update provides a consistent and seamless user experience across all platforms.
+Web App
+New or enhanced feature
+Speaker defaulted to Other after audio/video permission reset
+After resetting the permissions for audio and video, the speaker is automatically changed to Other. This update provides a consistent and secure default configuration following a permissions reset, helping to avoid unintended audio output behavior.
+Web App
+New or enhanced feature
+Removal of Same as System device option
+The Same as System device option has been removed from the audio and video device selection menus. Users can choose a specific microphone, speaker, or camera from the available list, helping prevent unintended device selections and improving overall reliability.
+Web App
+New or enhanced feature
+Increased video frame rate to 30 FPS on Web App
+The Web App has increased its video frame rate from 24 FPS to 30 FPS, aligning with the performance of native Zoom app. This update provides smoother and more natural video quality during meetings.
+Web App
+New or enhanced feature
+Better active speaker video experience on WebRTC mode
+WebRTC mode on the Web App supports subscribing to the active speaker channel. This update allows users to automatically view the most relevant video stream in real time.
+Web App
+New or enhanced feature
+Annotator name display now supported in Web App
+The Web App supports displaying the name of each participant when using the annotation feature. During collaborative sessions, annotations made on shared content will be labeled with the corresponding user's name, enhancing clarity and improving the collaborative experience.
+Web App
+Meeting & Webinar features
+New or enhanced feature
+Support for floating reactions with name tags, animation, and matching effects
+The Web App supports floating reactions that include name tags, animations, and coordinated visual effects. This enhancement enables participants to engage more interactively during meetings and webinars, making reactions more visible, expressive, and personalized.
+Web App
+Meeting features
+New or enhanced feature
+Watch Zoom Clips in Meetings on Web App
+Users can view shared video clips during meetings in the Web App. This new feature allows real-time clip playback, enhancing collaboration and making communication more seamless.
+Web App
+New or enhanced feature
+VDI plugin upgrade prompt after meeting
+Virtual Desktop Infrastructure (VDI) users will receive clear and appropriate upgrade prompts after meetings, improving update accuracy and user experience.
+Web App
+New or enhanced feature
+Support for auto-call on scheduled meetings
+The auto-call feature, which alerts users when a scheduled meeting is starting, works across the desktop app, mobile app, and Web App. With this update, users on macOS, Windows, Linux, iOS, Android, and even Ubuntu (through the Web App) can receive auto-call notifications. Admins can turn this feature on for their users to provide consistent meeting reminders across all supported platforms.
+Web App
+New or enhanced feature
+Support for AI disclaimer and RTMS indicator on Web App
+The Web App displays a custom AI disclaimer when participants join meetings to inform them about AI content use. If a meeting has active RTMS streams, users will see a prompt stating, "The content of this meeting is being sent to one or more apps." This helps users decide whether to stay or leave the meeting.
+Web App
+New or enhanced feature
+Mobile mute reminder when speaking while muted
+A new feature has been added to assist mobile users who begin speaking while muted in a Zoom meeting. It provides a quick reminder when the app detects someone talking on mute, helping them unmute and rejoin the conversation promptly. This update aims to reduce missed communication and improve the overall meeting experience for mobile users.
+Web App
+New or enhanced feature
+Hide start/edit/delete options for scheduled meetings
+The Start, Edit, and Delete options are hidden for scheduled meetings when users do not have the necessary permissions or when the actions are not applicable. This update streamlines the interface and helps prevent accidental or unauthorized changes to scheduled meetings.
+Web App
+New or enhanced feature
+Enhanced waiting room experience in WebRTC mode
+Web App is reinitialized without disconnecting from the Real-Time Web Gateway (RWG). Instead, the RWG creates a new agent to rejoin the meeting, keeping the connection active and reducing transition time.
+Previously, joining or leaving a breakout session triggered a full disconnect from the RWG, causing delays.
+Web App
+New or enhanced feature
+Enhanced audio denoise experience on Web App
+Users will notice improved sound clarity and a more seamless audio experience during meetings on the Web App. The upgraded audio denoise feature better suppresses unwanted noise, resulting in clearer and more consistent audio for all participants.
+Web App
+New or enhanced feature
+Allow hosts and co-hosts to fully control participants' mute status
+The Web App supports the option to allow hosts and co-hosts to fully control participants' mute status when scheduling a meeting. With this setting enabled, hosts and co-hosts can mute or unmute participants during the meeting, providing greater control over audio management.
+Web App
+New or enhanced feature
+Admin control to allow users to join external meetings without archiving
+Admins can configure settings to permit users to join external meetings without requiring archiving. This update enhances flexibility for users while preserving admin control and compliance oversight.
+Web App
+Phone features
+New or enhanced feature
+Support for auto-answer for call queue members on the Web App
+Web App supports auto-answer for incoming calls for call queue members assigned with a Power Pack license. Previously, users had to manually accept each call. With this update, they can enable auto-answer, allowing calls to be answered automatically. This enhancement helps improve productivity by streamlining call handling for call queue members using the Web App.
+Web App
+New or enhanced feature
+Callback support for call queues on Web App
+The callback feature for call queues is supported on the Web App. When all agents are unavailable, callers can choose to receive a callback instead of waiting on hold. With this update, the system saves the caller's place in line and automatically calls them back once an agent is free. This improves the caller experience by reducing time spent on hold and enhancing overall satisfaction.
+Web App
+Webinar features
+New or enhanced feature
+Zoom Mesh support for webinars on Web App
+Zoom Mesh is supported for webinars on the Web App. When the account setting Allow users to join external webinars and events through mesh in the local area network is enabled, users can connect to webinars via Zoom Mesh, improving bandwidth efficiency and performance for local participants. This feature helps enhance the webinar experience, especially in environments with multiple users on the same network.
+Web App
+New or enhanced feature
+Support for simulated webinars on Web App
+The Web App offers enhanced functionality for simulated webinars. Hosts can seamlessly transition to live mode once the pre-recorded video ends, while attendees can enable their video and audio at that time. Auto-responses in the Q&A feature can be disabled, allowing hosts full control over responses. Additionally, webinar captions are now editable, improving accuracy and clarity. These updates provide a more dynamic, customizable, and user-friendly experience for both hosts and attendees.
+Web App
+New or enhanced feature
+Allow hosts and co-hosts to close live-answered questions in Web App
+The Web App now supports enhanced Q&A management capabilities for webinar hosts and co-hosts. Previously, only the panelist who clicked Answer live could mark the question as done. If they forgot, the question stayed open, causing confusion. Now, hosts and co-hosts can see the Done button on live-answered questions and click Done answer to close the question and move it to the answered list. This update helps keep the Q&A organized and professional, making webinars smoother for both panelists and attendees.
+Web App
+Zoom Whiteboard
+New or enhanced feature
+Enable whiteboard access for unlogged-in users during Meetings
+When a meeting host (authenticated user) starts a meeting and opens the whiteboard, any unauthenticated user who joins the session will now see the whiteboard button. This provides consistent collaboration access for all participants, regardless of login status.
+Web App
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Web App
+Resolved an issue where video statistics were not received after popping out the video and stopping video transmission.
+Web App
+Resolved an issue where switching participants list is not supported on HarmonyOS device.
+Web App
+Resolved an issue where the Join Audio tray did not automatically pop up in the Safari browser.
+Web App
+Resolved an issue where users were unable to exit the Zoom settings menu during a direct guest join (DGJ) meeting.
+Web App
+Resolved an issue where the screen would freeze during a session.
+Web App
+Resolved an issue where the mouse pointer would randomly lock onto objects during screen sharing.
+Web App
+May 12, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Contact Center Features
+New or enhanced feature
+Zoom Apps integration within Zoom Contact Center Web App for enhanced agent productivity
+Agents using Zoom Contact Center through the Web App can access relevant Zoom Apps to more efficiently access other apps during interactions and resolve issues quicker. The Web App follows the same display and switching rules for Zoom Apps as the desktop app, such as orientation, sizing, pop-out, and landscape. Additionally, data and user interface synchronization between the Web App and desktop app is now simultaneous on both platforms, helping provide consistent and accurate data flow between Zoom Contact Center and Zoom Apps.
+Web App
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Web App
+Note: The Enhancement to AI Companion integration feature has been pulled from release and will be available in another upcoming release.
+April 14, 2025
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Web App
+February 17, 2025
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Web App
+Note: The Annotation capabilities in Web App feature has been pulled from release and will be available in another upcoming release.
+December 31, 2024
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Introducing WebRTC Video Bridge for improved video traffic routing in Web App
+A new WebRTC Video Bridge has been introduced to enhance video traffic routing for Web App users. While this feature is generally available, it may not be accessible to all users right away, as it is being rolled out gradually.
+Web App
+Meeting features
+New or enhanced feature
+Enhancements to meeting join experience
+Users can now experience a streamlined join flow in Web App with improved audio and video permission prompts. This enhancement reduces friction points and provides a more intuitive way to join meetings.
+Web App
+December 16, 2024
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+In-meeting features
+New or enhanced feature
+Enhancements to video layout options in Zoom Meetings
+Users can cycle through available video layouts such as Active Speaker and Gallery View when connecting to a Zoom Meeting from a Google Meet room system. This allows users to customize their viewing experience during meetings.
+Web App
+Phone features
+New or enhanced feature
+Starred contacts in Zoom Phone
+Users can now add and access their starred contacts in the Zoom Phone tab of the Web App. The "Starred Contacts" category is available in the Contacts tab, displaying starred contacts. Additionally, a Starred tab is provided next to the Dialer, enabling users to easily access and manage their starred contacts. Users can star contacts, and starred contacts are visible during ongoing Zoom Phone calls when transferring a call. This feature enhances the user experience by providing quick access to frequently used contacts.
+Web App
+New or enhanced feature
+Enhancements to transfer options during calls
+The Web App now offers expanded call transfer options, enabling users to warm transfer calls for a combined conversation with all parties involved. Users can also directly transfer calls or transfer them to voicemail for recording messages. With these additional transfer methods, users have more control over call management, facilitating smoother transitions and better communication flow during transfers. The enhanced transfer capabilities streamline call handling and improve the overall user experience.
+Web App
+New or enhanced feature
+Display call queue details for missed calls in Web App
+The Web App now displays call queue information for missed calls that originated from a call queue. This information is shown below the missed call entry, allowing users to identify that the call was routed from a queue and likely forwarded to another user. By providing this context, users can make informed decisions about whether to call back the customer or not, preventing potential annoyance caused by redundant calls. The added transparency enhances the overall user experience and customer satisfaction.
+Web App
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Web App
+Note: The Calendar integration in Web App feature has been pulled from release and will be available in another upcoming release.
+October 21, 2024
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+QR code default login for Tesla
+Users can now sign in to the Web App in their Tesla vehicles using a QR code as the primary option. The QR code-based login has been made more prominent and visible, with the keyboard no longer obstructing the QR code option. While users can still choose to sign in via traditional means, the QR code method offers a quicker and more convenient login experience. This streamlined login process enhances the overall user experience for Web App users in Tesla vehicles.
+Web App
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Web App
+Note: The Annotation capabilities in Web App feature has been pulled from release and will be available in another upcoming release.
+September 16, 2024
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Web App
+Note: The Calendar integration in Web App and Annotation capabilities in Web App have been pulled from release and will be available in another upcoming release.
+August 26, 2024
+New and enhanced features
+Zoom Contact Center features
+One-click installation for web remote control
+Users can install the remote control executable for the Web App with just one click, much like installing the Zoom Meetings client. Once installed, the remote control feature will automatically join the session, reducing the number of clicks needed. This also allows users to start remote control sessions more easily, improving the overall user experience and streamlining remote support. Note: This feature is available only on Windows.
+Resolved Issues
+Minor bug fixes
+July 22, 2024
+New and enhanced features
+General features
+Upgraded to reCAPTCHA v3 for all users
+An upgraded reCAPTCHA v3 is introduced, helping users enhance the security measures in place and aiming to mitigate the risk of non-compliant bots accessing meetings and scraping data. This feature is enabled for all Web App users.
+Enhancements to Give Feedback feature
+Users can now submit feedback on Zoom products and experiences through redesigned feedback forms on the Web App. These new forms have improved data fields and user experience, making it easier for Zoom to collect valuable insights and improve products based on user feedback.
+Zoom Phone features
+Phone participant invitations in Web App
+Users can invite a phone or desk phone to a web meeting. The Invite Participant modal now includes options to dial a phone or desk phone, similar to the Zoom client. This allows users to easily include phone participants in their web meetings.
+Meeting features
+Enhancements to meeting notice auto-dismissal
+Users joining meetings from MTR or Google Meet hardware devices can now experience a streamlined meeting experience. The system automatically dismisses various notices, including recording consent, meeting summary, AI companion, archiving consent, live-streaming consent, save-able captions consent, and general meeting/webinar disclaimers, after displaying them for three seconds. This enhancement eliminates the need for users to manually dismiss these messages, providing a seamless and uninterrupted meeting flow.
+Meeting and Webinar features
+Improved mobile web support for webinars and meetings
+Users can join webinars and meetings through the mobile web, providing a seamless and interactive experience. Note: The mobile web supports limited feature functionality.
+Resolved Issues
+Minor bug fixes

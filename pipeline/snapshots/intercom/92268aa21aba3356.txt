@@ -1,0 +1,81 @@
+---
+url: https://www.intercom.com/legal/subprocessors-list
+title: "Third Parties | Intercom"
+description: "Intercom Third Parties"
+---
+
+Terms & Policies
+
+Terms of ServiceIntercom Additional Product TermsPrivacy PolicyData Processing AddendumProduct Privacy NoticeIntercom Regional Data Hosting AddendumSupport PolicyDeployment Services TermsCookie PolicySubprocessors ListData Privacy Framework Certification NoticeIntercom Website Terms of UseAcademy TermsService Level AgreementAcceptable Use PolicyCode of ConductTrademark UsageIntercom Global Anti-Corruption StatementIntercom Partner Code of ConductIntercom DMCA PolicyLaw Enforcement GuidelinesEuropean Digital Services Act NoticeEU Data Act Addendum Referral ProgramPartner OfferIntercom Podcast OfferPromotional Offer Terms
+
+# Subprocessors List
+
+Effective June 25, 2026
+
+Print this page
+
+(prior version of the Subprocessors List available to view [here](/legal/subprocessors-list/old))
+
+## Security, Privacy and Compliance Information for Intercom
+
+Intercom is a data processor and engages certain onward subprocessors that may process personal data submitted to Intercom's services by the controller. These subprocessors are listed below, with a description of the service and the location where data is hosted. By default, hosting occurs in the United States. For Intercom's regional data hosting services that customers may have elected to use, scroll further down the page to see the specific subprocessors list for the designated region. These lists may be updated by Intercom from time to time in accordance with the terms of the Data Processing Addendum.
+
+-   Amazon Web Services, Inc. - Hosting, storage and processing (including AI processing) of Customer Data (USA).
+-   Snowflake Inc. - Data warehouse services and processing (including AI processing) (USA).
+-   Mailgun Technologies, L.L.C. - Email delivery services for individual emails and bulk email campaigns initiated from Intercom's services (USA).
+-   Message Systems, Inc. (d/b/a Sparkpost) - Email delivery services for individual emails and bulk email campaigns initiated from Intercom's services (USA).
+-   Twilio, Inc. - SMS and Phone functionality (USA).
+-   Cloudflare, Inc. - Transport Layer Security ("TLS") protection for customers using a custom domain to host their [Intercom Articles](https://www.intercom.com/help/en/articles/9357912-knowledge-explained) (USA).
+-   OpenAI, L.L.C. - AI processing (USA).
+-   PlanetScale Inc. - Database storage and caching (USA).
+-   Anthropic, PBC - AI processing (USA).
+-   Google L.L.C. - AI processing (USA).
+-   Microsoft Corporation - AI processing (USA)
+-   Eleven Labs, Inc. - AI processing (text to speech) (USA)
+-   Ably Realtime Ltd. – message delivery service to support real-time delivery of messages via messenger products (USA)
+-   Cartesia AI, Inc. - AI processing (text to speech) (USA)
+
+## EU Data Hosting
+
+For customers participating in EU data hosting (AWS hosting is in Dublin, Ireland - AWS region eu-west-1), the following subprocessors apply.
+
+-   Amazon Web Services (AWS) - Hosting, storage and processing (including AI processing) of Customer Data (Ireland).
+-   Snowflake Inc. - Data warehouse services and processing (including AI processing) (Ireland).
+-   Mailgun Technologies, L.L.C. - Email delivery services for individual emails and bulk email campaigns initiated from Intercom's services. For EDH, Intercom relies on separate Mailgun EU email infrastructure (Belgium); however once an email is sent, it is considered data in transit over the (global) Internet and may be processed by email processing servers hosted globally.
+-   Message Systems, Inc. (d/b/a Sparkpost) Email delivery services for individual emails and bulk email campaigns initiated from Intercom's services. For EDH, Intercom relies on separate Sparkpost EU email infrastructure; however once an email is sent, it is considered data in transit over the (global) Internet and may be processed by email processing servers hosted globally.
+-   Twilio, Inc. SMS and Phone functionality (USA) - ONLY applicable if Customers elect to use SMS as part of a feature where a bot can collect phone numbers from leads and/or Phone services where Customer makes and receives phone calls, video calls and screen share from Intercom's Services. If Customers do not elect to use SMS and/or Phone, Twilio, Inc. will not be leveraged to deliver any part of the Services to them.
+-   Cloudflare, Inc. - Transport Layer Security ("TLS") protection for customers using a custom domain to host their [Intercom Articles](https://www.intercom.com/help/en/articles/9357912-knowledge-explained). Compute and storage infrastructure for Intercom MCP server (Ireland).
+-   Microsoft Corporation - AI processing (EU).
+-   PlanetScale Inc. - Database storage and caching (Ireland).
+-   Google - AI processing (EU).
+-   OpenAI, L.L.C. - AI processing (EU)
+-   Eleven Labs, Inc. - AI processing (text to speech) (EU)
+-   Ably Realtime Ltd. – message delivery service to support real-time delivery of messages via messenger products (EU)
+-   Cartesia AI, Inc. - AI processing (text to speech) (EU)
+
+## Australia Data Hosting
+
+For customers participating in Australian data hosting (AWS hosting is in Sydney, Australia - AWS region ap-southeast-2), the following subprocessors apply.
+
+-   Amazon Web Services (AWS) - Hosting, storage and processing (including AI processing) of Customer Data (Australia, except as set forth below).
+    -   AI processing via models hosted on AWS Bedrock services occurs in the USA.
+-   Snowflake Inc. - Data warehouse services and processing (including AI processing) (Australia).
+-   Message Systems, Inc. (d/b/a Sparkpost) (USA) - Email delivery services for individual emails and bulk email campaigns initiated from Intercom's services. Once an email is sent, it is considered data in transit over the (global) Internet and may be processed by email processing servers hosted globally.
+-   Twilio, Inc. (USA) - ONLY applicable if Customers elect to use SMS as part of a feature where a bot can collect phone numbers from leads and/or Phone services where Customer makes and receives phone calls, video calls and screen share from Intercom's Services. If Customers do not elect to use SMS and/or Phone, Twilio, Inc. will not be leveraged to deliver any part of the Services to them.
+-   Cloudflare, Inc. - Transport Layer Security ("TLS") protection for customers using a custom domain to host their [Intercom Articles](https://www.intercom.com/help/en/articles/9357912-knowledge-explained) (Australia).
+-   OpenAI, L.L.C. (USA) - AI processing.
+-   Anthropic, PBC (USA) - AI processing.
+-   PlanetScale Inc. - Database storage and caching (Australia).
+-   Google (USA) - AI processing.
+-   Eleven Labs, Inc. - AI processing (text to speech) (USA).
+-   Ably Realtime Ltd. – message delivery service to support real-time delivery of messages via messenger products (Australia)
+-   Cartesia AI, Inc. - AI processing (text to speech) (USA)
+
+## Intercom Affiliate Subprocessors
+
+The following entities are Intercom Affiliates which may function as sub-processors in providing the services and/or for support.
+
+-   Intercom, Inc. (USA)
+-   Intercom R&D Unlimited Company (Ireland)
+-   Intercom Software Australia Pty Ltd (Australia)
+-   Intercom Software UK Limited (UK)

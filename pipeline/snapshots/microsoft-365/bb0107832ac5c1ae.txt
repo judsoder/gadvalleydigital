@@ -1,0 +1,19 @@
+What you can do in Copilot and whether you can access Copilot Chat in Word, Excel, PowerPoint, and OneNote depends on the type of Microsoft 365 subscription you have and what your license or organization allows. All subscribers have access to Copilot in Outlook.
+How to tell what you're licensed for depends on if the account you're using with Microsoft 365 is a:
+Work or school account, or
+Microsoft account
+How to check your Copilot license with a work or school account (Entra ID)
+Work or school account users with an eligible Microsoft 365 plan can identify what they're licensed for by checking the Copilot label associated with their account.
+Sign in to Copilot with your work or school account. On the home page, scroll to the bottom to view your account.
+A label of Copilot Chat (Basic), M365 Copilot (Basic), or M365 Copilot (Premium) appears under your name. This label indicates if you have a Copilot add-on license and the apps where you can access Copilot directly.
+To get the Copilot experience in Microsoft 365 apps including advanced reasoning and model choice, contact your admin.
+How to check your license with a Microsoft account
+Only Microsoft account users with a qualifying Microsoft 365 subscription such as Microsoft 365 Personal, Family, or Premium have access to Copilot in Microsoft 365, and only the subscription owner can use Copilot in the desktop apps.
+If you're not sure what version of Microsoft 365 you have, sign in to your Microsoft account dashboard.
+Or, if you're using Windows 11, you can see what you're licensed for by doing the following:
+In the Windows task bar, select Start.
+Select your account to see the Microsoft 365 subscription you're licensed for.
+For more information about what you have access to depending on your subscription, see AI credits and limits for Microsoft 365 Personal, Family, Premium, and Pro.
+Related articles
+What's the difference between the Microsoft Copilot experiences?
+Where can I get Copilot for Microsoft 365?

@@ -1,0 +1,74 @@
+With Custom AI Companion, you can customize your Zoom experience with advanced AI features, including meeting summary templates, third-party integrations, custom avatars, and more. These features are designed to help meet unique organizational needs.
+Requirements for Custom AI Companion
+Custom AI Companion is a paid add-on that requires a Zoom Workplace Pro or higher account. For more information, contact Sales.
+Custom AI Companion features
+Feature
+Description
+Setting management
+Allow AI to reference the organization's data sources
+Allow AI to reference knowledge collections created in AI Studio as data sources to answer user queries within the Zoom application.
+Account
+Group
+Allow AI to consume your organization's custom dictionaries
+As an admin, improve AI transcription accuracy by creating custom dictionaries tailored to your organization's terminology in AI Studio.
+Account
+Group
+Allow AI to use custom agents to complete tasks
+AI will use custom agents created in AI Studio to find information and take actions based on user requests.
+Account
+Group
+Allow Zoom AI to join third-party meetings
+Allow Zoom AI to join your Google Meet or Microsoft Teams meetings to transcribe and/or record. Users need to connect to a calendar service in their web profile page.
+Account
+Group
+Meeting summary templates
+Select a meeting summary template that includes dynamic placeholders and pre-defined sections to reflect the tone, structure, and focus of each meeting.
+Account
+Group
+Create custom avatars
+Users can generate avatar-based videos using text input, which their avatar converts into spoken content while maintaining their likeness and voice characteristics.
+Account
+Group
+Allow AI to perform tasks in third-party apps
+Allow AI to perform tasks on your behalf in third-party apps configured within AI Studio.
+Account
+Group
+Allow users to use third-party apps in AI on web workflows
+Users can connect to built-in third-party apps in Zoom AI. These third-party apps are available exclusively within workflows to perform actions through integrations.
+Account
+Group
+Allow users to send SMS from workflows
+Enable users to send SMS from workflows.
+Account
+Group
+Allow users to send voice messages from workflows
+Enable users to send voice messages from workflows.
+Account
+Group
+How to enable or disable custom AI Companion
+Enable or disable custom AI companion for the entire account
+This setting allows account owners or admins to enable or disable custom AI companion for all users in the account.
+Sign in to the Zoom web portal as an admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Settings .
+Click Zoom AI.
+Under Custom AI Companion section, click the toggle next to a custom AI companion feature to enable or disable it.
+Notes: Some AI features are only available at the account and group levels.
+If a verification dialog appears, click Enable or Disable to verify the change.
+(Optional) To prevent all users in your account from changing this setting, click the lock icon , and then click Lock to confirm the setting.
+Enable or disable custom AI companion for a group of users
+This setting allows account owners or admins to enable or disable custom AI companion for a specific group of users. Changes apply only to users in the selected group.
+Sign in to the Zoom web portal as an admin with the privilege to edit groups.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users .
+Click Groups.
+Click the applicable group name from the list.
+In the General configuration section, click Edit product settings.
+Click the Zoom AI tab.
+Under Custom AI Companion section, click the toggle next to a custom AI companion feature to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Note: If the option is grayed out, it has been locked at the account level and must be changed at that level.
+(Optional) To prevent all users in the group from changing this setting, click the lock icon , and then click Lock to confirm the setting.
+Learn more about configuring custom AI Companion features.
+Note on Data Usage
+In line with our commitments to responsible AI, for Zoom Workplace (including Meetings), Zoom for Government (ZfG), and Zoom for Defense (ZfD) platforms, we do not use any of your audio, video, chat, screen sharing, attachments, or other communications-like Customer Content (such as poll results, whiteboard, and reactions) to train Zoom's or its third-party artificial intelligence models. Zoom does not train on customer data unless the customer consents. The Zoom AI Enhancement Program is available only to Zoom Contact Center (ZCC) and Zoom Virtual Agent (ZVA) customers who consent and enroll, and they can turn off model training at any time. Data contributed through the program is used only to improve Zoom AI models, not third-party models, and personal data is redacted before training. To learn more, see the Zoom AI Enhancement Program Whitepaper.

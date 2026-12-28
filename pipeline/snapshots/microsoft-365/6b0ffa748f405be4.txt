@@ -1,0 +1,175 @@
+Microsoft Copilot is an AI-powered productivity tool that uses large language models (LLMs) and integrates your data with the Microsoft Graph and Microsoft 365 apps and services. It works alongside popular Microsoft 365 apps such as Word, Excel, PowerPoint, Outlook, Teams, and more. Microsoft Copilot provides real-time intelligent assistance, enabling users to enhance their creativity, productivity, and skills.
+Available plan
+Microsoft 365 Copilot is an add-on plan with specific licensing prerequisites. To learn more, refer to License Options for Microsoft 365 Copilot.
+Detailed plan information for subscriptions that enable users for Microsoft Copilot is available through the Microsoft 365 Business plan comparison, Microsoft 365 Enterprise plan comparison, and Microsoft 365 Government plan comparison.
+Feature availability
+The table below shows availability as of the last update date for the Service Description (visible at the bottom of this page). Feature launch timelines across cloud environments, where available, can be found in the public Microsoft 365 Roadmap.
+Feature
+Commercial/Worldwide
+GCC
+GCCH
+DoD
+Grounding
+Web data, referenced files, uploaded files, referenced files, uploaded files
+Yes
+Yes1
+Yes1
+Yes1
+Work data and organizational context2
+Yes
+Yes
+Yes
+Yes
+Microsoft Copilot app3
+Chat
+Yes
+Yes
+Yes
+Yes
+Copilot Search3
+Yes
+Yes
+Yes
+Yes
+Copilot Notebooks2
+Yes
+Yes
+Yes
+Yes
+Pages
+Yes
+Yes
+Yes
+Yes
+Create3
+Yes
+Yes
+Yes
+Not currently available
+Researcher2
+Yes
+Yes
+Yes
+Not currently available
+Analyst2
+Yes
+Yes
+Yes
+Yes
+Word, Excel, and PowerPoint Agents
+Yes
+Not currently available
+Not currently available
+Not currently available
+Copilot Prompt Gallery
+Yes
+Yes
+Yes
+Not currently available
+Scheduled Prompts
+Yes
+Not currently available
+Not currently available
+Not currently available
+Copilot in Microsoft 365 Apps
+Copilot in Outlook
+Yes
+Yes4
+Yes4
+Yes4
+Copilot Chat in Word, Excel, PowerPoint, and OneNote5
+Yes
+Yes5
+Yes5
+Yes5
+Edit with Copilot in Word, Excel, PowerPoint, and OneNote2
+Yes
+Not currently available
+Not currently available
+Not currently available
+Copilot in Teams (Chat, Channel, Meetings)
+Yes
+Yes
+Not currently available
+Yes
+Copilot in Edge
+Copilot in Edge Sidepane
+Yes
+Not currently available
+Not currently available
+Not currently available
+Copilot in New Tab Page6
+Yes
+Not currently available
+Not currently available
+Not currently available
+Copilot in SharePoint & OneDrive
+Copilot in SharePoint
+Yes
+Yes
+Not currently available
+Yes
+SharePoint agents
+Yes
+Yes
+Not currently available
+Yes
+Agents & extensibility6
+Declarative agents
+Yes
+Yes
+Yes7
+Not currently available
+Agent Builder
+Yes
+Yes
+Yes
+Not currently available
+Microsoft 365 Copilot Connectors
+Yes
+Yes8
+Yes8
+Yes8
+Power Platform Connectors9
+Yes
+Yes
+Not currently available
+Not currently available
+Security & insights
+Enterprise Data Protection (EDP)
+Yes
+Yes
+Yes
+Yes
+Microsoft Purview controls for Microsoft Copilot & Copilot chat10
+Yes
+Yes
+Yes
+Yes
+Copilot Analytics in Viva Insights
+Yes
+Yes11
+Not currently available
+Not currently available
+1 Web grounding: Web grounding isn't enabled by default for government clouds. For more information on web grounding, see Data, privacy, and security for web queries in Copilot for Microsoft 365.
+2 Microsoft 365 Copilot (Premium) features: A Microsoft 365 Copilot license is required to access this feature.
+3 Microsoft Copilot App: AI-powered features in the Search and Create modules are only available with a Microsoft 365 Copilot license. The Microsoft Copilot app isn't available as a Mac desktop app for GCC/GCCH/DoD cloud environments.
+4 Copilot in Outlook: Schedule with Copilot and Themes by Copilot scenarios are not yet available in GCC, GCCH, or DOD.
+5 Copilot Chat in Word, Excel, PowerPoint, and OneNote: Available for M365 Copilot (Basic) and M365 Copilot (Premium) users. Copilot Chat is currently not available in Web apps for M365 Copilot (Basic) users in GCC, GCC-High and DoD. Copilot's ability to analyze structured Excel data is impacted until Edit with Copilot in Excel is released in GCC, GCC-High and DoD.
+6 Agents & extensibility: For more information, see Known Issues in Microsoft Copilot Extensibility.
+7 Declarative agents: GCC-High currently only supports declarative agents created using Agent Builder and those published via admin controls.
+8 Microsoft 365 Copilot Connectors: External connections and partner connectors aren't enabled by default for government clouds.
+9 Power Platform Connectors: Power Platform licenses aren't included with Microsoft 365 Copilot. Learn more about Power Platform licensing.
+10Microsoft Purview controls: Requires license for Microsoft Purview, available as part of Microsoft 365 G3/G5 or as a standalone. Insider Risk Management isn't currently available for GCC-High.
+11 Copilot Analytics in Viva Insights: A limited set of core metrics is currently available in GCC.
+Learn more
+For more information about Microsoft Copilot, check out the following resources:
+Get admin documentation on Copilot for Microsoft.
+Learn about Microsoft Copilot through this video playlist.
+Tips for driving adoption of Microsoft Copilot on our Adoption hub.
+Messaging
+To stay informed of upcoming changes, including new and changed features, planned maintenance, or other important announcements, visit the Message center.
+Licensing terms
+For licensing terms and conditions for products and services purchased through Microsoft Commercial Volume Licensing Programs, see the Product Terms site.
+Accessibility
+Microsoft remains committed to the security of your data and the accessibility of our services. For more information, see the Microsoft Trust Center and the Office Accessibility Center.

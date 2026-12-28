@@ -1,0 +1,229 @@
+Zoom AI credits are required to access and use certain metered AI-powered capabilities across Zoom products, including ZoomMate and the AI Productivity Suite. Each metered AI capability consumes AI credits based on the action performed, and the amount of AI credits that apply to a particular action will vary. This article helps explain how AI credits work, how they're allocated, and how you can monitor and manage them as a user or admin.
+Table of Contents
+AI Credits included in plans
+Credit pools and credit usage limits
+Credit expiration behavior
+Purchase additional credits
+Zoom AI features and associated AI Credit costs
+Metered actions for AI Credits
+Ways to use AI credits efficiently
+How to view your credit usage as an individual user
+How to manage credits as an admin
+View current plan and credit balance
+View a user's credit usage
+Manage credit limits for users
+View Credit pack and Prepaid commitment usage and purchase history
+Manage notifications for AI Credit usage
+Manage AI Credits overage limits and behavior
+How to generate and view an AI credit usage report
+Frequently Asked Questions
+AI Credits included in plans
+Different Zoom plans include varying amounts of AI credits, which may be allotted at the individual license/user level. Plans that include a monthly allotment will refresh every month at the subscription anniversary date. To learn more about plans that include AI Credits, please see the Zoom Pricing page or contact your account executive.
+Credit pools and credit usage limits
+All AI Credits are pooled at the account level, no matter the source (credits included in plans, prepaid commitments, or credit packs). The amount of credits a user can use is determined by their credit limit.
+By default, a user's credit limit will be the same as the standard credit allotment assigned to a license. For example, if an account purchases ten (10) Zoom AI Productivity Suite licenses with 1000 credits/per user per month, the monthly account-level credit pool will be 10,000 credits per month, with a default credit limit of 1000 credits/license per month for each assigned user.
+User access to credits can be managed by setting custom credit limits, which limit the amount of credits a user can use from the overall account pool.
+Overallocation and underallocation of AI credits
+When you set per-user credit limits, the total of all limits can be higher or lower than the account pool. Both states have implications for how your users experience AI features:
+Overallocation happens when the sum of per-user limits exceeds the account pool. Users can be blocked even when credits remain within their individual limits because the shared pool runs out.
+Underallocation happens when the sum of per-user limits is below the account pool. Credits in the pool may sit unused because no user is permitted to draw from them.
+Credit expiration behavior
+Monthly or annual subscription plans: For monthly credits allotted as a part of a monthly or annual subscription plan, unused credits will expire monthly at the subscription anniversary date and do not rollover.
+Credit pack add-on (available online only): For credits purchased via a Credit pack add-on, credits will expire one (1) year from the date of purchase.
+Prepaid commitment: For credits purchased as part of a monthly or annual prepaid commitment, credits will expire at the end of the billing cycle.
+Purchase additional credits
+If your account's credit usage exceeds the amount included with licenses, admins can purchase more credits via Prepaid credit packs or purchase Prepaid credits as part of a monthly commitment. The available purchase methods depend on whether you purchased your plan online or purchased it via a direct sales quote. To purchase or learn more about credit packs, visit the Zoom pricing page.
+In addition to purchasing additional credits, accounts can configure and allow overage usage and limits.
+Zoom AI features and associated AI Credit costs
+Each metered AI feature consumes credits based on the action performed. When the available credits reach zero, users receive an in-product message and may experience limited access to metered AI features.
+The actual credit usage of a metered action can vary and will depend on a number of factors, which may include the prompt and requested action, complexity of the action, the artificial intelligence model(s) used, the amount of data processed, and the capability utilized. For example, when making a slide deck, the prompt "Make a 5-slide pitch deck from an outline" may use fewer credits than "Research, then make a 50-slide graphic storyboard based on my docs, meetings".
+Metered actions for AI Credits
+The following table provides an example list of Zoom AI features that consume AI credits (metered actions).
+Many AI features in Zoom Workplace, such as meeting summaries, note-taking, chat compose, phone summaries, whiteboard content generation, and more, are not currently metered and do not consume credits.
+The table below is not exhaustive, and Zoom may add new credit-metered AI-powered capabilities and actions in its discretion.
+Metered Actions
+AI Productivity Suite
+Slides
+AI Create:
+Generate a presentation
+AI Edit:
+Edit a presentation using AI, Summarize slide or presentation
+Inline edits using AI
+Generate an image
+Generate speaker notes
+Generate voice-over
+Sheets
+AI Create:
+Generate a spreadsheet
+AI Edit:
+Edit a spreadsheet using
+Summarize or analyze a spreadsheet
+AI Formula
+AI function
+Paper
+AI Create:
+Generate a document
+Generate an image
+AI Edit:
+Edit a document using AI
+Summarize a document
+Canvas
+Using the ZoomMate work surface on the web or desktop app to execute tasks that generate or modify Zoom Canvas content**
+ZoomMate
+Agentic Workflows
+Workflow runs that utilize AI nodes, advanced tool nodes, or third-party nodes*
+AI agents
+Building AI agents
+Building skills
+Agent execution
+Automated task runs
+Actions using ZoomMate
+Task execution**
+Multi-step processes
+Agentic search
+Search queries, including indexing and third-party repositories
+Deep Research
+Multi-source synthesis
+Research reports
+Business Services
+Revenue Accelerator
+AI role-play:
+Role-play training (time-based)
+Ask Revenue Accelerator:
+Complex queries
+*Note: Workflow runs that utilize the Send email node for Microsoft Outlook and Gmail will not count as a metered action if the workflow does not contain AI nodes, advanced tool nodes, and other third-party nodes.
+**Note: When using AI Create or AI Actions directly within the Zoom Canvas product interface, no AI credits are consumed. However, when using the ZoomMate work surface on the web or desktop app to execute tasks that generate or modify Zoom Canvas content, AI credits will be consumed.
+Ways to use AI credits efficiently
+Below are examples of ways to use credits efficiently and minimize wasted credits:
+Be specific in prompts: Clear, well-scoped prompts reduce back-and-forth reasoning and unnecessary tool calls, lowering credit usage.
+Use lighter actions when possible: If you only need a quick summary, a simple prompt (lower credit usage) is better than triggering a full Deep Research task (higher credit usage).
+Leverage Scheduled Tasks for routine lookups: Scheduled tasks that do simple checks (e.g., "summarize my meetings today") generally use fewer credits.
+Avoid unnecessary regeneration: Iterating on the same output (re-generating slides repeatedly) uses credits each time. It is recommended to refine your prompts upfront to optimize a specific task execution.
+How to view your credit usage as an individual user
+Windows | macOS | Linux
+To view your credit balance as well as your usage history as an individual user:
+Sign in to the Zoom desktop app.
+In the navigation bar, click the ZoomMate tab .
+Note: If you do not see the ZoomMate tab , click the More tab, then click ZoomMate tab .
+In the lower-left corner, click the gear icon to open Settings.
+Click Credit usage.
+In the Usage window, your current Zoom plan, the number of credits used, the number of available credits, and a breakdown of the credit usage will be displayed.
+Web
+To view your credit balance as well as your usage history as an individual user:
+Sign in to the Zoom web portal.
+In the top-right corner, click the Zoom Products icon .
+In the Product menu, click AI .
+ZoomMate will open in a new browser tab, and the number of credits used will be displayed in the top-right corner.
+In the lower-left corner, click the gear icon to open Settings.
+Click Credit usage.
+In the Usage window, your current Zoom plan, the number of credits used, the number of available credits, and a breakdown of the credit usage will be displayed.
+How to manage credits as an admin
+Admins can manage AI credits and usage across their organization through the Zoom web portal.
+View current plan and credit balance
+To view the current plan and credit balance for the account:
+Sign in to the Zoom web portal as an admin.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click AI credits.
+Click the Usage tab.
+Under the Credit usage, the following will be displayed for the current billing cycle:
+Credits used: Total credits consumed in the current cycle.
+Credits remaining: Total credits available across all sources (Included, Credit packs, Prepaid Commitments, Pay-As-You-Go, Overage).
+Days until reset: Number of days until your included monthly credits reset.
+Click View breakdown to view a breakdown of the credits used by source (Included, Credit packs, Prepaid Commitments, Pay-As-You-Go, Overage).
+(Optional) Click Buy credits to purchase additional credits via Credit packs.
+View a user's credit usage
+Sign in to the Zoom web portal as an admin.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users .
+Click Users.
+Click the name of the user you want to view.
+Click the AI credits tab.
+The user's credit usage for the current cycle and their remaining unused credits will be displayed.
+Manage credit limits for users
+To allocate credits that have been purchased via Credit packs or Prepaid commitments to users on the account:
+Sign in to the Zoom web portal as an admin.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click AI credits.
+Click the License tab.
+Under Users, search for the desired user and click their name.
+Next to Credit limit, click Edit.
+Set the desired AI credit usage limit.
+Click Save.
+View Credit pack and Prepaid commitment usage and purchase history
+Credit pack purchase history
+To view the credit pack purchase history for the account:
+Sign in to the Zoom web portal as an admin.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click AI credits.
+Click the Usage tab.
+Under Credit pack history, the Credit pack purchase history will be displayed and can be filtered by the following tabs:
+Active: Credit packs with credits actively being used by users on the account and that have not expired.
+Inactive: Credit packs that have no more available credits or have expired.
+All: All Credit packs purchased by the account.
+For each Credit pack, the date the credit pack was purchased, the current credit usage for the pack, and the date the Credit pack expires.
+Prepaid commitment purchase history
+To view the Prepaid commitment purchase history for the account:
+Sign in to the Zoom web portal as an admin.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click AI credits.
+Click the Usage tab.
+Under Credit history, the Credit purchase history will be displayed and can be filtered by the following tabs:
+Active: Prepaid commitments with credits actively being used by users on the account and that have not expired.
+Inactive: Prepaid commitments that have no more available credits or have expired.
+All: All Prepaid commitments purchased by the account.
+For each Prepaid commitments, the date of purchase and the credit amount will be displayed.
+Manage notifications for AI Credit usage
+To manage AI Credit usage notifications:
+Sign in to the Zoom web portal as an admin.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click AI credits.
+Click the Usage tab.
+Under Notifications, next to Credit usage alerts, click Manage.
+The Manage alerts dialog box will open.
+Under the Alerts tab, click the toggle next to the following options to enable or disable them:
+No Credits left: Sends an email notification when there are no more credits available to the account.
+Overage limit reached: Sends an email notification when credit usage has reached the configured overage limit.
+Under the Recipients tab, in the search bar, type the username or user email address.
+Click Save.
+Manage AI Credits overage limits and behavior
+If your account is eligible for a Pay-as-you-go rate, the Set overage limit setting is enabled by default, and the overage limit is set to 0.
+To manage overage limits for account usage of AI Credits:
+Sign in to the Zoom web portal as an admin.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click AI credits.
+Click the Usage tab.
+Under Credit usage, click the Set overage limit toggle to enable or disable it.
+In the drop-down, select the number of credits for the overage limit.
+Click Set.
+Once the overage credit limit has been met by the account, eligible users will be unable to utilize credits until additional credits have been provisioned/purchased. In addition to the banner, admins who have been configured for overage notifications will also receive an email notifying them that the overage limit has been reached.
+How to generate and view an AI credit usage report
+To view the AI credits usage report for metered actions:
+Sign in to the Zoom web portal as an admin.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Reports, then click Usage reports.
+Click AI Credits.
+The AI Credits usage report will open. The following information will be available in the report for each action:
+Date and time: Date and time of the action.
+Name: The name of the user who consumed the credits.
+Email: The email address of the user who consumed the credits.
+UUID: The unique ID of the user who consumed the credits.
+Action: The action performed that consumed the credits (e.g, Create slide deck, Run workflow, etc.)
+Amount of Credits used: The amount of credits used for the action.
+(Optional) Click Export, to export the report into a CSV file.
+Frequently Asked Questions
+Do unused monthly credits roll over?
+For monthly credits included in a monthly or annual subscription plan, unused credits will expire monthly at the subscription anniversary date and do not rollover.
+AI credits included in your monthly or annual Zoom subscription plan are allocated on a monthly basis and do not roll over to subsequent months. Any unused credits will expire at the end of each monthly anniversary of your subscription start date.
+Your AI credits reset on the monthly anniversary of your subscription start date. For example, if you purchase your plan on January 5, your credits will expire on the 5th of each month.
+On February 5, any unused credits from January will have expired, and you'll receive a fresh allocation of credits for February.
+What happens if I disable overage limits?
+For eligible accounts using Pay-as-you-go or prepaid commitment, when the credit pool is exhausted, and an overage limit has been disabled, additional credit usage will be billed at the applicable pay-as-you-go rate. If on a monthly plan, this rate will be utilized for the rest of the billing cycle until the next month's credit refresh. If using prepaid credits, the pay-as-you-go rate will be utilized until more credits are purchased.
+Can I track how my account is using credits?
+Yes. Admins can view usage analytics for users, actions, or departments in the Zoom web portal.
+What happens if I run out of credits?
+Once you run out of credits, you will be unable to use metered AI-based features, unless you have pay-as-you-go overages configured and Set overage limit is greater than zero (0). For example, if using Zoom Sheets, Slides, or Paper, once you run out of credits, you will not be able to use AI Create or Edit actions to generate or analyze content and will only be able to manually create or edit content until overages are enabled, the credits refresh, or additional credits are purchased.
+What order are credits consumed?
+When a user runs an AI action, credits are consumed in the following order:
+Credits included in the user's license.
+Prepaid commit credits or prepaid credit pack credits.
+Credits as part of a Pay-as-you-go plan or credits made available via overage.

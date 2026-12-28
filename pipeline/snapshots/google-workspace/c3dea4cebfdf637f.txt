@@ -1,0 +1,75 @@
+With Gemini in Google Workspace, you can connect to and retrieve information from third-party services like Asana and Mailchimp. These are known as connectors.
+You can use a connector with Gemini in:
+Chat
+Docs
+Drive
+Gmail
+Sheets
+Slides
+Important: For specific steps on connecting connectors in Sheets or Chat:
+Learn more about connectors in Chat
+Learn more about connectors in Sheets
+For all other Workspace apps, learn how to use a connector.
+What you need
+A supported personal, work, or school account:
+For personal accounts, you need:
+Google AI Pro
+Google AI Ultra
+For work or school accounts, you need:
+Business Standard
+Business Plus
+Enterprise Standard
+Enterprise Plus
+Enterprise Essentials
+Enterprise Essential Plus
+Google AI Pro for Education
+A required third-party subscription: In addition to any required Google AI plans or Google Workspace editions, some connectors require a subscription to use with Gemini in Workspace. Check the page for the connector when you install it for details.
+Administrator permission for work or school accounts: Your account's Google Workspace administrator enables the ability to connect connectors to Gemini in Workspace. If you can't use a connector, ask your administrator to allow it or connect it for you.
+Connect a connector
+On your computer, go to the Google Workspace Marketplace connectors page.
+This page provides a pre-filtered view of connectors that work with Gemini in Workspace.
+Select the connector you want to connect to Gemini in Workspace.
+Click Connect.
+To grant the connector access to your Google Account data and complete the connection, follow the on-screen instructions.
+A third-party helper app might be required. To check if a helper app is needed, review the app's details page in the Workspace Marketplace. Any requirements are listed in the "Overview" section.
+Explore available connectors
+Important: Connectors currently only support read actions, such as searching for or finding information. You can't use a connector to make changes to third-party apps.
+Connector
+Description
+Asana
+Find specific projects, tasks, or subtasks within your workspace. You can also check the current status of assigned work.
+Atlassian-Rovo (Jira, Confluence)
+Track down specific Jira issues and project details. Locate relevant documentation across your Confluence pages.
+HubSpot
+Access your CRM data to find specific contacts or companies. View the details of active deals directly in your prompt.
+Mailchimp
+Retrieve details about your email campaigns and audience lists. Pull up recent subscriber reports to review performance.
+Monday.com
+Query your boards for updates on ongoing projects. Quickly locate individual tasks and their details.
+QuickBooks
+Retrieve financial records like customer invoices and logged expenses. Look up specific billing details directly from Workspace.
+Salesforce
+Look up customer contacts and associated companies. Review active leads and pipeline opportunities.
+Use a connector
+On your computer, open a supported Gemini in Workspace app.
+In your Workspace app, find and open Ask Gemini .
+In the text box at the bottom, enter @.
+Select the connector you want to use.
+Enter your prompt with instructions or questions for Gemini.
+Press Enter.
+Examples:
+"What @Asana issues assigned to me are due today?"
+"What's the current pipeline looking like for my open opportunities in @Salesforce right now?"
+Delete a connection to a connector
+Through your Google Account security settings, you can review and delete connections to third-party connector. When you delete a connection, data sharing between Gemini in Workspace and that connector stops.
+To delete a connector:
+On your computer, open a browser.
+In your browser, go to Google Account security settings.
+Find the "Your connections to third-party app & services" card.
+Click See all connections.
+Select the app name you want to disconnect.
+Click Delete all connections you have with [name of app].
+In the pop-up window, click Confirm.
+Tip: To manage administrator controls:
+Learn more about workplace connector steps.
+Learn how to manage the Marketplace app allowlist.

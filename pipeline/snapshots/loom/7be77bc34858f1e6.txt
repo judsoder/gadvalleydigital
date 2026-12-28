@@ -1,0 +1,12 @@
+Power teamwork with AI built responsibly
+Rovo is thoughtfully designed and deployed to uphold our Responsible Technology Principles.
+Stay in control
+Safeguard against misuse with data policies and controls that restrict LLM providers from storing or training models using your inputs or outputs.
+Keep your data secure
+Protect the integrity of your data with comprehensive security practices and privacy polices inherited from the Atlassian Cloud Platform.
+Enforce usage policies
+Accelerate critical business workflows across your organization without compromising confidentiality.
+Frequently asked questions
+Stay in control
+Keep your data secure
+Enforce usage policies
