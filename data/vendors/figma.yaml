@@ -2,7 +2,7 @@ vendor: "Figma"
 slug: "figma"
 category: "Design"
 website: "https://www.figma.com"
-last_verified: "2026-12-26"
+last_verified: "2026-12-29"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"
@@ -17,7 +17,7 @@ summary: >-
 ai_features:
   - name: "Figma AI (Make, generate, agents, rename layers, search)"
     what_it_does: "Generates designs, prototypes and code, edits content and helps search across files."
-    plans: "All paid plans; not enabled for Figma for Education or Figma for Government."
+    plans: "All paid plans. Figma for Education: available to higher education and bootcamp users, not K-12. Figma for Government: Figma Make only."
     default_state: "on"
     default_notes: "On by default. Figma's help page says only Enterprise organization admins can turn AI features off (organization-wide or per workspace). On Starter, Professional and Organization plans, admins can only re-enable AI that was disabled during the beta; once on, Figma says it is permanently enabled. The beta switch was removed on July 24, 2025."
     controlled_by: "admin"
@@ -28,6 +28,14 @@ ai_features:
         confirmed: true
       - url: "https://help.figma.com/hc/en-us/articles/17725942479127"
         quote: "As of July 24, 2025, this beta setting was removed."
+        confirmed: true
+      - url: "https://help.figma.com/hc/en-us/articles/17725942479127"
+        quote: "AI tools are available for higher education and bootcamp Education users."
+        found_by: "dot"
+        confirmed: true
+      - url: "https://help.figma.com/hc/en-us/articles/17725942479127"
+        quote: "Other Figma AI features are not currently available on Figma for Government."
+        found_by: "dot"
         confirmed: true
   - name: "AI hosting controls (restrict AI traffic to Figma's AWS)"
     what_it_does: "Keeps AI requests on models in Figma's AWS environment (Bedrock, SageMaker) instead of outside APIs."
@@ -45,8 +53,9 @@ training_on_customer_data:
   status: "varies"
   summary: >-
     Figma trains its own AI models on customer content when "Content training" is on. It's on by default for Starter
-    and Professional teams and off by default for Organization and Enterprise. Admins can change it any time (Admin >
-    Settings > AI); turning it off stops use of new content and edits from then on. Teams that switched off the old
+    and Professional teams, whose admins can turn it off at any time (Admin > Settings > AI); turning it off stops use
+    of new content and edits from then on. It's off by default for Organization and Enterprise, and Figma's help page
+    says it can't be turned on for those plans right now. Teams that switched off the old
     "Figma and FigJam AI" setting before June 26, 2024 started with training off. Third-party model providers may not
     train on Figma customer data.
   evidence:
@@ -55,6 +64,10 @@ training_on_customer_data:
       confirmed: true
     - url: "https://help.figma.com/hc/en-us/articles/17725942479127"
       quote: "By default, content training is turned off on Organization and Enterprise plans."
+      confirmed: true
+    - url: "https://help.figma.com/hc/en-us/articles/17725942479127"
+      quote: "Content training is currently disabled for Organization and Enterprise plans and can't be toggled on right now."
+      found_by: "dot"
       confirmed: true
     - url: "https://www.figma.com/ai/our-approach/"
       quote: "Do not permit third-party model providers to use data that customers upload or create on the Figma platform for training their own models"
@@ -105,6 +118,10 @@ open_questions:
   - "Does Figma have formal zero data retention with OpenAI, Anthropic or Google, and how long is it kept otherwise?"
   - "Figma's S-1 reportedly notes most new Organization/Enterprise customers include people from Professional plans, whose earlier content may already have trained models. Worth a note?"
 changelog:
+  - date: "2026-12-29"
+    change: "Quote check. The record said admins on every plan can change content training at any time, and that AI is not enabled for Education or Government. Figma's settings help page, last edited November 3, 2026, says content training can't be turned on for Organization and Enterprise right now, that higher education and bootcamp users have AI tools, and that Government accounts have Figma Make only. The page read the same on December 26, so these are corrections to the record, not changes by Figma. Reported by Dot."
+    sources:
+      - "https://help.figma.com/hc/en-us/articles/17725942479127"
   - date: "2026-12-25"
     change: "Quote check. The record said Organization and Enterprise admins could turn AI off, citing a help article that no longer exists. Figma's settings help page, last edited November 3, 2026, says Enterprise organization admins can enable or disable AI features and describes no way to turn AI off on other plans once it is on. The default note, turn-off steps and summary now follow that page. Seven other sources updated (addresses that no longer open, small wording differences)."
     sources:
