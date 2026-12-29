@@ -1,12 +1,12 @@
 # Evidence ledger, 2026-12-29
 
-22 quotes on 11 pages across 2 vendors, opened by `pipeline/evidence.mjs`. One file per vendor in this folder holds the record for each quote.
+32 quotes on 20 pages across 3 vendors, opened by `pipeline/evidence.mjs`. One file per vendor in this folder holds the record for each quote.
 
 | Result | Quotes | Meaning |
 |---|---|---|
-| visible | 19 | the exact words are in the text a reader sees |
+| visible | 24 | the exact words are in the text a reader sees |
 | collapsed | 3 | the exact words are on the page inside a closed or hidden section |
-| plain | 0 | the exact words are in the page as fetched without a browser (the browser was refused, or it is a PDF) |
+| plain | 5 | the exact words are in the page as fetched without a browser (the browser was refused, or it is a PDF) |
 | near | 0 | the same letters with different spacing or capitals |
 | missing | 0 | the page opened and the words are not on it, or the address is dead |
 | unreadable | 0 | the page could not be read, so nothing is known |
@@ -16,6 +16,7 @@
 | Vendor | Quotes | Found | Near | Missing | Unreadable |
 |---|---|---|---|---|---|
 | box | 8 | 8 | 0 | 0 | 0 |
+| docusign | 10 | 10 | 0 | 0 | 0 |
 | figma | 14 | 14 | 0 | 0 | 0 |
 
 ## Not found

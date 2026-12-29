@@ -4,7 +4,8 @@
  "tool": "pipeline/evidence.mjs",
  "counts": {
   "collapsed": 3,
-  "visible": 11
+  "visible": 6,
+  "plain": 5
  },
  "quotes": [
   {
@@ -30,7 +31,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T18:40:06.624Z"
+   "checked_at": "2026-12-29T21:21:00.490Z"
   },
   {
    "where": "ai_features[0].evidence[1]",
@@ -53,7 +54,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T18:40:06.624Z"
+   "checked_at": "2026-12-29T21:21:00.490Z"
   },
   {
    "where": "ai_features[0].evidence[2]",
@@ -76,7 +77,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T18:40:06.624Z"
+   "checked_at": "2026-12-29T21:21:00.490Z"
   },
   {
    "where": "ai_features[0].evidence[3]",
@@ -99,7 +100,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T18:40:06.624Z"
+   "checked_at": "2026-12-29T21:21:00.490Z"
   },
   {
    "where": "ai_features[1].evidence[0]",
@@ -122,7 +123,7 @@
     "help_center_created": "2026-11-20T15:26:07Z",
     "help_center_edited": "2026-12-08T19:39:21Z"
    },
-   "checked_at": "2026-12-29T18:40:12.680Z"
+   "checked_at": "2026-12-29T21:21:07.916Z"
   },
   {
    "where": "training_on_customer_data.evidence[0]",
@@ -130,19 +131,19 @@
    "quote": "For Starter and Professional plans, content training is set to ‘on’ by default. This is a team level setting and admins can opt-out.",
    "found_by": "claude",
    "confirmed_in_record": true,
-   "result": "visible",
+   "result": "plain",
    "note": null,
    "flags": [],
    "before": "y data Choose how your content is used Admins have control over AI content training, which they can adjust with a setting. Admins can turn this setting on or off at any time. This setting varies by your Figma plan type: ",
    "after": " For Organization and Enterprise plans, content training is set to 'off' by default. This is an organization-level setting. Our customer agreements with Organization and Enterprise plans are typically more complex and in",
    "landed_on": null,
    "http_status": 200,
-   "read_with": "browser",
-   "page_title": "Building Figma AI | Figma",
-   "page_chars": 10030,
-   "page_sha256": "2336e6e29e17a60445545e9bea2b96530665ef9c1357f6ec6c997cb0ef902ec3",
+   "read_with": "plain",
+   "page_title": null,
+   "page_chars": 9869,
+   "page_sha256": "7183972c1f977de59226bd882330a39e8ec48ff9fe710b7d362c79e602008593",
    "page_dates": {},
-   "checked_at": "2026-12-29T18:40:13.240Z"
+   "checked_at": "2026-12-29T21:21:08.660Z"
   },
   {
    "where": "training_on_customer_data.evidence[1]",
@@ -167,7 +168,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T18:40:06.624Z"
+   "checked_at": "2026-12-29T21:21:00.490Z"
   },
   {
    "where": "training_on_customer_data.evidence[2]",
@@ -192,7 +193,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T18:40:06.624Z"
+   "checked_at": "2026-12-29T21:21:00.490Z"
   },
   {
    "where": "training_on_customer_data.evidence[3]",
@@ -200,19 +201,19 @@
    "quote": "Do not permit third-party model providers to use data that customers upload or create on the Figma platform for training their own models",
    "found_by": "claude",
    "confirmed_in_record": true,
-   "result": "visible",
+   "result": "plain",
    "note": null,
    "flags": [],
    "before": "and outside of the US, we: Maintain no data connection to the original developer Uphold our existing data processing agreements and data residency commitments When working with third-party companies to process data, we: ",
-   "after": " Limit how long vendors can store data. We take steps to require our third-party model providers to delete inputs and outputs after processing. Read more about Figma's security practices here. A note for Figma Community ",
+   "after": " Limit how long vendors can store data. We take steps to require our third-party model providers to delete inputs and outputs after processing. Read more about Figma's security practices here . A note for Figma Community",
    "landed_on": null,
    "http_status": 200,
-   "read_with": "browser",
-   "page_title": "Building Figma AI | Figma",
-   "page_chars": 10030,
-   "page_sha256": "2336e6e29e17a60445545e9bea2b96530665ef9c1357f6ec6c997cb0ef902ec3",
+   "read_with": "plain",
+   "page_title": null,
+   "page_chars": 9869,
+   "page_sha256": "7183972c1f977de59226bd882330a39e8ec48ff9fe710b7d362c79e602008593",
    "page_dates": {},
-   "checked_at": "2026-12-29T18:40:13.240Z"
+   "checked_at": "2026-12-29T21:21:08.660Z"
   },
   {
    "where": "training_on_customer_data.evidence[4]",
@@ -220,19 +221,19 @@
    "quote": "All AI service providers are contractually prohibited from using Prompt Inputs and Outputs for training their own models.",
    "found_by": "jud",
    "confirmed_in_record": true,
-   "result": "visible",
+   "result": "plain",
    "note": null,
    "flags": [],
    "before": "thorized User Data AI Model Providers Figma uses the sub-processors listed below to provide AI models to power AI features, perform content moderation and safety filtering, and support service analytics and diagnostics. ",
-   "after": " SUB-PROCESSOR APPLICABLE SERVICE(S) PROCESSING ACTIVITIES LOCATION CATEGORIES OF PERSONAL DATA PROCESSED Amazon Web Services, Inc. Community; Figma AI; Figma Weave AI model provider United States* Prompt Inputs and Outp",
+   "after": " Sub-processor Applicable Service(s) Processing Activities Location Categories of Personal Data Processed Amazon Web Services, Inc. Community; Figma AI; Figma Weave AI model provider United States* Prompt Inputs and Outp",
    "landed_on": null,
    "http_status": 200,
-   "read_with": "browser",
-   "page_title": "Figma Sub-processors",
-   "page_chars": 10284,
-   "page_sha256": "7b5b65b65e2ea16409090044490fba69101ba63f3349385959a5f8d098262c0f",
+   "read_with": "plain",
+   "page_title": null,
+   "page_chars": 10754,
+   "page_sha256": "d6f54aecad315fac472e296e65358db5efae823e65e723d80a379fbfb5b87c6c",
    "page_dates": {},
-   "checked_at": "2026-12-29T18:40:13.841Z"
+   "checked_at": "2026-12-29T21:21:08.887Z"
   },
   {
    "where": "model_providers.evidence[0]",
@@ -240,19 +241,19 @@
    "quote": "models from frontier labs like OpenAI and Google, as well as open-weight models such as Qwen, Inkling, Muse Spark Open, and more.",
    "found_by": "claude",
    "confirmed_in_record": true,
-   "result": "visible",
+   "result": "plain",
    "note": null,
    "flags": [],
    "before": "sign concepts, patterns, and use cases. This helps AI agents better understand Figma's tools and formats, and work with your existing design systems and context on the canvas. Model strategy We test and use a variety of ",
    "after": " We regularly update the models to ensure Figma AI is powered by the latest technology. For some AI features, you can experiment with different models through a model selector. Other capabilities, like the Figma agent, a",
    "landed_on": null,
    "http_status": 200,
-   "read_with": "browser",
-   "page_title": "Building Figma AI | Figma",
-   "page_chars": 10030,
-   "page_sha256": "2336e6e29e17a60445545e9bea2b96530665ef9c1357f6ec6c997cb0ef902ec3",
+   "read_with": "plain",
+   "page_title": null,
+   "page_chars": 9869,
+   "page_sha256": "7183972c1f977de59226bd882330a39e8ec48ff9fe710b7d362c79e602008593",
    "page_dates": {},
-   "checked_at": "2026-12-29T18:40:13.240Z"
+   "checked_at": "2026-12-29T21:21:08.660Z"
   },
   {
    "where": "model_providers.evidence[1]",
@@ -275,7 +276,7 @@
     "help_center_created": "2026-11-20T15:26:07Z",
     "help_center_edited": "2026-12-08T19:39:21Z"
    },
-   "checked_at": "2026-12-29T18:40:12.680Z"
+   "checked_at": "2026-12-29T21:21:07.916Z"
   },
   {
    "where": "ai_data_retention.evidence[0]",
@@ -298,7 +299,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T18:40:06.624Z"
+   "checked_at": "2026-12-29T21:21:00.490Z"
   },
   {
    "where": "ai_data_retention.evidence[1]",
@@ -306,19 +307,19 @@
    "quote": "processed exclusively in volatile memory during the active request and the cache is automatically cleared within two hours.",
    "found_by": "jud",
    "confirmed_in_record": true,
-   "result": "visible",
+   "result": "plain",
    "note": null,
    "flags": [],
    "before": "vider United States Prompt Inputs and Outputs * Where necessary to improve latency and Service reliability, requests may be routed through global data centers. When this happens, any data processed from that location is ",
    "after": " Customer Communication and Support Figma uses the Sub-processors listed below to provide customer support, including diagnostics and technical support, and sending service notifications and other communications to custo",
    "landed_on": null,
    "http_status": 200,
-   "read_with": "browser",
-   "page_title": "Figma Sub-processors",
-   "page_chars": 10284,
-   "page_sha256": "7b5b65b65e2ea16409090044490fba69101ba63f3349385959a5f8d098262c0f",
+   "read_with": "plain",
+   "page_title": null,
+   "page_chars": 10754,
+   "page_sha256": "d6f54aecad315fac472e296e65358db5efae823e65e723d80a379fbfb5b87c6c",
    "page_dates": {},
-   "checked_at": "2026-12-29T18:40:13.841Z"
+   "checked_at": "2026-12-29T21:21:08.887Z"
   }
  ]
 }

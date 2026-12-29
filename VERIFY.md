@@ -919,8 +919,9 @@ check" items is a missing quote; they are pages Dot could not load. Muse could n
 open here and both recorded quotes are on them.
 
 **Nothing in either report is a vendor change to a default, a training status, an off switch or an ability to act
-since sign-off.** Two findings showed the record itself was wrong or incomplete on sign-off day, and both are drafted
-on this branch:
+since sign-off.** Three findings showed the record itself was wrong, incomplete or not supported by its quote on
+sign-off day. Jud asked on Dec 29 to deal with these now and not hold them, so all three are drafted on this branch
+and have a sign-off page (below):
 
 - **Box, AI Home default.** The record said off, from Box's model-controls announcement (last edited November 10,
   2026), which still says so. Box's settings page lists "Enable for all managed users (Default)" under the Box AI
@@ -934,23 +935,31 @@ on this branch:
   so this was on the page at sign-off. The same page says higher education and bootcamp users have AI tools and
   Government accounts have Figma Make; the record said neither had AI. `training_on_customer_data.status` stays
   "varies". Draft: summary and plans corrected, three quotes added. Found by Dot.
+- **Docusign, AI tools in signing.** The record said on by default. Its one quote says only that the features are
+  available on all plans. Claude opened Docusign's AI control settings page, its Signing Experience Settings page,
+  two release-note pages and its blog post on the signing experience: none states the default. The settings page
+  says "To disable AI-assisted mode and continue using Basic mode, unselect this setting", which suggests on without
+  saying it. One release-note page describes the off switch for "customers on direct plans"; that sentence is 32
+  words, too long to quote, so it is an open question in the record with its address. Draft: `default_state`
+  "unknown", note and turn-off steps reworded, one quote added. Raised by Dot.
 
-Both changelog entries begin "Quote check" so the 2026 page and the phone page do not list them as vendor changes.
-`data/evidence/2026-12-29/` holds the ledger record for both vendors as drafted (22 quotes, all found, 3 inside a
-closed section).
+All three changelog entries begin "Quote check" so the 2026 page and the phone page do not list them as vendor
+changes. `data/evidence/2026-12-29/` holds the ledger record for the three vendors as drafted (32 quotes, all found,
+3 inside a closed section).
 
-**Decisions for Jud at the next sign-off**
+**Sign-off page:** `tools/verify-weekly-2026-12-29.html`, published privately; answers at
+`verify/weekly-2026-12-29`; hand-back phrase "weekly answers are in". Three decisions, seven quotes, three sign-offs.
+
+**Decisions for Jud**
 - [ ] Box AI Home default: "unknown" because Box's pages disagree (drafted), or keep "off", or "on"?
-- [ ] Figma: accept the training and plans corrections as drafted?
-- [ ] Docusign, "AI tools in signing": the record says on by default, but its one quote only says the features are
-      available on all plans (Dot's point, and it is right). Docusign's Signing Experience Settings page says "To
-      disable AI-assisted mode and continue using Basic mode, unselect this setting", which implies on without
-      saying so. Keep "on", or "unknown" until a page states the default? Not drafted.
+- [ ] Figma: accept the training and plans corrections as drafted, or the training one only?
+- [ ] Docusign, AI tools in signing: "unknown" until a Docusign page states the default (drafted), or keep "on"?
 
-**Quotes to check at the next sign-off** (5): Box "Enable for all managed users (Default)" under the Box AI Home
-heading at https://docs.box.com/en/box-ai/admins/configuring-box-ai; Figma's three new quotes at
-https://help.figma.com/hc/en-us/articles/17725942479127 (the training one is inside the closed "Organization and
-Enterprise" part of "Manage content training"; open it first); and Box's existing "remains off by default" quote.
+**Quotes for Jud to check** (7): Box's two default statements; Figma's three new quotes (the training one is under
+"Adjust AI content training settings", inside the closed tab "Organization or Enterprise plans"); Docusign's
+availability quote and its "unselect this setting" quote.
+
+**Not part of this sign-off, still held:** everything below.
 
 **Confirmed statements** (36; the three marked "record corrected" are applied in the drafts above, the rest are
 not applied; address as the browser landed on it, then the words found there):

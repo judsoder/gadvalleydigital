@@ -9,8 +9,8 @@ verification:
   jud: "2026-12-03"
 summary: >-
   Docusign's AI (Iris) powers agreement summaries and Q&A during signing on every plan, plus an AI assistant, agents,
-  AI-assisted review and contract data extraction on IAM plans. The Iris assistant and agent setting is on by default,
-  and so are AI tools in signing. Under Docusign's AI terms updated July 8, 2026, Docusign trains its own models on
+  AI-assisted review and contract data extraction on IAM plans. The Iris assistant and agent setting is on by default.
+  Docusign's pages don't say whether AI tools in signing start on. Under Docusign's AI terms updated July 8, 2026, Docusign trains its own models on
   anonymized, aggregated customer data unless an admin opts out, for customers who consented by contract (including
   IAM plans bought online). Standalone eSignature under a master agreement is excluded. Models run on Azure OpenAI,
   Google Vertex AI and Docusign's own models; Docusign keeps training rights to data collected before an opt-out.
@@ -30,14 +30,17 @@ ai_features:
   - name: "AI tools in signing (agreement summary and Q&A for signers)"
     what_it_does: "Lets signers summarize an agreement and ask questions about it before signing."
     plans: "All plans, eSignature and IAM."
-    default_state: "on"
-    default_notes: "Available on all plans; senders' admins can disable it for agreements they send."
+    default_state: "unknown"
+    default_notes: "Available on all plans. No Docusign page found says whether the setting starts on. Its Signing Experience Settings page says to unselect 'Enable AI tools in signing for sent agreements' to stay out of AI-assisted mode, and its release notes say customers on direct plans can turn AI features in signing on or off."
     controlled_by: "admin"
-    how_to_turn_off: "Admin > Signing Settings: disable 'Enable AI tools in signing for sent agreements'."
+    how_to_turn_off: "Admin > Signing Settings: unselect 'Enable AI tools in signing for sent agreements'. Docusign's release notes describe this for customers on direct plans."
     evidence:
       - url: "https://www.docusign.com/learn/how-to-summarize-a-contract-with-docusign-ai"
         quote: "These summarization and Q&A features are available in all Docusign plans, including both eSignature and IAM plans."
         found_by: "gemini"
+        confirmed: true
+      - url: "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=rgk1583277353500.html"
+        quote: "To disable AI-assisted mode and continue using Basic mode, unselect this setting."
         confirmed: true
   - name: "AI-assisted review, Agreement Manager extractions and Agreement Desk agents"
     what_it_does: "Flags contract risks, extracts key terms and obligations, runs agreement-desk AI agents."
@@ -106,10 +109,16 @@ contradictions:
 incidents: []
 upcoming_changes: []
 open_questions:
+  - "Are AI tools in signing on by default? No Docusign page found states it. And can accounts bought online turn them off? The release notes describe the switch for customers on direct plans only: https://support.docusign.com/s/document-item?language=en_US&bundleId=map66219660-8f3d-4e72-bed4-ccc11f997c66&topicId=rel0598660c-5645-40c0-8c35-8acfc2bd386d.html"
   - "Which customers count as having 'consented by contract' under the July 8, 2026 AI terms (all new web subscriptions?), and where are the pre-July 8 terms?"
   - "How long does Docusign keep signer prompts, Q&A and extractions, and does Google Vertex AI carry the same no-storage commitment?"
   - "Defaults for AI-assisted review and standard Agreement Manager extractions."
 changelog:
+  - date: "2026-12-29"
+    change: "Quote check. The record said AI tools in signing are on by default, but its one quote only says they are available on all plans, and no Docusign page found states the default. The default is now 'unknown'. Docusign's release notes describe the off switch for customers on direct plans; whether accounts bought online have it is an open question. A correction to the record, not a change by Docusign. Reported by Dot."
+    sources:
+      - "https://support.docusign.com/s/document-item?language=en_US&bundleId=pik1583277475390&topicId=rgk1583277353500.html"
+      - "https://www.docusign.com/learn/how-to-summarize-a-contract-with-docusign-ai"
   - date: "2026-12-25"
     change: "Quote check. Docusign's AI FAQ is a topic in its Iris guide; the address recorded on December 3 no longer opens. Its no-storage statement is about third-party model providers not storing customer data persistently after processing (the record's quote named Azure OpenAI). The retention summary follows that wording. Four other sources now point to pages that open."
     sources:
