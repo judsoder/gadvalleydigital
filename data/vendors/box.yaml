@@ -9,7 +9,9 @@ verification:
   jud: "2026-12-03"
 summary: >-
   Box AI (Q&A and summaries on documents and Notes, AI Studio agents, Extract, the AI API) is enabled for all managed
-  users by default in Box's current admin settings, except Box AI Home, which stays off until an admin turns it on.
+  users by default in Box's current admin settings. For Box AI Home, Box's own pages disagree: its settings page
+  lists "enable for all managed users" as the default, while its model-controls announcement says AI Home stays off
+  for everyone who has not enabled it.
   On September 8, 2026, Box also moved its ChatGPT and Claude integrations to "Added by Default," with "Ask ChatGPT"
   and "Ask Claude" actions in file previews switched on. Box says neither it nor its model providers train on customer
   content, and providers don't log or store what's sent.
@@ -28,13 +30,17 @@ ai_features:
   - name: "Box AI Home and the Box Agent"
     what_it_does: "A central AI workspace and agent across files, Notes and Hubs, with admin-chosen models."
     plans: "Varies by plan."
-    default_state: "off"
-    default_notes: "Off by default for anyone who hasn't previously enabled it, so admins can pick approved models first."
+    default_state: "unknown"
+    default_notes: "Box's pages disagree as of December 29, 2026. Its model-controls announcement (last edited November 10, 2026) says AI Home remains off by default for everyone who has not previously enabled it. Its 'Configuring Box AI' settings page lists 'Enable for all managed users (Default)' under the Box AI Home heading. Neither page says which applies to a new or an existing account."
     controlled_by: "admin"
-    how_to_turn_off: "Admin Console > Box AI > Settings > Box AI for AI Home."
+    how_to_turn_off: "Admin Console > Box AI > Settings > Box AI Home: 'Disable for all managed users'."
     evidence:
       - url: "https://support.box.com/hc/en-us/articles/54760227120787-Admin-model-controls-for-the-Box-Agent"
         quote: "Box AI Home remains off by default for everyone who has not previously enabled it"
+        confirmed: true
+      - url: "https://docs.box.com/en/box-ai/admins/configuring-box-ai"
+        quote: "Enable for all managed users (Default)"
+        found_by: "muse"
         confirmed: true
   - name: "ChatGPT and Claude integrations (Ask ChatGPT / Ask Claude in previews)"
     what_it_does: "Lets users send a file from Box preview to ChatGPT or Claude."
@@ -99,10 +105,16 @@ contradictions:
 incidents: []
 upcoming_changes: []
 open_questions:
+  - "Is Box AI Home on or off by default? Box's settings page marks 'Enable for all managed users' as the default under Box AI Home; its model-controls announcement says AI Home remains off for everyone who has not previously enabled it."
   - "When did Box AI's default flip from disabled to enabled (Gemini saw a reference to Nov 4, 2025), and did it apply to existing enterprises?"
   - "When users send files via Ask ChatGPT / Ask Claude, whose terms govern the data (Box's or OpenAI's/Anthropic's)? Box's no-training promise may not cover it."
   - "Full list of Box AI model providers (Anthropic? IBM? others) and the subprocessor list URL."
 changelog:
+  - date: "2026-12-29"
+    change: "Quote check. The record said Box AI Home is off by default, citing Box's model-controls announcement. Box's settings page lists 'Enable for all managed users (Default)' under Box AI Home. Both pages read the same on December 25, 26 and 29, so this is a gap in the record, not a change by Box. The default is now 'unknown' and both statements are shown. Reported by Muse."
+    sources:
+      - "https://docs.box.com/en/box-ai/admins/configuring-box-ai"
+      - "https://support.box.com/hc/en-us/articles/54760227120787-Admin-model-controls-for-the-Box-Agent"
   - date: "2026-12-25"
     change: "Quote check. Two sources updated: Box's ChatGPT and Claude announcement is retitled and marked launched (last edited September 11, 2026), and the Box AI page is at a different docs.box.com address. No change to what the record says."
     sources: []

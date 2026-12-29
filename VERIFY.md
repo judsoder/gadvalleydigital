@@ -890,3 +890,201 @@ with a dated record of every quote behind it.
 - [ ] Keep only excerpts and fingerprints (now), or also keep the full page text at sign-off?
 - [ ] Run the ledger as part of every sign-off from now on, and weekly in Actions?
 
+
+
+## 17. Held until after the talk
+
+Jud asked on Dec 27 not to be pulled into this project before his talk on January 20, 2027. Until then the weekly task
+logs here and reaches him only for a material change: an AI feature's default, the training status, whether a feature
+can still be turned off, whether it can act, a dated future change to one of those, or a new feature shipped on by
+default. Everything in this section waits for the first sign-off after the talk. Nothing here is live.
+
+### Dec 29, 2026: Dot's and Muse's reports
+
+**The Dec 29 reports from Dot and Muse are handled here.** Jud handed both to Claude in chat. Do not expect them in
+Gmail and do not redo them. No monitor report was read for this entry. Neither report asked Claude to do anything.
+
+**What came in.** Dot: 12 vendors, 42 findings (29 with a quote, 13 "could not check"). Muse (signing itself Astro):
+4 vendors, 8 findings and one unverified lead. Two findings overlap (Adobe's PDF editing; Adobe's blog wording), so 48
+distinct.
+
+**What was opened.** 41 quoted statements on 37 pages (the agents' quotes, plus three recorded quotes they said
+they could not find or load), each in a browser with `pipeline/lib/renderPage.mjs`: 33 visible, 2 inside a closed
+section, 3 read without a browser, 0 missing, and 3 on the 2 pages this workspace could not open (Adobe's business
+blog, HTTP 502; box.com/legal/subprocessors, HTTP 403).
+
+**Every recorded quote for the 12 vendors was re-opened too** (118 quotes): 116 found, 2 unreadable (the same Adobe
+blog post; Canva's AI product terms, HTTP 403 today, visible on Dec 26). None missing. So none of Dot's "could not
+check" items is a missing quote; they are pages Dot could not load. Muse could not load two Canva help pages; both
+open here and both recorded quotes are on them.
+
+**Nothing in either report is a vendor change to a default, a training status, an off switch or an ability to act
+since sign-off.** Two findings showed the record itself was wrong or incomplete on sign-off day, and both are drafted
+on this branch:
+
+- **Box, AI Home default.** The record said off, from Box's model-controls announcement (last edited November 10,
+  2026), which still says so. Box's settings page lists "Enable for all managed users (Default)" under the Box AI
+  Home heading. The ledger shows that text under that heading on Dec 25 and on Dec 26, and the page fingerprint is
+  the same on Dec 29: Box's two pages already disagreed when Jud signed off, and the record cited only one. The
+  record's first Box feature quotes that same line, and the first place it appears on the page is the AI Home
+  section. Draft: `default_state` "unknown", both statements shown, an open question added. Found by Muse.
+- **Figma, content training and plans.** The record said admins on every plan can change content training at any
+  time. Figma's settings page (last edited November 3, 2026) says it "can't be toggled on right now" for
+  Organization and Enterprise. The Dec 26 ledger has those words directly after the quote the record already cites,
+  so this was on the page at sign-off. The same page says higher education and bootcamp users have AI tools and
+  Government accounts have Figma Make; the record said neither had AI. `training_on_customer_data.status` stays
+  "varies". Draft: summary and plans corrected, three quotes added. Found by Dot.
+
+Both changelog entries begin "Quote check" so the 2026 page and the phone page do not list them as vendor changes.
+`data/evidence/2026-12-29/` holds the ledger record for both vendors as drafted (22 quotes, all found, 3 inside a
+closed section).
+
+**Decisions for Jud at the next sign-off**
+- [ ] Box AI Home default: "unknown" because Box's pages disagree (drafted), or keep "off", or "on"?
+- [ ] Figma: accept the training and plans corrections as drafted?
+- [ ] Docusign, "AI tools in signing": the record says on by default, but its one quote only says the features are
+      available on all plans (Dot's point, and it is right). Docusign's Signing Experience Settings page says "To
+      disable AI-assisted mode and continue using Basic mode, unselect this setting", which implies on without
+      saying so. Keep "on", or "unknown" until a page states the default? Not drafted.
+
+**Quotes to check at the next sign-off** (5): Box "Enable for all managed users (Default)" under the Box AI Home
+heading at https://docs.box.com/en/box-ai/admins/configuring-box-ai; Figma's three new quotes at
+https://help.figma.com/hc/en-us/articles/17725942479127 (the training one is inside the closed "Organization and
+Enterprise" part of "Manage content training"; open it first); and Box's existing "remains off by default" quote.
+
+**Confirmed statements** (36; the three marked "record corrected" are applied in the drafts above, the rest are
+not applied; address as the browser landed on it, then the words found there):
+
+- **ClickUp** (Dot). Fable 5.2 named as a model without zero data retention. Retention, not training. No date on the page.
+  https://help.clickup.com/hc/en-us/articles/15428419095831-ClickUp-AI-models-privacy-and-security-FAQ
+  "Claude Fable 5.2 also doesn't offer zero data retention."
+- **ClickUp** (Dot). Shared Artifact connections can run the owner's tools, including write tools. For the access pass.
+  https://help.clickup.com/hc/en-us/articles/40440126306199-Create-custom-apps-dashboards-prototypes-and-other-Artifacts
+  "people who open that Artifact can run the tools you share, as you."
+- **GitHub Copilot** (Dot). Opus 5.6 joins Fable among the Anthropic models outside the zero-retention agreement by default.
+  https://docs.github.com/en/copilot/reference/ai-models/model-hosting
+  "Claude Opus 5.6 are not covered by this agreement by default."
+- **GitHub Copilot** (Dot). Opus 5.6 needs an admin to enable it unless the enterprise is approved for zero retention. The recorded default for these models (off) does not change.
+  https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/enterprise/default-availability
+  "Claude Opus 5.6, unless your enterprise has been approved for zero data retention (ZDR) access."
+- **Asana** (Dot). External coding agents in Command; Asana may pass on GitHub or GitLab tokens. For the access pass.
+  https://help.asana.com/s/article/coding-agents-in-command-by-asana?language=en_US
+  "Depending on the agent, Asana may also share the GitHub or GitLab access tokens you have given Asana."
+- **Box** (Dot). Guardrails extended to 12 more MCP write tools (posted Dec 17). Enterprise Advanced; not configured by default.
+  https://support.box.com/hc/en-us/articles/58710585566355-Security-Guardrails-for-more-Box-MCP-Server-tools-Dec-2026
+  "We have expanded Security Guardrails for the Box MCP Server to 12 more write tools."
+- **Gong** (Dot). Agents run from outside tools can create or update Gong or CRM data. Inside a closed section of the page. For the access pass.
+  https://help.gong.io/docs/enable-supported-ai-tools-for-gong
+  "An agent's actions can create or update data in Gong or the CRM."
+- **Gong** (Dot). Custom agents callable as MCP tools (December release notes, rolling out).
+  https://help.gong.io/docs/our-monthly-updates
+  "External systems and AI agents can now call your custom Gong agents as MCP tools to trigger Gong actions and insights."
+- **Dropbox** (Dot). Admins can turn AI actions off for all or some members (page updated Dec 22). Default not stated.
+  https://help.dropbox.com/view-edit/ai-actions
+  "Admins can turn off access to AI actions for all or individual team members in the admin console."
+- **Adobe Acrobat** (Dot, Muse). AI Assistant can edit PDFs from a typed request. Read without a browser (Adobe refuses the browser). For the access pass.
+  https://helpx.adobe.com/acrobat/desktop/whats-new/whats-new-acrobat-desktop.html
+  "Edit PDFs using natural-language requests to add or delete text, fix spelling and grammar, and insert or duplicate pages."
+- **Atlassian** (Dot). Usage-based billing started Dec 3, 2026. Confirms the unconfirmed `upcoming_changes` entry. Billing, not an AI default.
+  https://support.atlassian.com/organization-administration/docs/what-is-platform-usage/
+  "Usage-based billing started December 3, 2026"
+- **Atlassian** (Dot). Pay-as-you-go is "on" by default. Billing.
+  https://support.atlassian.com/rovo/docs/rovo-usage-limits/
+  "Check your pay-as-you-go settings (“on” by default)"
+- **Figma** (Dot). Figma agent in Slack needs a workspace owner to approve new permissions.
+  https://help.figma.com/hc/en-us/articles/45482664579095-Add-the-Figma-app-to-Slack
+  "a workspace owner needs to approve these permissions and re-authorize the app before members can use the Figma agent in Slack."
+- **Figma** (Dot). Only organization admins can create custom MCP connectors by default.
+  https://help.figma.com/hc/en-us/articles/36343926263703-Manage-MCP-connectors-for-the-Figma-agent-and-Figma-Make
+  "By default, only organization admins can create custom connectors"
+- **Figma** (Dot). Content training cannot be turned on for Organization and Enterprise. Inside a closed section. **Record corrected, see above.**
+  https://help.figma.com/hc/en-us/articles/17725942479127-Manage-AI-settings-and-content-training-for-your-team-or-organization
+  "disabled for Organization and Enterprise plans and can't be toggled on"
+- **Figma** (Dot). Government accounts have Figma Make. **Record corrected, see above.**
+  https://help.figma.com/hc/en-us/articles/17725942479127-Manage-AI-settings-and-content-training-for-your-team-or-organization
+  "Organizations using the Figma for Government solution have access to Figma Make"
+- **Grammarly** (Dot). Knowledge Checker (beta) uses connectors already set up. Default not stated.
+  https://support.grammarly.com/hc/en-us/articles/47729899197197-Knowledge-Checker-user-guide
+  "Any connectors you’ve already set up in Go settings are used automatically"
+- **Grammarly** (Dot). Agent builder rolling out gradually to Pro, Business and Enterprise.
+  https://support.grammarly.com/hc/en-us/articles/47453002811021-Create-and-configure-agents-with-the-agent-builder
+  "We are rolling out this feature gradually to Pro, Business, and Enterprise users."
+- **Docusign** (Dot). Sub-processor notice of Dec 16: "global endpoints" removed for Gemini in AI-assisted webform creation.
+  https://www.docusign.com/trust/alerts/update-subprocessor-list-for-docusign-services-december-16-2026
+  "Google LLC: Removed “global endpoints” for Google Gemini for AI-Assisted Webform creation."
+- **Canva** (Dot). Fireworks.ai on Canva's sub-processor PDF. Read without a browser (PDF). Table cells joined in the quote; fix the quote before use.
+  https://content-management-files.canva.com/assets/en/3cfad0cb-d2e0-4a03-8eff-3d3b59bcb6e4
+  "Fireworks.ai, Inc. Canva AI Services United States"
+- **GitHub Copilot** (Dot). Gemini cached data held up to 24 hours. Partly answers an open question.
+  https://docs.github.com/en/copilot/reference/ai-models/model-hosting
+  "Cached data is encrypted and held for up to 24 hours."
+- **GitHub Copilot** (Dot). GPT-Ada in private preview (Dec 21).
+  https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/
+  "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers."
+- **Adobe Acrobat** (Dot). Document Cloud uses the Brave Search API. Read without a browser. Not tied to AI Assistant by the page.
+  https://www.adobe.com/privacy/sub-processors.html
+  "Adobe Document Cloud utilizes the Brave Search web search API."
+- **Asana** (Dot). Fireworks AI on the sub-processor list. Answers an open question.
+  https://asana.com/terms/subprocessors
+  "Fireworks AI, Inc."
+- **ClickUp** (Dot). Creative Studio speech and music can use ElevenLabs. Answers an open question.
+  https://help.clickup.com/hc/en-us/articles/44786325764247-Use-Creative-Studio
+  "Speech and music generation can use ElevenLabs models."
+- **ClickUp** (Dot). Artifacts are published to the web by choice. Default and admin override still not stated.
+  https://help.clickup.com/hc/en-us/articles/29573846451991-Private-Attachment-Links
+  "To share them publicly, you can publish an Artifact to the web"
+- **Asana** (Dot). A separate admin switch for Asana Machine Learning exists. Its effect on training is not stated.
+  https://help.asana.com/s/article/managing-organization-settings?language=en_US
+  "enable or disable Asana Machine Learning for your entire organization or workspace"
+- **Docusign** (Dot). Signing summaries available on all plans. Availability only; says nothing on the default or the off switch.
+  https://www.docusign.com/learn/how-to-summarize-a-contract-with-docusign-ai
+  "These summarization and Q&A features are available in all Docusign plans, including both eSignature and IAM plans."
+- **Asana** (Dot). The recorded no-training quote is on the page the old address forwards to. No change.
+  https://help.asana.com/s/article/asana-ai-features-and-admin-controls?language=en_US
+  "Neither Asana nor Asana’s AI partners use customer data to train AI models of any kind."
+- **Box** (Muse). "Enable for all managed users (Default)" is listed under Box AI Home. **Record corrected, see above.**
+  https://docs.box.com/en/box-ai/admins/configuring-box-ai
+  "Enable for all managed users (Default)"
+- **Box** (Muse). The model-controls page still says AI Home is off by default. Both stand; Box's pages disagree.
+  https://support.box.com/hc/en-us/articles/54760227120787-Admin-model-controls-for-the-Box-Agent
+  "Box AI Home remains off by default for everyone who has not previously enabled it"
+- **Box** (Muse). Custom agents can search the web. Page marked "Launched", no date.
+  https://support.box.com/hc/en-us/articles/58463213335059-Box-Agent-Enhancements
+  "Custom agents can search the web to augment internal enterprise files with real-time external data"
+- **Box** (Muse). Web search is powered by OpenAI; the same page says it is off until an admin turns it on.
+  https://docs.box.com/en/box-ai/using-box-ai
+  "Web search is powered by OpenAI"
+- **Asana** (Muse). AI Meetings listed among Asana AI features. No date; default follows the Asana AI setting (recorded as unknown).
+  https://help.asana.com/s/article/asana-ai-features-and-admin-controls?language=en_US
+  "Asana transcribes your meetings and generates an AI summary and suggested action items"
+- **Asana** (Muse). Asana Dash listed among Asana AI features. No date.
+  https://help.asana.com/s/article/asana-ai-features-and-admin-controls?language=en_US
+  "Asana Dash serves as your AI Chief of Staff, providing intelligent assistance across your work in Asana."
+- **Asana** (Muse). Smart chat searches connected data sources (through an Amazon Q Business index). For the access pass.
+  https://help.asana.com/s/article/Asana-AI-customization?language=en_US
+  "Asana Smart chat will automatically search for relevant information across Asana and any connected data sources"
+
+**Not confirmed**
+- **Adobe Acrobat, provider wording** (Dot and Muse). Both say the recorded blog quote is gone and the page now reads
+  "For generative AI features in Acrobat, we currently use Microsoft Azure OpenAI Service". This workspace cannot
+  open the page in a browser (HTTP 502, as on Dec 25 and 26). A stored copy of the page dated December 18, read
+  through a fetch tool, has the new wording and not the old. That is before the Dec 26 sign-off, when the quote was
+  left as it was because the page could not be read. The provider named is the same. Needs a person or another
+  route to confirm before the quote is replaced.
+- **Box, Anthropic and IBM on the sub-processor list** (Dot). Not opened in a browser here (HTTP 403). A stored copy
+  dated December 29, read through a fetch tool, lists "Anthropic PBC", IBM, OpenAI and others, last updated
+  September 4, 2026. Would answer an open question once confirmed.
+- **Canva, an agent called "Cora"** (Muse, from third-party pages; Muse marked it a lead). Not looked for.
+
+**Discarded:** none. Dot's 13 "could not check" items needed no action beyond the re-opening above.
+
+**For the access pass** (none of these ten records has an access block yet, so no recorded value changed): Adobe's
+PDF editing, Asana's coding agents and connected data sources, ClickUp's shared Artifact connections, Gong's agents
+that write to the CRM, Dropbox's AI actions, Box's agent web search and MCP write tools.
+
+**How the two compared.** Dot's 31 quoted statements: 29 found word for word, 2 on pages this workspace could not
+open. Muse's 9 quoted statements: 8 found, 1 on the Adobe page this workspace could not open. All four of Muse's
+vendors were among Dot's twelve, and the two agreed on both findings they shared. Only Muse caught the Box
+contradiction; only Dot caught the Figma training line and the Docusign default. Dot labels seven items "fact
+changed"; none gives a date for the change, and for the two Figma ones the page text is the same as on sign-off
+day.
