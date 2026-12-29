@@ -947,16 +947,23 @@ All three changelog entries begin "Quote check" so the 2026 page and the phone p
 changes. `data/evidence/2026-12-29/` holds the ledger record for the three vendors as drafted (32 quotes, all found,
 3 inside a closed section).
 
-**Sign-off page:** `tools/verify-weekly-2026-12-29.html`, published privately; answers at
-`verify/weekly-2026-12-29`; hand-back phrase "weekly answers are in". Three decisions, seven quotes, three sign-offs.
+**Sign-off page:** `tools/verify-weekly-2026-12-29.html`, private page
+https://claude.ai/artifact/H6iMqwTVjSspE79Ft4PZQi; answers at `verify/weekly-2026-12-29`; hand-back phrase "weekly
+answers are in". Three decisions, seven quotes, three sign-offs.
 
-**Decisions for Jud**
-- [ ] Box AI Home default: "unknown" because Box's pages disagree (drafted), or keep "off", or "on"?
-- [ ] Figma: accept the training and plans corrections as drafted, or the training one only?
-- [ ] Docusign, AI tools in signing: "unknown" until a Docusign page states the default (drafted), or keep "on"?
+> **Signed off by Jud on Dec 29, 2026** (answers read from the page's database and matched against the copy he
+> pasted). All three decisions as drafted. All seven quotes found, including the Figma one inside a closed tab.
+> Box, Figma and Docusign signed off. `last_verified` is now 2026-12-29 on those three files; `verification.jud` is
+> unchanged, as on Dec 26. The ledger was run again after his answers and saved to `data/evidence/2026-12-29/` as
+> the sign-off-day record.
 
-**Quotes for Jud to check** (7): Box's two default statements; Figma's three new quotes (the training one is under
-"Adjust AI content training settings", inside the closed tab "Organization or Enterprise plans"); Docusign's
+**Decisions**
+- [x] Box AI Home default: "unknown", with both of Box's statements shown.
+- [x] Figma: both corrections accepted as drafted.
+- [x] Docusign, AI tools in signing: "unknown" until a Docusign page states the default.
+
+**Quotes Jud checked** (7, all found): Box's two default statements; Figma's three new quotes (the training one is
+under "Adjust AI content training settings", inside the closed tab "Organization or Enterprise plans"); Docusign's
 availability quote and its "unselect this setting" quote.
 
 **Not part of this sign-off, still held:** everything below.

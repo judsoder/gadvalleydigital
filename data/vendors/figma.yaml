@@ -2,7 +2,7 @@ vendor: "Figma"
 slug: "figma"
 category: "Design"
 website: "https://www.figma.com"
-last_verified: "2026-12-26"
+last_verified: "2026-12-29"
 verification:
   claude: "2026-12-03"
   gemini: "2026-12-03"

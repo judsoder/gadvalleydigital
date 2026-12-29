@@ -29,7 +29,7 @@
     "help_center_created": "2023-10-24T23:15:55Z",
     "help_center_edited": "2026-06-08T11:00:52Z"
    },
-   "checked_at": "2026-12-29T21:20:18.442Z"
+   "checked_at": "2026-12-29T21:41:56.092Z"
   },
   {
    "where": "ai_features[1].evidence[0]",
@@ -52,7 +52,7 @@
     "help_center_created": "2026-08-24T21:19:49Z",
     "help_center_edited": "2026-11-10T23:37:03Z"
    },
-   "checked_at": "2026-12-29T21:20:18.479Z"
+   "checked_at": "2026-12-29T21:41:56.134Z"
   },
   {
    "where": "ai_features[1].evidence[1]",
@@ -74,7 +74,7 @@
    "page_dates": {
     "http_last_modified": "Tue, 29 Dec 2026 19:04:41 GMT"
    },
-   "checked_at": "2026-12-29T21:20:18.480Z"
+   "checked_at": "2026-12-29T21:41:56.135Z"
   },
   {
    "where": "ai_features[2].evidence[0]",
@@ -97,7 +97,7 @@
     "help_center_created": "2026-08-12T15:18:38Z",
     "help_center_edited": "2026-09-11T15:50:41Z"
    },
-   "checked_at": "2026-12-29T21:20:18.481Z"
+   "checked_at": "2026-12-29T21:41:56.136Z"
   },
   {
    "where": "training_on_customer_data.evidence[0]",
@@ -120,7 +120,7 @@
     "help_center_created": "2025-10-18T00:32:49Z",
     "help_center_edited": "2026-08-05T22:36:45Z"
    },
-   "checked_at": "2026-12-29T21:20:25.603Z"
+   "checked_at": "2026-12-29T21:42:03.463Z"
   },
   {
    "where": "model_providers.evidence[0]",
@@ -143,7 +143,7 @@
     "help_center_created": "2025-10-17T23:57:24Z",
     "help_center_edited": "2026-08-05T22:36:06Z"
    },
-   "checked_at": "2026-12-29T21:20:26.678Z"
+   "checked_at": "2026-12-29T21:42:04.474Z"
   },
   {
    "where": "ai_data_retention.evidence[0]",
@@ -166,7 +166,7 @@
     "help_center_created": "2025-10-18T00:32:49Z",
     "help_center_edited": "2026-08-05T22:36:45Z"
    },
-   "checked_at": "2026-12-29T21:20:25.603Z"
+   "checked_at": "2026-12-29T21:42:03.463Z"
   },
   {
    "where": "ai_data_retention.evidence[1]",
@@ -188,7 +188,7 @@
    "page_dates": {
     "http_last_modified": "Tue, 29 Dec 2026 19:04:13 GMT"
    },
-   "checked_at": "2026-12-29T21:20:27.075Z"
+   "checked_at": "2026-12-29T21:42:05.195Z"
   }
  ]
 }

@@ -4,8 +4,8 @@
  "tool": "pipeline/evidence.mjs",
  "counts": {
   "collapsed": 3,
-  "visible": 6,
-  "plain": 5
+  "visible": 8,
+  "plain": 3
  },
  "quotes": [
   {
@@ -31,7 +31,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T21:21:00.490Z"
+   "checked_at": "2026-12-29T21:42:33.385Z"
   },
   {
    "where": "ai_features[0].evidence[1]",
@@ -54,7 +54,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T21:21:00.490Z"
+   "checked_at": "2026-12-29T21:42:33.385Z"
   },
   {
    "where": "ai_features[0].evidence[2]",
@@ -77,7 +77,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T21:21:00.490Z"
+   "checked_at": "2026-12-29T21:42:33.385Z"
   },
   {
    "where": "ai_features[0].evidence[3]",
@@ -100,7 +100,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T21:21:00.490Z"
+   "checked_at": "2026-12-29T21:42:33.385Z"
   },
   {
    "where": "ai_features[1].evidence[0]",
@@ -123,7 +123,7 @@
     "help_center_created": "2026-11-20T15:26:07Z",
     "help_center_edited": "2026-12-08T19:39:21Z"
    },
-   "checked_at": "2026-12-29T21:21:07.916Z"
+   "checked_at": "2026-12-29T21:42:34.744Z"
   },
   {
    "where": "training_on_customer_data.evidence[0]",
@@ -143,7 +143,7 @@
    "page_chars": 9869,
    "page_sha256": "7183972c1f977de59226bd882330a39e8ec48ff9fe710b7d362c79e602008593",
    "page_dates": {},
-   "checked_at": "2026-12-29T21:21:08.660Z"
+   "checked_at": "2026-12-29T21:42:35.006Z"
   },
   {
    "where": "training_on_customer_data.evidence[1]",
@@ -168,7 +168,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T21:21:00.490Z"
+   "checked_at": "2026-12-29T21:42:33.385Z"
   },
   {
    "where": "training_on_customer_data.evidence[2]",
@@ -193,7 +193,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T21:21:00.490Z"
+   "checked_at": "2026-12-29T21:42:33.385Z"
   },
   {
    "where": "training_on_customer_data.evidence[3]",
@@ -213,7 +213,7 @@
    "page_chars": 9869,
    "page_sha256": "7183972c1f977de59226bd882330a39e8ec48ff9fe710b7d362c79e602008593",
    "page_dates": {},
-   "checked_at": "2026-12-29T21:21:08.660Z"
+   "checked_at": "2026-12-29T21:42:35.006Z"
   },
   {
    "where": "training_on_customer_data.evidence[4]",
@@ -221,19 +221,19 @@
    "quote": "All AI service providers are contractually prohibited from using Prompt Inputs and Outputs for training their own models.",
    "found_by": "jud",
    "confirmed_in_record": true,
-   "result": "plain",
+   "result": "visible",
    "note": null,
    "flags": [],
    "before": "thorized User Data AI Model Providers Figma uses the sub-processors listed below to provide AI models to power AI features, perform content moderation and safety filtering, and support service analytics and diagnostics. ",
-   "after": " Sub-processor Applicable Service(s) Processing Activities Location Categories of Personal Data Processed Amazon Web Services, Inc. Community; Figma AI; Figma Weave AI model provider United States* Prompt Inputs and Outp",
+   "after": " SUB-PROCESSOR APPLICABLE SERVICE(S) PROCESSING ACTIVITIES LOCATION CATEGORIES OF PERSONAL DATA PROCESSED Amazon Web Services, Inc. Community; Figma AI; Figma Weave AI model provider United States* Prompt Inputs and Outp",
    "landed_on": null,
    "http_status": 200,
-   "read_with": "plain",
-   "page_title": null,
-   "page_chars": 10754,
-   "page_sha256": "d6f54aecad315fac472e296e65358db5efae823e65e723d80a379fbfb5b87c6c",
+   "read_with": "browser",
+   "page_title": "Figma Sub-processors",
+   "page_chars": 10462,
+   "page_sha256": "d6f263169d8449121d1a1b14f9bd28925e8ba9ecbdd58f5e9243da984d34ccc2",
    "page_dates": {},
-   "checked_at": "2026-12-29T21:21:08.887Z"
+   "checked_at": "2026-12-29T21:42:40.913Z"
   },
   {
    "where": "model_providers.evidence[0]",
@@ -253,7 +253,7 @@
    "page_chars": 9869,
    "page_sha256": "7183972c1f977de59226bd882330a39e8ec48ff9fe710b7d362c79e602008593",
    "page_dates": {},
-   "checked_at": "2026-12-29T21:21:08.660Z"
+   "checked_at": "2026-12-29T21:42:35.006Z"
   },
   {
    "where": "model_providers.evidence[1]",
@@ -276,7 +276,7 @@
     "help_center_created": "2026-11-20T15:26:07Z",
     "help_center_edited": "2026-12-08T19:39:21Z"
    },
-   "checked_at": "2026-12-29T21:21:07.916Z"
+   "checked_at": "2026-12-29T21:42:34.744Z"
   },
   {
    "where": "ai_data_retention.evidence[0]",
@@ -299,7 +299,7 @@
     "help_center_created": "2023-09-22T00:10:18Z",
     "help_center_edited": "2026-11-03T18:50:12Z"
    },
-   "checked_at": "2026-12-29T21:21:00.490Z"
+   "checked_at": "2026-12-29T21:42:33.385Z"
   },
   {
    "where": "ai_data_retention.evidence[1]",
@@ -307,19 +307,19 @@
    "quote": "processed exclusively in volatile memory during the active request and the cache is automatically cleared within two hours.",
    "found_by": "jud",
    "confirmed_in_record": true,
-   "result": "plain",
+   "result": "visible",
    "note": null,
    "flags": [],
    "before": "vider United States Prompt Inputs and Outputs * Where necessary to improve latency and Service reliability, requests may be routed through global data centers. When this happens, any data processed from that location is ",
    "after": " Customer Communication and Support Figma uses the Sub-processors listed below to provide customer support, including diagnostics and technical support, and sending service notifications and other communications to custo",
    "landed_on": null,
    "http_status": 200,
-   "read_with": "plain",
-   "page_title": null,
-   "page_chars": 10754,
-   "page_sha256": "d6f54aecad315fac472e296e65358db5efae823e65e723d80a379fbfb5b87c6c",
+   "read_with": "browser",
+   "page_title": "Figma Sub-processors",
+   "page_chars": 10462,
+   "page_sha256": "d6f263169d8449121d1a1b14f9bd28925e8ba9ecbdd58f5e9243da984d34ccc2",
    "page_dates": {},
-   "checked_at": "2026-12-29T21:21:08.887Z"
+   "checked_at": "2026-12-29T21:42:40.913Z"
   }
  ]
 }

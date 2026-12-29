@@ -4,9 +4,9 @@
 
 | Result | Quotes | Meaning |
 |---|---|---|
-| visible | 24 | the exact words are in the text a reader sees |
+| visible | 26 | the exact words are in the text a reader sees |
 | collapsed | 3 | the exact words are on the page inside a closed or hidden section |
-| plain | 5 | the exact words are in the page as fetched without a browser (the browser was refused, or it is a PDF) |
+| plain | 3 | the exact words are in the page as fetched without a browser (the browser was refused, or it is a PDF) |
 | near | 0 | the same letters with different spacing or capitals |
 | missing | 0 | the page opened and the words are not on it, or the address is dead |
 | unreadable | 0 | the page could not be read, so nothing is known |
