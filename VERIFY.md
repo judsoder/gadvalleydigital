@@ -1108,7 +1108,7 @@ day.
 ### Dec 30, 2026: the Dec 28 monitor report
 
 Scheduled weekly run, held mode. One material change confirmed (HubSpot, below), drafted on this branch and not
-live. Jud was sent one notification about it. Everything else is routine and logged here; no other vendor file
+live until the pull request is merged. Jud was sent one notification about it. Everything else is routine and logged here; no other vendor file
 changed. The queue was not worked. Jud replied the same day and asked to deal with HubSpot now and not hold it, so
 it has a sign-off page (below).
 
@@ -1128,7 +1128,7 @@ cites one of those pages was re-tested on it, using the records as they stand on
 visible; 10 inside a closed section, 8 on Google's privacy hub and 2 on Notion's page; 5 in Slack's sub-processor
 PDF).
 
-**Material (1), drafted here and not live.**
+**Material (1). Signed off by Jud on Dec 30; live once pull request #25 is merged.**
 - **HubSpot, AI access to files data: default.** The record says off. HubSpot's AI settings page (it says "Last
   updated: December 24, 2026") still says off by default and then adds a note for newer accounts.
   https://knowledge.hubspot.com/account-management/manage-your-ai-settings
@@ -1152,7 +1152,20 @@ PDF).
 **Sign-off page (HubSpot only):** `tools/verify-weekly-2026-12-30.html`, private page
 https://claude.ai/artifact/CcRTJTfdCnBDzu88nGNtbE; answers at `verify/weekly-2026-12-30`; hand-back phrase "weekly
 answers are in". Two decisions (the default: "varies", "off" or "unknown"; and whether the change-log entry is
-listed as a December change by HubSpot or recorded as a quote check), three quotes, one sign-off. Not yet answered.
+listed as a December change by HubSpot or recorded as a quote check), three quotes, one sign-off.
+
+> **Signed off by Jud on Dec 30, 2026** (answers read from the page's database and matched against the copy he
+> pasted). Both decisions as drafted. All three quotes found. HubSpot signed off. `last_verified` is now
+> 2026-12-30 on `hubspot.yaml`; `verification.jud` is unchanged, as on Dec 26 and Dec 29. The ledger was run again
+> after his answers and saved to `data/evidence/2026-12-30/` as the sign-off-day record (15 quotes on 5 pages, all
+> visible).
+
+**Decisions**
+- [x] AI access to files data, default: "varies", with both of HubSpot's statements shown.
+- [x] Change-log entry: listed as a change by HubSpot, recorded Dec 30 (so it appears on the 2026 page and the
+      talk-room page).
+
+**Not part of this sign-off, still held:** everything below.
 
 **Routine, confirmed, not applied (1).**
 - **Salesforce.** The developer setup guide now agrees with the help center that Einstein is on automatically for
