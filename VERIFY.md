@@ -1109,7 +1109,8 @@ day.
 
 Scheduled weekly run, held mode. One material change confirmed (HubSpot, below), drafted on this branch and not
 live. Jud was sent one notification about it. Everything else is routine and logged here; no other vendor file
-changed. No sign-off page was built and the queue was not worked.
+changed. The queue was not worked. Jud replied the same day and asked to deal with HubSpot now and not hold it, so
+it has a sign-off page (below).
 
 **Inputs found.**
 - **Monitor:** the Dec 28 report in open pull request #11 (branch `vaw/monitor-run`,
@@ -1147,6 +1148,11 @@ PDF).
   and the talk-room page. `verification`, `last_verified` untouched. `data/evidence/2026-12-30/` holds the ledger
   record for HubSpot as drafted: 15 quotes on 5 pages, all visible; the two "landed elsewhere" flags are the same
   two as on Dec 26.
+
+**Sign-off page (HubSpot only):** `tools/verify-weekly-2026-12-30.html`, private page
+https://claude.ai/artifact/CcRTJTfdCnBDzu88nGNtbE; answers at `verify/weekly-2026-12-30`; hand-back phrase "weekly
+answers are in". Two decisions (the default: "varies", "off" or "unknown"; and whether the change-log entry is
+listed as a December change by HubSpot or recorded as a quote check), three quotes, one sign-off. Not yet answered.
 
 **Routine, confirmed, not applied (1).**
 - **Salesforce.** The developer setup guide now agrees with the help center that Einstein is on automatically for
