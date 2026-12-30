@@ -10,8 +10,9 @@ verification:
 summary: >-
   HubSpot's AI (Breeze: Breeze Assistant, agents and generative tools across the CRM) is controlled from one AI
   settings page that only Super Admins can change. If nobody has touched those settings, generative AI, access to CRM
-  and conversation data, and Breeze Assistant are on; access to files is off. HubSpot also trains its own AI models on
-  customer data by default unless a Super Admin opts out, and opting out doesn't remove data already used. Third-party
+  and conversation data, and Breeze Assistant are on. Access to files is off by default, except that HubSpot's
+  settings page now says it is on by default for accounts created from January 2026. HubSpot also trains its own AI
+  models on customer data by default unless a Super Admin opts out, and opting out doesn't remove data already used. Third-party
   AI providers such as OpenAI are contractually barred from training on HubSpot customer data. Since October 16, 2026,
   HubSpot also uses US-only web-search sub-processors (Bright Data, Exa) for AI features, even for EU-hosted accounts.
 ai_features:
@@ -33,7 +34,7 @@ ai_features:
     what_it_does: "Lets AI features read CRM records and customer conversations (e.g., inbox, chat, calls) to ground their answers."
     plans: "Accounts with AI features."
     default_state: "on"
-    default_notes: "Both data-access settings are on by default; access to files data is off by default."
+    default_notes: "Both data-access settings are on by default. Access to files data is a separate setting with its own entry below."
     controlled_by: "admin"
     how_to_turn_off: "Settings > Account management > AI > Access tab: turn off CRM data and Customer conversation data."
     evidence:
@@ -43,13 +44,19 @@ ai_features:
   - name: "AI access to files data"
     what_it_does: "Lets AI features use files stored in HubSpot."
     plans: "Accounts with AI features."
-    default_state: "off"
-    default_notes: "Off until a Super Admin turns it on."
+    default_state: "varies"
+    default_notes: "HubSpot's AI settings page (last updated December 24, 2026) says the Files data setting is off by default, then adds that for accounts created from January 2026 it is on by default and that existing accounts are not affected. The added note was not in the copy of the page saved on December 3, 2026 and was on the page by December 25, 2026. HubSpot gives no other date for the change."
     controlled_by: "admin"
-    how_to_turn_off: "Settings > Account management > AI > Access tab."
+    how_to_turn_off: "Settings > Account management > AI > Access tab: turn off Files data."
     evidence:
       - url: "https://knowledge.hubspot.com/account-management/manage-your-ai-settings"
         quote: "By default, this setting will be toggled off."
+        confirmed: true
+      - url: "https://knowledge.hubspot.com/account-management/manage-your-ai-settings"
+        quote: "Please note: for accounts created from January 2026, the Files data setting will be toggled on by default."
+        confirmed: true
+      - url: "https://knowledge.hubspot.com/account-management/manage-your-ai-settings"
+        quote: "Settting for existing accounts will not be affected."
         confirmed: true
   - name: "Breeze Assistant"
     what_it_does: "Chat-style AI assistant inside HubSpot for research, drafting and CRM questions."
@@ -128,7 +135,12 @@ open_questions:
   - "Which HubSpot subscriptions get which Breeze features? Plans field is a placeholder."
   - "Which AI providers or features don't get zero-day retention ('where possible')?"
   - "Does the 'by default' state apply to accounts created before the AI settings page existed, or only to accounts that never configured it?"
+  - "HubSpot's note on the Files data default says 'accounts created from January 2026', but the note first appeared on the page in December 2026. Which accounts does it cover, and from what date?"
 changelog:
+  - date: "2026-12-30"
+    change: "HubSpot's AI settings page now says the Files data setting is on by default for accounts created from January 2026, and that existing accounts are not affected. The same page still says the setting is off by default. The note was added between December 3 and December 25, 2026. The record's default for AI access to files data changes from 'off' to 'varies'."
+    sources:
+      - "https://knowledge.hubspot.com/account-management/manage-your-ai-settings"
   - date: "2026-12-25"
     change: "Quote check. One quote shortened to the words that appear together in HubSpot's table. No change to what the record says."
     sources: []
