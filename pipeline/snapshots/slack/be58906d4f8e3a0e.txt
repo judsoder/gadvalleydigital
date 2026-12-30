@@ -1,0 +1,65 @@
+NextPrevious
+Actions,activity,access logs,accessibility,add,add an app,Add members,Add to Slack,administrators,all passwords,analytics,android,announcement,announcements,App Directory,app icon,Apple Watch,approving apps,archive,Asana,Atlassian,Automation apps,badge,billing details,billing,Bitbucket,bot user,box,browse,calls,Calls:,cancel,changes,channels,channel instantly,channel management,channel notification,channel suggestions,claim domains,close,company culture,compliance exports,compose,computers,conversations,convert,connect,connected accounts,connection,connecting,copy messages,create,customization,customize,custom SAML,custom,customer support teams,data exports,data security,deactivate,default channels,delete,deletion,deploy slack,desktop,direct messages,directory,disable,discover and join,Discovery APIs,display name,DMs,Do Not Disturb,domain,domains,downgrade,dropbox,duplicate accounts,edit,editing,education,email address,email,emoji,emoticons,Enterprise Grid,Enterprise Mobility Management,executives,export,failed payments,Fair Billing,faqs,finding,format,formatting,framework for apps,free trials,general,getting started,giphy,github integration,github organization,github,glossary,google apps,google calendar,google drive,guests,highlights,hipchat,human resources,IFTTT,import,Incoming WebHooks,integrations,ios,invite,IT teams,JIRA,join,Keep up,keyboard layout,keyboard shortcuts,Keychain Access,keyword notifications,language,languages,leave,link previews,loading,limits,links,linux,mac,manage a workspace,manage apps,manage members,marketing,mention,merge,message actions,messages are displayed,message display,microsoft products,mobile,mobile push,move channels,moving workspaces,multiple,mute,name,names,noise,nonprofits,notify,OneDrive,onboard,owners,password,payment,payments,permissions,phones,pin,plan,plans,plus plan,polls,primary ownership,privacy policies,prioritize tasks,private,private channel,private notes and files,project management,public channel,purpose,Quick Switcher,quote,reactivate,read,recruitment,referrer information,reminder,remove,rename,retention,Request a new workspace,role,roles,RSS,sales,Salesforce,SAML,SCIM,SCIM provisioning,screen reader,search,send,session duration,share messages,share,shared channel,shared channels,sidebar,sign in,sign out,signup mode,single sign-on,Slack Day,Slack for Teams,Slack notifications,Save notes and files,Service Level Agreements,ServiceNow,sign up,slack status,slackbot,slash commands,snippet,snooze,software developers,star,statistics,Stride,sync,tablets,tax,threads,time zone,tips,to-do lists,topic,triage channels,Terms of Service,Trello,troubleshoot,trouble receiving,tour,twitter,two-factor authentication,unread messages,updates,upgrade,upload,username,user groups,URL,vacation,Vendor and remittance,video,voice call,voice,what is,what's important,whitelisting,windows phone,windows,working in,workspace apps,workspace creation requests,workspace discovery,workspace's settings,wunderlist,your actions,Zapier,zoom,features,#general,File storage,posts,dark mode,theme,Workflow Builder,Voice,video,screen sharing,workflows,Outlook Calendar,Invited members,Transfer ownership,Whitelist,Enterprise Key Management,Transport Layer Security,Strong customer authentication,CSV,text file,work hours,
+Search for "[term]"See [n]+ more results →
+Model Context Protocol (MCP) is an open-source framework for connecting AI applications with other software systems. You can use the Slack MCP server to connect AI tools to Slack, or set Slackbot up as an MCP client so it can take actions in other apps.
+How MCP works in Slack
+The Slack MCP server provides AI agents with secure access to your Slack workspace or Enterprise organization, allowing them to interact with your organization's data.
+You can also set Slackbot up as an MCP client. Install an app with an MCP server to connect Slackbot to that app, or choose from a variety of Salesforce servers.
+Note: The following applications are considered non-SFDC Applications as defined in Salesforce's Main Services Agreement.
+Slack MCP server
+The Slack MCP server lets third-party AI agents like Claude and Perplexity securely access your Slack content so they can search messages, find information, and take actions in Slack on your behalf.
+To get started, choose from our partner apps and follow their setup instructions to install and connect them to the Slack MCP server. Once connected, third-party AI agents can access your Slack workspace to read specific channels or threads, send messages, create canvases, and help you find information faster.
+What AI agents can do
+The MCP server provides tools for the following actions:
+Search throughout Slack
+Search for messages, files, members, channels, Salesforce records, and more.
+Retrieve and send messages
+Read and retrieve channel history and send messages to any type of conversation in Slack.
+Manage files, canvases, lists, and to-dos
+Create and read Slack files, canvases, lists, and to-dos
+Access member info
+Access and read profile information including custom profile fields and statuses.
+MCP server partner apps
+Get started using the Slack MCP server by setting up a connection with an available partner:
+ChatGPT
+Claude
+Credal AI
+Cursor
+Devin
+Dropbox
+Guru
+Jasper
+Notion
+Open AI
+Perplexity
+Thoughtspot
+Wordsmith
+Workleap
+Note: This is a general overview of the Slack MCP server. For more detailed information and guidance on how to develop your own MCP client, read the Slack MCP server overview in our developer docs.
+Slackbot MCP client
+An MCP client can establish a secure connection with one or more MCP servers. Connect Slackbot with other apps so it can access information and take action on your members' behalf.
+When you install apps that include an MCP server to your Slack workspace or Enterprise organization, anyone with access to Slackbot can interact with those apps just by starting a conversation.
+What Slackbot can do
+Developers decide which tools to build into their MCP server for Slackbot to use, so the actions Slackbot can take depend on the app it's connected to and the tools available. Typically, apps offer a set of read tools (so Slackbot can search for information and return relevant results) and a set of write tools (for Slackbot to create a new document or update existing content).
+MCP client partner apps
+Amplitude
+Atlassian Rovo
+Bob
+Box
+Brex
+Canva
+Docusign
+Dropbox
+Figma
+Gamma
+Linear
+Lucidchart
+Miro
+Replit
+Vercel
+Tip: Head to the Slack Marketplace to see a full list of apps that offer MCP servers you can connect to Slackbot.
+Awesome!
+Thanks so much for your feedback!
+For questions or support, go to the Slack Help Center.
+For questions or support, go to the Slack Help Center.
+Oops! We're having trouble. Please try again later!

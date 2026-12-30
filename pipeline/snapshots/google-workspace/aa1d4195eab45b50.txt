@@ -1,0 +1,245 @@
+Overview
+Guides
+Documentation
+Community
+Support
+Google Workspace with Gemini
+Language support
+Manage generative AI features
+Gemini in Workspace apps
+About AI usage limits
+Manage access to Gemini features in Workspace services
+Manage Gemini in Workspace conversation history settings
+Turn access to Beta features on or off
+About the beta: Personal and coworker agent features of Gemini in Workspace
+Let users participate in surveys and user experience studies
+Turn Google Research on or off for users
+Gemini App
+Turn the Gemini App on or off
+Control Gemini App access to Workspace services
+Turn conversation sharing on or off
+Control temporary chats and chat deletion
+Gemini App firewall settings
+Gemini for business
+About Gemini for business
+About the Gemini Admin console
+Add & set up a standalone team plan in Gemini for business subscription
+Set up Google Antigravity
+Turn Gemini for business on or off for users
+Add & assign Gemini for business licenses to users
+Manage your team plan in Gemini for business subscription
+Control access to Gemini agents
+Manage Gemini agents for Workspace users
+Set up Agent Gateway for Workspace MCP ingress
+Cancel your Gemini for business subscription
+Get support
+Add-ons & billing
+AI Expanded Access
+AI Pro for Education
+Privacy & compliance
+Generative AI in Google Workspace Privacy Hub
+Explore the AI control center
+Support access to Workspace Integrations
+Turn access to Google Workspace with Gemini Beta on or off
+As a Google Workspace administrator, you can let your users try
+Gemini Beta features before they're made generally available to
+Workspace users.
+To turn Gemini Beta features on or off for your organization, go to Turn Gemini Beta features on or off.
+Important notes about the Gemini Beta program
+Gemini Beta is turned off by default. Only an administrator can
+turn it on.
+You can turn on Gemini Beta features for all of your
+Google Workspace with Gemini users or for a subset of Gemini users
+within specific organizational units or groups.
+Unless otherwise noted, Gemini Beta features get the same robust
+data protection
+standards
+that come with all Google Workspace services.
+Gemini Beta features may be subject to usage limits when they reach general availability.
+Gemini Beta features may not be available in all editions of Google Workspace.
+Check the feature availability table to see what's
+available to your organization.
+Gemini Beta provides early access to new features. As a result,
+core capabilities, such as data deletion, can be degraded or function
+differently.
+Periodically, Google adds or removes Gemini Beta features, and this
+page is updated for the current, supported Gemini Beta features.
+What terms apply to Gemini Beta features?
+Business & Enterprise
+By enabling Gemini Beta features, you agree that the Pre-General Availability Offering Terms (excluding Section 6.1(b)), Generative AI Services, Gemini in Workspace, and Agentic AI Services sections of the Google Workspace Service Specific Terms apply to your organization's use of the Gemini Beta features. As applicable, Google's data protection and processing obligations with respect to Customer Data as set forth in the Cloud Data Processing Addendum will apply to the Gemini Beta features. If you are also participating in a Gemini Enterprise or Google Cloud early access program (EAP), the terms governing that EAP continue to apply with respect to your use of Gemini Enterprise functionality offered under that EAP.
+Education
+By enabling Gemini Beta features in Gemini for Google Workspace, you agree that the Pre-General Availability Offering Terms (excluding Section 6.1(b)), and Generative AI Services sections of the Google Workspace Service Specific Terms apply to your organization's use of the Gemini Beta features. For clarity, Google's data protection and processing obligations with respect to Customer Data as set forth in the Cloud Data Processing Addendum will apply to the Gemini Beta features.
+Features available today in Gemini Beta
+Agents in Workspace
+Personal and coworker agent features
+December 7, 2026
+Supported editions: Business Plus and
+Enterprise Plus
+Coming soon: Business Standard and
+Enterprise Standard
+This feature is rolling out gradually and will take several weeks to
+reach all eligible customers.
+Users can run multi-step tasks across Google Workspace apps
+with the Gemini agent and create personal or coworker agents in
+Google Workspace Studio. You can govern agents, manage data-sharing and
+human-in-the-loop approval settings, and audit agent activity in the
+Google Admin console.
+Important: Go to About the
+beta: Personal and coworker agent features of Gemini in
+Workspace to learn about compliance and eligibility
+restrictions.
+Google Drive
+2026 Drive Recap
+December 14, 2026
+Supported editions: Business Standard and
+Business Plus, Enterprise Standard and
+Enterprise Plus
+Eligible users see a temporary "Look back on your year in Drive" banner
+on the Google Drive homepage. When a user clicks Create recap,
+Gemini generates a short 2026 year-in-review video and summary.
+The recap highlights top files, activity stats, and collaborators.
+Users must start the recap themselves. It uses only Google Drive
+metadata, respects existing Google Drive permissions, and saves
+privately to the user's My Drive.
+Note: This temporary feature is available through January 15,
+2027. It becomes available once users have access to the Gemini
+agent.
+Google Forms
+Help me design in Google Forms
+December 15, 2026
+Supported editions: Business Standard and
+Business Plus, Enterprise Standard and
+Enterprise Plus, Teaching and Learning add-on,
+Education Plus, AI Expanded Access, and
+Google AI Pro for Education
+Form creators can use Gemini in Google Forms to
+generate custom layouts and themes for their forms. On the Design
+tab, creators can enter a prompt describing the look they want, choose
+from preset inspiration styles, or add an image from Google Drive to
+guide the colors, theme, or logo.
+Creators can preview the generated design, update their prompt to
+generate a new version, or remove the design to return to the standard
+form view. Anyone who opens a published form can view and submit it, or
+switch to the standard view at any time.
+Learn more about Help me design in Google Forms.
+Note: Creators can generate and edit form designs in English on
+a computer. Responders can view and submit designed forms on a computer,
+phone, or tablet. Some form features, such as quizzes, aren't
+supported.
+Generate questions in Google Forms with a prompt
+August 7, 2026
+Supported editions: Business Standard and Business Plus, Enterprise
+Standard and Enterprise Plus, Education Fundamentals, Education Standard,
+Teaching and Learning add-on, Education Plus, and Google AI Pro for
+Education
+Form creators can use Gemini to write questions in their forms by writing a prompt.
+Google Keep
+Keep Live
+August 31, 2026
+Supported editions: Business Standard and Business Plus,
+Enterprise Standard and Enterprise Plus, and Google AI Pro for
+Education
+Google Keep users can now use a new AI-powered voice input feature
+to capture and organize their thoughts. Users can speak freely about
+multiple topics, and Gemini will automatically categorize the information
+into new notes or update existing ones where relevant. This allows users
+to offload complex ideas quickly while ensuring their information stays
+structured and comprehensive.
+Google Meet
+Take notes for video calls outside Google Meet
+December 9, 2026
+Supported editions: Business Standard and
+Business Plus, Enterprise Standard and
+Enterprise Plus, and Google AI Pro for Education
+People in your organization can use Take notes for me in
+Google Meet to capture notes during third-party video calls, such as
+Zoom, Microsoft Teams, or Webex. To start, users open
+Meet in Chrome browser and share the browser tab,
+window, or screen for the call with audio sharing turned on. No extra
+participant joins the external call. Users must let other participants
+know before they start taking notes.
+Note-taking doesn't stop automatically when the call ends. Users must
+stop the session and save the notes. Gemini emails the notes
+to the user and saves them in Google Drive. Other people can't view
+the notes unless the user shares the file.
+Learn more about notes for third-party calls.
+Note: This feature requires Chrome browser on a macOS,
+Windows, or ChromeOS computer. It works in the same languages as Take
+notes for me in Meet. It supports one spoken language at
+a time. An administrator must turn on Take notes
+for me.
+Video recaps in Google Meet
+November 4, 2026
+Supported editions: Business Standard and
+Business Plus, Enterprise Standard and
+Enterprise Plus, and Google AI Pro for Education
+You can generate short video summaries of recorded Google Meet
+meetings in Google Vids. Video recaps highlight the main moments and
+decisions. This lets team members catch up without watching the full
+recording or reading long transcripts.
+After the meeting ends, the video recap is saved to the organizer's
+Meet Recordings folder in Google Drive. The recap is also
+linked in the meeting notes, Calendar event, and recap
+email.
+Note: Video recaps are available for meetings in English. They
+require Meet recording, Take notes for me, and
+Google Vids to be turned on.
+Google Sheets
+Connected tables in Google Sheets
+December 1, 2026
+Supported editions: Business Standard and
+Business Plus, Enterprise Standard and
+Enterprise Plus, and Google AI Pro for Education
+You can use Gemini in Google Sheets to import live data
+from third-party services without leaving Sheets.
+Supported services include Asana, HubSpot, and Salesforce.
+Connected tables are read-only in Gemini Beta. The table
+creator can refresh the data manually with one click. Viewers can review
+a connection summary card. To turn a connected table into a standard
+table, click Unlink.
+Learn more about collaborating with Gemini in
+Google Sheets.
+Note: This feature is available in English. An administrator
+must approve the third-party connectors in
+Google Workspace Marketplace. The QuickBooks connector is available
+only to creators in the United States.
+Workspace Studio
+AI-powered third-party steps in Workspace Studio flows
+December 17, 2026
+Supported editions: Business Standard and
+Business Plus, Enterprise Standard and
+Enterprise Plus
+Users can add flexible, AI-powered steps for supported third-party
+connectors, such as Ask Slack and Ask Asana, to their
+Google Workspace Studio flows. Instead of setting up fixed actions,
+flow creators describe what they want in plain language. The
+Gemini agent then completes the task in the connected app.
+By default, third-party connector steps are turned off. An
+administrator must allow connector steps and set connector tool access in
+the Google Admin console. Learn how to allow or block
+Workspace Connectors steps.
+Note: This feature becomes available once users have access to
+the Gemini agent. The interface is available in English,
+French, German, Italian, Japanese, Korean, Portuguese, and Spanish. For
+unsupported languages, the interface defaults to English. Step outputs
+follow the prompt's language.
+This feature shares the same data security limitations and compliance
+and eligibility restrictions as Gemini agent features,
+including Data Regions. For details, go to About the
+beta: Personal and coworker agent features of Gemini in
+Workspace.
+Note: When you enable access to these features, you enable access to all available Gemini Beta features. You can't control access to individual features.
+In the Google Admin console, go to Menu
+AI and agents
+Settings
+Gemini in Workspace.
+You must be signed in as a super administrator for this task.
+Click the Gemini Beta features panel.
+At the left, choose one of the following:
+Users–check if a user has access to Gemini Beta.
+Groups–select groups that will get access to Gemini Beta. Learn how groups work.
+Organizational units–select organizational units that will get access to Gemini Beta. Learn how organizational units work.
+Click On, and then follow the on-screen prompts to enable Gemini Beta.
+(Optional) Check the box to allow your organization to participate in Google surveys. This feedback helps to improve features in Gemini.
+Need to tell us more?
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-28 UTC."],[],[]]

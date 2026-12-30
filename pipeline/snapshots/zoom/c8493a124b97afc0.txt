@@ -1,0 +1,123 @@
+In the Zoom Workplace desktop app, mobile app, and Web App, you can access the AI chat panel to ask questions and receive tailored responses from contexts available to you. You can enhance AI responses by uploading relevant files or connecting to available data sources. These sources can include Zoom content (such as meetings, chat messages, and docs), as well as Google Drive, Microsoft 365, and more.
+Account owners and admins can also use the AI chat panel to search for settings, get setup guidance, and discover relevant knowledge base articles in the Admin Center. AI chat panel in Admin Center is currently in beta to eligible accounts and is expected to be generally available soon.
+Learn more about other Zoom AI features and how Zoom AI features handle your data.
+For language availability, review the supported languages for Zoom AI features.
+Requirements for using the AI chat panel
+General requirements for using AI chat panel
+Licensed user on a Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, or Enterprise Bundle account
+Note: Basic users on free accounts can use the AI chat panel in Zoom Workplace with limited functionality.
+Show conversational AI must be enabled
+AI chat panel in the Zoom Workplace app
+Zoom desktop app
+Windows: 6.2.5 or higher
+macOS: 6.2.5 or higher
+Linux: 6.2.5 or higher
+Zoom mobile app
+Android: 6.3.0 or higher
+iOS: 6.3.0 or higher
+Zoom Web App
+To use third-party data sources (Microsoft 365, Google, web content, or local file uploads) for added context, Data sources must be enabled and configured
+AI chat panel in Admin Center
+Account owner or admin privileges
+Make AI panel available in Admin Center must be enabled
+Zoom's AI features are available to customers hosted in the U.S., with certain limitations for customers in select regions that are not supported by our third-party model providers and customers in select industry verticals. For more information, refer to the Zoom AI Whitepaper.
+Limitations for using the AI chat panel
+Admin Center AI chat panel does not currently support add a data source or upload a file and is only accessible when navigating within the Admin Center in the Web portal.
+Table of Contents
+How to use the AI chat panel
+Access AI chat panel and start a new conversation
+Add data or upload files as a source for your AI prompt
+Tips for drafting your prompt
+How to view AI chat panel history
+How to use the AI chat panel
+Access AI chat panel and start a new conversation
+Windows | macOS | Linux | Web App
+Sign in to the Zoom Workplace desktop app or Web App.
+In the navigation bar, click the Home tab, or click a product tab that supports the AI chat panel to receive contextual responses related to that product.
+In the top-right corner, click the sparkle icon .
+(Optional) To start a new conversation, click the new chat icon .
+To generate a response, enter a prompt using keywords, phrases, or sentences, or click a suggested prompt.
+(Optional) To add context for Zoom AI to provide more relevant responses, click the plus icon to add a data source or upload a file. For example, you can ask AI to summarize the selected file.
+Note: To use third-party data sources (Microsoft 365, Google, web content, or local file uploads) for added context, Data sources must be enabled and configured.
+Click the send icon .
+AI will analyze your prompt and respond. AI responses will vary depending on the prompt, product settings, and available configured data sources.
+(Optional) After receiving a response, you can do the following:
+Android | iOS
+Sign in to the Zoom Workplace mobile app.
+In the app header, tap the AI chat icon .
+To generate a response, enter a prompt using keywords, phrases, or sentences, or tap a suggested prompt.
+(Optional) To add context for Zoom AI to provide more relevant responses, tap the attachment icon to add a data source or upload a file. For example, you can ask AI to summarize the selected file.
+Note: To use third-party data sources (Microsoft 365, Google, web content, or local file uploads) for added context, Data sources must be enabled and configured.
+Tap the send icon .
+AI will analyze your prompt and respond. AI responses will vary depending on prompt, product settings, and available configured data sources.
+(Optional) After receiving a response, you can do the following:
+Web portal
+Account owners and admins can use the AI chat panel in the Web portal Admin Center to ask questions and receive AI-generated responses based on information and settings available to them.
+Note: This feature is currently in beta to eligible accounts and is expected to be generally available soon.
+Sign in to the Zoom web portal as an admin.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the top-right corner, click the sparkle icon .
+(Optional) To start a new conversation, click the new chat icon.
+To generate a response, enter a prompt using keywords, phrases, or sentences, or click a suggested prompt.
+Click the send icon.
+AI will analyze your prompt and respond.
+(Optional) After receiving a response, you can do the following:
+Add data or upload files as a source for your AI prompt
+You can enhance AI responses by adding relevant content or selecting from available data sources. For example, you can upload files directly or choose from existing sources such as meetings, chats, emails, Google Drive, or Office 365 data to provide context for your AI prompt. To use third-party data sources (Microsoft 365, Google, web content, or local file uploads) for added context, Data sources must be enabled and configured.
+Windows | macOS | Linux | Web App
+Sign in to the Zoom Workplace desktop app or Web App.
+In the navigation bar, click the Home tab, or click a product tab that supports the AI chat panel to receive contextual responses related to that product.
+In the top-right corner, click the sparkle icon .
+Click the plus icon and do the following:
+(Optional) To add a data source, search for and select the check box next to each source you want to use.
+(Optional) To upload a file from your device, click the Upload file icon in the top-right corner and select a file.
+Notes:
+The following file types are supported: PDF, DOCX, XLSX, PPT, TXT, JSON, VTT.
+The maximum file size is 5 MB.
+Local file upload must be enabled.
+(Optional) Click the [number] sources option to review the sources you have selected. To remove a source, hover over the source name and click the delete icon .
+Click Add.
+The sources will be added to your AI prompt.
+(Optional) To manage sources, click the filter icon . From here, you can also enable Web content as a source for Zoom AI.
+Complete your AI prompt, then click the send icon .
+AI will analyze your prompt and respond. AI responses will vary depending on the prompt, product settings, and available configured data sources.
+Android | iOS
+Sign in to the Zoom Workplace mobile app.
+In the app header, tap the AI chat icon .
+Tap the attachment icon .
+Do any of the following:
+To upload a file from your device, tap Upload file and select a file.
+Note: Local file upload must be enabled.
+To add a data source, tap Google Drive or OneDrive and select a file.
+Note: You must connect to your Google or Microsoft account to use it as a data source.
+The sources will be added to your AI prompt.
+Complete your AI prompt, then tap the send icon .
+AI will analyze your prompt and respond. AI responses will vary depending on the prompt, product settings, and available configured data sources.
+Tips for drafting your prompt
+Key components for creating effective AI prompts:
+Be specific and provide context: Describe what you're looking for in detail, including why you need it and how you'd like the response formatted or structured.
+Give clear instructions for analysis: Tell AI how to approach the information: do you need a summary, specific data points extracted, or in-depth insights? The more precise your instructions, the better the output.
+Include relevant background information: Providing up-to-date context on the subject helps AI return more accurate, relevant results.
+Request a specific output format: Clearly describe the output you want AI to produce based on your input.
+How to view AI chat panel history
+Windows | macOS | Linux | Web App
+Sign in to the Zoom Workplace desktop app or Web App.
+In the navigation bar, click the Home tab, or click a product tab that supports the AI chat panel to receive contextual responses related to that product.
+In the top-right corner, click the sparkle icon .
+In the top-left corner of the AI chat panel, click the Chat history icon .
+To view a specific conversation, click the name of that conversation. For unarchived conversations, you can continue the conversation after opening it.
+(Optional) To manage a conversation, hover over it and click the ellipsis icon. You can then rename the conversation, open it in a browser, or delete it.
+Note: The option to open in a browser is only available from the desktop app.
+(Optional) To view archived conversations in read-only mode, click Archived, then click the conversation you want to view.
+Android | iOS
+Sign in to the Zoom Workplace mobile app.
+In the app header, tap the AI chat icon .
+In the top-right corner of the AI chat panel, tap the chat history icon .
+To view a specific conversation, tap the name of that conversation. You can continue the conversation after opening it.
+(Optional) Swipe left on a conversation name to rename or delete it.
+Web portal
+Sign in to the Zoom web portal as an admin.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the top-right corner, click the sparkle icon .
+In the top-left corner of the AI chat panel, click the Chat history icon.
+To view a specific conversation, click the name of that conversation. For unarchived conversations, you can continue the conversation after opening it.

@@ -1,0 +1,100 @@
+Zendesk AI agents are AI-powered chatbots that interact with your customers on messaging, email (including API and web form), and voice channels. They can have conversations with customers and perform actions in authorized systems autonomously, automating and resolving issues so that your human agents can focus on more complex work.
+What's my plan?
+All Suites
+Team, Growth, Professional, Enterprise, or Enterprise Plus
+Support
+Team, Professional, or Enterprise
+Summary: ◀▼
+AI agents automate customer support across messaging, email, web forms, and voice by answering questions from trusted knowledge sources and resolving requests autonomously. You can extend them with procedures, dialogues, and authorized actions, then use analytics to track automation. Usage is measured by successful automated resolutions. The article also explains legacy AI agent features and their planned retirement.
+Usage of AI agent functionality is measured
+through automated resolutions. Each account includes an
+allowance of automated resolutions based on their plan.
+Zendesk AI agents are AI-powered chatbots that interact with your customers on messaging,
+email (including API and web form), and voice channels. They can have conversations with
+customers and perform actions in authorized systems autonomously, automating and resolving
+issues so that your human agents can focus on more complex work.
+This article contains the following topics:
+About AI agent functionality
+Legacy AI agent functionality
+Related articles:
+AI agent resources
+Understanding everywhere you can use AI agents
+Understanding the customer experience with AI agents
+About AI agent functionality
+Zendesk AI agent functionality covers all levels of automation, from quick, self-service
+workflows to more complex workflows integrated with other platforms. You can start
+automating in just minutes with AI agents that answer questions based on content from your
+trusted knowledge sources for customer service or employee service workflows.
+From there, you can move on to more advanced features such as goal-oriented generative procedures, scripted dialogues, authorized actions, and API integrations with systems you already use. Through it all,
+advanced analytics are available to help you measure your
+automation success.
+AI agents use agentic AI to solve complex user requests with
+limited direct human supervision. They're capable of autonomous decision-making, planning,
+and adaptive execution throughout the course of a conversation. AI agents interact with your
+customers in a natural, human-like way, engaging in small talk and working through complex
+or vague issues by identifying the necessary next steps and asking follow-up questions where
+needed.
+Usage of AI agent functionality is measured through automated resolutions. This means you pay only for customer
+requests that were successfully resolved by an AI agent, without any escalation to a human
+agent. Each account includes an allowance of automated resolutions based on their plan, and
+you can buy more if needed.
+To get started with AI agent functionality, see Getting started with AI agents.
+About Forethought AI agents by Zendesk
+Forethought AI agents by Zendesk is an independent suite of omnichannel AI
+tools designed for customer support teams, even those that don't use the Zendesk platform.
+Its capabilities help organizations handle support requests more efficiently by automating
+common tasks, surfacing helpful insights, and improving the quality of both human and
+AI-assisted support.
+For more information, see About Forethought AI agents by Zendesk.
+Legacy AI agent functionality
+The following pieces of AI agent functionality are no longer current and are considered
+legacy functionality:
+AI agents - Essential (Legacy)
+AI agents - Essential was a level of AI agent functionality designed for quick,
+self-service adoption, allowing you to create generative AI agents that answered customer
+questions based on content from your knowledge sources.
+This feature will be removed from the product in 2027. For important dates and migration
+guidance, see Announcing the removal of AI agents - Essential and
+legacy functionality: Important dates and migration guidance.
+For more information, see Using essential AI agents (Legacy).
+Bot builder, answers, and intents in AI agents (Legacy)
+Bot builder, answers, and intents in AI agents were pieces of AI agent functionality that
+allowed you to create custom answer flows to address customer questions. As of February
+2, 2025, these features are considered legacy functionality.
+These features will be removed from the product in 2027. For important dates and
+migration guidance, see Announcing the removal of AI agents - Essential and legacy
+functionality: Important dates and migration guidance.
+For more information, see Using bot builder to create answers (Legacy).
+Zero-training AI agents
+Zero-training AI agents are a previous generation of Zendesk AI agents that used
+generative AI–based topics to understand customer requests and link to scripted
+dialogues. Much of the configuration performed for zero-training AI agents (such as use
+cases) remains the same for the current, agentic AI generation of Zendesk AI agents. The
+important distinction is that AI agents with agentic AI can also use generative procedures.
+Important date to know:
+As of May 11, 2026, zero-training AI agents are considered legacy
+functionality. These types of AI agents can no longer be created, but you may have
+already created some that you continue to maintain.
+For more information, see Using AI agents.
+Autoreplies with articles (Legacy)
+Autoreplies with articles was a feature that sent automated responses to email and web
+form support requests. These responses suggested up to three relevant help center articles
+to help the customer resolve their issue. As of July 31, 2025, autoreplies with
+articles are considered legacy functionality.
+These features will be removed from the product in 2027. For important dates and
+migration guidance, see Announcing the removal of AI agents - Essential and legacy
+functionality: Important dates and migration guidance.
+For more information, see Using autoreplies with articles (Legacy).
+Article Q&A
+Click to view
+Which customer channels can I use Zendesk AI agents on, and what can they do?
+Zendesk AI agents can interact with customers through messaging, email (including API and web forms), and voice. They can answer questions, have conversations, and perform actions in authorized systems to automate and resolve issues.
+What automation options can I use as my AI agent workflows become more advanced?
+You can start with agents that answer from trusted knowledge sources for customer or employee service. More advanced options include goal-oriented generative procedures, scripted dialogues, authorized actions, and custom actions to integrate with other systems. Advanced analytics help measure automation success.
+How is my AI agent usage measured and charged?
+Usage is measured in automated resolutions. You pay only for customer requests the AI agent successfully resolves without escalation to a human agent. Your plan includes an allowance, and you can buy more if needed.
+How can AI agents handle complex or unclear customer requests?
+Using agentic AI, agents can make decisions, plan, and adapt their execution with limited direct human supervision. They can work through complex or vague issues, identify next steps, and ask follow-up questions.
+Which AI agent features are legacy, and when are they being retired?
+AI agents - Essential and bot builder, answers, and intents are legacy features scheduled for removal in 2027; bot builder, answers, and intents became legacy on February 2, 2025. Autoreplies with articles became legacy on July 31, 2025, and are also scheduled for removal in 2027. Zero-training AI agents become legacy on May 11, 2026; no new ones can be created as of that date, though existing ones can still be maintained.
+Powered by Zendesk

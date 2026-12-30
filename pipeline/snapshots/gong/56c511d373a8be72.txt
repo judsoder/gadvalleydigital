@@ -1,0 +1,34 @@
+To support the delivery of Services, Gong (or one of its Affiliates) may engage third-party services providers, referred to as Sub-processors. This page provides the name, purpose and location for each Sub-processor. Please refer to our Privacy Policy or Data Processing Addendum for more information.
+Entity Name
+Purpose
+Location
+Gong.io Ltd.
+Providing the Gong service
+Israel
+Amazon Web Services, Inc.
+Cloud services, language transcription, and application AI functionality
+USA, EU; and USA, EU, and global endpoints for application AI services
+MongoDB, Inc.
+Data storage and querying
+USA, EU
+Mailgun Technologies, Inc.
+Transactional email
+USA, EU
+Twilio, Inc.
+VOIP and text message notifications
+USA, EU
+Gongio Ireland Limited
+A wholly-owned Gong subsidiary
+Ireland
+Google Cloud EMEA Limited
+Cloud services, language transcription, and application AI functionality
+USA, EU; and USA, EU, and global endpoints for application AI services
+Snowflake Inc.
+Data storage and querying
+USA, EU
+Microsoft Ireland Operations Limited
+Cloud services and application AI functionality
+USA, EU; and USA, EU, and global endpoints for application AI services
+LiveKit Incorporated
+Real-time communications and infrastructure services
+USA, EU

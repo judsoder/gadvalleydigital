@@ -1,0 +1,232 @@
+Overview
+Guides
+Documentation
+Community
+Support
+Google Workspace with Gemini
+Language support
+Manage generative AI features
+Gemini in Workspace apps
+About AI usage limits
+Manage access to Gemini features in Workspace services
+Manage Gemini in Workspace conversation history settings
+Turn access to Beta features on or off
+About the beta: Personal and coworker agent features of Gemini in Workspace
+Let users participate in surveys and user experience studies
+Turn Google Research on or off for users
+Gemini App
+Turn the Gemini App on or off
+Control Gemini App access to Workspace services
+Turn conversation sharing on or off
+Control temporary chats and chat deletion
+Gemini App firewall settings
+Gemini for business
+About Gemini for business
+About the Gemini Admin console
+Add & set up a standalone team plan in Gemini for business subscription
+Set up Google Antigravity
+Turn Gemini for business on or off for users
+Add & assign Gemini for business licenses to users
+Manage your team plan in Gemini for business subscription
+Control access to Gemini agents
+Manage Gemini agents for Workspace users
+Set up Agent Gateway for Workspace MCP ingress
+Cancel your Gemini for business subscription
+Get support
+Add-ons & billing
+AI Expanded Access
+AI Pro for Education
+Privacy & compliance
+Generative AI in Google Workspace Privacy Hub
+Explore the AI control center
+Support access to Workspace Integrations
+About Gemini for business
+Supported editions for this feature: Business Starter,
+Business Standard, and Business Plus. Compare
+your edition
+Turn on Gemini for business to give your team immediate access to:
+Gemini agent: Give everyone access to a universal Gemini
+agent running 24/7 to get work done.
+Frontier models: Users with Business Standard and
+Business Plus get access to leading frontier models,
+including Gemini and third-party models when you also set up
+pay-as-you-go billing.
+Connectors: One prompt box that's grounded in your business context
+with connectors you can configure.
+Admin controls: Retain governance, authority, and oversight of cost
+and access controls.
+Gemini for business is available through one of the following:
+New customers: Buy a Business edition on the Google Workspace
+website or through Google
+sales to get Gemini for business with no opt-in required.
+Subscriptions managed by a reseller aren't eligible.
+Existing Google Workspace Business subscriptions: Go to the
+Google Admin console to turn Gemini for business on for your
+organization.
+Other Workspace editions:
+Gemini for business is not included with your subscription. You
+can purchase the standalone Team Standard or
+Team Premium.
+If your organization already has a Gemini Enterprise Standard, Plus,
+or Pay-as-you-go plan, you aren't eligible for Gemini for business.
+You also can't buy Team Standard or Team Premium
+plans.
+When you turn Gemini for business on:
+Your organization can navigate to
+enterprise.gemini.google.com to chat
+with Gemini.
+Administrators manage AI settings in the Gemini Admin console at
+gemini.admin.google.com. For details
+about the Gemini Admin console, go to About the
+Gemini Admin console.
+Get started with Gemini for business
+Expand the section that matches your Google Workspace Business
+subscription.
+New Workspace customers with a
+Business edition
+Eligible new customers who sign up on the
+Google Workspace website or buy through Google
+sales get Gemini for business without having to opt in.
+Subscriptions managed by a reseller aren't eligible. If your
+organization already has a Google subscription, such as
+Cloud Identity, Chrome Enterprise, or Gemini Enterprise,
+automatic setup doesn't apply.
+Open Gemini for business
+Administrators and users can open the service in one of these ways:
+In the Google apps menu, click the Gemini
+icon.
+Go to
+enterprise.gemini.google.com in a browser.
+Manage settings as an administrator
+Configure agents, connectors, and AI controls in the
+Gemini Admin console at
+gemini.admin.google.com.
+For details and required administrator roles, go to
+About
+the Gemini Admin console.
+To change access by organizational unit or group, go to
+Turn
+Gemini for business on or off for users.
+Existing Workspace customers with a
+Business edition
+Eligible Workspace customers can turn on
+Gemini for business in the Google Admin console. If your
+organization already has a Gemini Enterprise Standard, Plus,
+or Pay-as-you-go plan, don't turn on Gemini for business
+because setup won't complete. Continue managing
+Gemini Enterprise in the
+Gemini Admin console.
+Before you begin
+Review what happens when you allow access to
+Gemini for business:
+Turned on for everyone: Allowing access turns on
+Gemini for business for everyone. Afterward, adjust access
+by organizational unit or group in
+Turn
+Gemini for business on or off for users.
+Pay-as-you-go credits and third-party models stay off:
+You can configure them later in the
+Gemini Admin console.
+Allow access to Gemini for business in the
+Google Admin console
+In the Google Admin console, go to Menu
+AI and agents
+Settings
+Gemini for business.
+You must be signed in as a
+super
+administrator to allow initial access to
+Gemini for business or manage Google Workspace data access.
+Turning the service on or off later requires the
+Service Settings administrator privilege or a super
+administrator.
+Click Allow access, or open the
+Allow access to
+Gemini for business box directly.
+If Manage service is available instead, access is already
+active. Click Manage service to open the
+Gemini Admin console. If Allow access and
+Manage service aren't available, check that you're signed in
+as a super administrator. Otherwise, rollout hasn't reached your
+organization yet or your account isn't eligible, such as if you
+already have a Gemini Enterprise plan.
+In the Allow access to Gemini for business for your
+users box, review the included features and What to know
+before continuing:
+Review the latest terms of service and the box's compliance and
+security disclosures, covered in
+Terms of service, security, and compliance. Then
+click Allow access to Gemini for business. This
+click accepts the terms of service and starts setup with no separate
+box to check.
+Wait while the Google Admin console shows Applying changes.
+This may take a few minutes. You may need to refresh the screen
+to see the confirmation message.
+When the Gemini for business is now available to your
+organization message opens, click Manage service to open
+the Gemini Admin console at
+gemini.admin.google.com. Share
+enterprise.gemini.google.com with your
+users.
+Compare Gemini for business plans
+Eligible Google Workspace customers with Business editions include
+Gemini for business at no extra cost.
+Google Workspace customers can also buy Gemini for business
+through Team Standard or Team Premium plans
+separately. Eligible Chrome Enterprise, Android Enterprise, and
+Cloud Identity Free organizations that buy directly from Google can also
+buy these plans. Organizations with an existing Gemini Enterprise
+Standard, Plus, or Pay-as-you-go plan can't buy Team Standard or
+Team Premium plans.
+Editions
+How you get it
+Usage highlights
+Google Workspace
+Business Starter, Business Standard, and
+Business Plus
+Includes Gemini for business for
+eligible Business Starter,
+Business Standard, and Business Plus
+editions.
+No extra subscription cost and no separate
+licenses to assign for Gemini for business. Per-user Google
+model limits are shared with Google Workspace agent features.
+Eligible organizations can add
+pay-as-you-go
+credits for usage beyond included limits and for paid
+Google Antigravity access. Business Standard and
+Business Plus also support third-party models with
+pay-as-you-go billing.
+Gemini
+Team Standard
+Includes Gemini for business. This
+is a separate subscription for eligible organizations that buy from
+Google without an included plan. Up to 200 users.
+Includes per-user Google model usage limits
+and paid Google Antigravity access. Eligible organizations can add
+optional pay-as-you-go credits for usage beyond included limits and for
+third-party models.
+Gemini
+Team Premium
+Includes Gemini for business. This
+is a separate subscription for eligible organizations that buy from
+Google without an included plan. Up to 200 users.
+Everything in Team Standard
+with 5x higher AI usage limits.
+Usage limits, add-ons, and pay-as-you-go credits
+Included Google model usage limits apply per user across the Standard Team plan
+in Gemini for business and agent features in Google Workspace
+apps. To raise included Google model limits, upgrade your Google Workspace
+Business edition or add AI Expanded Access, which
+is available for Business Standard and
+Business Plus.
+For details, go to Usage limits for a team plan in
+Google Workspace, and Usage limits in the
+Gemini Admin console.
+Unsupported billing currency
+Team Standard and Team Premium subscriptions don't
+support Turkish lira (TRY). If your existing Google Workspace
+subscription uses TRY, you can't buy either plan.
+Note: The Google Admin console might show prices in U.S. dollars for Team Standard and Team Premium. Select a plan to confirm the currency used to pay your existing Workspace subscription.
+Need to tell us more?
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-22 UTC."],[],[]]

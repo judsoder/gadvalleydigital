@@ -1,0 +1,226 @@
+Conversational AI
+AI chat panel
+Send prompts and receive tailored responses sourced from different data sources and contexts available to you.
+Account
+Group
+User
+ZoomMate
+Note: Use of metered AI features requires a ZoomMate license and available AI Credits.
+Agentic retrieval, generate content, automate workflows, and agentic task execution, with support for writing, search, and third-party data sources.
+Account
+Group
+User
+Meetings
+In-meeting questions
+Quickly catch up and get clarity on what you missed during a meeting without interrupting it.
+Account
+Group
+User
+Smart recording
+Review cloud recordings faster through highlights, smart chapters, summaries, and next steps, and get analytics on key meeting and conversation factors.
+Account
+Group
+User
+Meeting summary
+Generate a summary and next steps of what was discussed in your meetings and share through email and Zoom Chat.
+Account
+Group
+User
+Virtual background generation
+Choose the best backdrop with AI generated virtual backgrounds.
+Account
+Group
+User
+Voice Recorder
+Create Meeting summaries for in-person meetings with your device or Zoom Room.
+Account
+Group
+User
+Webinars
+Webinar summary
+Generate a real time summary of what has happened in a webinar, and share the summary to panelists and attendees after the webinar has concluded.
+Account
+Group
+User
+Webinar questions
+Help hosts and panelists quickly reference content discussed in the webinar by asking questions about webinar content.
+Account
+Group
+User
+Chat
+Chat compose
+Draft messages based on conversational context and what you want to say, as well as customize its tone and length.
+Account
+Group
+Message, doc, and thread summary
+Quickly summarize the new messages in a Zoom Chat or channel, content of long Zoom Chat threads, and shared documents.
+Account
+Group
+Chat AI agents
+Note: Use of this feature requires a ZoomMate license and available AI Credits.
+Enable AI-powered digital agents within Zoom Chat that actively participate in workflows, execute tasks, and coordinate communication directly within chat conversations.
+Account
+Group
+Mail
+Email compose
+Compose and reply to emails faster with suggested content based on the email thread and what you want to say.
+Account
+Group
+Whiteboard
+Content generation
+Generate ideas, refine and extend existing content, and add objects to a canvas.
+Account
+Group
+User
+Events
+Smart compose
+Write compelling event content when setting up an event including event description, session descriptions, speaker bios, lobby announcements, images, and more.
+Account
+Image generation
+Generate unique images to use in your event.
+Account
+Email compose
+Generate an email, subject lines, titles, and calls to action, using context from your Zoom Event description and/or providing a more specific prompt.
+Account
+Chat compose
+Draft chat messages for your Lobby chat based on conversational context and what you want to say, as well as customize the tone and length.
+Account
+Content generation
+Generate post-event content from webinar recordings including blog posts, articles, social media posts, and more.
+Account
+Phone
+Call summary
+Generate a call summary of what was discussed in your phone call. Get real-time updates and ask questions during the call without interrupting it, or review the full summary after it ends. Edit and share it as you see fit.
+Account
+Site
+Group
+User
+Call summary templates
+Create and manage custom call summary templates and apply custom dictionaries to improve transcription accuracy across Zoom Phone communications, including call summaries, transcripts, voicemail transcriptions, and call recordings
+Account
+Site
+Group
+Phone user
+Your personal account
+Voicemail tasks
+Quickly access a summarized list of tasks from your voicemail transcription.
+Account
+Site
+Group
+User
+Voicemail prioritization
+Quickly prioritize your voicemails using topic or intent.
+Account
+Site
+Group
+User
+SMS threads summary
+Summarize your SMS threads as a member of a call queue or auto receptionist to quickly generate your responses.
+Account
+Site
+Call Queue
+Auto Receptionist
+Clips
+Generate titles, descriptions, and tags
+Create clip titles, descriptions, and tags.
+Account
+Group
+Use Prebuilt or Custom Avatars to quickly generate Clips from a script in multiple languages.
+Account
+Group
+Canvas
+Content generation and revision
+Allow you to use AI to generate and revise content.
+Account
+Group
+Sentence completion
+Quickly complete text by accepting suggestions as they appear in real-time as you type.
+Account
+Group
+Notes
+My Notes
+Personal note-taking that enhances your manual notes.
+Account
+Group
+User
+Contact Center
+Engagement summary
+Allow agents to see an auto-generated summary before they accept the engagement.
+Account
+Agent talk metrics
+Allow agents to see real-time speech metrics to improve the agent/customer interaction.
+Account
+Sentiment analysis
+Allow agents to view the current sentiment of the engagement to help them de-escalate the consumer.
+Account
+Follow-up tasks
+Allow agents to generate a list of next steps/actions based on the context of the conversation with the customer.
+Account
+Smart compose
+Allow agents to generate a message response based on the engagement conversation.
+Account
+Tasks
+Automatically generate tasks from meeting summaries
+Automatically have suggested tasks generated from Meeting Summary next steps.
+Account
+Group
+User
+Recommended actions for completing tasks
+Receive suggestions for managing and completing tasks.
+Account
+Group
+User
+Workspace Reservation
+Workspace Recommendations
+Get recommendations on rooms, desks, and even days to come into the office to better collaborate with your team.
+Account
+Group
+Hub
+Canvas and data tables content generation
+Allow users to use AI to generate and revise content, including the ability to create new summary docs from templates using existing transcripts.
+Account
+Group
+User
+Whiteboard content generation
+Generate ideas, refine and extend existing content, and add objects to a canvas.
+Account
+Group
+User
+Clips content generation
+Use Prebuilt or Custom Avatars to quickly generate Clips from a script in multiple languages.
+Account
+Group
+User
+Sheets
+Sheets content generation
+Note: Use of metered AI features requires either a Zoom AI Productivity Suite or ZoomMate license and available AI Credits.
+Generate and analyze spreadsheets through natural language prompts, create data tables and perform analysis, and build complex structures.
+Account
+Group
+User
+AI functions
+Note: Use of metered AI features requires either a Zoom AI Productivity Suite or ZoomMate license and available AI Credits.
+Use AI functions for data analysis, text processing, and calculations in cells via natural language, with preset sub-functions for classification, extraction, formatting, rewriting, sentiment analysis, and summarization.
+Account
+Group
+User
+AI formulas
+Note: Use of metered AI features requires either a Zoom AI Productivity Suite or ZoomMate license and available AI Credits.
+Generate and manipulate formulas using natural language descriptions, automatically creating complex calculations without manual formula syntax.
+Account
+Group
+User
+Slides
+Slides content generation
+Note: Use of metered AI features requires either a Zoom AI Productivity Suite or ZoomMate license and available AI Credits.
+Create presentations through natural language prompts, generate images and speaker notes, and summarize content.
+Account
+Group
+User
+Paper
+Paper content generation
+Note: Use of metered AI features requires either a Zoom AI Productivity Suite or ZoomMate license and available AI Credits.
+Create documents through natural language prompts, generate images, and summarize content.
+Account
+Group
+User

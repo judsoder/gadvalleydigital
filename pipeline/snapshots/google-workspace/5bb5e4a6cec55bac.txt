@@ -1,0 +1,160 @@
+Overview
+Guides
+Documentation
+Community
+Support
+Google Workspace with Gemini
+Language support
+Manage generative AI features
+Gemini in Workspace apps
+About AI usage limits
+Manage access to Gemini features in Workspace services
+Manage Gemini in Workspace conversation history settings
+Turn access to Beta features on or off
+About the beta: Personal and coworker agent features of Gemini in Workspace
+Let users participate in surveys and user experience studies
+Turn Google Research on or off for users
+Gemini App
+Turn the Gemini App on or off
+Control Gemini App access to Workspace services
+Turn conversation sharing on or off
+Control temporary chats and chat deletion
+Gemini App firewall settings
+Gemini for business
+About Gemini for business
+About the Gemini Admin console
+Add & set up a standalone team plan in Gemini for business subscription
+Set up Google Antigravity
+Turn Gemini for business on or off for users
+Add & assign Gemini for business licenses to users
+Manage your team plan in Gemini for business subscription
+Control access to Gemini agents
+Manage Gemini agents for Workspace users
+Set up Agent Gateway for Workspace MCP ingress
+Cancel your Gemini for business subscription
+Get support
+Add-ons & billing
+AI Expanded Access
+AI Pro for Education
+Privacy & compliance
+Generative AI in Google Workspace Privacy Hub
+Explore the AI control center
+Support access to Workspace Integrations
+Turn Gemini for business on or off for users
+As an administrator, you can control who has access to
+Gemini for business. You can turn it on for everyone in your
+organization, specific organizational units, or specific groups. Users who have
+Gemini turned on can use Gemini agents in the side
+panel, Gemini assistant, and Gemini CLI.
+Control who has access to Gemini for business in your organization
+Before you begin: To turn a service on or off for certain users, put their
+accounts in an organizational
+unit (to control
+access by department) or add them to an access
+group (to
+allow access for users across or within departments).
+In the Google Admin console, go to Menu
+AI and agents
+Settings
+Gemini for business.
+You must be signed in as a
+super
+administrator to allow initial access to
+Gemini for business or manage Google Workspace data access.
+Turning the service on or off later requires the
+Service Settings administrator privilege or a super
+administrator.
+Click Service status.
+To turn a service on or off for everyone in your organization, click On
+for everyone or Off for everyone, and then click Save.
+(Optional) To apply the setting only to some users, at the side, select an organizational unit (often used for departments) or configuration group (advanced).
+Group settings override organizational units. Learn more
+Changes can take up to 24 hours but typically happen more quickly. Learn more
+Control Gemini for business access to Workspace data
+As an administrator, you can manage how Gemini accesses your
+organization's Google Workspace data.
+Gemini empowers teams to discover, create, share, and run AI agents
+all in one secure platform.
+If you manage AI settings in the Gemini Admin console at
+gemini.admin.google.com, go to
+About the Gemini Admin console
+and Control Workspace
+Intelligence.
+Terms of service, security, and compliance
+For terms of service, security, and compliance details, go to
+About the Gemini Admin console.
+Gemini Enterprise (Classic)
+Manage settings for Gemini Enterprise (Classic)
+Gemini Enterprise - Business, Standard, and Plus editions can separately connect to Workspace and read data in services like Gmail, Google Drive, and Google Calendar. You can choose if these editions can independently access this data.
+Allow Gemini Enterprise – Business edition users to share chats with trusted external domains
+Gemini Enterprise – Business edition only.
+You can allow users to share their Gemini chats only with people in trusted domains, with anyone, or with no one. Learn more about conversation sharing.
+In the Google Admin console, go to Menu
+AI and agents
+Settings
+Gemini for business.
+You must be signed in as a
+super
+administrator to allow initial access to
+Gemini for business or manage Google Workspace data access.
+Turning the service on or off later requires the
+Service Settings administrator privilege or a super
+administrator.
+Click Business Edition Sharing options.
+(Optional) To apply the setting only to some users, at the side, select an organizational unit (often used for departments) or configuration group (advanced).
+Group settings override organizational units. Learn more
+Select one of the following:
+Off—Chats can be shared with all domains associated with your Google Workspace organization, including primary and secondary domains configured under Account Settings. Chats can't be shared outside of the organization.
+Share with allowlisted domains—Chats can be shared with accounts in the domains in the allowlist. For details, go to Allow sharing with only trusted domains.
+(Optional) Click Edit to modify the list of allowlisted domains.
+On—Chats can be shared outside of your organization's domains.
+Click Save.
+Changes can take up to 24 hours but typically happen more quickly. Learn more
+Allow Gemini Enterprise - Business edition access to Workspace apps
+Before you begin: To turn a service on or off for certain users, put their accounts in an organizational unit (to control access by department) or add them to an access group (to allow access for users across or within departments).
+In the Google Admin console, go to Menu
+AI and agents
+Settings
+Gemini for business.
+You must be signed in as a
+super
+administrator to allow initial access to
+Gemini for business or manage Google Workspace data access.
+Turning the service on or off later requires the
+Service Settings administrator privilege or a super
+administrator.
+Click Business Edition to allow Business Edition and its agents to access Workspace Data to take actions and generate responses.
+Check or uncheck Allow Gemini Enterprise to access Google Workspace data.
+(Optional) To apply the setting only to some users, at the side, select an organizational unit (often used for departments) or configuration group (advanced).
+Group settings override organizational units. Learn more
+Click Save.
+Changes can take up to 24 hours but typically happen more quickly. Learn more
+Allow Gemini Enterprise - Standard and Plus edition access to Workspace apps
+In the Google Admin console, go to Menu
+AI and agents
+Settings
+Gemini for business.
+You must be signed in as a
+super
+administrator to allow initial access to
+Gemini for business or manage Google Workspace data access.
+Turning the service on or off later requires the
+Service Settings administrator privilege or a super
+administrator.
+Click Standard, Plus, or Frontline to enable these editions and their agents to access Workspace Data to take actions and generate responses.
+Check or uncheck Allow Gemini Enterprise to access Google Workspace data.
+(Optional) To apply the setting only to some users, at the side, select an organizational unit (often used for departments) or configuration group (advanced).
+Group settings override organizational units. Learn more
+Click Save.
+Changes can take up to 24 hours but typically happen more quickly. Learn more
+Legal terms and considerations
+The GCP Terms of Service and Google Cloud privacy notice apply to Gemini Enterprise - Frontline, Standard and Plus editions.
+The Google Terms of Service, Google Privacy Policy and Business Edition Additional Terms of Service apply to Gemini Enterprise - Business edition.
+Specific to Workspace customers, the usage of Gemini Enterprise Frontline, Gemini Enterprise Standard, Gemini Enterprise Plus, and Gemini Enterprise Business are consistent in that:
+You (not Google) own your data.
+Your data—including prompts, outputs, and training—isn't used to train Google generative AI models or models for any other customer without your permission.
+Google never sells customer data to third parties.
+Next steps
+To learn more, go to Gemini for business.
+Need to tell us more?
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-17 UTC."],[],[]]

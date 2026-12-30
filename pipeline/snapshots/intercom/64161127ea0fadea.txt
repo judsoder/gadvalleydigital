@@ -1,0 +1,31 @@
+All CollectionsFin AI AgentFAQsChanges to your EU/AU hosted workspaceAvailability of AI features on EU/AU hosted workspaces.
+Written by Beth-Ann Sher
+May 14, 2026
+We're expanding the availability of AI features by introducing new hosting infrastructure options tailored to our global customer base:
+EU Customers
+AU Customers
+What's changing?
+New AI features
+Product changes
+With the rollout of these AI features, you'll notice some changes to the navigation menu.
+Fin AI Agent
+Fin AI Agent will be accessible under a new product area called Fin AI Agent. This includes analyzing, training, testing, and deploying Fin.
+Inbox AI
+Workflows and simple automations
+Simple automations and Workflows will live under Fin AI Agent. This is where you can set up simple automations or build powerful workflows and automate repetitive processes for your team.
+FAQs
+Who do these changes impact?
+These product changes impact all customers on EU and AU hosted workspaces.
+Can I revert the changes on my workspace?
+No, the changes can't be reverted.
+Have any product areas or features been removed?
+No, some product areas have only been moved or added to the navigation and all previous functionality still exists.
+💡Tip
+Need more help? Get support from our Community Forum
+Find answers and get help from Intercom Support and Community Experts
+Related Articles
+Additional details on Intercom Regional Data Hosting
+Regional Data Hosting
+AI features available in the Inbox
+Copilot FAQs
+Connect Shopify to your EU Intercom workspace

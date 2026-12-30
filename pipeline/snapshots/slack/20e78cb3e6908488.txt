@@ -1,0 +1,73 @@
+NextPrevious
+Actions,activity,access logs,accessibility,add,add an app,Add members,Add to Slack,administrators,all passwords,analytics,android,announcement,announcements,App Directory,app icon,Apple Watch,approving apps,archive,Asana,Atlassian,Automation apps,badge,billing details,billing,Bitbucket,bot user,box,browse,calls,Calls:,cancel,changes,channels,channel instantly,channel management,channel notification,channel suggestions,claim domains,close,company culture,compliance exports,compose,computers,conversations,convert,connect,connected accounts,connection,connecting,copy messages,create,customization,customize,custom SAML,custom,customer support teams,data exports,data security,deactivate,default channels,delete,deletion,deploy slack,desktop,direct messages,directory,disable,discover and join,Discovery APIs,display name,DMs,Do Not Disturb,domain,domains,downgrade,dropbox,duplicate accounts,edit,editing,education,email address,email,emoji,emoticons,Enterprise Grid,Enterprise Mobility Management,executives,export,failed payments,Fair Billing,faqs,finding,format,formatting,framework for apps,free trials,general,getting started,giphy,github integration,github organization,github,glossary,google apps,google calendar,google drive,guests,highlights,hipchat,human resources,IFTTT,import,Incoming WebHooks,integrations,ios,invite,IT teams,JIRA,join,Keep up,keyboard layout,keyboard shortcuts,Keychain Access,keyword notifications,language,languages,leave,link previews,loading,limits,links,linux,mac,manage a workspace,manage apps,manage members,marketing,mention,merge,message actions,messages are displayed,message display,microsoft products,mobile,mobile push,move channels,moving workspaces,multiple,mute,name,names,noise,nonprofits,notify,OneDrive,onboard,owners,password,payment,payments,permissions,phones,pin,plan,plans,plus plan,polls,primary ownership,privacy policies,prioritize tasks,private,private channel,private notes and files,project management,public channel,purpose,Quick Switcher,quote,reactivate,read,recruitment,referrer information,reminder,remove,rename,retention,Request a new workspace,role,roles,RSS,sales,Salesforce,SAML,SCIM,SCIM provisioning,screen reader,search,send,session duration,share messages,share,shared channel,shared channels,sidebar,sign in,sign out,signup mode,single sign-on,Slack Day,Slack for Teams,Slack notifications,Save notes and files,Service Level Agreements,ServiceNow,sign up,slack status,slackbot,slash commands,snippet,snooze,software developers,star,statistics,Stride,sync,tablets,tax,threads,time zone,tips,to-do lists,topic,triage channels,Terms of Service,Trello,troubleshoot,trouble receiving,tour,twitter,two-factor authentication,unread messages,updates,upgrade,upload,username,user groups,URL,vacation,Vendor and remittance,video,voice call,voice,what is,what's important,whitelisting,windows phone,windows,working in,workspace apps,workspace creation requests,workspace discovery,workspace's settings,wunderlist,your actions,Zapier,zoom,features,#general,File storage,posts,dark mode,theme,Workflow Builder,Voice,video,screen sharing,workflows,Outlook Calendar,Invited members,Transfer ownership,Whitelist,Enterprise Key Management,Transport Layer Security,Strong customer authentication,CSV,text file,work hours,
+Search for "[term]"See [n]+ more results →
+Connect Slackbot to other apps you use to take actions in those apps directly from Slack. When you install an app that includes a Model Context Protocol (MCP) server, anyone with access to Slackbot can interact with other services just by starting a conversation.
+How it works
+Developers (either third-party developers or developers at your organization) can add MCP servers to Slack apps they build. When you install an app, Slackbot gains access to a set of tools configured by the developer to take actions in that app from Slack.
+If app approval is required in your workspace or Enterprise organization, only admins and members with permission can install apps that include MCP servers.
+As with other apps, members need to connect their accounts in order to use them. When a member connects their account, Slackbot will have access to all of the tools built into the MCP server.
+Org Owners and Org Admins in Enterprise organizations can manage access to MCP servers and individual tools.
+Note: Head to the Slack Marketplace for a full list of apps you can connect to Slackbot.
+Install an app
+Install an app to connect its MCP server with Slackbot. If you already have an app that now includes an MCP server installed, add the new version. Any members who want to continue using the app will need to re-connect their accounts once the new version is installed.
+Free, Pro, and Business+ plans
+Enterprise plans
+If app approval is turned on for your workspace, Workspace Owners and Admins can install apps and approve app requests submitted by members.
+Open the Slack Marketplace and find the app you'd like to install.
+Click Add to Slack.
+Follow the prompts to review the scopes and install the app. Any MCP servers will be listed below Actions [app] can take.
+Org Owners and Org Admins can install apps at the org level. Once you've installed an app, you can add it to workspaces and set access permissions for specific users and groups.
+Install an app
+From your desktop, click your organization name in the sidebar.
+Hover over Tools & settings, then click Organization settings.
+From the left sidebar, click Integrations.
+Click Manage Apps in the top right, then select Install an app.
+Search for and select the app you'd like to install.
+Click Continue.
+Follow the prompts to review the scopes and install the app. Any MCP servers will be listed below Actions [app] can take.
+Add an app to workspaces
+From the Integrations section of the admin dashboard, click Installed apps.
+Find the app you'd like to add to workspaces.
+Click the three dots icon to the right of the app.
+Select Add to more workspaces.
+Check the box next to any workspaces you'd like to add the app to. To automatically add the app to any new workspaces created in your org, check the box next to Default for future workspaces.
+Click Next.
+Check the box next to I'm ready to add this app.
+Click Add App.
+Set access permissions
+From the Integrations section of the admin dashboard, click Installed apps.
+Select an app from the list, then click the Member Permissions tab at the top of the page.
+Next to Who can use this app?, click Edit.
+Choose who can use the app — Everyone, Everyone except specific people or groups, Only specific people and groups, or No one. If you select Everyone except specific people or groups or Only specific people and groups, choose members, IDP groups, or user groups.
+Click Save.
+Manage MCP server and tool access
+Org Owners and Org Admins on the Enterprise Grid and Enterprise+ plans can manage access to MCP servers, decide which types of tools (ex., read-only or write) are available by default, and set permissions for individual tools.
+Manage MCP server access
+From the Integrations section of the admin dashboard, click Installed apps.
+Select an app from the list, then click the Member Permissions tab at the top of the page.
+Below MCP servers, click Edit next to an MCP server.
+Choose who can access the MCP server — Everyone with app access, Everyone with app access except specific people or groups, Only specific people or groups with app access, or No one. If you select Everyone except specific people or groups or Only specific people or groups, pick members, IDP groups, or user groups.
+Click Save.
+Set default permissions for MCP tool types
+All of the tools built into an MCP server are available once the app is installed. To manage which types of tools your members can use, set a default for read-only, write, and other tools.
+From the Integrations section of the admin dashboard, click Installed apps.
+Select an app from the list, then click the Member Permissions tab at the top of the page.
+Below Default MCP tool permissions, click Edit next to Read-only tools, Write tools, or Other tools.
+Choose who can use the tools. If you select Everyone except specific people and groups or Only specific people and groups, pick members, IDP groups, or user groups.
+Click Save.
+Manage individual MCP tool access
+From the Integrations section of the admin dashboard, click Installed apps.
+Select an app from the list, then click the Member Permissions tab at the top of the page.
+Below MCP servers, click Edit next to an MCP server.
+Next to the tool you'd like to manage, click Edit.
+Choose who can use the tool. If you select Everyone except specific people and groups or Only specific people and groups, pick members, IDP groups, or user groups.
+Click Save.
+Note: It's not possible to manage MCP server or tool access on the Pro, Business+, or Enterprise Select plans.
+Who can use this feature?
+Org Owners/Admins, Workspace Owners/Admins, and members with permission to install apps
+Available on all plans (Slackbot access and limits vary by plan)
+Awesome!
+Thanks so much for your feedback!
+For questions or support, go to the Slack Help Center.
+For questions or support, go to the Slack Help Center.
+Oops! We're having trouble. Please try again later!

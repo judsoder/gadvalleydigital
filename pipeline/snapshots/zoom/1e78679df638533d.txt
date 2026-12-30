@@ -1,0 +1,2110 @@
+Zoom provides up-to-date release notes for Zoom Meetings. This article contains information about recent changes including new and enhanced features, updates to existing features, and bug fixes.
+Other Platform updates: Release notes for the Zoom Workplace app
+Table of Contents
+Upcoming Release
+Released
+December 21, 2026
+November 16, 2026
+October 19, 2026
+September 21, 2026
+August 17, 2026
+July 20, 2026
+Previous dates
+Upcoming Release
+Details about upcoming releases will be posted as they become available.
+Released
+Note: The information in the past release notes may have been superseded by subsequent release notes. Please review all current release notes carefully.
+December 21, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Transcript custom disclaimer settings aligned with Zoom AI disclaimer
+Account owners and admins can configure the transcription custom disclaimer with the same settings as configuring the custom message for AI. This includes audience selection, separate internal and external text, explicit consent, and multiple languages. Transcript disclaimer reporting is also available and uses the same values as Zoom AI disclaimer reporting.
+Web portal
+New or enhanced feature
+Sensitivity labels for Meeting summaries
+Account owners and admins can extend sensitivity labeling policies to Meeting summaries. When a meeting carries a sensitivity label, the generated Meeting summary inherits and displays the same label. The labeling is applied automatically based on the policies admins have configured for meetings, so users do not need to manually tag each generated Meeting summary.
+Web portal
+New or enhanced feature
+Expanded management of meeting asset settings at the group and user levels
+Account owners and admins can configure meeting asset settings for specific groups and individual users, rather than managing these settings exclusively at the account level. This provides greater flexibility in applying settings based on organizational needs.
+Web portal
+New or enhanced feature
+Ability to control hosts and co-hosts access to rename participants
+Host and co-host can rename participants in meetings, the waiting room, or both.
+Previously, hosts and co-hosts could rename participants only in the waiting room. Now you can choose where this works, turn on In meeting, Waiting room, or both.
+This setting is in your account settings under In Meeting (Basic) If disabled, this restriction prevents hosts and co-hosts from editing the names that appear for other attendees with the Rename option hidden.Note : Since in-meeting renaming is a pre-existing feature, the main toggle and "In meeting" option are enabled by default upon release without the standard Enterprise Track delay
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+General features
+New or enhanced feature
+Hide meeting title in the waiting room
+Account owners, admins, and meeting host can control meeting title visibility for participants in the waiting room using a new Web portal setting. The Hide meeting title for waiting room participants setting is under Meeting > Security > Waiting Room Options and is available at the account, group, or user level. When enabled, participants in the waiting room see Zoom Meeting instead of the actual title until they are admitted to the meeting.
+Web portal
+Windows
+macOS Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Centralized controls for meeting transcript access
+Two new settings give you more control over transcripts:
+Automatically share transcript setting: Allows hosts and admins to choose who automatically receives the full transcript after a meeting. Option includes
+Only me (host)
+Meeting host, co-hosts, and alternative hosts
+Meeting hosts and meeting invitees
+Meeting hosts, meeting invitees and participants
+Restrict sharing of transcripts setting: Limits who transcripts can be shared with. Options include:
+Users outside of your organization
+All users
+The default for the auto-share setting will follow the existing meeting questions setting with the exception of if the value was set to one of the only from when you join options, in which case it will be set to only host. The Meeting Questions setting now applies only to querying during the meeting. Using Zoom AI to query after the meeting requires access to the full transcript.Note: Implementation will be done in phases, with deployment expected to complete by February 2027.
+Web portal
+New or enhanced feature
+Beta of Zoom Live Summary comes to a close
+Users who were given access to the beta of Zoom Live Summary will no longer have access after December 21, 2026 as the beta comes to a close and the feature reaches end of life. Zoom Live Summary is separate from Meeting Summary, and this change does not affect Meeting Summary or its availability. Additionally, users can continue to access and generate meeting summaries during an active meeting using Meeting Questions or My notes.Zoom Live Summary was a closed beta feature that previously surfaced real-time and unprompted, AI-generated summaries during an active meeting session in the Meeting info panel. Any admin or user-level settings tied to this capability are removed from the web portal.
+Web portal
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Ability to control attendance visibility after a meeting
+Account owners, admins, and hosts can control post-meeting attendance visibility using the Display participants list for hosted meetings setting under Meeting > General. This setting is available at the account, group, and user levels in the Zoom web portal.Additionally, the Joined status of each participant setting moves from Meeting > General > Meeting Assets to Meeting > General > Display participants list and join status and appears as Show real-time join status on calendar events while the meeting is in progress.
+Web portal
+Host features
+New or enhanced feature
+Sensitivity label: Provide justification when downgrading label
+Users who downgrade a meeting's sensitivity label are required to provide a written justification before the change takes effect. A confirmation dialog gives the user the option to confirm or cancel the downgrade. Canceling or closing the dialog restores the meeting's original sensitivity label without applying any changes. When the user confirms, the meeting is updated to the new sensitivity label and the justification is recorded in the admin portal for admin review.
+Web portal
+New or enhanced feature
+Allow host to disable participants video when scheduling a meeting
+Account owners and admins can control if host can disable participant video when scheduling a meeting using the Allow host to disable participants video when scheduling setting under Meeting > Schedule Meeting > Participants video. This setting is available at the account and group levels in the Zoom web portal.
+If the Allow host to disable participants video when scheduling setting is enabled, the meeting host sees Disable participant video during meeting checkbox when scheduling a meeting.
+Web portal
+In-meeting features
+New or enhanced feature
+Support head alignment
+Users can turn on head alignment to improve their video appearance during meetings. Head alignment creates more direct eye contact by using AI to adjust the vertical angle of the user's head. Users can set the strength with a slider and turn head alignment on or off at any time during a meeting. While it's on, other participants see an AI indicator on the user's name label. Head alignment can't be used at the same time as an avatar.Account owners and admins can enable or disable head alignment in the web portal under Admin Center > Settings > Meeting > In Meeting (Advanced).
+Head alignment hardware requirements:
+macOS 15 or later with an Apple M3 Pro, M3 Max, or M4 or later chip
+Windows desktop with an NVIDIA RTX 3060, RTX 4060, RTX 5050, RTX Ada 2000, RTX PRO 2000, or higher in the same series
+Note: Feature is currently not supported on Windows laptops
+Windows
+macOS
+New or enhanced feature
+Keep side panels when switching to full screen
+Users can enter full screen mode when using the Zoom Workplace desktop app for a meeting without losing access to open side panels. Panels such as Chat and Participants keep their docked placement when toggling in and out of full screen mode. Toolbar controls reopen panels inside the meeting window rather than launching separate application windows, so panel behavior stays consistent across full screen transitions.
+Windows
+macOS
+Linux
+New or enhanced feature
+Increase breakout rooms pre-assignment capacity
+When scheduling a meeting, the host can pre-assign up to 200 breakout rooms and up to 1000 participants on supported plans. Previously, the pre-assignment flow only supported a maximum of 100 pre-assigned breakout rooms.
+Web portal
+New or enhanced feature
+In-meeting Files sharing: Sort file list by type
+Users sharing Zoom files in a meeting can sort the file list by type. Selecting an option, such as Docs, Sheets, Slides, or Data Tables, narrows the visible file list to that type. An all-types option remains available to view every supported file type.
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to the windows section of the share picker
+Users sharing application window in a meeting will see a more compact default list of the first nine application windows. A View * more windows button sits at the bottom of the section, matching the Files section pattern, and expands to reveal any remaining windows on demand. Previously, users see a long grid of every open window.
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to side panel behavior for full-screen meetings
+Users can enter and exit full-screen mode in desktop meetings without losing access to open side panels, such as Chat and Participants. Side panels retain their docked placement and remain visible across full-screen transitions. When reopening a panel from the meeting toolbar while in full screen, the panel opens inside the meeting window rather than launching as a separate app window. This behavior remains consistent across supported desktop panels and full-screen toggles.
+Windows
+macOS
+New or enhanced feature
+Enhancements to in-meeting Zoom Suite app appearance
+Users can share Zoom Files in meetings and have those files display the same appearance as when they are viewed outside of a meeting. The client Appearance preference, Light, Dark, or System, is applied to Zoom Suite apps such as Docs, Sheets, Whiteboards, and Slides regardless of whether the meeting-only forced-dark setting is enabled. Previously, the Always keep my meetings dark setting caused shared Zoom Files to appear dark even when the client or system Appearance was set to Light. The same Zoom File uses a consistent appearance whether it is presented through screen sharing or shared as an in-meeting file or app. Meeting chrome continues to follow its own meeting-theme behavior.
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to explicit consent suppression controls
+When explicit consent is required for AI custom disclaimers, video streams are no longer suppressed. Audio remains the only suppressed stream until consent is received.
+Web portal
+New or enhanced feature
+Ability to copy/paste security code
+Users in end-to-end encrypted meetings can copy the security code to their clipboard using a new copy button in the Security Shield panel. The text describing the security code is updated to improve clarity and readability. Previously, users had no way to copy the code to the clipboard and the text description shown in the Security Shield when E2EE is active does not clearly guide users on how to verify the code or explain what the code represents
+Windows
+macOS
+Linux
+New or enhanced feature
+Ability to control Zoom in-meeting focus behavior
+Zoom pops up and takes over the screen only when one of the following in-meeting events occurs:
+Joining a meeting or showing the loading screen
+Waiting room opens
+Meeting window opens
+Joining a breakout room
+Leaving a breakout room
+A participant starts screen sharing
+A participant stops screen sharing
+Meeting ends
+Users can control this behavior with a new setting, Bring Zoom meetings to the front at specific moments, available under Zoom Workplace App > Settings > Meetings and webinars > Display.When this setting is off and the user is working in another app, Zoom delivers a notification instead of taking over the screen, without interrupting what the user is doing. The notification includes an action to return to Zoom.The setting is on by default, so behavior is unchanged unless the user turns it off. The preference is saved at the user level and applies across sessions.
+Windows
+macOS
+Linux
+User features
+New or enhanced feature
+Ability to customize Auto-call notification for scheduled meetings
+Users can customize the ringtone used for Auto-call notifications associated with scheduled meetings. After enabling Automatically receive a call when a scheduled meeting starts, users can customize the auto-call ringtone in the Zoom Workplace app under Settings > Notifications & sounds > Ringtones > Auto-call.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Security enhancements
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue where hosts were unable to create a breakout room based on poll results during on-prem meetings
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue where Outlook calendar sync through MAPI kept showing recurring meeting occurrences that users had already declined in Outlook
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue on iPad so that the active speaker's name label only reappears when a user taps the screen
+iOS
+iOS (Intune)
+Resolved an issue where starting screen sharing on Linux X11 desktops caused the desktop to become unresponsive
+Linux
+Resolved an issue where a series of windows quickly appeared, then disappeared when starting an instant Zoom meeting while the app was in full-screen mode
+macOS
+Resolved an issue where resizing the camera thumbnail during a recording did not carry over to the final computer recording
+macOS
+Resolved an issue where the participant list and gallery view did not display correctly on an external monitor when using Zoom Workplace on an iPad
+iOS
+iOS (Intune)
+November 16, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+AI features
+New or enhanced feature
+Enhancements to meeting summary list time-range filtering
+Users accessing their Meeting Summary list on the Web Portal will see a default time-range filter applied to list queries. The query is scoped to the most recent three months by default, preventing the slow-response and no-response issues that result from unbounded scans across a user's full Summary history. Users can control the time-range on the Summary query page to allow them to switch between available ranges when they need to reach older summaries. This change applies to the Web Portal Meeting Summary list only.
+Web portal
+October 19, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+In-meeting features
+New or enhanced feature
+Voice translator: Support projection of translated speech
+The enhanced Voice Translator includes a Translate My Voice capability that, when enabled, allows participants to project their translated speech to other participants in the meeting. Listeners do not need the Voice Translator add-on to hear this translated speech but will still need it to adjust Voice Translator settings such as volume and language.
+Web portal
+New or enhanced feature
+Voice Simulation for Voice Translator
+Voice translator users can hear meeting speech translated and spoken aloud in their preferred language in a voice that sounds like the original speaker. This feature uses the original speaker's voiceprint to simulate their voice in the translated output. Users can enable or disable voiceprint consent for this feature under Settings > Meeting > In Meeting (Advanced) > Voice translator > Consent for Voice Simulation, or in-meeting when prompted. Users must have the Live Translation add-on or ZoomMate in order to use Voice Translator.
+Web portal
+New or enhanced feature
+Meeting end countdown notification for regulated participants
+For meetings subject to archiving duration limits, regulated participants will receive an in-meeting notification with a 30-second countdown when their participation limit is about to be reached. The customer configured timer begins when the first regulated user joins the meeting, and the same timer applies to all additional regulated users regardless of when they join. When the countdown completes, all regulated participants are removed automatically, and a disclaimer notification is displayed to them upon removal.
+Web portal
+New or enhanced feature
+In-meeting fraud warning dialog for participants in Singapore
+Meeting participants in Singapore will see a one-time fraud awareness notice upon joining. The notice reminds users to stay vigilant against scams and explains how to report suspicious activity to Zoom. Participants can dismiss the notice by clicking Got it or select Do not show me again to disable future notices. The dialog appears when the participant is joining from Singapore and the host belongs to a different account or the participant is a guest.
+Note: This feature will not be immediately available, as it is dependent on the client release currently scheduled for October 30, 2026
+Web app
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Note: The Enhancements to side panel behavior for full-screen meetings feature has been pulled from release due to issues with deployment and will be available in another upcoming release.
+September 21, 2026
+Note: All Zoom Workplace app updates in this release are scheduled for deployment on September 17, 2026.
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Meeting Apps dashboard: Expand coverage, enforcement explainability, and adoption measurement
+Account owners and admins can view Real-Time Media Streaming (RTMS) and livestreaming application activity in the Meeting Apps dashboard, including total attempts, allowed and blocked outcomes, impacted meetings and users, and top applications and vendors. The How these apps were blocked visualization provides detailed blocked reasons with counts and percentages, helping admins understand why application activity was blocked. Admins can filter activity by meeting time, meeting or topic, and host, with additional section-specific filters for blocked methods and join outcomes.
+RTMS and livestreaming activity tracking requires Zoom client version 7.2.0 or later.
+Web portal
+New or enhanced feature
+Enhancements to archival disclaimer for transcript archiving
+The enhanced archival disclaimer is designed to notify participants when a meeting transcript is archived, extending the existing disclaimer that previously appeared only when audio or video was archived. The notification appears when video, audio, or transcript archiving starts and updates the message to specifically reference the meeting's transcript when transcript archival is enabled.
+Web portal
+New or enhanced feature
+Control internal user's ability to manage meeting features
+Account owners and admins can configure whether internal users can control the following features during a meeting, regardless of whether the host is present:
+Recording
+Zoom AI
+Meeting transcript
+This setting is available at the account and group, and user levels in the web portal. Only authenticated users within the organization are eligible to use this control.
+Web portal
+New or enhanced feature
+Admin controls for meeting registration settings
+Account owners and admins can control whether hosts are allowed to require registration for meetings through the Allow host to enable registration for their meetings setting. Account owners and admins can manage this setting in the Web portal at the account or group levels under Account Settings > Meeting tab > Schedule Meeting section. This toggle is enabled by default but can be turned off and locked to prevent hosts from enabling registration requirements. Existing scheduled meetings continue to operate normally regardless of the new setting status.Note: This feature will not be immediately available, as it is dependent on a backend server update currently scheduled for September 28, 2026.
+Web portal
+AI features
+New or enhanced feature
+View participant list in meeting summary
+Users can see a list of meeting participants within the meeting summary, capturing anyone who joined the meeting at any point before it ended. The participant list appears as a dropdown when accessed through Zoom surfaces such as the Hub, web portal, or calendar, and is fully included when the summary is exported as a PDF. Email recipients can see up to 20 participants, with a link directing them to Zoom to view the complete list.
+Web portal
+Windows
+macOS
+Linux
+General features
+New or enhanced feature
+Support early-join notifications for scheduled meetings
+When a participant joins a meeting ahead of its scheduled time, the host and other invitees can receive an early-join notification from their device. The notification displays the meeting name, the name of the participant who joined, and a one-click Join button. This notification settings can be managed in the web portal under Settings > Meeting > Schedule Meeting > Upcoming meeting reminder > Notify users when the first participant joins and is available at the Account, Groups, and User level settings. It can also be managed from the Zoom Workplace app under Settings > Notifications & sounds > Send desktop notifications for > Notify me when the first participant joins.
+Web portal
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Sensitivity classification labels for meetings general availability
+Users can select a sensitivity label when scheduling a Zoom meeting, with the dropdown defaulting to the label an admin has pre-assigned to their account. Admins configure policies per label that control which meeting settings, including cloud recording, automatic recording, meeting transcripts, meeting summaries, whiteboard, default encryption type, and hybrid services, external sharing and many more, are enabled or disabled when that label is applied. Users can choose or change the label before scheduling based on meeting type, attendees, or agenda, and the corresponding policy-driven settings update immediately upon selection. Once scheduled, the sensitivity label is visible in all key product surfaces like meeting cards across Zoom Workplace app, in the calendar invite, and to all attendees in-meeting. Account owners and admins can enable or disable this feature from Admin Center > General section > Enable sensitivity labels.
+Web portal
+New or enhanced feature
+Enhancements to admin-set virtual background and wallpaper downloads
+Admin-uploaded Virtual Backgrounds and Clips wallpapers are downloaded on demand rather than automatically at sign-in, reducing bandwidth spikes during peak login periods and improving sign-in performance. When users open background settings, the client displays low-resolution thumbnails for available admin-set assets; the high-resolution version downloads only when a specific asset is selected.
+Windows
+macOS
+Linux
+Host features
+New or enhanced feature
+Default setting to move waiting room participants to their assigned breakout rooms
+Admins and hosts can set Include waiting room participants as a default breakout room option under Set default breakout room behaviors. When Automatically move all assigned participants into breakout rooms is also enabled, assigned waiting room participants will be admitted and moved into their assigned breakout rooms by default.
+Web portal
+Windows
+macOS
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+In-meeting features
+New or enhanced feature
+Voice Translator: Expand language support
+Participants can hear meeting content translated into spoken audio in the following additional languages:
+Arabic
+German
+Italian
+Portuguese
+These languages are available in addition to the currently supported languages: Chinese, English, French, Japanese, and Spanish.
+Windows
+macOS
+New or enhanced feature
+Updated in-meeting appearance and video tiles
+The in-meeting appearance and participant video layout has been updated to include:
+Light and dark theming: The Zoom appearance preference (Light, Dark, or System) applies across supported in-meeting surfaces, including the toolbar, side panels, menus, and dialogs.
+Circular avatars: Participant avatars in video tiles use a circular shape.
+Refreshed video tiles: Video tiles use rounded name tags, updated top-right controls, and increased spacing between tiles.
+Updated page navigation: Page navigation controls are positioned alongside the video grid and show the current page and total number of pages.
+Windows
+macOS
+New or enhanced feature
+Support in-meeting chat translation
+Participants can have incoming in-meeting chat messages translated into their selected meeting language. Translated messages are displayed in place of the original text, so participants can follow chat conversations without relying on external translation tools. Participants can enable or disable translated chat at any time to switch between viewing translated or original messages.
+Web portal
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Support 4K high frame rate content sharing (Ultra HD)
+Users can share dynamic content at 4K resolution by selecting Optimize video sharing and choosing 4K 30fps or 4K 60fps from the share options. Requires the Enhanced Media add-on license and Ultra HD (2160p) enabled (Meetings > Media Settings > Meeting-HD Video Quality.
+Windows
+macOS
+New or enhanced feature
+Self-view controls during meetings
+Users can control the position and behavior of their self-view video during a meeting.
+Self-view position: A button on the self-view lets users select Float over gallery to move their video to a small floating tile or Show in gallery to return it to the gallery.
+Adaptive floating tile: The floating tile docks into the filmstrip during screen sharing or speaker view, returns to the gallery in large meetings, and hides when users pin or spotlight themselves.
+Updated settings: In Settings > Meetings & webinars, the My video header is replaced with Self view defaults.
+Windows
+macOS
+New or enhanced feature
+Reorganized in-meeting host tools user interface
+The reorganized Host Tools user interface is designed to provide faster access to frequently used host controls by surfacing options that were previously nested in submenus.Changes include:
+Moved share permissions, including Who can share?, to the top level instead of requiring hosts to navigate through Host tools > Advanced > Share.
+Moved Allow all participants to controls, including chat, rename, unmute, video, reactions, annotation, recording, and Zoom AI requests, to the top level instead of nesting them under Host tools > Participants.
+Added visible section headers to organize controls under Meeting controls, Allow all participants to, Recording, AI and Apps, and Suspend participant activities.
+Moved lower-use controls, such as Hide profile pictures, to Advanced while retaining existing Watermark controls and admin lock and default behavior.
+Windows
+macOS
+Linux
+New or enhanced feature
+Pin message in in-meeting chat
+Hosts and co-hosts can pin a message in the in-meeting chat, which displays as a banner at the top of the chat panel for all participants, including those who join late. This makes critical information persistently visible throughout the meeting without participants needing to scroll through the chat history. Meetings with end-to-end encryption enabled do not support pinned messages.Note: This feature will not be immediately available, as it is dependent on a backend server update currently scheduled for September 28, 2026.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+More virtual backgrounds to choose from
+The default virtual background library has been refreshed with a new collection of modern, beautiful scenes designed for the way people meet today. There are three new categories: Indoors, Adventure, and Artistic. From inviting interiors and inspiring destinations to expressive art, the collection gives people more ways to create the right setting for every conversation. The five legacy stock backgrounds, custom uploads, and admin-provided backgrounds remain available. The new virtual backgrounds will be rolling out in the coming days.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Enhancements to the desktop share picker
+The in-meeting share picker is redesigned as a single scrollable surface that helps participants find, preview, and select content from one view.
+Single-page layout: Sharing options appear on one scrollable page, with anchor links for navigating between sections.
+File search: Zoom Productivity Suite files can be searched directly in the picker.
+Zoom Workplace windows: Zoom Workplace windows appear in the picker without requiring Share Zoom Windows to be enabled.
+Updated provider icons: Icons for third-party file-storage providers are updated.
+Condensed Other section: Share type tiles in the Other section use a more compact layout to fit more options per row.
+Browser tab placement: Browser tab sharing options are included in the Other section.
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to mute reminder behavior in large meetings
+Participants in large meetings will no longer see the Mute Reminder pop-up above a threshold of 200 participants, reducing accidental unmutes that can cause echo and audio disruption, particularly when a personal device is co-located with a Zoom Room.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Enhancements to animated in-meeting reactions
+Users will see more animated reactions, newly added for wave, rocket, balloon, fire, sparkles, and 100. These previously displayed as static system-emoji glyphs.
+Windows
+macOS
+New or enhanced feature
+Echo detection in Original sound for Music mode
+In cases where users might misconfigure and disable echo cancellation in Original sound for music mode, the Zoom Workplace app can detect echo, automatically enable echo cancellation, and notify the user.
+Windows
+macOS
+Linux
+New or enhanced feature
+Add Host consent option for AI Custom Disclaimer
+Account owners and admins can configure meeting hosts to view and consent to custom AI features notices before they can unmute during a meeting. The notice appears as a modal with options to accept or leave the meeting, remaining visible for 90 seconds.
+Web portal
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Ability to change meeting summary templates during a meeting
+Meeting hosts can change the meeting summary template being used during an active meeting without affecting the template configured for a scheduled meeting series. The change applies only to the current meeting and its summary.
+Windows
+macOS
+Linux
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue during screen share where users could not switch between multiple shared windows from the same application
+macOS
+Resolved an issue where editing a single occurrence of a recurring meeting would save the changes to the next scheduled meeting date instead of the selected date
+Windows
+Resolved an issue where a subset of users received a "Your calendar isn't connected" error message, preventing their upcoming meetings from displaying
+Windows
+Resolved an issue where cloud recording was interrupting computer recording sessions during meetings
+Windows
+Resolved an issue where the meeting summary was not being generated for a completed meeting, even when manually enabled by the host during the meeting
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue where the meeting chat before and after a meeting option incorrectly appeared enabled when editing meetings in Outlook, even when disabled at the account level
+Windows
+Resolved an issue preventing users from dragging and dropping files into the meeting chat
+Windows
+Resolved an issue for a subset of users where scheduled upcoming meetings were not displaying on the Home tab
+iOS
+iOS (Intune)
+Resolved an issue where AI meeting summary emails and meeting transcripts were missing from certain meetings
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue where a subset of Outlook appointments were not syncing reliably to the Zoom desktop app's upcoming meetings list when using Microsoft Exchange on-premises with MAPI
+Windows
+Resolved an issue where the video froze in cloud recordings while the audio continued playing
+Windows
+Resolved an issue where authenticated users joining a meeting via Call Me, Dial-in with participant ID, or Call Out to Zoom Phone would trigger AI features to stop once they joined. Meetings with Restrict Zoom AI features and transcription when external users join enabled incorrectly flagged these participants as logged out, causing them to be treated as external users.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Note: The Updated exit dialog to prevent accidental meeting-ending feature was rolled back.
+August 17, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+AI features
+New or enhanced feature
+Meeting summary enablement prompts on web
+Users are prompted to enable meeting summaries directly from the scheduler and summary surfaces on the web. The prompt appears when scheduling a meeting or viewing a meeting summary, encouraging users to turn on the meeting summary feature if it is not already enabled. Clicking Enable launches the existing AI feature onboarding widget to guide users through enabling meeting summary and its associated sub-settings. Clicking X dismisses the prompt on that specific surface, while clicking Don't show again dismisses it across all relevant surfaces on that device.
+Web portal
+General features
+New or enhanced feature
+Sensitivity labels: Support building and managing label structure directly in Zoom
+In addition to connecting Microsoft Purview with Zoom to use sensitivity labels, users can build and manage label structure directly in Zoom. Configuring sensitivity labels allows your organization to apply consistent security and compliance policies for meetings, helping protect sensitive information, support Data Loss Prevention (DLP) requirements, and align data handling with your enterprise and regulatory standards.
+Sensitivity labels can automatically apply meeting settings and controls based on your organization's data handling policies. Account owners and admins can enable or disable this feature from Admin Center > General section > Enable sensitivity labels. This feature must be enabled by Zoom.
+Web portal
+User features
+New or enhanced feature
+Enhancements to post-meeting asset discoverability in Calendar on the web
+Post-meeting assets, including recordings, transcripts, and summaries, are accessible when users access Calendar from the Web portal. Users can view meeting assets through icons and thumbnails directly on event cards of their past meetings. When an event card is clicked, a new Meeting assets section appears in the small meeting card, showing thumbnails that link directly to the corresponding asset tab in the full meeting card. Meeting assets are displayed regardless of the number of attendees, including single-user meetings.
+Web portal
+July 20, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Meeting Apps dashboard
+Account owners and admins can access a Meeting Apps dashboard in the Web Portal to monitor meeting app activity across their organization. The dashboard surfaces total app join attempts, blocked and allowed joins, unique meetings and users impacted, and top app vendors by join attempts and blocks, along with additional engagement information. The first edition of this dashboard includes SDK apps and results from the Admin SDK app allow/block list. This dashboard is available at the account level for enterprise accounts.
+Web portal
+New or enhanced feature
+Ability to add alternative host in meeting templates
+Account owners and admins can add alternative hosts directly within meeting templates during the creation process. The alternative hosts are automatically applied when the template is used to schedule new meetings.
+Web portal
+In-meeting features
+New or enhanced feature
+Voice translator: General availability
+Users can translate spoken language in real time during a Zoom Meetings session using the voice translator feature. This allows participants who speak different languages to communicate more effectively without relying on manual interpretation. The feature integrates with existing AI-powered translated captions technology and provides automated text-to-speech services in multiple languages. Translation quality may vary and evolve depending on language pair, audio quality, and speaking clarity. Users can customize their translation experience by selecting interpreter personas and preferred spoken languages.Users can customize their translation experience by selecting interpreter personas and preferred spoken languages.Voice Translator requires the Live Translation add-on or Zoom Mate credits.Account owners and admins can manage access to voice translator through the Web Portal. Once enabled, participants can activate voice translation during a meeting to hear translated audio in their preferred language. Supported languages include:
+English
+Chinese
+French
+Japanese
+Spanish
+Windows
+macOS
+New or enhanced feature
+Smart Name Tag: Enhancements to speaker name display in stream tiles
+In a meeting, the names of people identified in a Zoom Room appears directly on the room's video tile, with a clearer distinction between the room name and the participant names. Users can see who's in the room and recognize who's speaking without any extra clicks. A single person's name shows directly on the tile; when a room's tile is small and several people are present, the additional names may still be behind the name-tag icon. Previously these names were tucked behind the name-tag icon.
+Windows
+macOS
+New or enhanced feature
+Enhanced Media: Support high bit rate for screen sharing
+When enabled, screen sharing can use a higher bit rate, up to 12 Mbps, to keep detailed content clear while the shared screen is in motion. This preserves fine detail in text, code, and design work when the screen scrolls or updates quickly. The bit rate increases when the content needs it and lowers automatically on limited connections. High bit rate for screen sharing is available to hosts and participants with an Enhanced Media license. Account owners and admins control its availability for meetings under Admin Center > Settings > Meeting > Media Settings.
+Windows
+macOS
+New or enhanced feature
+Enhanced Media: Enhancements to screen share resolution on Mac
+When sharing an application window with 60fps content sharing on a Mac running macOS 26 or later, the window is captured at native resolution, giving viewers sharper application windows that preserve fine detail even when scaled.
+macOS
+New or enhanced feature
+Enhanced Media: 60fps content sharing for application windows
+Users with the Enhanced Media license can use 60fps content sharing when sharing a single application window. This allow users to share motion-heavy content from one app, such as an app or emulator window, at a higher frame rate without sharing your whole screen. Previously, this option was only available when sharing an entire screen or a video file.
+Windows
+macOS
+New or enhanced feature
+Control ability to scroll back for participants who join late or enable captions mid-meeting
+Account owners and admins can enable or disable caption history. If enabled, it allows meeting participants to view caption history from when they first enabled closed captions. If disabled, caption history is limited to a last 3 minutes scroll-back. Account owners and admins can manage this setting in the Web portal at the account level under Admin Center > Settings > Meeting > In Meeting (Advanced) > Caption history.
+Web portal
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue where regular Outlook appointments failed to appear in the Zoom desktop app's upcoming meetings list when using Microsoft Exchange On-Premises
+Windows
+Resolved an issue causing duplicate meeting entries to appear in the Zoom desktop app when meetings were synchronized from Outlook
+Windows
+Resolved an issue where editing Zoom meetings created by another user would cause the Outlook plugin to get stuck loading instead of allowing edits
+Windows
+Resolved an issue in the Outlook plugin where the Allow users to access meeting chats before and after the meeting setting appeared enabled when editing an existing meeting, even when disabled at the account level
+Windows
+Resolved an issue where meetings scheduled beyond a one-year range were not displayed on the list of upcoming meetings in the Home tab
+Windows
+iOS
+iOS (Intune)
+Note: The Voice translator: Support projection of translated speech feature has been pulled from release due to issues with deployment and will be available in another upcoming release.
+July 6, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Ability to set transcript retention to 0 days
+Account owners and admins can set transcript retention to 0 days in the Web Portal, allowing transcripts to be removed as soon as post-meeting processing is complete. This option supports organizations with stricter privacy or compliance requirements that do not want transcripts persisted beyond what is needed for processing. Transcripts are retained for up to 24 hours after meeting processing to support required backend operations, such as meeting summary regeneration, before automatic deletion. This setting is available alongside existing transcript retention options at the account level.
+Web portal
+General features
+New or enhanced feature
+Sensitivity classification labels for meetings
+Users can select a sensitivity label when scheduling a Zoom meeting, with the dropdown defaulting to the label an admin has pre-assigned to their account. Admins configure policies per label that control which meeting settings, including cloud recording, automatic recording, meeting transcripts, meeting summaries, default encryption type, and hybrid services, are enabled or disabled when that label is applied. Users can change the label before scheduling based on meeting type, attendees, or agenda, and the corresponding policy-driven settings update immediately upon selection. Once scheduled, the sensitivity label is visible on meeting cards across Zoom Workplace app, in the email invite, and to all attendees in-meeting. Account owners and admins can enable or disable this feature from Admin Center > General section > Enable sensitivity labels. This feature is available only to organizations with a Microsoft Purview account. Organizations can import existing Microsoft Purview sensitivity labels for use in Zoom. This feature must be enabled by Zoom.
+Web portal
+June 22, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Ability to restrict users to edit or delete meeting summaries based on roles
+Account owners and admins can control whether certain users can edit or delete meeting summaries through the following settings in the Web portal:
+Restrict users from managing summaries: When enabled, removes the ability for hosts to delete summaries they own, limiting deletion to admins only.
+Restrict users from editing summaries: When enabled, prevents hosts from editing summaries they own.
+Both of these restrictions apply to all roles below admin, including co-owners, editors, commenters, and viewers. These settings are available at the account and group levels.
+Web portal
+AI features
+New or enhanced feature
+Support non AI feature users to view shared meeting summaries
+Users without AI features can view meeting summaries that hosts or other participants have shared with them through the Summary tab in the Zoom web app. Any summaries shared with the user by a host are fully accessible under Shared with me tab. Previously, the Summary tab was hidden entirely for these users, preventing access to shared content.
+Web portal
+New or enhanced feature
+Support automatic disabling of AI features for restricted users
+Account owners and admins can restrict AI features in meetings when certain restricted users join. When a restricted user joins a meeting, AI features, such as Meeting Summary, Meeting Questions and My Notes, will automatically stop for the meeting and they will have no ability to start them.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+Support AI catch-up prompt for late joiners
+Participants who join a meeting late are automatically shown a pop-up offering to use AI to summarize what they missed. The prompt is available when the Meeting Questions setting is configured to allow the joining participant to ask questions.
+Windows
+macOS
+Linux
+New or enhanced feature
+Retirement of the "AI Companion" name
+The AI Companion name has been retired and will no longer be in use. The AI features previously available under the AI Companion brand (Meeting Summaries, Chat Compose, Scheduling Assistance, Smart Recording, etc.) will remain available throughout Zoom Workplace. As a part of this change, the AI Companion settings page has been renamed to AI.
+Web portal
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Default language setting for meeting summaries
+Account admins and users can configure a default language for meeting summaries in the Web Portal at the account, group, and user levels. This setting controls the language in which summaries are generated, independent of the spoken language in the meeting. This setting supports all languages currently available for meeting summaries.
+Web portal
+General features
+New or enhanced feature
+Video thumbnail capture in local recordings
+When Record video during screen sharing is enabled, local recordings continue to include participant videos during screen sharing, even if the presenter displays the full meeting window, changes the meeting view, or hides the floating video thumbnails. If the floating thumbnails are unavailable, Zoom records participant videos from the current meeting view and displays them alongside the shared content. Previously, participant videos could be missing from local recordings in these scenarios.
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to unmanaged device restrictions for meeting content
+Account owners and admins can restrict access to Meeting Recordings and Meeting Transcripts from devices not enrolled in Zoom Device Management, extending the existing restriction that applies to Meeting Summaries. When the Restrict users from using selected features on unauthorized devices setting is enabled, account owners and admins can select from the sub-options to enforce restrictions on Meeting summaries, Cloud recording, Transcript, or all of them. This setting can be managed at the account and group level, under General > Security.
+Web portal
+Windows
+macOS
+Linux
+iOS
+Android
+New or enhanced feature
+Enhancements to the media indicator badge
+When a host has an active Enhanced Media license, an Enhanced Media Enabled status row appears in the Meeting Info panel (the (i) icon) for the host and all participants, confirming that premium quality features are active for the meeting. The badge appears automatically with no setup required, and includes a Learn more link to guide the users.
+Web portal
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to the AI Avatar creation wizard appearance controls
+Users will have their Touch Up My Appearance and Adjust for Low Light values from Video Settings automatically inherited when they enter the Appearance step of the AI Avatar creation wizard. Changes made to either setting during avatar creation are reflected back to Video Settings in real time, so the two surfaces remain consistent. The Adjust for Low Light control in the avatar wizard also gains an Auto/Manual mode toggle to match the equivalent control in Video Settings. If Low Light is set to Manual in Video Settings, the slider value carries over at the same level. Virtual backgrounds, video effects, and filters are not included in this sync and continue to be removed automatically during avatar creation.
+Windows
+macOS
+New or enhanced feature
+Enhancements to post meeting experience
+With the enhanced post-meeting experience, users can easily find meeting assets through a consistent user interface across the Home, Calendar, and Hub tabs of their Zoom Workplace app. Users can view these assets through icons and thumbnails directly on event cards of their past meetings. When an event card is clicked, a new Meeting assets section appears in the small meeting card, showing thumbnails that link directly to the corresponding asset tab in the full meeting card. Meeting assets are displayed regardless of the number of attendees, including single-user meetings.
+Web app
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Enhancements to AI-generated virtual backgrounds
+Zoom makes it easier to generate a virtual background with AI, both in and out of meetings with these enhancements:
+A more prominent way to generate: Generate now sits as a tile in the backgrounds panel alongside your other options, so AI generation is easy to find and start.
+Spaces: Choose a ready-made scene like a home office, coffee shop, or tropical beach and generate an AI background in one tap, no typing required.
+A larger prompt field: Gives you room to describe your own background in more detail when you want it.
+An optional style selector: Allows you to set the look of your generated background to match the feel you want.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+AI Avatars: Expanded hardware support
+Users can access AI Avatars (Realistic and Stylized) on a wider range of devices. On Windows, supported graphics cards include NVIDIA RTX 3050 and AMD Radeon 6600.
+Windows
+Host features
+New or enhanced feature
+Instant meetings on the calendar
+Users can view instant meetings and their associated assets directly on the Calendar tab in the Zoom Workplace app and web portal. A setting to show or hide instant meetings on the calendar is available at the user level and is enabled by default. Users who do not want instant meetings displayed on their calendar can turn off this setting. The post-meeting recap pop-up for instant meetings is shown only to the meeting host, as there is a 30-second delay between meeting end and the meeting appearing on participant calendars.
+Web portal
+Windows
+macOS
+Linux
+In-meeting features
+New or enhanced feature
+Support management of screen capture capabilities for meeting content
+Account owners and admins will have the option to enable or disable users' ability to capture a screenshot during Zoom meetings. When this setting is enabled, the Zoom meeting window will be rendered inaccessible or invisible to certain print screen functions and screen capture tools on the device. This means that when users attempt to capture shared content (screens, videos, whiteboards, in-meeting chat, captions, polls, and quizzes), the Zoom window will not appear in the captured image. This helps maintain content security and prevent data loss for sensitive information shared during meetings. This feature does not prevent screen capture using mobile phones, cameras or other external techniques.
+Web portal
+Windows
+macOS
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Move breakout rooms settings into the right panel
+Users can access Breakout Rooms directly in the right panel during a meeting, replacing the previous modal window. The right panel can be split to display Breakout Rooms alongside other panel content simultaneously. Users can also pop out the Breakout Rooms panel into a separate, movable window. These layout options give users more control over their in-meeting workspace without obstructing the main meeting view.
+Web app
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Meeting summary enablement prompts on mobile
+Users who have both meeting summary and auto-start summary settings disabled and unlocked are prompted to turn on these settings from the Zoom mobile app. When scheduling a meeting, a banner appears encouraging the user to enable summaries for their hosted meetings. When viewing a summary from a meeting they attended, a similar prompt is displayed. Tapping Enable on either prompt activates both the meeting summary and auto-start summary settings across all of the user's meetings.
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Display caption speaker name
+When viewing captions, meeting participants can see the speaker's meeting display name alongside spoken text. Speaker names are pulled from the participant's current meeting display name. This allows multi-speaker meetings to identify who is speaking directly within the caption display.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Custom disclaimer for transcript
+Account owners and admins can configure a custom disclaimer specifically for Meeting transcript. The disclaimer can be enabled or disabled from the Web portal and supports custom text input, following the same configuration options as existing custom disclaimers. When transcription starts in a meeting, participants are prompted with the disclaimer and must acknowledge it before transcription proceeds. This setting is available at the account and group levels.
+Windows
+macOS
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+VDI
+New or enhanced feature
+Blocking copy and download of files in meeting chat general availability
+The ability to prevent all meeting participants from copying or downloading content uploaded to meeting chat through Zoom's interface is generally available. The restriction covers files, images, and screenshots shared by any attendee during the meeting session. This setting controls Zoom application features but cannot prevent participants from using external screen capture tools, taking photos of screens, or utilizing other methods of content capture outside the Zoom application.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Automatic audio adjustment when joining a Zoom Room meeting on multiple devices
+When a user joins the same meeting on both the Zoom desktop app and a Zoom Room, the system automatically detects both devices and mutes audio on the secondary device by default to help prevent echo and audio feedback. No user setup is required, and a clear, non-intrusive message is displayed to inform the user that audio behavior has been adjusted. Users retain the ability to manually re-enable audio on the desktop app at any time.
+Windows
+macOS
+Linux
+New or enhanced feature
+Ability to adjust playback speed for shared local video files
+Users sharing local video files (such as MP4 or MOV files) in a meeting can control playback speed from within the in-meeting video player. Playback speed options range from 0.25x to 2.0x and are accessible during an active video file share through the Advanced tab. The updated player interface is consistent with the playback speed controls found in Zoom Clips, providing a unified experience across video sharing surfaces. This change allows participants to move through video content at a pace that suits the context of their meeting.
+Windows
+macOS
+Linux
+User features
+New or enhanced feature
+Recent files and tile improvements in screen share
+When starting a screen share in a meeting, users can access recently used Zoom AI Productivity Suite documents from the Files tab in the share window. Up to six files appear, each with its document type icon, file name, folder location, and timestamp. Users can also create a new Zoom AI Productivity Suite file from the Files tab or select View all to see all their files, including those not shown in the recent list, and search for files. When a user has no files yet, the Files tab presents options to create their first one. Window tiles in the share picker display the source application's icon, and open tabs in the same browser are grouped into a single labeled tile. The three-tab picker structure, cloud-tile row, and all share-preference behavior are unchanged.
+Note: This enhancement will gradually roll out to customers.
+Windows
+macOS
+New or enhanced feature
+Push notifications for last-minute meeting schedule changes on mobile
+Users on the Zoom Workplace mobile app can receive push notifications when a meeting they are invited to is created, rescheduled, or canceled within a configurable time threshold before the start time, or when they are added to or removed from a meeting's invite list within that window. Notifications include the meeting topic, relevant time details, and a link to the calendar view for the relevant date and time. A new Meeting updates setting under Settings > Notifications & sounds > Set meeting notifications offers None, Same day, and All options, defaulting to None for existing users and Same day for new installs. Push notifications respect OS-level Do Not Disturb and Zoom's quiet hours settings; existing email notifications for changes outside the threshold window are unaffected. Note: Changes to a whole recurring meeting series will not send a push notification, but changes to an individual occurrence of a meeting series will.
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Integration features
+New or enhanced feature
+Schedule future meetings directly within Slack
+Users can schedule their future meetings directly within Slack by typing /zoom schedule. The scheduling page includes options to configure Zoom AI settings such as auto-start meeting summary, auto-start questions, select who receives the meeting summary after the meeting ends, and specify who can ask questions during the meeting. The Enable schedule meeting in Slack admin settings must be enabled to use this feature.
+Web portal
+Windows
+macOS
+Linux
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+visionOS
+Resolved an issue in meetings where profile pictures were duplicated after breakout rooms were opened
+Windows
+Resolved an issue causing inconsistent paragraph spacing in the custom message shown when turning on AI features in a meeting
+macOS
+Resolved an issue where screen sharing annotations appeared on the wrong monitor when using multiple displays
+Linux
+Resolved an issue where Ubuntu users could not properly view presentations shared through the Slides as background feature
+Linux
+Resolved an issue where My Notes did not work for meetings scheduled through the Outlook plugin
+Windows
+Resolved an issue on Ubuntu in which the auto-call feature did not use the selected video call ringtone in the desktop app settings, and instead played the default ringtone
+Linux
+Resolved an issue preventing Zoom from recognizing the latest version of Apple Keynote, blocking the Slides as background screen sharing feature
+macOS
+Resolved an issue where PowerPoint presentation mode changes were not visible to other participants when sharing the application window
+Windows
+Resolved an issue where recurring meetings were not displaying on the Home tab for iPad users
+iOS
+iOS (Intune)
+May 18, 2026
+Note: This release was originally scheduled for May 11, but is delayed by one week.
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Support automatic sign-in when joining a meeting from a web browser
+Users who are signed into the Zoom web portal and click a meeting link from a browser can be signed into the Zoom Workplace app during the meeting join flow. On the pre-meeting preview screen, users are presented with the option to sign in as the current web portal user, join without sign-in or join as another account. If the web and Zoom Workplace app sessions already share the same signed-in user, no additional prompt is displayed and the existing flow is followed. When the automatic login completes, the full app session is established, making features such as Mail, Calendar, and Docs available within the application.
+Note: Implementation will be done in phases, with deployment expected to complete on June 2026.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Host features
+New or enhanced feature
+Ability to resend a meeting summary
+Meeting hosts and summary owners can resend a meeting summary after the meeting has ended directly from the summary view. When resending, users can add or remove recipients before the summary is distributed, in addition to sending to the original recipients and host. This addresses situations where recipients were missed, email delivery failed, or stakeholders were added after the meeting concluded. The resend action is available on the summary view, reducing the need to manually forward or copy summary content outside of Zoom.
+Web portal
+New or enhanced feature
+Meeting summary enablement prompts on desktop
+Users who have both the meeting summary and auto-start summary settings disabled and unlocked at the user level are prompted to enable these settings for their hosted meetings. The prompt appears when scheduling a meeting. Clicking Enable launches the existing AI Companion onboarding widget to guide users through enabling meeting summary and its associated sub-settings. Clicking X dismisses the prompt on that specific surface, while clicking Don't show again dismisses it across all relevant surfaces on that device.
+Windows
+macOS
+Linux
+In-meeting features
+New or enhanced feature
+Enhancements to meeting transcripts and captions
+Transcript experience in meetings is improved to make viewing and saving more flexible and easier to understand. The enhancement includes:
+Higher-quality transcripts are available during meetings.
+Greater host control: Hosts decide whether Transcripts are enabled for a meeting and can manage who is allowed to view or save them.
+Participant requests: If Transcript is not enabled, participants can request that the host enable Transcripts for the meeting.
+Admin configuration: Organizations can configure transcripts to be "always on" across meetings.
+New transcript settings: Clearer host and admin controls, with existing settings migrated where technically possible.
+Clear distinction: Captions support in-meeting accessibility, while transcripts serve as the saved meeting record.
+Note: This feature will not be immediately available, as it is dependent on a backend server update currently scheduled for May 26, 2026.
+Web portal
+Windows
+macOS
+Linux
+New or enhanced feature
+Consolidate custom disclaimers
+The consolidated notice experience lets account owners and admins bring all active custom disclaimers together into a single modal shown at join rather than several notices appearing at one time.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Mail and Calendar features
+New or enhanced feature
+Enhancements to calendar features on web
+Users on Zoom Workplace desktop app and web experience will have a consistent calendar feature behavior for the meeting lifecycle. Previously, a number of inconsistencies existed between Calendar on the web and in the Zoom Workplace desktop app when performing calendar-related actions such as scheduling, editing, and managing meetings. These gaps have been addressed to bring the web experience in line with the desktop app.
+Web portal
+April 20, 2026
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Ability to configure maximum meeting duration setting for archived meetings
+Using the Set the maximum duration for archiving content setting, account owners and admins can configure a maximum meeting duration for archived meetings . They can select the duration between 5 and 16 hours in one-hour intervals. When the configured time limit is reached, regulated users automatically leave the meeting. If the host is a regulated user, the meeting ends.
+Web portal
+Note: The Enhancements to meeting transcripts and captions and Mask personal data from reports and dashboard features have been pulled from release due to issues with deployment and will be available in another upcoming release.
+March 24, 2026
+Note: This release has been delayed by 1 day and will be available on March 24, 2026.
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Zoom Huddles Beta Ending
+Starting with Zoom Workplace app version 7.0.0, users will no longer have access to Zoom Huddles as the feature reaches end of life. Users on earlier versions will retain access to Huddles for a three-month transition period, ending with the upcoming 7.1.0 release. During this transition, web portal settings will remain available for accounts that currently have Huddles enabled. All existing Huddles channels will transition to Zoom Chat channels, preserving content and conversations for users with Zoom Chat access.
+Web portal
+Windows
+macOS
+Linux
+New or enhanced feature
+Smart recognition - Simplified enrollment flow for uploading image or voice recording
+If enabled by admins, users can upload a single voice recording or image from the Smart Recognition section in the Zoom Workplace mobile app to activate multiple features across Zoom Workplace app and Zoom Rooms. These features include Smart Name Tags for voice and video, as well as personalized audio isolation. Users can also update or delete their image from the same location.
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Share video files at up to 60fps
+Users with the Enhanced Media license can share video files at up to 60 fps, making it ideal for presenting a specific video instead of sharing the entire screen. Users can select the resolution and frame rate in the share modal before choosing a file, and Zoom automatically adjusts these settings based on the source video and network conditions.
+Windows
+macOS
+Linux
+New or enhanced feature
+Consistent branding of meeting notification emails
+Zoom refreshed the visual design of meeting email templates to reflect the latest brand standards. Updates span multiple email types including registrant confirmations, host notifications, interpreter invitations, and meeting reminders. Visual changes include standardized fonts and colors, repositioned logos, updated footer content with new social media icons, and consistent button styling for meeting links. The refreshed templates maintain visual consistency across all meeting notifications.
+Web portal
+New or enhanced feature
+Appearance section added to mobile video settings
+Users can access a new dedicated Appearance section under video settings in the mobile app, available both in-meeting ( More > Settings ) and out-of-meeting ( Profile > Settings > Meetings ). The section includes four settings: Touch up my appearance, Portrait lighting, Adjust for low light, and iOS Center Stage. The new Adjust for low light setting improves video brightness in darker environments and is off by default. iOS Center Stage automatically keeps users centered in the video frame and only appears on supported iOS devices and versions.
+iOS
+iOS (Intune)
+visionOS
+In-meeting features
+New or enhanced feature
+Support Voice translator during meetings
+Account owners and admins with eligible accounts can enable Voice translator capabilities that convert translated captions into spoken audio for meeting participants. The feature integrates with existing AI-powered translated captions technology and provides automated text-to-speech services in multiple languages. This feature uses artificial intelligence to process spoken language, translate content, and generate synthetic speech in real-time. Translation quality may vary and evolve depending on language pair, audio quality, and speaking clarity. Users can customize their translation experience by selecting interpreter personas and preferred spoken languages.
+Note: Implementation will be done in phases, with beta access given to eligible accounts with limitations.
+Windows
+macOS
+New or enhanced feature
+Support custom emojis in meeting
+Meeting participants can access custom emojis in chat messages and video reactions.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+AI avatars in meetings
+Zoom introduces AI avatars that move and react like the user, offering both Realistic and Stylized options generated from a photo and animated in real time using the camera feed. The feature processes facial data to create a photorealistic digital representation. Users can create and customize their avatar from the Zoom Workplace app Settings > Video & effects > Avatars tab. Users must provide explicit consent before avatar creation. Users can switch between avatar and live video during meetings, and delete the avatar and associated data at any time.
+Windows
+macOS
+New or enhanced feature
+Enhanced in-meeting participant list status icons and better visibility of available actions
+Users can access detailed information about participant statuses through enhanced tooltip functionality in the participants list. The previous hover behavior that displayed large mute and more buttons has been replaced with a persistent layout where status icons remain visible and action buttons stay consistently displayed. Each status icon shows descriptive tooltips when hovered, indicating the current state or available action such as Muted or Video on .
+Windows
+macOS
+Linux
+New or enhanced feature
+Dynamic gallery view support for up to 49 participants
+Users can display up to 49 participants in dynamic gallery view, matching their Maximum participants per screen setting (25 or 49) in Settings > Meetings & webinars > Participant video . Previously, dynamic gallery view was limited to 9 participants regardless of this setting.
+Windows
+macOS
+Linux
+New or enhanced feature
+Browser tab sharing
+Users can share an individual Chrome or Edge browser tab during meetings without revealing their other open tabs. Presenters can select any tab from the sharing menu and only that tab is visible to participants, even if they switch away during the presentation. This feature provides presenters with greater privacy control and helps participants focus on relevant content without distractions from unrelated browser tabs.
+Windows
+macOS
+New or enhanced feature
+Blocking copy and download of files in meeting chat
+Account owners and admins can enable or disable a setting that prevents all meeting participants from copying or downloading content uploaded to meeting chat through Zoom's interface. The restriction covers files, images, and screenshots shared by any attendee during the meeting session. This setting controls Zoom application features but cannot prevent participants from using external screen capture tools, taking photos of screens, or utilizing other methods of content capture outside the Zoom application. This feature must be enabled by Zoom.
+Web app
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Automated local recording start upon host approval
+During a meeting, when participants request to start a computer recording, they see a notification explaining that computer recording will start automatically once the host approves their request. Upon host approval, the system immediately begins local recording and displays a confirmation message to the requesting participant.
+Windows
+macOS
+Linux
+New or enhanced feature
+Ability to bypass waiting room for organization accounts
+Meeting participants can bypass the waiting room when joining meetings hosted by someone within their organization. The meeting host can opt to automatically admit participants from any account connected within their organization while external participants remain subject to waiting room controls. The setting to enable waiting room bypass can be managed by the account owners and admins.
+Web app
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+3-minute caption scroll back
+Users can scroll back through captions for up to 3 minutes when captions are displayed. This enhancement allows participants to revisit earlier meeting content making it easier for users to catch up on missed content or review important information shared earlier in the conversation.
+Web app
+Windows
+macOS
+User features
+New or enhanced feature
+Support adding alternative hosts in meeting templates
+Users can add alternative hosts directly within meeting templates during the creation process. The alternative hosts are automatically applied when the template is used to schedule new meetings. This enhancement helps with the scheduling process and helps maintain meeting continuity by pre-designating backup hosts.
+Web portal
+New or enhanced feature
+Enhancements to post-meeting assets email routing
+Users can access a unified meeting management experience through an updated post-meeting assets email that routes them directly to AI Companion 3.0. The enhanced email provides a single access point where users can view all meeting assets, ask follow-up questions about their meetings, complete action items, and generate additional content using AI capabilities. Routing logic automatically directs users to AI Companion 3.0 when the web setting is enabled, or falls back to Hub or individual asset pages based on their configuration. Individual summary and recording emails are no longer sent when the consolidated assets email is delivered, though they remain supported for individual sharing scenarios. This integration creates a more efficient post-meeting workflow by centralizing asset management and enabling AI-powered meeting follow-up. Note: This feature will not be immediately available, as it is dependent on a backend server update currently scheduled for March 28, 2026.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+visionOS
+Resolved issues
+Description
+Platforms
+Resolved an issue where deleting a single cancelled meeting instance from a recurring series would incorrectly remove the entire series instead of just that one occurrence
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue where disconnecting an external monitor during a full-screen Zoom meeting would hide the window controls and position the meeting window incorrectly on Windows
+Windows
+Resolved an issue where the automated caption system was displaying incorrect language options and the user interface was not resetting properly when switching between translation and auto-captioning modes
+Windows
+macOS
+Resolved an issue where the iOS Zoom mobile client was not displaying the same scheduled meetings that appeared on the desktop client
+iOS
+iOS (Intune)
+Resolved an issue where Zoom calendar would not sync with Outlook, causing meetings to not appear and preventing date navigation
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue where meetings created on a shared Outlook calendar were not appearing in the user's Zoom meeting list
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Note: The following features have been pulled from release due to issues with deployment and will be available in another upcoming release:
+Ability to use companion audio without direct network connectivity to the Zoom Room
+Enhancements to meeting transcripts and captions
+Support auto-call for scheduled meetings on mobile devices
+February 9, 2026
+Note: This release has been delayed by 1 day and will be available on February 10, 2026.
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+AI Companion
+New or enhanced feature
+Introducing My Notes
+My notes is a new feature that replaces the previous Notes functionality with AI-powered capabilities. My notes enables users to take manual notes while AI Companion transcribes Zoom Meetings, in-person meetings, or meetings on other platforms, then expands on and helps organize key takeaways. My notes includes automatic voice activity detection when a potential meeting audio event is accessing the device microphone to deliver a notification to remind the user to start a new note, managed in the Zoom desktop app settings. All notes created with My notes can be accessed in Zoom Hub and Zoom Docs.
+Note : While this feature is generally available, it may not be accessible to all users right away, as it is being rolled out gradually.
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to post meeting prompts with AI Companion integration
+Meeting participants can access enhanced post-meeting prompts that integrate with AI Companion functionality for improved note management. When users create or edit notes during a meeting, they receive automatic AI Companion responses through compelling call-to-action prompts after the meeting concludes. The feature enables continued note usage directly within the Zoom Workplace app post-meeting.
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to meeting coach with participant engagement metrics
+The enhanced Meeting coach feature provides meeting hosts with participant engagement analytics alongside personal meeting performance metrics. The feature is accessible through a new Meeting coach tab on the post-meeting calendar card for improved discoverability, replacing the previous location under Smart recording. Hosts can view participant metrics such as talk time % for all attendees while individual meeting participants can only access their own participation metrics. The feature works with all meetings that have a compatible AI Companion meetings feature activated, such as meeting summary, in-meeting questions, or smart recordings.
+Web portal
+Windows
+macOS
+Linux
+New or enhanced feature
+AI Companion in-meeting user interface enhancements
+AI Companion in-meeting interface is redesigned to simplify how features are accessed and managed, improving feature discoverability and usability. The enhancement includes:
+AI Companion, My Notes, and Transcription are accessible from the top-right corner of the meeting window. Hovering over the icons opens feature status and menus.
+The AI Companion sparkle icon provides role-based experiences, with hosts seeing checkbox controls for meeting summary and questions, with option to start, open, and stop AI Companion. While participants can request features to be enabled.
+The My Notes (previously known as Notes) menus for host and participants are unified and accessible when user hovers on the icon. Users can either select Start taking notes or Continue taking notes , depending on the current status.
+Using the Transcription icon from the top-right corner of the meeting window, host can stop and delete transcripts. Using the same icon, participants can request the host to stop the transcription.
+Web app
+Windows
+macOS
+Linux
+New or enhanced feature
+AI Companion consent requirements for phone participants
+Account owners and admins can configure consent requirements and customize audio notifications for AI Companion (AIC) when participants join meetings via phone or audio-only connections. The system provides separate audio prompts for AIC and recording functions, with options for users to provide full consent (Press 1), join in muted listen-only mode (Press 2), or exit the meeting (Press 3). When both AIC and recording consent are required, the system processes AIC consent first before proceeding to recording notifications. Timeout scenarios automatically place users in listen-only mode for meeting continuity while maintaining compliance standards.
+Note: Implementation will be done in phases, with deployment expected to complete on February 16, 2026.
+Web portal
+General features
+New or enhanced feature
+Introducing Enhanced Media add on
+With the Enhanced Media add-on, customers can experience high quality media enhancements ideal for professional collaboration and production environment. In this release, the Enhanced Media add-on includes:
+Meetings:
+60fps high frame rate participant video streams, valuable for activities that involve smooth movement or requiring a higher degree of visual realism
+Higher bit rate participant video streams for sharper details and improved color reproduction
+1080p content sharing at 60fps, enables a smoother sharing experience while maintaining finer details for professional media review work
+High Bandwidth Mode for multiple simultaneous HD participant video streams in supported applications
+Higher quality participant video streams in gallery view on 4K displays
+Zoom Rooms
+High Bandwidth Mode for multiple simultaneous HD participant video streams in supported applications
+Higher quality participant video streams in gallery view on 4K displays
+Zoom Events
+Enhanced media features available for Meetings within Zoom Events
+Notes:
+60fps high frame rate video, 60fps content sharing, and higher bit rate streams will be available on Zoom Rooms in another upcoming release.
+Web portal
+Windows
+macOS
+Linux
+New or enhanced feature
+Full enablement of enhanced join flow for overlapping personal link names
+The enhancement to join flow for overlapping personal link names, initially launched last August 2025, is generally available for all customers and regions after being available only by request.
+With the enhanced join flow, users can join personal meeting rooms more efficiently when multiple users share the same personal link name. When there is no overlap in personal link names, users directly join the personal meeting ID (PMI). If an overlap exists with a user in the same account, they can choose to join that specific PMI or enter a full URL/meeting ID for a different one. For overlapping personal link names outside their account, users can enter either the full URL or meeting ID to join the correct meeting. This improvement helps users avoid joining incorrect meetings while protecting privacy and account information.
+Web portal
+Host features
+New or enhanced feature
+Instantly start a meeting using zoom.new
+Users can start a new meeting when they type zoom.new in their browser's address bar. The system detects user sign-in status and redirects unauthenticated users to sign in first.
+Once signed in, users are then taken to the new meeting instance, either the Workplace App when detected, or via the Web App. After joining, the host will be prompted to invite contacts into the meeting or share the invite link with others.
+Web app
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Ability to crop non-standard sized image for waiting room
+During waiting room customization, the host can crop non-standard sized images when uploading them. The feature adopts the same cropping method currently available in Webinars, allowing users to adjust and position their uploaded images more appropriately.
+Web portal
+In-meeting features
+New or enhanced feature
+Support pinning participant's video in meetings with 1000 or more participants
+All meeting participants can pin users when fewer than 1,000 attendees are present. When the meeting attendees count reaches 1,000 or more, only hosts, co-hosts, and original hosts can pin a participant's video. When multi-pin is enabled, all meeting participants can multi-pin users when fewer than 500 attendees are present, with a maximum of 9 users in total. When the meeting attendees count reaches 5,000 or more, only the host can multi-pin. Previously, pinning a video was not supported in meetings with 1000 or more participants and multi-pinning videos was not supported in meetings with 500 or more participants.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Dynamic gallery video layout
+Dynamic gallery is a new user-selectable video layout that automatically crops video tiles to focus on faces and best utilize available screen space.
+Windows
+macOS
+Linux
+New or enhanced feature
+Ability to bookmark in-meeting chat messages
+Meeting participants can bookmark in-meeting chat messages. The bookmarked meeting chat messages are accessible in the Bookmarks tab of Team Chat alongside other saved messages for centralized reference. Previously, users can only bookmark Team Chat messages.
+Windows
+macOS
+Linux
+User features
+New or enhanced feature
+Support meeting card access in web browser
+Users can access meeting card functionality using their web browser while accessing Zoom Calendar. The meeting card mirrors the client experience, providing almost all of the same features and updates available in the Zoom desktop app.
+Web app
+New or enhanced feature
+Copy meeting link option added to new meeting flyout menu
+When creating a new meeting from the Zoom desktop app's Home tab, users can click Copy meeting link allowing them to reference meeting URLs immediately after creating a meeting. Previously, the only options were Copy ID and Copy invitation .
+Windows
+macOS
+Linux
+Resolved issues
+Description
+Platforms
+Resolved an issue where users were unable to send private chat messages to the meeting host and received an error message
+iOS
+iOS (Intune)
+Resolved an issue where meetings synced from Microsoft Outlook to the mobile app were displaying incorrect dates and times, showing 1970 instead of the actual meeting date
+iOS
+iOS (Intune)
+Resolved an issue where the Zoom Workplace app would not launch when clicking on a meeting link in the Google Chrome app if the Desktop site viewing mode was enabled in the Google Chrome app
+Android
+Android (Intune)
+Resolved an issue where certain keyboard keys were not working properly during remote support sessions and the Stop remote support option was not functioning
+Linux
+Resolved an issue where the Meetings tab would randomly stop displaying scheduled meetings and require restarting the application to restore functionality
+Windows
+Resolved an issue where meetings were appearing as duplicates in the Zoom Calendar when synced from Outlook, despite only having one entry in the original calendar
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue where keyboard character input was displaying incorrectly during remote screen sharing on Ubuntu when using non-English keyboard layouts like Turkish
+Linux
+Resolved an issue where stylus cursor movements and hover effects were not being captured in Zoom recordings even though they were visible during the meeting
+Windows
+December 15, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+General features
+New or enhanced feature
+Support proximity-based room detection
+Users can wirelessly discover and connect nearby Zoom Rooms to their meetings directly from their Zoom Workplace desktop and mobile app using ultrasonic proximity signals.
+Pre-meeting experience: When clicking the Zoom Room button from the Zoom Workplace app, instead of pairing with a Zoom Room, participants will be presented with clear action-based options such as Connect to room and Share screen. It will also show your upcoming meetings with an option to Start from room if you are the meeting host or Join from room if you are a meeting participant. A list of available Zoom Rooms within range will then be displayed, prompting users to confirm which Zoom Room they prefer to use.
+In-meeting experience: If a user starts or joins a meeting from the Zoom Workplace app, they will see a button in the upper-right hand corner of the meeting window that says Room detected. If the user wishes to use a Zoom Room, they can either click Transfer to room or Connect to room.
+This feature comes with new Zoom workplace app and Web portal settings. The Zoom Workplace app Device Connection behavior when starting or transferring a meeting in the room setting is under Settings > General > Zoom Rooms. It allows you to choose if the app should automatically connect to a Zoom Room or ask you every time (selected as default).
+The Web portal settings, Allow automatic direct sharing and connecting to Zoom Rooms using ultrasonic proximity signal, allows users to automatically connect and use a nearby Zoom Room without needing to enter a meeting ID or room code. This setting is available at the account, group, and user levels and is enabled by default.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Host features
+New or enhanced feature
+Cloud recording for multi-speaker view
+Hosts can enable a new cloud recording option that captures meetings in multi-speaker view format. . The multi-speaker view automatically highlights active speakers by making their video tiles larger and more prominent in the gallery. This enhancement allows meeting recordings to better reflect the engaging and interactive experience that live meeting participants enjoy.
+Web portal
+In-meeting features
+New or enhanced feature
+Support custom emojis in meeting
+Meeting participants can access custom emoji functionality in chat messages and video reactions.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Simplified mobile in-meeting experience with redesigned toolbar and visual improvements
+Users on the Zoom Workplace mobile app can access meeting controls more efficiently through a streamlined interface that addresses previous navigation challenges. This enhancement includes:
+A fixed toolbar with 5 controls visible at the bottom of the meeting window that eliminates the need to horizontally scroll through multiple controls
+A new More menu experience for items that are not part of the toolbar
+Note : Several controls have moved to the More menu, including Raise hand, Reactions, Record, Share, and Participants.
+End / Leave option moved to meeting controls toolbar for consistency with the desktop and web apps
+Top section of the meeting window displays meeting name and additional icons, such as AI Companion, when enabled
+Simpler way to invite additional participants to the meeting
+Consolidated all real-time status indicators into a single bar to show features enabled for a meeting, such as recording, encryption, and AI Companion
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Simplified desktop in-meeting experience with enhanced meeting toolbar and controls
+The meeting toolbar has been simplified to provide a cleaner, consistent, and easier to navigate in-meeting experience. This enhancement includes:
+Simplified default in-meeting toolbar layout with essential features shown
+Improved consistency of toolbar button behaviors and expandable menus
+Consolidated host tools and meeting feature settings into the right panel
+A new More experience for features that are not shown on the default toolbar
+Support pin/unpin functionality. Users can pin an item from the More menu to the primary toolbar and unpin items from the primary toolbar.
+Note: The most recent Features used will be automatically pinned to the toolbar
+Updated meeting window left header to show meeting name and a drop-down that provides quick access to meeting information
+The in-meeting chat panel color will match the in-meeting experience, and light mode users can revert to a light in-meeting chat panel from in-meeting Settings > Display & controls > Display > Dark right panel (toggle off).
+Windows
+macOS
+Linux
+New or enhanced feature
+Pin messages in continuous meeting chats
+Hosts, co-hosts, and meeting invitees can pin important messages in the continuous meeting chat for all participants to view. Pinned messages remain visible throughout the meeting and are automatically shown to participants who join late.
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhanced guidance for QR codes and room codes in Zoom Rooms
+Users see clear contextual messages when prompted to scan QR codes or enter room codes in Zoom Rooms. Account owners and admins can enable or disable this guidance through a toggle switch in the Web portal and customize the contextual wording. This enhancement reduces user confusion and provides a more intuitive meeting room connection experience.
+Windows
+macOS
+New or enhanced feature
+Audio-only fallback for web and Linux users with screen capture protection
+When hosts disable screen capture capabilities for meetings, web and Linux users will automatically transition to an audio-only experience. This transition occurs because web browsers and Linux systems cannot support blocking of shared meeting content from screen capture tools and processes running on the device. The audio-only experience allows these users hear audio from protected meetings while maintaining the security requirements set by the meeting host. Audio only participants are identified in the meeting participant list. This feature must be enabled by Zoom.
+Web app
+Linux
+Integration features
+New or enhanced feature
+Zoom AI Companion integration with Slack
+Zoom AI Companion is available directly in Slack, enabling users to stay updated on meetings, ask follow-up questions, search the web, and get Zoom support without leaving Slack. Users can interact with AI Companion in direct messages, threads, or channels to summarize recent meetings, find key decisions and action items, check if they were mentioned, get real-time search results, and access step-by-step guidance for Zoom features.
+Windows
+macOS
+Linux
+New or enhanced feature
+Zoom for ChatGPT
+The Zoom for ChatGPT app lets users access Zoom meeting information and assets directly within ChatGPT. Users can access summaries, transcripts, recordings, and shared documents from completed meetings, and ask questions to quickly find where specific topics were discussed, including the exact moment in a meeting recording.
+Integrations
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+visionOS
+Resolved an issue with the virtual keyboard disappearing when sharing a screen on iPad
+iOS
+iOS (Intune)
+Resolved an issue with the meeting video flickering on iPad when expanding the Participants tab
+iOS
+iOS (Intune)
+Resolved an issue with the invitee list loading indefinitely when scheduling a meeting, preventing hosts from inviting participants to their meeting
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue with manual captions not recognizing a new paragraph when pressing the Enter key
+Windows
+Resolved an issue where users experienced a brief flash of the portrait image at the beginning of a recording when using the slides as background feature
+macOS
+Resolved an authentication issue when joining a meeting that required users to sign in to their Zoom accounts
+iOS (Intune)
+Android (Intune)
+Resolved an issue related to an interpreter's audio transcribed in automated captions
+Windows
+macOS
+Resolved an issue with the font on meeting notifications
+Windows
+Note: The Manage which Zoom apps can join as a participant in meetings and webinars in your organization, Support management of screen capture capabilities for meeting content, and Enhancements to meeting coach with participant engagement metrics features have been pulled from release due to issues with deployment and will be available in another upcoming release.
+November 17, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Separate waiting room controls for Personal Meeting ID meetings
+Account owners and admins can manage waiting room functionality independently for Personal Meeting ID (PMI) meetings through a dedicated configuration section in the Web Portal, Waiting Room (PMI) . They can enable waiting rooms for PMI meetings while keeping them disabled for standard meetings, or vice versa. This granular control allows organizations to apply different security policies based on meeting type and use case.
+Web portal
+General features
+New or enhanced feature
+Enhancements to trash deletion email notifications
+Users receive enhanced email notifications about recordings scheduled for permanent deletion. The updated emails include specific date ranges showing when deletions will occur within the next seven days, along with the count of recordings to be deleted. Each notification provides direct links to review recordings in trash and restore any recordings that should be preserved. The email content supports the branding system, allowing customers to customize notifications consistent with their organizational branding. Account owners and admins can specify the frequency that a user receives the deletion from trash email notification.
+Web portal
+New or enhanced feature
+Enhancements to meeting registration workflow
+Meeting registrants will receive automatic email notifications when meeting hosts update required questions on registration forms, ensuring they stay informed of changes that may require their response. Hosts will see reminder warnings when enabling required checkbox options, alerting them that this action will require all registrants to complete the registration process again. The registrant management panel provides clear visual indicators showing completion status for each registrant. This improved workflow helps ensure registrants maintain their meeting access while giving hosts transparent control over their registration requirements.
+Web portal
+New or enhanced feature
+Enhancements to auto update prompts
+Users are no longer required to auto-update their Zoom Workplace app when launching the desktop application. The auto-update prompt appears after meetings end instead of at app startup. When multiple post-meeting prompts are triggered simultaneously, the client prioritizes showing only the update prompt and suppresses the meeting recap dialog. After users dismiss the auto-update prompt five times, the standard meeting recap dialog displays instead if enabled.
+Windows
+macOS
+In-meeting features
+New or enhanced feature
+In-meeting sign-in options
+Participants who join a meeting without signing in to their Zoom account can sign in directly from the meeting window. The Sign in option is available from the upper-right corner of the meeting window, through the right-click menu on the participant's own video, and from the participant list by selecting their avatar. A pop-up window will appear to complete the sign in. The meeting session automatically refreshes without requiring the participant to leave or rejoin.
+Web app
+Windows
+macOS
+New or enhanced feature
+GIPHY integration in meeting chat
+Users can enhance their meeting chat experience by sending animated GIFs through GIPHY integration. The feature removes previous restrictions that hid GIPHY functionality when Advanced Chat Encryption was enabled. This integration allows for more expressive and engaging communication between meeting attendees.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Ability to @mention continuous meeting chat members who are not in the meeting
+During a meeting, members of the Continuous Meeting Chat (CMC) can @mention other members who are not currently participating in the meeting. CMC members can tag any other CMC member, while non-members can only tag users who are present in the meeting. For Channel Meeting CMCs, both CMC members and channel members present in the meeting can @mention channel members who are not attending. @mentioned users receive notifications according to their channel notification settings and can access the CMC to join the meeting directly from the Activity Center
+Windows
+macOS
+Linux
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+visionOS
+Resolved an issue in which the screen share dialog window displayed incorrectly or appeared garbled on Linux Ubuntu systems using Wayland
+Linux
+Resolved an issue in which the auto-call feature did not use the selected video call ringtone in the desktop app settings, and instead played the default ringtone
+Windows
+Resolved an issue in which meeting entries on the calendar were not synced correctly
+iOS
+iOS (Intune)
+Resolved an issue in which the livestreaming message displayed the generic text "This meeting content is being sent to the custom live stream service" instead of "This meeting content is being sent to {customName}"
+Android
+Android (Intune)
+Resolved an issue causing the system to freeze when joining a Zoom meeting or breakout room
+Linux
+Resolved an issue where pink lines were visible on external camera feeds while using ATEM Mini Pro
+Windows
+Resolved an issue in which channel meeting external participants were being removed from the invitee list if they were added from an external calendar
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+October 20, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+AI Companion
+New or enhanced feature
+Generation of meeting agenda with AI Companion: Web portal setting
+Account owners, admins and users can manage access to generate meeting agendas using AI Companion through the Meeting agenda generation with AI Companion setting in the Web portal. Account owners and admins can manage this setting in the Web portal at the account or group levels under Account Settings > AI Companion tab > Meeting section. If allowed within the account and not locked under the account or group level, users can control this setting under Settings > AI Companion tab > Meeting section. If enabled, users see a Generate agenda button when scheduling meetings from the Zoom Workplace app.
+Web portal
+General features
+New or enhanced feature
+Redesigned video settings interface with improved appearance controls
+Users will be able to access a redesigned video settings interface with the Camera tab renamed to Video and separate sections for camera and appearance settings. Camera settings will still include options such as HD , Original ratio , and Mirror my video preview (previously Mirror my video). Appearance settings will include Touch up my appearance , Adjust for low light , Portrait lighting , and Auto-framing .
+Windows
+macOS
+Host features
+New or enhanced feature
+Meeting host control for Smart name tags from desktop app
+Meeting hosts will have the ability to create and edit Smart name tags generated by Zoom Rooms, during a meeting, directly from their Zoom Workplace desktop app. Co-hosts will be able to edit the speaker tags as well. All Smart name tag changes sync across meeting features including closed captions, live transcripts, AI Companion, and cloud recording transcripts. If both Zoom Room users and meeting hosts make edits simultaneously, the most recent change is applied.
+Note: This feature will not be immediately available, as it is dependent on a Zoom Room release currently scheduled for November 3, 2025.
+Windows
+macOS
+Linux
+In-meeting features
+New or enhanced feature
+Optimize Slide Control with Office API
+When enabled, this feature allows the local presenter to have the ability to interact with other applications without interfering with the remote slide control for PowerPoint presentations on Windows.
+Windows
+New or enhanced feature
+Task creation from meeting chat messages
+Meeting participants can create and update tasks from the in-meeting chat using a new Tasks option. For any given meeting chat message, the meeting participant can navigate to the More menu and select Create task . A Zoom Tasks modal opens within the meeting, allowing participants to convert chat discussions into actionable items without leaving the meeting interface.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Enhancements to meeting timeout and duration experiences
+For paid users, if no activity including recording, live streaming, or additional participants are detected after 55 minutes, a 5 minute countdown modal will appear. Users can choose to extend the meeting, end it immediately, or disable the inactivity timer entirely. Users can manually disable or enable the inactivity timer from the Zoom Workplace app > Settings > Meetings & webinars > Advanced > Advanced meeting > Do not automatically end meetings after inactivity .
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+visionOS
+Resolved an issue for a subset of users that prevented them from using the gallery view grid while screen sharing when there were 5 or more participants in the meeting
+Windows
+Resolved an issue with slide control for Google Slides in the Edge browser
+macOS
+September 15, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Changed feature
+Chaperone exception for information barriers
+When creating an Information Barrier policy, account owners and admins can also designate user groups with chaperone permissions. The chaperone permissions allow the users to host meetings where participants from different information barrier groups can join together. Multiple chaperones can be present in a meeting. As long as a chaperone is present in the meeting, users from otherwise restricted groups can participate in the same session. If the chaperone leaves without another qualified chaperone present, users from information barrier groups will automatically be removed from the meeting.
+Web portal
+AI Companion
+New or enhanced feature
+Voice Recorder with AI Companion: Support smart name tags for speaker identification in voice recordings
+Account owners and admins can enable Smart Name Tags for voice support in the Zoom Workplace app, allowing automatic speaker identification in voice recordings. The feature works with both ad hoc recordings and scheduled offline events, identifying participants who have enrolled their voice profiles. The setting mirrors Zoom Rooms configuration and is controlled by the master toggle Zoom Workplace app automatic smart name tag . When enabled, the system automatically tags speakers in transcripts and summaries based on their voice profiles instead of using generic speaker labels.
+Web portal
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+General features
+New or enhanced feature
+Smart recognition - Simplified enrollment flow for uploading image or voice recording
+If enabled by admins, users can upload a single voice recording or image from the Smart Recognition section in the Zoom Workplace app or web to activate multiple features across Zoom Workplace app and Zoom Rooms. These features include Smart Name Tags for voice and video, as well as personalized audio isolation. Users can also update or delete their image from the same location.
+Web portal
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancement to voice recording speaker identification
+Users can manage speaker identification in real-time during voice-recorded meetings through manual tagging capabilities. The system displays generic speaker tags in the live transcript that you can update with actual participant names. For meetings with enrolled voice prints, the system automatically identifies and labels speakers who are listed as participants or hosts. Real-time speaker identification reduces post-meeting processing time and improves transcript accuracy in professional and collaborative environments.
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Dynamic Island support for managing meetings
+Users with supported iPhone models (iPhone 14 Pro and later) can access more meeting information through the iOS Dynamic Island and Lock Screen. The enhanced Live Activities integration displays additional meeting information including the meeting title, current speaker, number of participants, and audio/video status indicators. Users can tap on the Dynamic Island pill to return to the Zoom meeting or long press to view expanded meeting details.
+Note : iOS Dynamic Island and iOS Picture in Picture do not work concurrently. To use this feature, a user must disable Picture in Picture in iOS settings ( Settings > General > Picture in Picture ) and restart the device.
+iOS
+iOS (Intune)
+Host features
+New or enhanced feature
+Allow alternative hosts to manually reclaim host status when rejoining
+Alternative hosts can reclaim host status when rejoining meetings they were previously hosting. This feature ensures meeting continuity by preserving host assignments even when connection issues occur. When an alternative host who was acting as the meeting host disconnects and then rejoins, they must manually reclaim host status.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+In-meeting features
+New or enhanced feature
+Support video auto framing for meeting participants
+With the video auto-framing feature, meeting participants are automatically kept centered in the camera view as the technology detects and adjusts to their movements. The auto-framing capability works with both standard in-built laptop cameras and external webcams, removing the need for manual camera adjustments when participants change position. This ensures a consistent and professional visual presence is maintained throughout Zoom Meetings.
+Windows
+macOS
+New or enhanced feature
+Simplified meeting transfer from Zoom Workplace mobile app to Zoom Rooms
+Users can transfer ongoing meeting from their Zoom Workplace mobile app to a Zoom Room through a simplified one-tap process. When accessing the active meeting interface, users will see a Transfer to Zoom Room button that opens a modal or slide-up panel showing nearby available rooms. The feature leverages proximity detection to automatically display nearby rooms, while also providing an option to manually search for specific rooms if needed.
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Expanded hand gesture options for meeting reactions
+Users can access a broader range of hand gesture recognition capabilities on Zoom Workplace desktop app. The expanded gesture set includes heart/love (forming a heart with both hands), celebrate(two thumbs up), ok, and thumbs down, in addition to the existing raise hand and thumbs up gestures.
+Windows
+macOS
+New or enhanced feature
+Enhancements to watermark controls
+Hosts can control watermark visibility separately for shared content and video feeds during meetings. The watermark setting can be enabled or disabled for screen sharing and video independently, regardless of the default user-level configuration. If there are signed-out users in a meeting, watermark controls remain unavailable. For meetings with only authenticated users, hosts can enable watermark settings while automatically restricting the meeting to authenticated users only.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+visionOS
+New or enhanced feature
+Enhancement to make microphone modes easily accessible
+Users can switch microphone modes from the audio flyout. They can switch between default noise removal, personalized audio isolation and original sound for music. The centralized audio controls help users to easily switch mode, from a noisy office environment that isolates their voice to a private music lesson where they need to hear every note.
+Windows
+macOS
+Linux
+User features
+New or enhanced feature
+Running late notification option
+With the running late notification feature, users in a current Zoom Meeting can notify participants of an upcoming meeting that they will be late. When selected, the system automatically sends a pre-formatted message to participants in the upcoming Zoom Meeting. Please note that users must have Zoom meeting notifications turned on in order to use this feature.
+Windows
+macOS
+New or enhanced feature
+Enhancements to post-meeting feedback pop-up
+Users will experience a redesigned post-meeting interface with improved navigation to meeting resources. The enhanced pop-up features more intuitive entry points to access AI Companion, continuous meeting chat, and other meeting assets enabled for the participants.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved issues
+Description
+Platforms
+Resolved an issue where participants were unable to start computer recording using the keyboard shortcut ALT + R when another participant was already computer recording
+Windows
+Resolved an issue with gallery view where the bottom video tiles kept switching back and forth when users were accessing meetings from iPad devices
+iOS
+iOS (Intune)
+Resolved an issue in which the video positions during custom immersive views were not retained after screen sharing
+Windows
+Resolved an issue that resulted in an SSO authentication loop when joining concurrent meetings
+macOS
+Resolved an issue when joining meetings with personal links
+Linux
+September 8, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+New or enhanced feature
+Continuous Meeting Chat sync in Microsoft Teams integration
+Continuous Meeting Chat sync is now available for Zoom meetings scheduled through the Microsoft Teams integration. When a user schedules a non-PMI meeting in Microsoft Teams integration, a dedicated group chat is created in Microsoft Teams and includes all meeting participants. Admins can configure archiving and enable this feature at the account level. This group chat synchronizes Zoom meeting chat messages, allowing participants to continue the conversation before, during, and after the meeting. This feature is available if Continuous Meeting Chat is enabled in Zoom web portal and Microsoft Teams integration.
+Web portal
+Windows
+macOS
+Linux
+New or enhanced feature
+New Zoom Meetings category in Slack integration
+A new Zoom Meetings category is now available in Slack for users with the Zoom Slack integration. This category automatically organizes private, post-meeting channels created when Zoom meetings are scheduled or started in Slack. Each channel includes meeting content such as chat history, transcripts, summaries, files, and AI Companion features when enabled. Channels follow a consistent naming convention, automatically add internal participants, and are archived based on Zoom retention settings. This feature is controlled by an admin setting in Slack.
+Web portal
+Windows
+macOS
+Linux
+August 18, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+AI Companion
+New or enhanced feature
+Meeting scheduling conflict resolution with AI Companion
+When scheduling a meeting, AI Companion can assist the host with resolving time and date conflicts before sending the meeting invite. AI Companion will actively monitor participant availability, identifies optimal meeting times, and coordinates with conflicting invitees via email or team chat to find suitable alternatives. Hosts receive notifications when their input is needed and can track coordination progress through the AI Companion panel.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+General features
+Changes to existing features
+Support archiving for hosts joining via PTSN and SIP audio
+Hosts starting audio conferences or joining meetings via dial-in audio will now have their meetings archived when they enter their host key during the meeting.
+Web portal
+New or enhanced feature
+Enhancements to joining personal meeting rooms
+Users can join personal meeting rooms more efficiently when multiple users share the same personal link name. When there is no overlap in personal link names, users directly join the personal meeting ID (PMI). If an overlap exists with a user in the same account, they can choose to join that specific PMI or enter a full URL/meeting ID for a different one. For overlapping personal link names outside their account, users can enter either the full URL or meeting ID to join the correct meeting. This improvement helps users avoid joining incorrect meetings while protecting privacy and account information.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Ability to select phone number masking pattern
+When masking phone number of users dialing into a meeting, account owners and admins can choose from new masking patterns. Options include the default pattern, masking the first five digits, or masking all digits except the last four. This can be managed in the Web Portal under the Audio Conferencing tab > Mask phone number in the participant list. This setting is available at the account, group, and user levels.
+Web portal
+User features
+New or enhanced feature
+Support 5G network slicing for meetings
+Users connecting to Zoom Meetings on Android devices can leverage 5G network slicing technology for superior video performance. The feature helps maintain sustained connectivity in both light and dense environments, from cell tower proximity to edge coverage areas. This implementation matches existing iOS capabilities that use mobile device management for high-priority applications. The feature operates transparently with cellular rate plans and requires no user intervention.
+Notes:
+Network slicing is a way for operators to slice network resources to provide optimum traffic routes between source and destination.
+A cellular service provider subscription is required.
+Android
+Android (Intune)
+New or enhanced feature
+Enhancement to camera anchor in Vision Pro
+Users joining meetings through Vision Pro can maintain consistent eye contact with meeting participants through an improved camera anchor system. The camera anchor remains fixed to the main meeting window that displays participant views, even when switching between multiple windows. When users look at other participants, their Persona maintains proper eye contact alignment, creating a more natural interaction experience. This enhancement leverages Apple's latest cameraAnchor API for visionOS to deliver more engaging and realistic virtual interactions.
+visionOS
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue for a subset of users in which meetings disappeared from the Meetings tab after several refreshes
+Windows
+Resolved an issue in which some users attending external meetings were directed to an external SSO sign-in that blocked them from using their organization credentials to join the meeting or sign in to the desktop app
+Windows
+Resolved an issue for a subset of users receiving meeting start notifications for declined meetings
+Windows
+Resolved an issue in which instant meetings and no fixed time meetings incorrectly showed meeting duration in the Meeting info tab during a live meeting
+Windows
+macOS
+Linux
+Resolved an issue in which the audio in Zoom meetings occasionally became distorted when other participants were speaking
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved an issue in which meeting hosts received an inaccurate meeting capacity pop-up due to the account they were signed in to
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Notes:
+The Web-based scheduling experience on mobile Home tab feature has been pulled from release due to issues with deployment and will be available in an upcoming release.
+The Allow co-hosts & alternative hosts to manage meeting summaries and recordings feature was rolled back due to performance issues.
+July 14, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Admin features
+New or enhanced feature
+Reporting for billable hours tracking
+Account owners and admins can generate reports on billable hours for meetings and phone calls through the Zoom web portal. Only accounts with rights to billable hours feature can access billable hours reports.
+Web portal
+New or enhanced feature
+Lock waiting room customization options
+Account owners and admins can lock the Customize waiting room sub-setting within Waiting Room Options at the account and group levels in the Zoom web portal, to prevent users from customizing waiting room options for meetings they host. When Customize waiting room is locked, users are prevented from adding their own custom logos, videos, and branding elements to their waiting room settings. This granular control helps organizations maintain consistent branding while giving users flexibility to manage their waiting room functionality.
+Web portal
+New or enhanced feature
+Enhancement to waiting room settings for invited participants
+Account owners and admins can allow meeting invitees to bypass the waiting room by selecting the check box Users not on the meeting invite within Waiting Room Options on the web portal. When enabled, participants who receive meeting invitations through their calendar integration can directly join meetings without waiting in the waiting room. This setting is managed through the Zoom web portal. This enhancement streamlines the meeting joining process for participants, reducing delays in starting meetings.
+Web portal
+New or enhanced feature
+Allow in-meeting questions with AI Companion to be archived
+For accounts with Meeting Archiving and meeting questions with AI Companion enabled, account owners and admins can include in-meeting questions with AI Companion to be archived. Archiving includes hero prompts, user queries, responses, and interaction feedback like thumbs up/down generated by internal regulated users. An archival notification disclaimer appears to inform users when their conversations are being archived.
+Web app
+Windows
+macOS
+Linux
+AI Companion
+New or enhanced feature
+Enhancements to custom AI Companion consent notices on mobile devices
+Participants on the mobile app can view and respond to AI Companion consent notices during meetings. When a host requires consent, participants must acknowledge the notice before they can use their microphone and camera. Participants who do not provide consent can remain in the meeting with their audio muted and camera off. The notice includes a dismiss option that allows users to dismiss the consent notice and remain in the meeting with their audio and camera off. This enhancement provides a consistent consent experience across desktop and mobile platforms.
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Enhancement to Smart Recording with AI Companion transcript availability for playback
+Users can access Smart Recording with AI Companion features including highlights, summary, smart chapters, next steps, and meeting coach without requiring a meeting transcript to be displayed with the cloud recording on the playback page. The AI features remain functional and accessible independently of the transcript availability, improving the flexibility and usability of AI-powered meeting features.
+Windows
+macOS
+Linux
+General features
+New or enhanced feature
+Support for personalized audio isolation on iPads
+Personalized audio isolation mode is available on iPad devices. Personalized audio isolation enhances the meeting experience by enabling clear conversations even in loud environments with background talkers. Users can enable or disable this mode from the Audio section in their Zoom mobile app settings. Users need to record a voice print to use personalized audio isolation on mobile including iPad.
+iOS
+iOS (Intune)
+New or enhanced feature
+Expanded language support for voice recorder with multi-language detection and transcription
+Users can access voice recorder functionality across different languages. The feature automatically detects the speaking language during recording and allows users to switch languages if the detected language differs from the configured setting. Transcripts and summaries are generated in the primarily spoken language, even if initially configured differently. Supported languages for this release includes English, French, Italian, Chinese, Arabic, Spanish and Indonesian.
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Enhancements to joining personal meeting rooms
+Users can join personal meeting rooms more efficiently when multiple users share the same personal link name. When there is no overlap in personal link names, users directly join the personal meeting ID (PMI). If an overlap exists with a user in the same account, they can choose to join that specific PMI or enter a full URL/meeting ID for a different one. For overlapping personal link names outside their account, users can enter either the full URL or meeting ID to join the correct meeting. This improvement helps users avoid joining incorrect meetings while protecting privacy and account information.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Enhancements to audio settings in meetings
+Users can access and modify microphone modes more efficiently before or during a meeting through an improved audio menu. The redesigned interface provides quick access to microphone modes: Noise removal, Personalized audio isolation, and Original sound for musicians. This streamlined approach helps ensure optimal audio quality throughout meetings.
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Enhancement to meeting summary sharing with link access permissions
+Users can share meeting summaries using link access permissions, similar to how recordings and Zoom Docs are shared. The unified sharing system ensures that permission changes made through any entry point, such as Calendar, web portal, or meeting summaries, are automatically synced. Link access for meeting summaries enables users to share content more efficiently with a wider audience while maintaining control over access permissions.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+In-meeting features
+New or enhanced feature
+Host controls for managing participant speaking languages and translations
+Meeting hosts can adjust the speaking language settings for any individual participant when any participant in the meeting has Translations enabled. When Translations is active, participants retain their own speaking language settings, which can sometimes conflict with default caption language updates. The host can access this control through the participant list drop-down menu, allowing them to modify language settings in main meeting rooms. This feature helps hosts resolve situations where transcriptions become inaccurate due to mismatched language settings, improving the overall translation and captioning experience for all participants.
+Windows
+macOS
+New or enhanced feature
+Enhancements to screen share presenter layouts
+Users can access screen share presenter layouts through an improved interface in the Share modal. The updated Share modal features clearer layout options to help users apply a presenter layout to any type of screen share. The presenter toolbar has a new layout button and modal to help presenters adjust or add a presenter layout to an existing screen share. The three-dot menu for each share tab in the meeting window provides an additional way to manage layouts during active sharing sessions. These improvements make it easier for users to enhance their presentations with professional-looking layouts when they start a screen share or while presenting.
+Note : The ability to adjust the presenter layout from the screen share preview image on the presenter toolbar has been removed, and the updated presenter layout feature in the Share modal cannot be hidden.
+Windows
+macOS
+New or enhanced feature
+Enhancement to gallery view for 3-5 person meetings on mobile
+Meeting participants on the mobile app can experience an improved gallery view layout that better utilizes available screen space in meetings with 3-5 participants. The new design displays equally-sized video tiles that are larger compared to the previous layout, moving away from the traditional speaker view format where one participant appears larger than others. The toolbar's behavior adapts based on display settings, maintaining separation from video tiles in always-on mode or allowing overlay in fade mode. This enhancement delivers a more balanced and visually appealing gallery view.
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+visionOS
+Resolved an issue with screen sharing not working
+Linux
+Resolved an issue that caused incorrect video layout in immersive view after screen sharing ended
+Windows
+Resolved an issue for a subset of users regarding inconsistent mute and unmute options when joining a meeting with an AI Companion disclaimer
+Windows
+macOS
+Resolved an issue regarding inaccurate watermark transparency
+Android
+Android (Intune)
+Note: The Meeting scheduling conflict resolution with AI Companion feature has been pulled from release due to issues with deployment and will be available in another upcoming release.
+June 17, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+Changed feature
+Changes to existing in-meeting Web portal settings
+Features such as animated reactions, gallery view saving and sorting, and stereo audio selection are enabled by default and can be managed directly within the Zoom Workplace app. Their corresponding settings have been removed from the Web portal:
+Animated reactions
+Save Gallery View
+Sort Gallery View
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Changed feature
+Align in-meeting emoji reactions with Team Chat
+Users can access the same standard set of emojis in meeting reactions that are available in Team Chat. The unified emoji set provides consistency between in-meeting reactions and Team Chat interactions, ensuring users have access to familiar expressions across both environments.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Ability to rename voice recordings
+Users can rename voice recordings from the meeting and calendar tabs on mobile apps and calendar cards on desktop app. This helps users better organize and locate their voice recordings, improving file management efficiency.
+Windows
+macOS
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Efficiency mode for Windows devices
+Users with lower-end Windows machines can enable efficiency mode to optimize their Zoom experience. This mode automatically:
+Turns on hardware acceleration for sending and receiving video
+Limits max send & receive & capture video to 360p 30fps
+Limits max share send & capture to 1080p 5fps, limit max share receive to 5fps
+Disables video share (optimize for video clip)
+Efficiency mode helps ensure reliable audio, stable video, and smoother content sharing on devices with limited resources. Account owners and admins can manage this setting in the Web portal at the account or group levels under the Meeting tab > In Meeting (Advanced) section > Turn on efficiency mode toggle. If allowed within the account and not locked under the account or group levels, users can control this setting in the Zoom Workplace app when they go to their profile picture, then Settings > Meetings & webinars > Performance > Turn on efficiency mode toggle.
+Windows
+New or enhanced feature
+Generation of meeting agenda with AI Companion
+Meeting hosts can generate meeting agendas and capture live notes with the help of AI Companion. When scheduling a meeting, the host can generate an agenda using AI Companion, which actively provides suggestions and updates throughout the meeting. During the meeting, AI Companion helps the host maintain and update the agenda in real-time, and the host can grant participants edit access to adjust it based on ongoing discussions. The host can also turn on live notes during the meeting, where AI Companion creates a real-time meeting summary that participants can view during and after the meeting. Live notes can also be adjusted during and after the meeting. Post-meeting, both agenda and live notes can be shared and accessed and edited in Zoom Docs.
+Windows
+macOS
+Linux
+New or enhanced feature
+Far-end audio control for participants
+Account owners and admins can enable Far-End Audio Control (FEAC) settings, allowing meeting participants to control another participant's audio during a meeting. This includes adjusting microphone levels, speaker volume, and mute status.Participants can request audio control from either the Zoom Workplace app or Zoom Rooms. FEAC also supports auto-accept functionality, which can be configured by admins via user-based permissions. Participants can choose to auto-accept FEAC requests during a meeting or by adding trusted contacts to their Audio Control Group.
+Notes:
+For FEAC and auto-accept to function, both the requester and the participant granting control must have FEAC enabled in their settings.
+For Zoom Rooms, account owners and admins can configure auto-accept settings at the account, location, or room level.
+Windows
+macOS
+New or enhanced feature
+Auto-Call for opted-in meeting attendees
+The Auto-Call for Zoom Meetings feature helps meeting attendees who opt in avoid missing important meetings by automatically receiving a call when the meeting begins. This applies regardless of whether the host has enabled the feature for that meeting or if it's for an external meeting. Users can manage their Auto-Call settings in the Zoom Workplace app under the General tab, where they can select the Automatically receive a call when a scheduled meeting starts check box to opt in.
+Windows
+macOS
+New or enhanced feature
+Enhancements to emoji reactions with collaborative effects and custom designs
+The emoji reactions will be displayed more prominently across the meeting screen instead of being confined to individual video tiles. When multiple participants use the same emoji simultaneously, special effects appear to create a shared experience. Additionally, the emoji reactions will automatically disappear more quickly to improve the user experience.
+Windows
+macOS
+Linux
+New or enhanced feature
+Enhancements to captions and transcripts language support
+Users can access improved language detection and specification capabilities for captions and transcripts in Zoom Meetings. Users can customize caption settings with a new default mode, drag captions outside the meeting window, and resize the caption display. These enhancements enable clearer communication in multilingual meetings and improve accessibility for all participants.
+Windows
+macOS
+New or enhanced feature
+Enhancement to ultrasonic proximity sharing controls
+Account owners and admins can control ultrasonic proximity settings for direct sharing and pairing separately from Zoom Rooms settings. The new setting is available under Settings > General tab in the Other section at the account, group, and user levels. When enabled, users can share screens, start meetings, switch meetings in progress, open whiteboards, or send phone calls from their devices to Zoom Rooms without entering meeting IDs or sharing keys. The setting is enabled by default for new accounts to maintain existing functionality.
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+New or enhanced feature
+Automated captions on device
+Users can experience automated captions generated on eligible devices. This means that for some meetings with lower internet connectivity or lower quality audio, users can still receive reliable captions. This capability depends on the Automated captions setting being enabled in the Zoom web portal. Minimum device requirements include: Windows devices with Intel 11th Gen CPU or higher and 6 cores or higher, Windows devices equipped with AMD Ryzen 7 or higher and having 6 cores or higher, or macOS devices with Apple silicon of M2 or higher.
+Note: This feature will not be immediately available, as it is dependent on a backend server update currently scheduled for June 30, 2025.
+Windows
+macOS
+Resolved issues
+Description
+Platforms
+Resolved an issue that prevented users from clicking any other options when using the spotlight annotation tool while screen sharing
+Windows
+Resolved an issue with a breakout room automatically ending after it was set to end at 10 minutes due to a participant's device settings
+Windows
+Resolved an issue with the Zoom Workplace app persistently crashing during meetings
+Windows
+Resolved an issue in which the previously-selected gallery view was not being respected after screen sharing ends
+iOS
+iOS (Intune)
+Resolved an issue that prevented customers from pasting the meeting passcode when joining a meeting from the Home tab
+Windows
+Resolved an issue regarding scheduling recurring meetings with no fixed time
+iOS
+iOS (Intune)
+Resolved an issue where a black screen was displayed instead of showing spotlighted speakers
+Linux
+Resolved an issue where meeting participants receive a notification that says, "[X] minutes past the meeting scheduled time" after the meeting has already ended
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+Note: The Non-verbal feedback and Allow use of end-to-end encryption settings were not removed from the web portal in this release due to issues with deployment, and will be changed in an upcoming release.
+June 4, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+New or enhanced feature
+Support in-meeting sub-group chat
+Participants can collaborate more effectively during meetings without interrupting the main session by using sub-group chats. This feature allows participants to have side conversations, such as presenters coordinating program flow, without involving the entire meeting. A participant can create a sub-group chat within the meeting chat and manage members by clicking on the New Chat icon and selecting the name of participants that will be part of the new chat group. After the sub-group chat is created, participants can start sending messages and replies within the sub-group chat thread. Participants must be on Zoom Workplace app version 6.2.10 or higher to create and be added to in-meeting sub-group chats.
+Windows
+macOS
+Linux
+iOS
+Android
+May 19, 2025
+New, enhanced, and changed features
+Type
+Feature title
+Description
+Platforms
+New or enhanced feature
+Billable hours tracking in meetings
+In addition to phone calls, customers can track and manage billable hours for meetings. Account owners and admins can enable or disable the Track billable hours setting in the Web Portal under the General tab in the Other section. They can also configure it to manually start and stop tracking billable hours or enable automatic tracking. Client codes can be assigned, billing notes during or after a meeting can be added, and billable hours reports can be downloaded directly from Contacts . This setting is available at the account, group, and user levels. Note: This feature is only available to online paid customers and must be enabled by Zoom.
+Windows
+macOS
+New or enhanced feature
+Ability to use slides as meeting presentation backgrounds
+Users can select a PowerPoint or Keynote slide deck to be presented in the background. Users can navigate through their uploaded slide deck images while presenting, and adjust the size and location of their webcam video. The feature is available to Free, Pro, and Enterprise users. This enhancement provides presenters with a flexible way to create engaging visual presentations while maintaining speaker presence on screen.
+Windows
+macOS
+Linux
+New or enhanced feature
+Ability to choose the meeting waiting room default screen
+When the waiting room is enabled, participants see a default screen unless account owners, admins, or hosts customize it . This screen may change over time to reflect Zoom's latest products or features - for example, switching from the Zoom Workplace image to the AI Companion image. With this release, customers can choose to keep the Zoom Workplace image or use the AI Companion image as the default screen shown in the waiting room.Account owners and admins can manage this setting at the account or group levels under the Meeting tab > Security section > Waiting Room Options > Customize Waiting Room . If allowed within the account, the host can also change this setting for their personal use under Settings > Meeting tab > Security section > Waiting Room Options > Customize Waiting Room .This feature will be added to feature release controls.
+Web portal
+Windows
+macOS
+iOS
+Android
+New or enhanced feature
+Enhancement to spotlighted tab display
+When sharing multiple screens simultaneously during a meeting, participants can distinguish spotlighted tabs through a newly designed visual pill that appears next to the selected tab. The spotlight functionality has been refined to work seamlessly with existing gradients and color schemes in the interface.
+Windows
+macOS
+Linux
+New or enhanced feature
+In-meeting half-panel display mode
+For multitasking efficiency during meetings, users can view multiple side panels simultaneously through a new half-panel display mode in the Zoom desktop app. When in half-panel mode, users can toggle between AI Companion panel + Participants list or AI Companion panel + Meeting chat or Continuous Meeting Chat (CMC). The interface automatically optimizes space by hiding suggested prompts in the AI Companion panel. This enhancement allows users to access AI Companion features while maintaining visibility of other in-meeting toolbar options such as Participants list and Team Chat.
+Note: The half panel mode may not be supported on all screen sizes or when resolution scales.
+Windows
+macOS
+New or enhanced feature
+AI Meeting Summary in Slack integration
+This update adds a post-meeting summary feature to the Zoom integration in Slack. After a Zoom meeting ends, a Zoom AI meeting summary link will automatically appear in the Slack Zoom bot. To use this feature:
+Zoom AI Companion must be enabled.
+The Insert meeting details option in Slack admin settings must be turned on (enabled by default).
+Clicking the link opens the AI-generated summary directly in Slack. Users can continue interacting with Zoom AI Companion via a deep link to the Zoom app included in the summary.
+Web portal
+Windows
+macOS
+Linux
+New or enhanced feature
+AI Meeting Summary in Microsoft Teams
+This update adds a post-meeting summary feature to the Zoom integration in Microsoft Teams. After a Zoom meeting ends, a View meeting insights with AI Companion link will automatically appear in the Microsoft Teams meeting card. To use this feature:
+Zoom AI Companion must be enabled.
+The Insert meeting details option in Zoom web settings must be turned on (enabled by default).
+Clicking the link opens the AI-generated summary directly in Teams. Users can continue interacting with Zoom AI Companion via a deep link to the Zoom app included in the summary.
+Web portal
+Windows
+macOS
+Linux
+Resolved issues
+Description
+Platforms
+Minor bug fixes
+Web portal
+Resolved an issue where meeting summaries accessed through Meetings > Attachment did not consistently follow the IP Address Access Control settings applied in AI Companion
+Web portal
+Resolved an issue where editing a Personal Meeting ID with Waiting Room enabled would automatically enable a passcode, even when Join Before Host was turned off
+Web portal
+Resolved an issue where the display and behavior of upcoming meetings appeared inconsistent in the user interface
+Web portal
+Resolved an issue where the Meeting tab was changed to Calendar without prior notice, due to an automatic release of the Merge Meetings and Calendar Tabs setting following a release track transition
+Web portal
+Resolved an issue where the generated registration report displayed only one registrant despite the web UI showing 24 registrants
+Web portal
+Resolved an issue where AI Companion Meeting Summary and In-Meeting Ask Questions features did not return relevant responses due to incomplete meeting context
+Web portal
+Resolved an issue that caused a significant delay when launching the Zoom app from the browser to join a meeting
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+visionOS
+Resolved an issue where the auto-call feature only worked once per meeting and failed to trigger again after the meeting time was modified
+Windows
+macOS
+Linux
+iOS
+iOS (Intune)
+Android
+Android (Intune)
+visionOS
+Resolved an issue where the ALT key remained stuck during screen sharing and remote control sessions
+Windows
+Resolved an issue where local recording stopped immediately after being manually started by the host
+macOS
+Resolved an issue where screen sharing stopped when resizing a window
+Linux
+Notes:
+The Auto-Call for opted-in meeting attendees feature has been pulled from release due to issues with deployment and will be available in another upcoming release.
+For meeting-related release notes before May 19, 2025, refer to the release notes for the Zoom Workplace app.

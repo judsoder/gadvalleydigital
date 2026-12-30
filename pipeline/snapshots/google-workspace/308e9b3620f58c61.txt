@@ -1,0 +1,131 @@
+Control Workspace Intelligence for generative AI features
+Supported editions for this feature: Business Starter, Business Standard,
+Business Plus, Enterprise Standard, Enterprise Plus, Education Plus, Frontline
+Plus, Enterprise Essentials, Enterprise Essentials Plus, Nonprofits. Also
+supported in the AI Expanded Access, Google AI
+Pro for Education, and Teaching and Learning add-ons.
+Compare your edition
+Note: If your organization uses the
+team plan in Gemini for business included with
+Google Workspace or manages AI settings in the
+Gemini Admin console at gemini.admin.google.com, you can
+configure:
+Workspace Intelligence data sources:
+Calendar
+Drive and Docs
+Gmail
+Google Chat
+Tasks
+Default Workspace data access settings
+Workspace data-sharing and grounding approval rules for
+agents
+For details, go to Connect Google apps and third-party
+data, Control feature access and sharing
+settings, or About the
+Gemini Admin console.
+Workspace Intelligence finds content across apps to give Gemini in Workspace
+deeper context so it can provide more helpful and relevant generative AI
+experiences.
+As an administrator, you can enable or disable which Workspace services can be
+actively searched to power generative AI features within Workspace for users in
+your organization. Supported services include:
+Gmail
+Drive and Docs (includes Sheets, Slides, PDFs, Images, Vids, and more)
+Calendar
+Chat
+Tasks
+The default setting for each source is on. If you turn a source off or on,
+the change may require up to 48 hours to take effect.
+How Workspace Intelligence uses your data
+Workspace Intelligence uses your Google Workspace data to help generative AI
+features understand your organization's unique information. For example,
+Workspace Intelligence might use details from your emails, documents, or
+calendar events to provide smarter responses and suggestions.
+Workspace Intelligence underpins many Gemini uses across Workspace, including:
+Gemini in the side panel of Gmail, Docs, Sheets, Slides, Drive, and Chat
+Help me write in Gmail and Docs
+Take notes for me in Meet
+For example, imagine you need to send your manager an update on "Project X." You
+ask Gemini in Docs, and Workspace Intelligence will consult all relevant data.
+This includes your meeting notes, documentation, and chat discussions related to
+Project X. Gemini produces a draft report in seconds, with full citations.
+These changes align with our existing data handling practices and privacy
+commitments. AI features respect user-level content access, ensuring that
+responses are grounded only in content that a user already has permission to
+view. Your data is never used to train generative AI models or for advertising
+purposes.
+Turn Workspace Intelligence on or off in a Google service
+You can choose which Workspace services can contribute to Workspace
+Intelligence.
+In the Google Admin console, go to Menu
+AI and agents
+Settings
+Gemini in Workspace.
+You must be signed in as a super administrator for this task.
+Click the Workspace Intelligence panel.
+(Optional) To apply the setting only to some users, at the side, select an organizational unit (often used for departments) or configuration group (advanced).
+Group settings override organizational units. Learn more
+Click Edit next to the service you want to
+enable or disable.
+Click On or Off, and then click Save.
+When Workspace Intelligence is turned off
+If you turn off Workspace Intelligence for a data source, generative AI features
+won't actively search for content from the disabled source. However, when
+referencing specific Google Workspace content, including Drive files, emails,
+and Chat messages, Gemini may ground its responses using that content, even if
+the corresponding product is disabled as a data source for Workspace
+Intelligence. For example, if you turn Drive off as a source, users can ask
+Gemini about specific files.
+Gemini will consult these files, but it won't actively search for other files.
+Note: Turning off data sources limits Gemini's effectiveness. In some cases,
+users may lose access to specific AI features. For example:
+If Gmail is disabled as a source, users may lose access to AI
+Overviews in Gmail search.
+Users may also lose access to AI
+Inbox.
+If Calendar is disabled as a source, Gemini might not be able to read
+calendars or schedule events in other Workspace services.
+If Drive and Docs is disabled as a source, the Drive projects feature may no
+longer be available.
+Important notes about Workspace Intelligence
+It might take up to 48 hours for changes to fully take effect.
+This setting controls the use of these sources for the use of Gemini in
+Workspace. It does not govern use of these sources for Gemini for Education,
+Gemini App, Gemini Notebook or any additional
+services.
+These are controlled by other user or administrator settings.
+Some user-level data preferences also govern whether a source may be used by
+Workspace Intelligence. For example, if a source is turned on in the Admin
+console, an individual user can still turn off Workspace smart
+features to disable all
+Gemini in Workspace features, including Workspace Intelligence.
+Access to data sources is also controlled by your organization's Data Loss
+Prevention (DLP) rules.
+This setting manages the data sources available to Workspace Intelligence.
+Google may change how specific AI features use Workspace Intelligence data
+sources. Over time, certain data sources may transition from being optional
+enhancements for a given feature to essential requirements, just as
+essential requirements may become optional.
+Additionally, Google might make changes to AI features that result in a
+limited or degraded experience when Workspace Intelligence doesn't have
+access to required data sources.
+When using a Gemini feature, the currently-active content is also available
+to provide a better answer. For example, if you open a document in Google
+Docs and ask Gemini a question in the side panel, it will be able to
+consider content in that document and provide a more relevant response, even
+if Drive and Docs is disabled as a data source.
+Most editions include the ability to control access to
+Workspace Intelligence. However, there are exceptions:
+Workspace Intelligence features aren't supported in Education
+Fundamentals and Education Standard.
+Customers with Workspace Essentials Starter and Workspace Individual
+don't have access to the Admin console. They can't control access to
+data sources.
+Google Workspace for Education users under the age of 18 can't use Workspace
+Intelligence. When Workspace Intelligence is enabled for a user over the age
+of 18, note that it can access data shared with that user (like Google Drive
+files and Chat messages) regardless of whether the sharing user has access
+to Workspace Intelligence.
+Learn how to control access to Google services by age.
+Need to tell us more?
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-17 UTC."],[],[]]

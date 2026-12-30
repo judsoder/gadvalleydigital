@@ -1,0 +1,81 @@
+Account owners and admins can enable meeting questions with AI feature. Meeting questions use AI technology, which may include third-party models, to let meeting participants quickly catch up and get clarity during a meeting without interrupting it. Meeting participants can ask questions about the content of the meeting based on the meeting speech to text data. Questions can only be answered if the content was discussed while Zoom AI is active in the current meeting.
+Preset questions are provided, such as "Catch me up", "Was my name mentioned?", and "What are the action items?", which can be useful for catching up when you join late or return after stepping away from the meeting. More specific custom questions are also possible, like "Was a date agreed on?" and "Was there a decision on the name?".
+Learn more about asking in-meeting questions with AI and how Zoom AI features handle your data.
+For language availability, review the supported languages for Zoom AI features.
+Requirements for enabling and disabling meeting questions with AI
+A Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, or A Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, or Enterprise Bundle account
+Account owner, admin privileges, or any custom role that has access to modify account settings
+Notes:
+Meeting questions may not be available for select verticals and select regional customers.
+Using Meeting questions requires being a Licensed user on these account types.
+Limitations of meeting questions with AI
+If you have set your pronouns in your Zoom profile, the Zoom AI will use those pronouns when referring to you. If you do not set your pronouns or choose not to share them in the meeting, the pronouns chosen by the Large Language Model (LLM) will be used instead.
+Table of Contents
+How to enable or disable meeting questions with AI
+Enable or disable meeting questions with AI for the entire account
+Enable or disable meeting questions with AI for a group of users
+Enable or disable meeting questions with AIfor your personal account
+How to enable or disable meeting questions with AI
+Enable or disable meeting questions with AI for the entire account
+This setting allows account owners or admins to enable or disable meeting questions with AI for all users in the account.
+Sign in to the Zoom web portal as an admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Settings .
+Click the Zoom AI tab.
+Under Meeting, click the Allow users to ask questions in-meeting with AI toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+(Optional) Select the check box next to Auto-start when the meeting starts to have Zoom AI start transcribing at the beginning of the meeting.
+Hosts will be able to control this feature when scheduling the meeting and during the meeting.
+Note: This does not require the host to be present, as the Meeting summary generation will begin as soon as someone starts your meeting.
+Under Who can ask questions about the meeting, choose who in the meeting will have access to asking questions:
+All participants and invitees: Allows all participants and invitees to ask questions about all discussions since Meeting questions was active.
+All participants only from when they join: Allows all participants to ask questions about the discussion since they joined the current meeting.
+Participants and invitees in our organization: Allows only participants and invitees from your organization to ask questions about all discussions since Meeting questions was active.
+Participants in our organization only from when they join: Allows only participants from your organization to ask questions about the discussion since they joined the current meeting.
+Only meeting host: Allow only the host, alternative host, and users with host privileges assigned before the meeting starts to ask questions about all discussions since Meeting questions is active.
+Note: If the setting is unlocked, this choice is the default during meetings and can be adjusted by the host, alternative host, and users with host privileges assigned before the meeting starts, through in meeting controls.
+After modifying any sub-settings, click Save.
+(Optional) To prevent all users in your account from changing this setting or any sub-settings, click the lock icon, and then click Lock to confirm the setting.
+If the Zoom AI is disabled and locked, there will be an additional option below, allowing admins to control if the Zoom AI option is still shown in a meeting or not. If shown in a meeting, meeting participants can request to have the feature enabled. If there is an admin in the current meeting that can adjust account or group settings, they will see the request during the meeting and be prompted to take action or ignore. If no admin is in the current meeting, an email will be sent by Zoom to all account admins.
+Enable or disable meeting questions with AI for a group of users
+This setting allows account owners or admins to enable or disable meeting questions with AI for a specific group of users. Changes apply only to users in the selected group.
+Sign in to the Zoom web portal as an admin with the privilege to edit groups.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users .
+Click Groups.
+Click the applicable group name from the list.
+In the General configuration section, click Edit product settings.
+Click the Zoom AI tab.
+Under Meeting, click the Allow users to ask questions in-meeting with AI toggle to enable or disable it.
+Note: If the option is grayed out, it has been locked at the account level and needs to be changed at that level.
+If a verification dialog appears, click Enable or Disable to verify the change.
+(Optional) Select the check box next to Auto-start when the meeting starts to automatically start meeting questions when the meeting starts. Hosts will be able to control this feature when scheduling the meeting and during the meeting.
+Note: This does not require the host to be present, as the Meeting summary generation will begin as soon as someone starts your meeting.
+Under Who can ask questions about the meeting, choose who in the meeting will have access to asking questions:
+All participants and invitees: Allows all participants and invitees to ask questions about all discussions since Meeting questions was active.
+All participants only from when they join: Allows all participants to ask questions about the discussion since they joined the current meeting.
+Participants and invitees in our organization: Allows only participants and invitees from your organization to ask questions about all discussions since Meeting questions was active.
+Participants in our organization only from when they join: Allows only participants from your organization to ask questions about the discussion since they joined the current meeting.
+Only meeting host: Allow only the host, alternative host, and users with host privileges assigned before the meeting starts to ask questions about all discussions since Meeting questions was active.
+Note: If the setting is unlocked, this choice is the default during meetings and can be adjusted by the host, alternative host, and users with host privileges assigned before the meeting starts, through in meeting controls.
+After modifying any sub-settings, click Save.
+(Optional) To prevent all users in your account from changing this setting or any sub-settings, click the lock icon, and then click Lock to confirm the setting.
+Enable or disable meeting questions with AIfor your personal account
+This setting allows individual users to enable or disable meeting questions with AI for their personal account. You do not need admin permissions to change the setting, unless it is locked by an admin for the entire account or a group of users.
+Sign in to the Zoom web portal.
+In the navigation menu, click Settings.
+Click the Zoom AI tab.
+Under Meeting, click the Allow users to ask questions in-meeting with AI toggle to enable or disable it.
+Note: If the option is grayed out, it has been locked at the account or group level. You need to contact your Zoom admin.
+If a verification dialog appears, click Enable or Disable to verify the change.
+(Optional) Select the check box next to Auto-start when the meeting starts to automatically start meeting questions when the meeting starts.
+Hosts will be able to control this feature when scheduling the meeting and during the meeting.
+Note: This does not require the host to be present, as the Meeting summary generation will begin as soon as someone starts the meeting.
+Under Who can ask questions about the meeting, choose who in the meeting will have access to asking questions:
+All participants and invitees: Allows all participants and invitees to ask questions about all discussions since Meeting questions was active.
+All participants only from when they join: Allows all participants to ask questions about the discussion since they joined the current meeting.
+Participants and invitees in our organization: Allows only participants and invitees from your organization to ask questions about all discussions since Meeting questions was active.
+Participants in our organization only from when they join: Allows only participants from your organization to ask questions about the discussion since they joined the current meeting.
+Only meeting host: Allow only the host, alternative host, and users with host privileges assigned before the meeting starts to ask questions about all discussions since Meeting questions was active.
+Note: If the setting is unlocked, this choice is the default during meetings and can be adjusted by the host, alternative host, and users with host privileges assigned before the meeting starts, through in meeting controls.
+After modifying any sub-settings, click Save.

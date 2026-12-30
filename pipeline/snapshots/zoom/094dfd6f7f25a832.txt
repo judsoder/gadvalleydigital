@@ -1,0 +1,91 @@
+AI agents builder is a no-code that lets you create and deploy a custom artificial intelligence (AI) agent directly within Zoom Chat. You can personalize your AI agent with a name, avatar, and description, then connect it to various knowledge sources, including Zoom Canvas, Zoom Slides, Zoom Sheets, web URLs, and uploaded files such as PDFs, Word documents (.docx/.doc), CSV, JSON, and PowerPoint presentations.
+Additionally, AI agents can be connected to third-party tools like Jira, Salesforce, and ServiceNow using pre-built Model Context Protocol (MCP) connectors. Once created and published, your AI agent becomes available in Zoom Chat, where users can interact directly with the AI agent or add agents to chat channels to help answer questions, take actions, and help you get work done, all without leaving the conversation.
+Requirements for enabling AI agents
+Zoom Pro, Business, Education, or Enterprise account
+ZoomMate license and available AI Credits
+AI Agent enabled by admin
+Zoom desktop app
+Windows: 7.0.5 or higher
+macOS: 7.0.5 or higher
+Linux: 7.0.5 or higher
+Table of Contents
+How to enable or disable AI agents
+Enable or disable AI agents for the entire account
+Enable or disable AI agents for a group of users
+Enable or disable AI agents in the user account
+How to enable or disable the use of third-party apps in AI agents
+Enable or disable third-party apps in AI agents for the entire account
+Enable or disable third-party apps in AI agents for a group of users
+How to enable or disable AI agents
+You can control AI agents for Chat in the Zoom web portal. Account owners and admins can choose to enable or disable Chat AI agents for all users on the account or specific groups of users.
+Enable or disable AI agents for the entire account
+This setting allows account owners or admins to enable or disable AI agents for all users in the account.
+Sign in to the Zoom web portal as admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Settings .
+Click Zoom AI.
+Under Conversations, click the AI agents toggle to enable or disable it.
+(Optional) Check one or both of the boxes to enable the options:
+Allow users to share in our organization: Allows users to share their personal agents within the organization.
+Allow users to enable "Always allow" mode: This option lets the AI agent perform actions such as editing files, sharing recordings, and sending messages without requiring approval.
+(Optional) To prevent all users in the account from changing this setting, click the lock icon, and then click Lock to confirm the setting.
+Enable or disable AI agents for a group of users
+This setting allows account owners or admins to enable or disable AI agents for a specific group of users. Changes apply only to users in the selected group.
+Sign in to the Zoom web portal as admin with the privilege to edit groups.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users.
+Click Groups.
+Click the applicable group name from the list.
+In the General configuration section, click Edit product settings.
+Click the Zoom AI tab.
+Under Conversations, click the AI agents toggle to enable or disable it.
+(Optional) Check one or both of the boxes to enable the options:
+Allow users to share in our organization: Allows users to share their personal agents within the organization.
+Allow users to enable "Always allow" mode: This option lets the AI agent perform actions such as editing files, sharing recordings, and sending messages without requiring approval.
+(Optional) To prevent all users in the group from changing this setting, click the lock icon, and then click Lock to confirm the setting.
+Enable or disable AI agents in the user account
+This setting allows individual users to enable or disable AI agents for their personal account. You do not need admin permissions to change the setting, unless it is locked by an admin for the entire account or a group of users.
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click My account.
+In the side menu, click Settings .
+Click Zoom AI.
+Under Conversations, click the AI agents toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Note: If the option is grayed out, it has been locked at either the group or account level. You cannot change it yourself and must contact your Zoom admin.
+How to enable or disable the use of third-party apps in AI agents
+Enable or disable third-party apps in AI agents for the entire account
+This setting allows account owners or admins to enable or disable the use of third-party apps in AI agents for all users in the account.
+Sign in to the Zoom web portal as an admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Settings .
+Click Zoom AI.
+Under Conversations, click the Allow users to use third-party apps in Agents toggle to enable or disable it.
+(Optional) Select one of the following options:
+Click the Manage third-party apps in Marketplace link to manage your third-party apps in the Zoom App Marketplace.
+Check the box to enable the option Allow users to connect MCP servers.
+(Optional) To prevent all users in the account from changing this setting, click the lock icon, and then click Lock to confirm the setting.
+Enable or disable third-party apps in AI agents for a group of users
+This setting allows account owners or admins to enable or disable third-party apps in AI agents for a specific group of users. Changes apply only to users in the selected group.
+Sign in to the Zoom web portal as an admin with the privilege to edit groups.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users.
+Click Groups.
+Click the applicable group name from the list.
+In the General configuration section, click Edit product settings.
+Click the Zoom AI Tab.
+Under Conversations, click the Allow users to use third-party apps in Agents toggle to enable or disable it.
+(Optional) Select one of the following options:
+Click the Manage third-party apps in Marketplace link to manage your third-party apps in the Zoom App Marketplace.
+Check the box to enable the option Allow users to connect MCP servers.
+(Optional) To prevent all users in the account from changing this setting, click the lock icon, and then click Lock to confirm the setting.
+How to enable or disable the Agent management role
+Sign in to the Zoom web portal as an admin with the privilege to edit groups.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users.
+Click Roles.
+Click the All tab.
+Click the applicable group name from the list.
+Click the Role Settings tab.
+In the navigation menu, click Agent.
+Under the View and Edit columns, select the checkboxes to grant permissions for Agent management.
+(Optional) Under Scope, select the scope of the role.

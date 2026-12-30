@@ -1,0 +1,41 @@
+Announced on
+Rollout starts
+Limited time ends
+November 10, 2026
+November 10, 2026
+January 31, 2027
+To encourage AI adoption, eligible Zendesk customers on existing Zendesk Customer Support Suite and Support plans will be able to try new AI features free of charge. New features include custom agents, agentic analytics, and advanced action flows. The trial period starts on November 10, 2026 and lasts through Jan 31, 2027.
+Important: This trial period applies to existing customers with Zendesk Customer Support Suite and Support accounts. It does not apply to customers with Employee Service Suite accounts.
+This article contains these sections:
+What is changing?
+Why is Zendesk making this change?
+What do I need to do?
+What is changing?
+The price for using these new AI features is based on the successful outcomes these features provide, instead of a price that's based on the number of agents using the feature. See What is outcome-based pricing? for details.
+During this period, you can try out these powerful new AI features and monitor their overall usage.
+What is outcome-based pricing?
+As ticket volumes rise and customers increasingly adopt AI agents alongside human teams, the traditional seat-based approach to pricing no longer captures how support work is actually delivered or measured. As an alternative to seat-based usage, Zendesk AI features use successful outcomes to measure feature effectiveness. This is called outcome-based pricing (OBP).
+With outcome-based pricing, successfully resolved customer issues become the fundamental unit across all channels. This model simplifies pricing, aligns cost directly with support outcomes, and creates a unified measurement framework that treats human and AI performance equivalently. Bottom line: You only pay for what you use.
+What happens during the free period?
+Admins will receive an email message and see in-product notifications when the free period starts.
+In-product notifications
+During the limited free period:
+You can use all three of these features at no cost.
+We track your usage at the standard consumption rate for each feature, so you can see exactly what it would cost in currency. Navigate to Admin Center > Account > Usage > Summary.
+You won't be charged anything during the free period. Also, there won't be any feature capping.
+All charges are tracked at the standard consumption rate.
+Starting Feb, you will be able to pause a feature in the product to avoid any charges or you can reach out to Zendesk Customer Support to pause or remove the feature from your account.
+Between November 10, 2026 and Jan 31, 2027, additional AI features may be added to your account.
+Example usage summary in Admin Center
+What happens when the limited free period ends?
+After the trial period ends:
+Usage will be charged from Feb 1, 2027. Before any charges begin, we'll notify your account admins
+Starting February 1, 2027, Zendesk will reach out about availability of a suitable OBP plan for you, providing you with a more flexible way to scale and control your AI usage.
+You can migrate to an OBP plan or begin paying for usage in your current plan.
+Why is Zendesk making this change?
+It's important for our customers to understand the full value of our AI features. By providing these features free of charge for a limited period, you have a chance to try out the new features and see how they work. You'll see the full benefits of these features before you have to decide to pay for them.
+What do I need to do?
+Zendesk encourages you to try out these new features free of charge so you can understand their full benefit and get familiar with how outcome-based pricing works. When the trial period ends, you have the option to upgrade your plan to include outcome-based pricing or discontinue using the features.
+To learn more about how to use these new features, click these links: custom agents, agentic analytics, and advanced action flows.
+If you have feedback or questions related to this announcement, visit our community forum where we collect and manage customer product feedback. For general assistance with your Zendesk products, contact Zendesk Customer Support.
+Powered by Zendesk

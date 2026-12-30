@@ -1,0 +1,30 @@
+Who can use this feature
+You can use AI hosting controls to restrict AI model requests to Figma's Amazon Web Services (AWS) environment.
+Note: Figma for Government automatically routes all AI hosting and traffic through AWS. This restriction is built in and does not require the Governance+ add-on or configuration through AI hosting controls.
+How AI hosting controls work
+AI hosting controls let organization admins choose how AI traffic is routed.
+When enabled:
+For all features governed by the AI toggle, when the feature needs to leverage an AI model, we route the request to a multi-tenant Amazon Web Services account that Figma owns
+We then process the request on Amazon Web Services (AWS) using models hosted in Figma's AWS environment, including Amazon Bedrock and Amazon SageMaker. AI data won't be sent to non-AWS providers. This means AI data won't be sent to APIs outside of Figma's AWS environment e.g. OpenAI, Anthropic, or Google Cloud Platform etc.
+Be aware that when traffic is restricted, output quality may vary and some AI features will not be available. The list of unavailable AI features may change over time:
+Remove Object
+Separate Layers
+Boost Resolution
+Edit Image
+Expand Image
+Vectorize
+MCP connectors
+AI hosting controls apply only to Figma AI features. They govern how Figma routes AI model requests and don't extend to MCP connectors.
+If your organization allows MCP connectors, requests sent through them are handled by the connector's provider, not by Figma.
+This means:
+Data shared through a connector may be processed by AI providers outside Figma's AWS environment
+Turning on Restrict AI traffic to Figma's AWS environment doesn't change how a connector processes data
+Organization admins can enable or disable all MCP connectors at any time in admin settings. Each connector provider's terms and data handling practices govern how that provider hosts and processes your data.
+Restrict AI traffic
+AI must be enabled at the plan level or in at least one workspace before you can turn on the restriction.
+Open the file browser.
+Click Admin in the left sidebar.
+Select Settings.
+Click AI controls in the AI section.
+Turn on Restrict AI traffic to Figma's AWS environment in the AI features modal.
+If AI is disabled across the plan and all workspaces, you can't turn on this restriction.

@@ -1,0 +1,41 @@
+Announced on
+Rollout starts
+Rollout ends
+November 11, 2026
+November 11, 2026
+November 19, 2026
+Zendesk is excited to announce the general availability of custom agents, which blend user-defined procedures, AI, and connected resources to automate workflows across Zendesk.
+This announcement includes the following topics:
+What is changing?
+Why is Zendesk making this change?
+What do I need to do?
+What is changing?
+Every business has policies, decisions, and workflows that make its work unique. Zendesk custom agents are specialist agents designed for the work that keeps your business running.
+With this release, admins can create custom agents around the tasks, context, and rules specific to how their business operates. Procedures for custom agents can describe how the agent should handle different situations using simple language, like you'd use if training a human agent to perform the same tasks. Additionally, admins also configure the inputs, knowledge articles, actions, and outputs the agent needs access to for its work.
+Custom agents run within action flows via the Handoff to custom agent action. You can now automatically create an action flow that invokes a custom agent by specifying an action flow trigger in the custom agent's configuration. Action flows can invoke custom agent when a specific event occurs or on a recurring schedule, then use the results of the custom agent in later steps of the action flow. This allows teams to automate both event-driven and recurring processes.
+For more information, see Understanding custom AI agents in Zendesk and watch this introductory video:
+Zendesk Custom Agents GA (2:25)
+What kinds of work can custom agents do?
+Custom agents are specialized agents that can be used together and with native Zendesk features to automate and streamline your processes. They are great for jobs such as:
+Assessing refund or warranty exceptions against business policies
+Reading attachments to extract text-based details for a ticket
+Reviewing solved tickets and flagging missed requests or product feedback
+Coordinating work across Zendesk and connected systems
+Monitoring work on a recurring schedule and flagging issues that need attention
+These are just a few examples. Because you can fully customize each custom agent's procedures, context, and actions, you can design specialist agents around the policies and processes that make your business unique. Then the custom agents can be used together and within action flows to create efficient multi-system workflows.
+Why is Zendesk making this change?
+Zendesk recognizes that prebuilt workflows can't account for every policy, exception, or system your business relies on. Custom agents give teams an accessible way to create specialists for that work, using natural language instructions, familiar tools, and knowledge sources they choose. Because custom agents are built into the Zendesk platform, they can be used in governed workflows alongside systems and processes already relied on by teams.
+What do I need to do?
+Custom agents are being rolled out to all eligible accounts automatically. To get started, see Creating and using custom AI agents.
+To help you get started, you can use the Custom Agent Design Workbook to identify a job for a custom agent and plan how it works with your Zendesk configurations and team. For more examples, see the following custom agent recipes:
+Recipe: Reopening solved tickets when a custom agent finds unanswered questions
+Recipe: Extracting details from a ticket attachment with a custom agent
+Community recipes for custom agents
+If you have feedback or questions related to this announcement, visit our
+community forum where we
+collect and
+manage customer product feedback.
+For general assistance with your Zendesk products,
+contact
+Zendesk Customer Support.
+Powered by Zendesk

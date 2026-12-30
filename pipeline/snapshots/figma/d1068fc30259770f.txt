@@ -1,0 +1,291 @@
+This page lists the sub-processors that Figma engages to process Customer Content (as defined in Figma's Data Processing Addendum) on behalf of Customers and to support the delivery of our offerings, products and services ("Services"). The sub-processors relevant to a particular Customer depend on the specific Services they use.
+Figma requires each sub-processor to implement appropriate technical and organizational measures to ensure that Customer Content is protected as required under applicable data protection laws. When the use of a sub-processor involves the cross-border transfer of Customer Content, Figma conducts transfer impact assessments and ensures an appropriate transfer mechanism is in place.
+Figma keeps this list up to date and customers may subscribe to updates about new or replacement sub-processors using the sign-up form at the bottom of this page.
+Third Party Sub-processors
+Hosting, Infrastructure, and Content Delivery
+Figma uses the infrastructure Sub-processors listed below to host and process Customer Content and to provide additional functionality related to the Services, such as web infrastructure, service analytics and diagnostics, and identity management. Information about Enterprise data hosting options is available here.
+Sub-processor
+Applicable Service(s)
+Processing Activities
+Location
+Categories of Personal Data Processed
+Agora, Inc.
+Figma Design; FigJam
+In product audio conference and speech to text transcription features
+United States
+Customer-provided audio content
+Amazon Web Services, Inc.
+All Services
+Cloud infrastructure provider
+United States (or, for Enterprise plans, the hosting location selected)
+Customer Content
+Cloudflare, Ltd.
+All Services
+Cloud infrastructure provider
+United States
+Identifiers associated with Customer accounts and their authorized users (such as name, email address, user ID, IP address) ("Authorized User Data")
+Cloudinary
+Figma Weave
+Cloud infrastructure provider
+United States
+Customer Content
+Datadog, Inc.
+All Services
+Service analytics and diagnostics
+United States
+Customer Content
+Digital Ocean
+Payload
+Cloud infrastructure provider
+United States
+Customer Content
+Functional Software, Inc. (Sentry)
+All Services
+Service analytics and diagnostics
+United States
+Customer Content
+Modal Labs, Inc.
+Figma Make
+Cloud infrastructure provider
+United States
+Customer prompt inputs and resulting model outputs ("Prompt Inputs and Outputs")
+Snowflake, Inc.
+All Services
+Cloud-based data warehouse
+United States
+Customer Content
+Twilio, Inc. (Segment)
+Figma Weave
+Service analytics and diagnostics
+United States
+Authorized User Data
+Twilio, Inc.
+All Services
+Identity management
+United States
+Authorized User Data
+AI Model Providers
+Figma uses the sub-processors listed below to provide AI models to power AI features, perform content moderation and safety filtering, and support service analytics and diagnostics. All AI service providers are contractually prohibited from using Prompt Inputs and Outputs for training their own models.
+Sub-processor
+Applicable Service(s)
+Processing Activities
+Location
+Categories of Personal Data Processed
+Amazon Web Services, Inc.
+Community; Figma AI; Figma Weave
+AI model provider
+United States*
+Prompt Inputs and Outputs
+Anthropic PBC
+Figma AI; Figma Weave; Weave Tools
+AI model provider
+United States*
+Prompt Inputs and Outputs
+Automattic Inc. (Akismet)
+Community; Figma AI; Figma Weave; Weave Tools
+AI model provider
+United States
+Prompt Inputs and Outputs
+Baseten
+Figma AI; Figma Weave; Weave Tools
+AI model provider
+United States
+Prompt Inputs and Outputs
+Bria Artificial Intelligence Ltd
+Figma Weave; Weave Tools
+AI model provider
+United States
+Prompt Inputs and Outputs
+BytePlus Sdn. Bhd.
+Figma Weave; Weave Tools
+AI model provider
+EU, Indonesia, Malaysia
+Prompt Inputs and Outputs
+Castle Global, Inc (Hive)
+Community; Figma AI; Figma Weave; Weave Tools
+AI model provider
+United States
+Media in resources & comments published to Community.
+Prompt Inputs & Outputs.
+Cerebras Systems, Inc.
+Figma AI
+AI model provider
+United States*
+Prompt Inputs and Outputs
+Cloudflare, Ltd. (Workers AI)
+Figma AI; Figma Weave; Weave Tools
+AI model provider
+United States*
+Prompt Inputs and Outputs
+Create Without Limits Technologies Inc. (dba Enhancor)
+Figma Weave; Weave Tools
+AI model provider
+United States
+Prompt Inputs and Outputs
+Eleven Labs Inc.
+Figma Weave; Weave Tools
+AI model provider
+United States
+Prompt Inputs and Outputs
+Features & Labels, Inc. (FAL)
+Figma AI; Figma Weave; Weave Tools
+AI model provider
+United States
+Prompt Inputs and Outputs
+Freepik, Inc.
+Figma Weave; Weave Tools
+AI model provider
+Belgium, Netherlands, Spain
+Prompt Inputs and Outputs
+Google LLC
+Figma AI; Figma Weave; Weave Tools
+AI model provider
+United States*
+Prompt Inputs and Outputs
+Jasper AI, Inc.
+Figma AI
+AI model provider
+United States*
+Prompt Inputs and Outputs
+Kling AI Pte. Ltd.
+Figma Weave; Weave Tools
+AI model provider
+Singapore
+Prompt Inputs and Outputs
+Lightricks Ltd.
+Figma Weave; Weave Tools
+AI model provider
+EU, Israel, United Kingdom, United States
+Prompt Inputs and Outputs
+Luma AI, Inc.
+Figma Weave; Weave Tools
+AI model provider
+United States
+Prompt Inputs and Outputs
+Microsoft Corporation
+Figma AI
+AI model provider
+United States*
+Prompt Inputs and Outputs
+OpenAI, LLC
+Figma AI; Figma Weave; Weave Tools
+AI model provider
+United States*
+Prompt Inputs and Outputs
+Recraft, Inc.
+Figma AI
+AI model provider
+United States*
+Prompt Inputs and Outputs
+Replicate LLC
+Figma Weave; Weave Tools
+AI model provider
+United States
+Prompt Inputs and Outputs
+Runway AI, Inc.
+Figma Weave; Weave Tools
+AI model provider
+United States
+Prompt Inputs and Outputs
+World Labs Technologies, Inc.
+Figma Weave; Weave Tools
+AI model provider
+United States
+Prompt Inputs and Outputs
+* Where necessary to improve latency and Service reliability, requests may be routed through global data centers. When this happens, any data processed from that location is processed exclusively in volatile memory during the active request and the cache is automatically cleared within two hours.
+Customer Communication and Support
+Figma uses the Sub-processors listed below to provide customer support, including diagnostics and technical support, and sending service notifications and other communications to customers and their authorized users.
+Sub-processor
+Applicable Service(s)
+Processing Activities
+Location
+Categories of Personal Data Processed
+Decagon AI, Inc.
+All Services
+Self-serve automation for customer support inquiries
+United States
+Requester identity information
+Gainsight, Inc.
+All Services
+Public support forum hosting (https://forum.figma.com/)
+United States
+Requester identity information
+Google LLC
+All Services
+Customer push notifications on mobile apps
+United States
+Recipient identity information
+Hex, Inc
+All Services
+Service analytics and diagnostics
+United States
+Requester identity information
+Intercom, Inc.
+Figma Weave
+Customer support
+United States
+Requester identity information
+Magnit LLC
+All Services
+Customer support
+United States
+Requester identity information
+PostHog, Inc.
+Figma Weave
+Customer support
+Germany
+Requester identity information
+Pylon Labs, Inc
+All Services
+Customer support
+United States
+Requester identity information
+SendGrid, Inc.
+All Services
+Customer email notifications
+United States
+Recipient identity information
+Sprinklr, Inc.
+All Services
+Customer support
+United States
+Requester identity information
+Zendesk, Inc.
+All Services
+Customer support
+United States
+Requester identity information
+Figma Entities
+Figma entities may also process Customer Content when providing technical and operational support.
+Figma Entity
+Location
+Figma Australia Pty Ltd
+Australia
+FIGMA BRASIL LTDA.
+Brazil
+Figma Canada Ltd.
+Canada
+Figma France SAS
+France
+Figma GmbH
+Germany
+Figma, Inc.
+EEA, United States
+Figma India Private
+India
+Figma International LLC
+United States, New Zealand
+Figma Ireland Limited
+Ireland
+Figma Japan K.K
+Japan
+Figma Singapore Pte. Limited
+Singapore
+Figma Korea Ltd.
+South Korea
+Vmlapp Sweden AB
+Sweden
+Weavy AI Ltd
+Israel
+Figma UK Limited
+United Kingdom

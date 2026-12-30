@@ -1,0 +1,230 @@
+Advanced action flows provide a more powerful way to build automation for customer
+and employee service by supporting workflows that can branch, pause for human
+input, connect across systems, and adapt as business rules evolve. This allows
+teams to automate more of their work, reducing manual effort and increasing scalability
+and control.
+What's my plan?
+All Suites
+Growth, Professional, Enterprise, or Enterprise Plus
+Summary: ◀▼
+Advanced action flows let you automate customer and employee service with
+branching workflows, pauses for approvals or events, and connections to external
+systems, APIs, and MCP tools. Learn how triggers, actions, permissions, authentication,
+sandboxing, and execution limits affect flow creation and operation. Use
+these details to plan, manage, and troubleshoot workflows.
+Note: Advanced action flows are
+free to use
+until January 31, 2027. After that date, usage
+will be charged. You'll be notified before charges begin.
+Advanced action flows provide a more powerful way to build automation for
+customer and
+employee service by supporting workflows that can branch, pause for human
+input, connect
+across systems, and adapt as business rules evolve. This allows teams to
+automate more
+of their work, reducing manual effort and increasing scalability and control.
+This article contains the following topics:
+Essential facts about advanced action flows
+Understanding advanced action flow limits
+Advanced action flow resources
+Essential facts about advanced action flows
+Consider the following key concepts and details before creating advanced
+action
+flows:
+Advanced action flows consist of the following parts:
+Advanced action flow trigger:
+The condition under which the
+workflow is initiated. This could be a Zendesk event
+(ticket, user,
+organization, asset, or custom object is created, updated,
+or
+deleted), a recurring schedule, manual initiation, a
+webhook called
+by an external system, or invocation by an AI agent or
+other
+workflow.
+Actions: Each action is
+an annotated section of your code
+that appears as a node in the flowchart and as a boundary
+in the
+execution interface.
+Steps can include a Pause,
+which
+causes the workflow to stop and wait for a specified
+duration of
+time, an event to occur, an approval to be received,
+or for
+another workflow to finish.
+Generally speaking, advanced action flows use AI during the workflow
+creation process to generate the code and a flowchart, but not
+when the
+workflow itself is running.
+However, it is possible to incorporate AI
+actions into the workflow, in which case AI is used for that
+process as
+well. To incorporate AI into your advanced action flows,
+use the
+agents.run() call.
+Advanced action flows run in isolated environments with platform
+globals
+instead of Node.js or browser APIs. The isolated environment
+is referred to
+as a sandbox. This means there is no file
+system, raw sockets, or
+packages to import.
+Each capability your workflow uses, whether that's
+making an HTTP request, reading a ticket, or storing a value,
+is a
+request to the host platform, which validates the request
+before acting.
+Several isolation layers sit between your code and Zendesk
+infrastructure, including separate runner processes, dedicated
+virtual
+machine instance per execution with its own memory ceiling,
+a container
+with no network egress permitted, and a read-only file system
+running as
+a non-privileged user. Because of these precautions, advanced
+action
+flows can't reach anything they haven't been explicitly granted
+access
+to and can't affect the data or workflows of other accounts.
+Note: The sandboxes used
+to isolate the advanced
+action flows are not the same as
+Zendesk sandboxes,
+which
+are used by admins and agents with permission to test
+features and
+configurations outside of their production
+environment.
+All API calls made by an advanced action flow are attributed
+to the
+administrator who created the workflow. This means the workflow
+has the same
+permissions and access as the creator and are constrained by
+your account's
+normal rate limits. In the code,
+user.creator identifies
+the workflow's author and user.runner
+identifies the user
+or system that triggered the latest execution.
+When defining an advanced action flow that calls APIs in external
+systems,
+you must authenticate the connection as required by the system.
+This could
+be through a registered OAuth connection or providing an API
+key or bearer
+token that is stored as an encrypted Secret
+within the workflow. It
+is also possible to use APIs that have no authentication requirements.
+Zendesk API access is deny-by-default against an allowlist. Zendesk
+API
+permissions and OAuth scopes are approved once per account. If
+an advanced
+action flow requires permissions it doesn't have yet, the AI
+chat lists the
+permissions and prompts the creator of the workflow to approve
+them. Advanced
+action flows run with the account rate limits associated with
+the admin who
+created the workflow.
+MCP tools from connected MCP servers are available for use in
+advanced
+action flows and are invoked the same way other connections are
+used. See
+Connecting to MCP servers and using MCP
+tools in action flows and advanced action flows.
+Local variables don't persist through pause steps in advanced
+action flows.
+Any variables needed after a pause step must be in
+storage.
+Understanding advanced action flow limits
+The following execution limits are enforced by Zendesk. Exceeding these
+limits
+results in runtime errors that are recorded in the execution trace.
+Execution limits
+Limit
+Value
+Execution timeout
+Default of 5 minutes, but can be between 1 second
+and 10
+minutes.
+pause() isn't
+counted
+against the execution timeout, but
+sleep()
+is. Use it only for delays of a few seconds.
+Memory
+128 MB per execution
+Maximum pause duration
+30 days
+Concurrent HTTP requests within one execution
+Concurrent AI steps within one execution
+Recorded operations per execution
+100,000
+Automatic retries on failed requests
+Up to 5 for server errors and rate-limit responses
+Data size limits
+Limit
+Value
+Flow output
+2 MB
+HTTP request body
+48 MB
+agent.run() text input
+20 KiB
+Rows per parse operation (CSV, TSV, XLSX)
+10,000
+Storage value
+4 KB
+Storage keys per scope
+1,000
+Storage key length
+255 characters
+Flow code size
+512 KB
+Advanced action flow resources
+Use the following articles to create, maintain, and use advanced action
+flows:
+Creating advanced action
+flows
+Advanced action flows API
+reference
+Editing and managing advanced action
+flows
+Monitoring and troubleshooting advanced
+action flows
+Article Q&A
+Click to view
+How can I trigger an advanced action flow, and what can a pause step wait for?
+A flow can start from a Zendesk event involving a ticket, user, organization,
+asset, or custom object; a recurring schedule; manual initiation; an
+external webhook; or an AI agent or another workflow. A Pause step can
+wait for a specified duration, an event, an approval, or another workflow
+to finish.
+Does AI run when my advanced action flow executes?
+AI is generally used while creating the flow to generate its code and
+flowchart, not while the flow runs. To use AI as part of a running workflow,
+incorporate an AI action with the `agents.run()` call.
+How are permissions and authentication handled for my advanced action flow?
+Zendesk API calls use the permissions of the administrator who created
+the flow and are subject to that account's rate limits. Zendesk API access
+is deny-by-default; required permissions and OAuth scopes must be approved
+for the account. For external APIs, use the authentication they require,
+such as a registered OAuth connection or an API key or bearer token stored
+as an encrypted Secret. Flows run in isolated sandboxes and can access
+only capabilities explicitly granted through the host platform.
+Why do my variables disappear after my advanced action flow pauses?
+Local variables don't persist through a Pause step. Store any values
+you need after the pause in `storage`.
+What execution and data limits should I plan for in an advanced action flow?
+Executions have a default 5-minute timeout, configurable from 1 second
+to 10 minutes; `pause()` doesn't count toward it, but `sleep()` does.
+Other limits include 128 MB of memory, pauses up to 30 days, 8 concurrent
+HTTP requests, 4 concurrent AI steps, and 100,000 recorded operations
+per execution. Data limits include 2 MB of flow output, 48 MB per HTTP
+request body, 20 KiB of `agent.run()` text input, and 4 KB per storage
+value. Exceeding limits causes runtime errors recorded in the execution
+trace.
+Powered by Zendesk

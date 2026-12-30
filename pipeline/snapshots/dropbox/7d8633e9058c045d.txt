@@ -1,0 +1,48 @@
+Dropbox Sub-processor List
+To enable provision of our Services, Dropbox may engage sub-processors with access to Customer personal data. Before we engage with sub-processors, Dropbox performs due diligence on sub-processor privacy, security, and confidentiality practices and executes appropriate contractual measures regarding protection of personal data.
+Version
+Sub-processors
+Corporate Name
+Corporate Location
+Function
+Corporate NameGoogle LLC
+Corporate LocationUnited States
+FunctionCustomer Support, Large Language Model Processing (e.g. summarization, enhanced search)
+Corporate NameOracle America, Inc.
+Corporate LocationUnited States
+FunctionBilling and Customer Support
+Corporate NameSalesforce.com, Inc.
+Corporate LocationUnited States
+FunctionCustomer Support
+Corporate NameTeleperformance A.E.
+Corporate LocationGreece
+FunctionCustomer Support
+Corporate NameOpenAI
+Corporate LocationUnited States
+FunctionLarge Language Model Processing (e.g. video captioning, summarization, enhanced search)
+Corporate NameZendesk, Inc.
+Corporate LocationUnited States
+FunctionCustomer Support
+Corporate NameAmazon Web Services, Inc.
+Corporate LocationUnited States
+FunctionInfrastructure, Customer Support, Search, Large Language Model Processing (e.g. summarization, enhanced search)
+Corporate NameZoom Video Communications, Inc.
+Corporate LocationUnited States
+FunctionCustomer Support
+Corporate NameMicrosoft Corporation
+Corporate LocationUnited States
+FunctionLarge Language Model Processing (e.g. summarization, enhanced search)
+Corporate NameGroq, Inc.
+Corporate LocationUnited States
+FunctionLarge Language Model Processing (e.g. summarization, enhanced search)
+Corporate NameParallel Web Systems Inc.
+Corporate LocationUnited States
+FunctionLarge Language Model Processing (e.g. summarization, enhanced search)
+Affiliate Companies
+Corporate Name
+Corporate Location
+Function
+Corporate NameDropbox, Inc.
+Corporate LocationUnited States
+FunctionAffiliate
+Please subscribe above to receive notifications to changes in the Dropbox sub-processor list.

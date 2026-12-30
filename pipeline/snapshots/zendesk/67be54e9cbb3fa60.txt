@@ -1,0 +1,119 @@
+Custom agents are AI agents that work behind the scenes to automate complex, multi-system tasks and help resolve customer issues. Admins can use the agent builder to define custom agents with specific procedures and specify what inputs, outputs, articles, and tools are available to the agent.
+What's my plan?
+All Suites
+Team, Growth, Professional, Enterprise, or Enterprise Plus
+Summary: ◀▼
+Custom agents are admin-defined AI agents that automate complex tasks across connected systems and help resolve customer issues. Use the agent builder to set their procedures and explicitly approve the articles, tools, actions, inputs, and outputs they can access. Custom agents run through action flow triggers, require at least a ticket ID, and are available through an early access program (EAP).
+Note: Custom agents are free to use until January 31, 2027. After that date, usage
+will be charged. You'll be notified before charges begin.
+Custom agents are AI agents that work behind the scenes to automate complex, multi-system
+tasks and help resolve customer issues. Admins can use the agent builder to define
+custom agents with specific procedures and specify what inputs, outputs, articles, and
+tools are available to the agent.
+This article contains the following topics:
+Essential facts about the agent builder and custom agents
+Understanding what custom agents can do
+Custom agent resources
+Essential facts about the agent builder and custom agents
+It's important to understand the following key terminology related to custom
+agents:
+Agent builder: The tool within Zendesk that admins use to create
+custom agents.
+Custom agent: Admin-defined AI agents that are tailored to your
+business and able to handle complex, multi-system tasks and customer issues.
+Action flow: Custom workflows capable of performing actions in
+Zendesk and connected external systems. Action flows are created by admins
+in the visual workflow builder called action builder and can be
+initiated automatically based on specified criteria or by human agents.
+Consider the following information when turning on the agent builder and creating
+custom agents:
+The agent builder is a tool to help you build custom agents.
+Your account can have up to 100 custom agents.
+Custom agents must be initiated through action flow triggers and must have
+at least a ticket_id as input. See Running custom agents.
+All services that are connected to the action builder are also available to
+be added to custom agents.
+When defining custom agents, admins must add approved articles, tools, and
+actions explicitly. By default, custom agents have no access to articles,
+tools, or actions.
+When giving a custom agent access to tools, admins must specify what the
+tool should be used to do, what it can read versus write, and its inputs and
+outputs.
+Custom agents prioritize the approved articles for policy and processes over
+general reasoning.
+When errors occur, custom agents use intelligent retry logic and smart
+timeouts to ensure the custom agent behaviors in the most efficient way
+possible.
+Understanding what custom agents can do
+Custom AI agents can be designed to do almost anything in Zendesk. However, they are
+particularly useful when it comes to extending existing Zendesk functionality and
+preparing incoming requests to be worked by other AI or human agents.
+Read on for examples or watch the video below to learn more about custom agents and
+what they can do.
+Zendesk Custom Agents GA (2:25)
+The following is a non-exhaustive list of examples of how you might use custom agents
+in your account:
+Extracting data from ticket attachments: Evaluate text in attachments
+to identify and surface key details in a ticket.
+Detecting skills required for a ticket: Evaluate ticket data against
+the skills in your account and add all applicable skills to a ticket so it
+can be routed by omnichannel routing to the appropriate agents.
+Combining native Zendesk features: For example, use a custom agent to
+retrieve custom object record data related to a ticket and populate it into
+ticket fields, which can then be used to route and work the ticket.
+Extending native Zendesk features: For example, use a custom agent to
+add internal notes to tickets that summarize side conversations.
+Evaluating ticket urgency: Evaluate the tickets fields and data to
+determine priority, and update the ticket's priority value accordingly.
+Auditing solved tickets: Evaluate AI-solved or human-solved tickets
+to ensure the request is completely and correctly solved, and reopening
+tickets with an internal note explaining what was missed if necessary.
+Reviewing solved tickets to identify product feedback: Evaluate the
+content of ticket comments to identify product feedback, enhancement
+opportunities, and feature requests and, if found, open issues in your work
+tracking system's backlog, such as Jira.
+Automatically identifying and associate related assets or custom object
+records: Evalute ticket comments and attachments to automatically
+identify related object or asset data and link the ticket to the related
+record.
+Gathering information and context about the ticket requester:
+Evaluate the ticket requester's previous tickets, comment history, user
+fields, and related records and add an internal note to help agents better
+understand the ticket requester and the current request.
+Taking actions on tickets based on ticket comments: Evaluate ticket
+comments and, if certain key words are present, have the custom agent
+perform specific actions.
+Automatically creating tickets in Zendesk Support based on events in
+external systems: Use the action catalog to configure a custom agent
+to automatically create Zendesk Support tickets with relevant details when a
+specific event occurs in a connected external system.
+Responding to end users with information from external systems: Allow
+custom agents to automatically retrieve relevant information from connected
+external systems and then reply to an end user's request with that
+information.
+Custom agent resources
+The following articles and resources are available to help you get up and running
+with custom agents:
+Creating and using custom agents in
+Zendesk
+Editing and managing custom
+agents
+Tool: Custom agent design
+workbook
+Recipe: Extracting details from ticket
+attachments with a custom agent
+Recipe: Reopening solved tickets when a
+custom agent finds unanswered questions
+Article Q&A
+Click to view
+What can I use custom agents for in my support team?
+Custom agents are admin-defined AI agents that work behind the scenes to automate complex tasks across Zendesk and connected systems and help resolve customer issues. Admins create them in the agent builder, and action flows can perform actions in Zendesk and external systems.
+How do I join the Custom Agents EAP?
+In Admin Center, select AI in the sidebar, then Agent builder > Custom agents. Click Sign up for early access, review and accept the terms and conditions, and click Submit. After joining, you can start creating custom agents.
+How must I start a custom agent, and what input does it need?
+A custom agent must be initiated through an action flow trigger and must have at least a `ticket_id` as input.
+How do I control what a custom agent can access and do?
+Admins must explicitly add approved articles, tools, and actions; custom agents have no access to these by default. For each tool, specify its purpose, what it can read versus write, and its inputs and outputs. Custom agents prioritize approved articles about policies and processes over general reasoning.
+How many custom agents can I create, and what happens when errors occur?
+An account can have up to 100 custom agents. When errors occur, custom agents use intelligent retry logic and smart timeouts.
+Powered by Zendesk

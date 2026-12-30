@@ -1,0 +1,71 @@
+Account owners, admins, and users can manage the Show conversational AI setting, which allows users to access the AI chat panels within the Zoom Workplace app. In addition to the AI chat panel, users can use ZoomMate in their desktop app or browser to ask questions, generate content, and complete complex tasks.
+If enabled, users will have an AI icon in Zoom Workplace that opens a panel where they can ask questions and receive tailored responses from different data sources and contexts available to them, depending on the product they are using.
+Learn more about using the AI chat panel and how Zoom AI features handle your data.
+For language availability, review the supported languages for Zoom AI features.
+Requirements for enabling or disabling the conversational AI feature
+A Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, or Enterprise Bundle account
+Account owner or admin privileges, or any custom role that has access to modify account settings
+Note: AI features may not be available for select industry verticals and select regional customers. See the Zoom AI Whitepaper for more information.
+Table of Contents
+How to enable or disable the conversational AI feature
+Enable or disable the conversational AI feature for the entire account
+Enable or disable the conversational AI feature for a group of users
+Enable or disable the conversational AI feature for your personal account
+How to enable or disable the conversational AI feature
+Enable or disable the conversational AI feature for the entire account
+This setting allows account owners or admins to enable or disable Show conversational AI for all users in the account.
+Sign in to the Zoom web portal as an admin with the privilege to edit account settings.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Settings .
+Click Zoom AI.
+Under Conversations, click the Show conversational AI toggle to enable or disable it.
+(Optional) Select the Make AI panel available in Admin Center check box.
+When selected, account owners and admins can use the AI chat panel in the Web portal Admin Center to ask questions and receive AI-generated responses based on information and settings available to them.
+(Optional) Select the Auto-delete conversation history after(days) check box, then choose to delete conversation history after a specified number of days. You can enter up to 9999 days.
+If a verification dialog appears, click Enable or Disable to verify the change.
+(Optional) Click the Show ZoomMate toggle to enable or disable ZoomMate in the web browser and Zoom desktop app.
+Note: This setting needs to be configured in the ZoomMate section under the Zoom AI tab.
+(Optional) Select the Workflows toggle to enable or disable the Workflows features in ZoomMate. In addition, the following settings can be managed:
+Select the Allow users to share in your organization checkbox to allow users to share workflows within the account.
+Select the Allow users to disable confirmation for sensitive actions checkbox to allow users to skip confirmation prompts before workflows perform sensitive actions, such as deleting or sharing recordings, sending emails, or editing files. If disabled, all sensitive actions require user approval.
+(Optional) Click the AI agents toggle to enable or disable users to create their own personal AI agents. In addition, the following settings can be managed:
+Select the Allow users to share in your organization checkbox to allow users to share workflows within the account.
+Select the Allow users to enable "Always allow" mode checkbox to allow AI agents to make changes, such as editing files, sharing recordings, and sending messages, without requiring approval.
+(Optional) Click the Allow users to use third-party apps in AI agents toggle to enable or disable third-party apps to perform actions within AI agents. In addition, the following settings can be managed:
+Select Allow users to connect MCP servers checkbox to allow users to connect to MCP servers.
+(Optional) Click the Archive AI conversations toggle to enable or disable archiving of AI conversations initiated by any group members.
+(Optional) To prevent all users in your account from changing these settings, click the lock icon , and then click Lock to confirm the settings.
+Enable or disable the conversational AI feature for a group of users
+This setting allows account owners or admins to enable or disable Show conversational AI for a specific group of users. Changes apply only to users in the selected group.
+Sign in to the Zoom web portal as an admin with the privilege to edit groups.
+In the top-right corner, click your profile picture or initials, then click Admin Center.
+In the side menu, click Users .
+Click Groups.
+Click the applicable group name from the list.
+In the General configuration section, click Edit product settings.
+Click Zoom AI.
+Under Conversations, click the Show conversational AI toggle to enable or disable it.
+If a verification dialog appears, click Enable or Disable to verify the change.
+(Optional) Select the Make AI panel available in Admin Center check box. When selected, account owners and admins can use the AI chat panel in the Web portal Admin Center to ask questions and receive AI-generated responses based on information and settings available to them.
+(Optional) Click the Show ZoomMate toggle to enable or disable ZoomMate in the web browser and Zoom desktop app.
+Note: This setting needs to be configured in the ZoomMate section under the Zoom AI tab.
+(Optional) Select the Auto-delete conversation history after(days) check box, then choose to delete conversation history after a specified number of days. You can enter up to 9999 days.
+(Optional) Click the Workflow toggle to enable or disable the Workflows features in ZoomMate.
+In addition, the following settings can be managed:
+Select the Allow users to share in your organization checkbox to allow users to share workflows within the account.
+Select the Allow users to disable confirmation for sensitive actions checkbox to allow users to skip confirmation prompts before workflows perform sensitive actions, such as deleting or sharing recordings, sending emails, or editing files. If disabled, all sensitive actions require user approval.
+(Optional) Click the Archive AI conversations to enable or disable archiving of AI conversations.
+(Optional) To prevent all users in the group from changing these settings, click the lock icon , and then click Lock to confirm the settings.
+Note: If any of the above options are grayed out, they have been locked at the account level and need to be changed at that level.
+Enable or disable the conversational AI feature for your personal account
+This setting allows individual users to enable or disable Show conversational AI for their personal account. You do not need admin permissions to change the setting, unless it is locked by an admin for the entire account or a group of users.
+Sign in to the Zoom web portal.
+In the top-right corner, click your profile picture or initials, then click Settings.
+In the side menu, click Zoom AI.
+Under Conversations, click the Show conversational AI toggle to enable or disable it.
+(Optional) Click the Show ZoomMate toggle to enable or disable ZoomMate in the web browser and Zoom desktop app.
+Note: This setting needs to be configured in the ZoomMate section under the Zoom AI tab.
+(Optional) Click the Workflow toggle to enable or disable the Workflow features in ZoomMate.
+(Optional) Click AI agents toggle to enable or disable the Agents features in ZoomMate.
+If a verification dialog appears, click Enable or Disable to verify the change.
+Note: If the option is grayed out, it has been locked at either the group or account level. You cannot change it yourself and must contact your Zoom admin.

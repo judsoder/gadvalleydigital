@@ -1,0 +1,222 @@
+You can control access to agentic analytics using account feature settings, user roles, and project access. Turn on the features your team needs, assign users the appropriate role, and give groups access to the projects they need.
+What's my plan?
+All Suites
+Professional, Enterprise, or Enterprise Plus
+Support with
+Explore Professional or Enterprise
+Summary: ◀▼
+You control agentic analytics access by enabling account features, assigning user roles, and granting groups project permissions. Set access to analyst copilot, real-time insights, datasets, alerts, reports, and dashboards based on each team's needs. Review roles and project access regularly, and give users only the permissions they need.
+You can control access to agentic analytics using account feature settings, user roles,
+and project access. Turn on the features your team needs, assign users the appropriate
+role, and give groups access to the projects they need.
+You can't turn agentic analytics on or off for an individual user. To give users
+different access, assign them different roles. On Enterprise plans, use custom roles to
+manage access for groups of users.
+This article contains the following topics:
+Understanding how access works
+Turning agentic analytics features on or off
+Configuring access on Professional plans
+Configuring access on Enterprise plans
+Giving groups access to projects
+Understanding how Explore permissions relate to agentic analytics
+Best practices for reviewing access
+Related articles:
+Getting started with agentic
+analytics
+Migrating from Explore to agentic
+analytics
+Best practices for analyst copilot
+Understanding how access works
+Access to agentic analytics is controlled at three levels:
+Account features: Determine which agentic analytics features are
+available in your account.
+User roles: Determine what users can do with the available features.
+Project access: Determine which projects users can access through their
+group membership.
+Users need the appropriate role and project access to work with agentic analytics
+content.
+For example, a user might have permission to view reports but be unable to view a
+report if their group doesn't have access to the project containing it.
+Turning agentic analytics features on or off
+Admins can turn analytics features on or off for the account in Admin Center. For
+trial, sandbox, and developer accounts, features are off by default.
+Common controllable features include:
+Natural-language prompts
+Anomaly detection and trending topics
+Dataset builder
+Threshold alerts
+Monitoring assistant
+Every feature is independently switchable for each custom role (Enterprise
+plans only). For example, you might allow your analysts group to use
+natural-language reporting and dataset builder, while restricting advanced
+exploration or anomaly detection to only admins.
+Important: Turning on a feature makes it available in your account.
+It doesn't automatically give every user permission to use the feature.
+To turn agentic analytics features on or off
+In Admin Center, click Workspaces in the sidebar,
+then select Analytics.
+In the Agentic section, select or clear the checkbox for the feature you
+want to configure. The following features are available:
+Feature
+Description
+Core reports and dashboards
+Allows users to create, edit, and view reports and
+dashboards. Only sandbox, internal, developer, and trial
+accounts see this option. Accounts on other plans do not see
+this option because agentic analytics is included. To turn
+core reports off for the account, update all user roles to
+"no access".
+Analyst copilot
+Allows users to ask questions in natural language to
+uncover trends, diagnose root causes, and receive
+recommended next steps.
+Real-time insights
+Provides anomaly detection
+for unusual metric patterns and AI summaries of trending
+ticket topics.To use real-time insights, you must also
+enable analyst copilot.
+In the Data and workflow section, select or clear the checkbox for the feature
+you want to configure. The following features are available:
+Feature
+Description
+Actionability
+Provides access to the real time monitoring
+assistant, which helps users to take contextual
+actions using natural language.
+Dataset builder
+Allows you to create your own
+dataset or combine other datasets.
+Threshold alerts
+Turns on alerts that inform
+you when important metrics reach their thresholds.
+Click Save.
+Configuring access on Professional plans
+On Professional plans, agentic analytics inherits permissions from the Support role
+you configure for a team member.
+To configure analytics access for a user
+In Admin Center, click the People
+icon () in the sidebar,
+then select Team > Team members.
+Search for and select the user you want to configure.
+Click the Roles and access tab.
+Under the Support drop-down list, select the role you want from the
+following:
+Support role
+Agentic analytics permissions
+Admin
+Admin access. All agentic analytics features are
+enabled.
+Contributor
+Access enabled. Analyst copilot and real-time
+insights are enabled by default.
+Agent
+View access. View-only access to core reports and
+dashboards by default.
+Light agent
+No access by default.
+See Understanding standard user roles for
+Zendesk Support.
+Click Save.
+After assigning the user a role, give their group access to the appropriate agentic
+analytics projects.
+Configuring access on Enterprise plans
+On Enterprise plans, configure analytics access using custom roles. All users assigned to a role receive the
+permissions configured for that role.
+Use separate roles when users need different access. For example, create:
+A viewer role for users who only review dashboards.
+An editor role for users who create and edit reports and dashboards.
+An administrator role for users who manage datasets and project access.
+New custom roles have view-only access to core reports and dashboards by default.
+Review and update custom roles before assigning them to users who need additional
+access.
+To configure analytics access in a custom or light agent role
+In Admin Center, click the People
+icon () in the sidebar,
+then select Team > Roles.
+Find the custom role or light agent role you want to update.
+Click the options menu, then select Edit.
+In the Analytics section, configure the required permissions from the
+following list:
+Permission
+Description
+No access
+Agentic analytics is unavailable for users associated
+with this role.
+View projects, dashboards, and reports shared with
+them
+The user can view only projects, dashboards, and reports
+that have been shared with them.
+Manage all settings and permissions
+The user has access to all agentic analytics
+features.
+If available, configure the brands and groups that users with this role can view
+and report on.
+Click Save.
+The updated permissions apply to all users assigned to the role.
+Giving groups access to projects
+Projects contain agentic analytics reports, dashboards, datasets, and memories. Give
+groups access to projects to control which content group members can access.
+The following project permissions are available:
+Project permission
+Description
+Viewer
+Can view project content. Can't modify content or view project
+access settings.
+Writer
+Can view and modify project content. Can't view or change project
+access settings.
+Admin
+Can view and modify project content and view project access
+settings.
+Give groups the lowest level of access that allows them to complete their work. For
+example, give Viewer access to groups that only need to review dashboards.
+If users can't access a project, confirm that:
+The required agentic analytics feature is enabled for the account.
+Their role includes the required analytics permission.
+Their group has access to the project.
+For details about how to create and secure projects, see Creating and managing analyst copilot
+projects.
+Understanding how Explore permissions relate to agentic analytics
+If you have access to Explore, you automatically get access to agentic
+analytics. Explore roles carry forward into agentic analytics. The mapping is as
+follows:
+Explore role permission
+Agentic analytics permission
+View dashboards
+Viewer
+Manage reports and dashboards
+Writer
+Manage reports, dashboards, datasets
+Admin
+After initial setup, review access and adjust as needed, because agentic
+analytics permissions can diverge from Explore for more granular control.
+For help with Explore permissions, see Giving users access to Explore.
+Best practices for reviewing access
+Review account settings, roles, and project access regularly to make sure users have
+only the access they need. Use these best practices to help ensure your account
+security.
+Enable agentic analytics features only in accounts where your organization plans
+to use them.
+Enable account-level features, such as analyst copilot, only when needed.
+Assign users who need different access to different roles.
+Review existing custom roles because advanced agentic analytics features are off
+by default.
+Give groups access only to the projects they need.
+Give Viewer access to users who only need to view content.
+Limit Writer access to users who create or maintain reports and
+dashboards.
+Limit Admin access to users who manage projects, datasets, or access
+settings.
+Remove users who change teams or leave your organization from roles and groups
+they no longer need.
+On Enterprise plans, also review the access settings in custom roles. Project access
+doesn't override restrictions configured in a user's role.
+Article Q&A
+Click to view
+What access can I give groups for an analyst copilot project?
+You can assign Viewer, Writer, or Admin access. Viewers can view project content but cannot modify it or see access settings. Writers can view and modify content but cannot see access settings. Admins can view and modify content and see access settings.
+How do I grant a group access to an analyst copilot project?
+In Analytics, open Home and locate the project on the analyst copilot home page. Select the options icon next to the project, choose Manage access, select each group and its access level, click Add, then click Save.
+Why can't I see analyst copilot or access a project?
+An admin must grant the necessary access. If analyst copilot isn't visible in Analytics or you can't access a specific project, contact your Zendesk admin or the project owner to request group-based permissions.
+Powered by Zendesk

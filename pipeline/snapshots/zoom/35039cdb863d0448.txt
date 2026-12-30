@@ -98,6 +98,10 @@ Organizations selecting this deployment model should note the following:
 
 The Zoom-Hosted Models Only (ZMO) deployment is intended for organizations with stringent data control requirements, regulatory compliance obligations, or security policies that prohibit direct third-party AI model provider utilization. While offering a more limited AI feature set when compared to other deployment options, its simplified model structure may support organizations’ related compliance documentation processes, while still providing access to modern AI capabilities.
 
+### Zoom's Self-Hosted Models
+
+Across all AI approaches (Federated, ZM+, and ZMO), Zoom hosts a range of models within Zoom’s infrastructure, including Zoom-customized models and post-trained open-source and open-weight models selected for their suitability for specific tasks. Zoom-hosted models are reviewed through a structured internal evaluation process before deployment.
+
 ## Generative AI Approaches Overview
 
 The following tables summarize the differences between Zoom’s three generative AI service models.
@@ -124,9 +128,11 @@ This table is not exhaustive and may not include all available features. Zoom ma
 
 ## **Data Usage**
 
-Zoom does not use any customer audio, video, chat, screen sharing, attachments, or other communications-like customer content (such as poll results, whiteboard, and reactions) to train Zoom’s or its third-party artificial intelligence models.
+Zoom does not use any customer audio, video, chat, screen sharing, attachments, or other communications-like customer content (such as poll results, whiteboard, and reactions) to train Zoom’s or its third-party artificial intelligence models, unless authorized through your account settings.\*
 
 Zoom AI features must use certain content to provide the service.
+
+\*As of December, 2026, only Zoom Contact Center and Zoom Virtual Agent customers are able to contribute their data for AI training.
 
 ## **Data Access**
 

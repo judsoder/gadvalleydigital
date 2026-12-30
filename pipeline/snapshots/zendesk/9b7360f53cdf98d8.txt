@@ -1,0 +1,104 @@
+Click Follow in the What's New section to be notified each month when the What's New is published.
+Check out what's new in the last month:
+Support
+Admin Center
+AI agents
+Accounts and billing
+Copilot
+Objects and business rules
+Security
+People
+Knowledge
+Messaging
+Contact Center
+Employee Services
+Analytics
+Workforce management
+Quality assurance
+Apps and integrations
+Also don't miss:
+Zendesk early access programs
+What's new videos on YouTube
+Support
+Ticket merge comments now have an admin-set default privacy setting in Admin Center, letting merge comments start as public replies or internal notes by default. This reduces repetitive manual changes and helps prevent accidental sharing of internal information. See Changing the default privacy settings for ticket comments.
+Spam and junk email filtering now gives admins per-category control over how Zendesk handles suspicious inbound email, with options to default, accept, or suspend messages. Existing malware, virus, and allowlist protections remain unchanged. See Configuring spam and junk email filtering.
+Notification settings for agents. If turned on by an admin, agents can set notifications for the following:
+New activity in side conversations: Receive a notification when someone initiates or replies to a side conversation with you or when someone adds you as a CC in a side conversation.
+New SLA breach warnings and SLA breaches: Receive a notification when email SLA tickets assigned to you are nearing an SLA breach or an SLA breach has occurred.
+See Managing ticket notification settings.
+Gmail fallback adds an optional setting for Gmail-connected support addresses, letting Zendesk try its mail servers if Gmail can't send a ticket notification. See Sending ticket notifications through your Gmail account.
+Admin Center
+An Early access programs page in Admin Center to find and activate available EAPs, try features still in development, and share feedback with the product team or community. Review and accept the EAP terms before turning it on, and turn it off whenever you no longer want it active. See Signing up for Zendesk early access programs.
+AI agents
+A/B testing for procedures is now available in AI agents, letting you compare a current procedure against a new version on real traffic before rolling it out to everyone. Results appear in the AI agents workspace, including assisted escalation rate and BSAT metrics, so you can validate improvements before full release. See Performing A/B testing on generative procedures.
+The conversation simulator for AI agents lets admins simulate AI agent conversations across email and messaging channels using customer profiles and scenario-based tests, with live playback and saved run history for analysis. See Using the conversation simulator to test your AI agents.
+AI agent launchpad introduces guided onboarding, agent performance overviews, and tailored recommendations to help admins set up AI agents faster, validate readiness, and improve automation over time. See Using the agent overview to monitor and manage a specific AI agent and Using tailored recommendations to automate manual tasks and optimize workflows in AI agents.
+One-time passcode authentication is available for AI agents. This feature allows you to authenticate your end users directly over messaging channels without the need for complex back-end JSON Web Token (JWT) development. See Using one-time passcodes to authenticate end users during messaging conversations with AI agents.
+A new Evaluation dashboard helps you understand the quality of the conversations your AI agents are having with customers. This dashboard uses automated evaluations to highlight where your AI agents understand customer needs and provide relevant answers, and where interactions need attention. See Analyzing the quality of AI agent conversations.
+Custom agents are now generally available, letting admins build specialist AI agents with custom procedures, knowledge, actions, and outputs to automate event-driven or recurring workflows across Zendesk. See Understanding custom AI agents in Zendesk.
+Use cases can now be copied between production and sandbox environments. This helps you test AI agent configuration more quickly and easily. See Copying a use case to another AI agent.
+Accounts and billing
+Eligible Zendesk customers will be able to try new AI features free of charge for a limited time. The new features include custom agents, agentic analytics, and advanced action flows. The trial period starts on November 10, 2026 and lasts through Jan 31, 2027. See Try new AI features free for a limited time.
+Pay now feature for self-service accounts. If your account has a saved payment method, billing admins and account owners can pay unpaid or partially paid invoices directly in Admin Center. This feature is useful in case of a payment failure. After the reason for the payment failure is fixed, you have a simple way to retry your payment and resolve the issue quickly. See Paying invoices to correct a payment failure.
+Copilot
+A glossary for AI translations to control how terms and phrases are translated across email, web forms, API, and messaging. Add language-specific translations or exclude product names and acronyms, then search, filter, edit, or delete entries. Import terms in bulk with a CSV, or export the glossary for backup, audits, and offline updates. See Viewing and managing your glossary for automatic AI translations.
+Auto assist suggestion translation now shows suggestions in agents' Zendesk profile language when AI translation is active. Agents can preview, edit, and approve replies in the end user's language without leaving Zendesk. See Reviewing and editing an auto assist suggestion.
+Confidence mode is now available for auto assist. This mode lets you show suggestions on more tickets without adding the 'agent_copilot_enabled' tag. Agents still need auto assist access, and you can use tag mode, confidence mode, or both. See Understanding suggestion modes.
+Procedure improvement recommendations are now available and can help you refine published auto assist procedures with inline suggestions to update steps, clarify structure, and improve formatting. Review recommendations in the procedure editor and accept or dismiss them. See Recommendations reference for admin copilot.
+Auto assist can now access internal notes when generating suggestions, which helps improve accuracy for workflows that rely on those notes. It may ignore unhelpful or sensitive notes, and no action is required. See About auto assist.
+Availability settings for auto assist procedures let you control when procedures are considered by specifying brands, assignee groups, and ticket tags. Existing procedures without settings remain available for all tickets. See Creating procedures for auto assist.
+Intelligent triage now recommends trigger and channel improvements so that you can add topic conditions to keyword-based triggers and enable classification on more channels. See Reviewing admin copilot recommendations.
+Deactivated intelligent triage topics no longer appear in selection menus, simplifying topic selection for agents and admins. See Deactivating a topic.
+Objects and business rules
+Action flow trigger and branch conditions in the action builder now use drop-downs and searchable pickers with human-readable names instead of raw IDs, making workflows faster and easier to configure. See Creating action flows to automate processes across Zendesk and external systems.
+Action flow versioning now lets you track, preview, compare, and restore versions of individual action flows in the action builder, with AI-generated descriptions to help explain differences. See Managing action flow versions.
+List ticket history is now a native Action Builder action that lets workflows retrieve and evaluate a ticket's audit history, including who changed what and when, without custom API actions. See Action flow steps and action reference.
+Action flows are now included in all seat-based Suite and Support plans at no additional cost, with no action credits, allowances, or usage limits to track. Existing eligible accounts receive the update automatically.
+Custom object access rules now let admins restrict record-level access by organization membership, using dynamic organization matching across read, create, update, and delete permissions. See Action flow steps and action reference.
+Advanced action flows are now generally available, letting admins describe desired outcomes in plain language and use AI-generated code and flowcharts to automate complex workflows across Zendesk and external systems. See Understanding advanced action flows.
+Action flow trigger condition evaluation now runs when testing action flows in the action builder, so test results better match production behavior and stop when trigger criteria aren't met. See Editing and managing action flows.
+Action flow runs can now be manually cancelled while in progress, giving admins more control to stop workflows before subsequent steps execute. No additional setup is required. See Cancelling an action flow run.
+Action builder now includes lookup group and lookup brand actions, plus support for setting ticket status category to Closed. These updates let admins use group and brand context dynamically and fully automate ticket closure in workflows. See Action flow steps and action reference.
+Security
+Two-factor authentication controls now let admins limit end-user 2FA methods and require email passcodes to be sent only to a user's primary email address, helping keep authentication tied to organization-controlled inboxes. See Managing two-factor authentication.
+Attachment deletion schedules now include messaging and chat tickets, letting admins delete old attachments across more channels. Active schedules will apply automatically, with extra schedules and filters available for Advanced Data Privacy and Protection add-on customers. See Creating attachment deletion schedules.
+People
+The update organization action is now available in action flows, letting admins automatically update organization records, including standard and custom fields, without manual intervention or API calls.
+Shared end-user email addresses allow multiple end users to share one email address, helping organizations support household accounts and non-email identities. See Understanding shared end-user email addresses.
+Knowledge
+Gainsight, eGain, Intercom, Skilljar, Superhuman Docs Absorb, CallCorp, Fluid Topics, Glean, Gladly, Help Scout, Heretto, Khoros, NiCE, Pylon, Shelf, Statamic, Upland, and Vanilla Forums are now generally available as external knowledge sources in Zendesk. You can connect these applications to your Zendesk account to make the content available wherever external content is used. See Connecting external knowledge sources to your Zendesk account.
+Knowledge capabilities in admin copilot are now generally available, giving admins insights into content gaps and freshness, plus conversational tools to create, update, translate, organize, and manage knowledge content. See Optimizing knowledge with admin copilot insights and recommendations.
+The conversational help center is now generally available through the new Lisbon theme. The Lisbon theme brings AI-powered conversations and your help center content together in one place. Users can use the conversational experience to ask a question in their own words and follow up in the same conversation. If users don't want to use the conversational experience, they can also use the Lisbon theme to browse article categories as usual. See Creating a conversational help center experience with the Lisbon theme.
+PDF ingestion is now generally available for SharePoint, Google Drive, Dropbox, Box, Zendesk, and Amazon S3 knowledge connectors, automatically extracting PDF text for AI agents, Copilot, search, and generative search. To sync PDF content for use as an external content source in Knowledge, the PDF must either be attached to a connected secondary Zendesk account, or contained as an individual .pdf file in a supported connected knowledge source. See Connecting external knowledge sources to your Zendesk account.
+Messaging
+One-time passcode authentication is now available for AI agents, letting you verify end users over messaging channels without complex JWT setup. It also supports authentication on third-party channels like WhatsApp. See Using one-time passcodes to authenticate end users during messaging conversations with AI agents.
+Messaging Web Widget now offers API-managed customization with a pre-conversation page, configurable privacy notice and AI disclaimer placement, end-conversation placement options, and a redesigned composer for sending text and attachments together.
+Messaging Migration Setup Assistant helps eligible Chat customers move to messaging with in-product guidance, setup steps, and answers to common migration questions. It guides admins through deployment, but doesn't change settings or deploy the widget automatically. See Using the Messaging Migration Assistant to move from Chat to messaging.
+Automatic notification when end users become inactive lets you send a message when a messaging conversation shifts from active to inactive, helping set expectations for abandoned chats. See Using ticket triggers to manage abandoned conversations.
+AMB invitation messages let businesses using Apple Messages for Business proactively send branded, verified invitations to customers' mobile numbers. No Zendesk-side setup is required, but Apple enablement is needed before sending invitations. See Adding and configuring the Apple Messages for Business channel.
+Contact Center
+Video calling and screen sharing are now available in Contact Center. Customers can join a video call from a phone or browser using a secure link and one-time code, with no download or Zendesk sign-in required. Agents can start a video call from the Channel Switcher or upgrade an active voice call. Both participants can share their screens while the call remains connected to its support ticket. Admins can choose which roles and groups can use video calling, and agents can review audio recordings and transcripts on the ticket.
+Bidirectional focus mode now coordinates work assignments across Amazon Connect and Zendesk channels when omnichannel routing and focus mode are active. Agents won't receive calls while handling work from a real-time Zendesk channel, such as messaging. Admins can also select the agent status to apply during Contact Center calls, which determines whether agents can receive other work during a call. To activate this feature for your account, contact your account representative.
+Customizable call notifications let admins choose which Amazon Connect contact attributes appear in Contact Center call notifications and how prominently they're displayed, giving agents more relevant context before answering. See Adding call information to call notifications.
+Employee Services
+Service catalog permissions allow admins to control which signed-in users can see and request specific services or categories in the help center, using Knowledge user segments to tailor visibility. See Turning the service catalog on and off.
+Analytics
+Agentic analytics is now generally available, bringing a self-learning analytics experience, real-time monitoring, new datasets, and a redesigned Analytics home with configurable permissions. See About agentic analytics.
+Evaluation dashboard is now available in Analytics to assess AI agent conversation quality after they end. It highlights comprehension, repetition, requested escalation, and empathy trends, helping teams identify issues and improve conversations. See Understanding the AI agents dashboard in analyst copilot.
+Admin copilot now includes agentic analytics, letting admins ask about service data in plain language, view charts, and drill into trends. It also adds more relevant quick prompts and thumbs up/down feedback on responses. See Using admin copilot conversational assistance.
+Workforce management
+Staffing unit preferences let Zendesk WFM users view required staffing in Month and Year views as either FTE-hours or FTEs in Active forecast and Forecast scenarios. CSV exports now match the selected unit, while Day and Week views remain in FTEs. See Viewing your active forecasts.
+WFM workstream preview match table now shows matching tickets in a table when you calculate workstream conditions, helping you verify results by ticket ID, subject, and matching date. See Creating Zendesk WFM workstreams.
+Quality assurance
+Custom rating scales are now available for QA scorecards, letting admins define rating labels and percentage values for manual categories to better match team-specific review processes. See Creating scorecards.
+Prompt history for AI categories now let admins and workspace managers view up to five previous versions of custom AI prompt-based rating categories. See Viewing the prompt history for prompt-based AI categories.
+Apps and integrations
+Salesforce integration connections will now expire after 30 days of inactivity, improving security while leaving regularly used integrations unaffected. If an idle connection stops working, admins can reconnect it in Admin Center. See Connecting your Salesforce organization to Zendesk.
+Branch step in action builder now supports multiple conditional branches in a single step, letting you route flows through up to 19 If branches plus one Else branch. Existing flows keep working, and new branch steps use the multi-branch version by default. See Flow control and utility steps.
+The data sync tool for custom objects and IT asset management (ITAM) now supports universal connections rather than a limited list of pre-defined sources. Additionally, an incremental sync is now supported for Salesforce connections. Admins can reuse existing connections during setup, and after the initial full sync, only new or modified records are processed. See Creating automated data syncs for IT assets and custom objects.
+Custom actions now support objects and arrays of objects as inputs and outputs, letting admins pass structured JSON into actions and save API response objects for later flow steps without workarounds. See Creating custom actions for auto assist, AI agents, and action flows.
+Action platform connector actions now include expanded connector library support, with new and updated actions across 71 connectors plus support for custom fields and objects. No action is required, and the new actions are available automatically in action builder. See Connector actions reference.
+AI-first developer docs now make the Zendesk developer documentation site easier for AI agents to use, with Markdown pages, content-type negotiation, an llms.txt index, contextual metadata, and in-page tools for copying or opening content in AI assistants. See Working with AI tools.
+Partner-built connectors are now available in the Zendesk Marketplace, letting you install third-party actions for action flows and build more connected, automated workflows.
+Custom actions can now be cloned in action flows, letting admins duplicate an existing action and adjust only the needed settings for another use case. The cloned action is independent, so changes won't affect the original. See Cloning custom actions.
+Powered by Zendesk

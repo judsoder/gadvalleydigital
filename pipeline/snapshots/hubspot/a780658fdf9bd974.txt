@@ -4,7 +4,7 @@ Please note: you can manage AI feature access in your AI settings and configure 
 Permissions required
 Super Admin permissions are required to manage AI settings.
 Manage AI features settings
-To use generative AI features in your HubSpot tools, turn on your AI settings in the Access tab. Turn off generative AI features and data access in your HubSpot account at any time by setting the corresponding toggles to Off.
+To use generative AI features in your HubSpot tools, turn on your AI settings in the Access tab. Turn off generative AI features and data access in your HubSpot account at any time by toggling the corresponding switches off.
 If you've previously configured your AI settings, the options turned on will generally depend on the following:
 Content Prompts corresponds to Give users access to generative AI tools and features.
 Customer analysis corresponds to Customer conversation data.
@@ -23,6 +23,7 @@ To help AI generate outputs that reflect your business, you can also turn on add
 CRM data: allows AI access to metadata and user-generated content such as CRM records and default properties. By default, this setting will be toggled on.
 Customer conversation data: allows AI to summarize and respond to customer conversations such as call transcripts, emails, and more. By default, this setting will be toggled on.
 Files data: allows AI to use file data from public files or files stored in your HubSpot account's files tool. By default, this setting will be toggled off.
+Please note: for accounts created from January 2026, the Files data setting will be toggled on by default. Settting for existing accounts will not be affected.
 Manage Breeze Assistant settings
 To let the users in your account access Breeze Assistant, toggle the Give users access to Breeze Assistant switch on.
 Toggle the Give users access to Breeze Assistant switch on. By default, this setting will be toggled on.

@@ -1,0 +1,21 @@
+On December 9, 2026, we retired the All users for Microsoft 365 apps only option that was available for eligible tenants when Anthropic is enabled as a subprocessor. Eligible tenants were informed of this change by a Message center post that was sent on November 9, 2026 with a title that starts with "Action may be required: Claude models in Microsoft Copilot."
+As part of the retirement of this option, we made changes in the Microsoft 365 admin center to simplify the controls available to admins when configuring Anthropic as a subprocessor. The following changes took effect on December 9, 2026:
+The All users for Microsoft 365 apps only option is no longer available.
+If the All users for Microsoft 365 apps only option was previously selected, the selection is now set to the All users option.
+If you hadn't previously made any selection, the option is now set to All users.
+If you had selected any other option, including No users, your selection hasn't changed.
+The names of the remaining options changed to All users, No users, and Specific users and groups.
+The following table summarizes this information.
+Option selected before December 9, 2026
+Option selected as of December 9, 2026
+No selection made
+All users
+All users for Microsoft 365 app only
+All users
+All users for all Copilot and generative AI experiences
+All users
+Specific users and groups for all Copilot and generative AI experiences
+Specific users and groups
+No users
+No users
+We recommend that all tenant admins check their tenant's Anthropic subprocessor configuration to make sure it aligns with their organization's requirements.

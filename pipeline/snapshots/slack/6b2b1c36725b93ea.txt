@@ -1,0 +1,63 @@
+NextPrevious
+Actions,activity,access logs,accessibility,add,add an app,Add members,Add to Slack,administrators,all passwords,analytics,android,announcement,announcements,App Directory,app icon,Apple Watch,approving apps,archive,Asana,Atlassian,Automation apps,badge,billing details,billing,Bitbucket,bot user,box,browse,calls,Calls:,cancel,changes,channels,channel instantly,channel management,channel notification,channel suggestions,claim domains,close,company culture,compliance exports,compose,computers,conversations,convert,connect,connected accounts,connection,connecting,copy messages,create,customization,customize,custom SAML,custom,customer support teams,data exports,data security,deactivate,default channels,delete,deletion,deploy slack,desktop,direct messages,directory,disable,discover and join,Discovery APIs,display name,DMs,Do Not Disturb,domain,domains,downgrade,dropbox,duplicate accounts,edit,editing,education,email address,email,emoji,emoticons,Enterprise Grid,Enterprise Mobility Management,executives,export,failed payments,Fair Billing,faqs,finding,format,formatting,framework for apps,free trials,general,getting started,giphy,github integration,github organization,github,glossary,google apps,google calendar,google drive,guests,highlights,hipchat,human resources,IFTTT,import,Incoming WebHooks,integrations,ios,invite,IT teams,JIRA,join,Keep up,keyboard layout,keyboard shortcuts,Keychain Access,keyword notifications,language,languages,leave,link previews,loading,limits,links,linux,mac,manage a workspace,manage apps,manage members,marketing,mention,merge,message actions,messages are displayed,message display,microsoft products,mobile,mobile push,move channels,moving workspaces,multiple,mute,name,names,noise,nonprofits,notify,OneDrive,onboard,owners,password,payment,payments,permissions,phones,pin,plan,plans,plus plan,polls,primary ownership,privacy policies,prioritize tasks,private,private channel,private notes and files,project management,public channel,purpose,Quick Switcher,quote,reactivate,read,recruitment,referrer information,reminder,remove,rename,retention,Request a new workspace,role,roles,RSS,sales,Salesforce,SAML,SCIM,SCIM provisioning,screen reader,search,send,session duration,share messages,share,shared channel,shared channels,sidebar,sign in,sign out,signup mode,single sign-on,Slack Day,Slack for Teams,Slack notifications,Save notes and files,Service Level Agreements,ServiceNow,sign up,slack status,slackbot,slash commands,snippet,snooze,software developers,star,statistics,Stride,sync,tablets,tax,threads,time zone,tips,to-do lists,topic,triage channels,Terms of Service,Trello,troubleshoot,trouble receiving,tour,twitter,two-factor authentication,unread messages,updates,upgrade,upload,username,user groups,URL,vacation,Vendor and remittance,video,voice call,voice,what is,what's important,whitelisting,windows phone,windows,working in,workspace apps,workspace creation requests,workspace discovery,workspace's settings,wunderlist,your actions,Zapier,zoom,features,#general,File storage,posts,dark mode,theme,Workflow Builder,Voice,video,screen sharing,workflows,Outlook Calendar,Invited members,Transfer ownership,Whitelist,Enterprise Key Management,Transport Layer Security,Strong customer authentication,CSV,text file,work hours,
+Search for "[term]"See [n]+ more results →
+Slackbot can find information from any Salesforce orgs connected to your Slack workspace or Enterprise organization. By default, Slackbot can create or update records. Owners and admins can restrict access to certain orgs, decide which Salesforce record actions Slackbot can take, and manage who can use Slackbot to take record actions.
+Note: When generating a response that includes Salesforce data, Slackbot will only include information available to people based on their permissions in Salesforce.
+Manage Slackbot access
+Free, Pro, and Business+ plans
+Enterprise plans
+From your desktop, click Admin in the sidebar.
+Select Manage Salesforce organizations from the menu.
+Select a Salesforce org.
+Click the Settings tab.
+Click the toggle next to Allow Slackbot to access data from this organization.
+From your desktop, click your organization name in the sidebar.
+Hover over Tools & settings, then click Manage Salesforce organizations.
+Select a Salesforce org.
+Click the Settings tab.
+Click the toggle next to Allow Slackbot to access data from this organization.
+Manage Slackbot record settings
+When Slackbot has access to a Salesforce org, you can restrict Slackbot's ability to take certain Salesforce actions, block it from taking record actions entirely, and choose whether Slackbot can only update fields on a record layout. Org Owners and Org Admins on Enterprise plans can also decide who can use Slackbot to take specific actions.
+Choose whether Slackbot can manage records
+Free, Pro, and Business+ plans
+Enterprise plans
+From your desktop, click Admin in the sidebar.
+Select Manage Salesforce organizations from the menu.
+Select a Salesforce org.
+Click the Settings tab.
+Next to Allow Slackbot to create and update records, click Edit.
+Click Allowed in the drop-down menu, then select Allow only for some objects, Allow for all objects except excluded ones, or Not allowed.
+Click Save.
+From your desktop, click your organization name in the sidebar.
+Hover over Tools & settings, then click Manage Salesforce organizations.
+Select a Salesforce org.
+Click the Settings tab.
+Next to Allow Slackbot to create and update records, click Edit.
+Click Allowed in the drop-down menu, then select Allow only for some objects, Allow for all objects except excluded ones, or Not allowed.
+Click Save.
+Manage record field updates
+Free, Pro, and Business+ plans
+Enterprise plans
+From your desktop, click Admin in the sidebar.
+Select Workspace settings from the menu.
+Click Settings in the sidebar, then select Slackbot.
+Click the toggle next to Restrict Slackbot edits to assigned layouts.
+From your desktop, click your organization name in the sidebar.
+Hover over Tools & settings, then click Organization settings.
+Click Settings in the left sidebar and select Slackbot.
+Click the toggle next to Restrict Slackbot edits to assigned layouts.
+Choose who can take Salesforce actions
+Org Owners and Org Admins on Enterprise plans can decide who can use Slackbot to take Salesforce actions.
+From your desktop, click your organization name in the sidebar.
+Hover over Tools & settings, then click Organization settings.
+Select a Salesforce org.
+Click the Settings tab.
+Next to Read records, Create records, Update records, or Delete records, click Edit.
+Choose Allowed or Not allowed.
+If you pick Allowed, select the objects Slackbot can take action on and which people or groups can take the action. You can also specify up to 25 additional permissions for different object types.
+Click Save.
+Awesome!
+Thanks so much for your feedback!
+For questions or support, go to the Slack Help Center.
+For questions or support, go to the Slack Help Center.
+Oops! We're having trouble. Please try again later!
